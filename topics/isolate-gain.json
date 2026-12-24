@@ -1,0 +1,130 @@
+{
+  "version": "3.0.0",
+  "page": {
+    "slug": "isolate-gain",
+    "title": "怎样判断增益来自输入或记忆？",
+    "scope": "训练输入对照与 Agent 跨会话记忆",
+    "summary": "固定任务和评分方式，移除待验证的信息渠道，检查目标指标是否随之下降。",
+    "claims": [
+      {
+        "kind": "synthesis",
+        "text": "固定任务和评分方式，移除待验证的信息渠道，检查目标指标是否随之下降。",
+        "evidence": [
+          {
+            "source": "K",
+            "locator": "§2 · input-indepent baseline（原文拼写）"
+          },
+          {
+            "source": "A",
+            "locator": "Memory can be a prediction about what the future will need · CL-Bench 1.0 设置及均值图"
+          }
+        ],
+        "id": "isolate-gain-1"
+      },
+      {
+        "kind": "fact",
+        "text": "Karpathy 建议另训一个输入全为零的基线。真实输入应当带来更好的表现，否则要追查模型是否利用了输入信息。",
+        "evidence": [
+          {
+            "source": "K",
+            "locator": "§2 · input-indepent baseline（原文拼写）"
+          }
+        ],
+        "id": "isolate-gain-2"
+      },
+      {
+        "kind": "fact",
+        "text": "Anthropic 在 CL-Bench 数据库任务中让每题从新会话开始。回答后会提供正确解答，记忆组可以跨会话读取持久目录。图中 Opus 5 的平均奖励从无状态的 0.564 升至 0.828，Sonnet 4.6 从 0.330 升至 0.364。",
+        "evidence": [
+          {
+            "source": "A",
+            "locator": "Memory can be a prediction about what the future will need · CL-Bench 1.0 设置及均值图"
+          }
+        ],
+        "id": "isolate-gain-3"
+      },
+      {
+        "kind": "synthesis",
+        "text": "复测时固定同一模型、题序和反馈，每轮从空目录开始，分别允许和禁止跨题读写。记录每轮的平均奖励差。若差值反复变号，先报告波动。原图两组差值分别为 +0.264 和 +0.034，不能据此断言所有模型收益相同。",
+        "evidence": [
+          {
+            "source": "A",
+            "locator": "Memory can be a prediction about what the future will need · CL-Bench 1.0 设置及均值图"
+          }
+        ],
+        "id": "isolate-gain-4"
+      },
+      {
+        "kind": "synthesis",
+        "text": "两种对照回答不同问题。全零输入基线检验训练是否用到特征，无状态对照检验历史信息对后续答题的价值，后者无法证明模型权重发生变化。",
+        "evidence": [
+          {
+            "source": "K",
+            "locator": "§2 · input-indepent baseline（原文拼写）"
+          },
+          {
+            "source": "A",
+            "locator": "Memory can be a prediction about what the future will need · CL-Bench 1.0 设置及均值图"
+          }
+        ],
+        "id": "isolate-gain-5"
+      },
+      {
+        "id": "isolate-gain-6",
+        "kind": "synthesis",
+        "text": "做记忆对照时，先区分允许保留的跨题信息和上轮对同一道题的答案。若只有记忆组能看到上轮答案，即使反复答对，也无法分辨增益来自可迁移的经验还是直接复用答案。",
+        "evidence": [
+          {
+            "source": "O2",
+            "locator": "Evaluating investigations · 第 2 段（历史证据的可见范围）"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "check-evaluation",
+      "verify-outcome",
+      "repeat-success"
+    ],
+    "visibility": "public",
+    "links": [
+      {
+        "to": "check-evaluation",
+        "type": "related_to",
+        "reason": "首轮主题互链"
+      },
+      {
+        "to": "verify-outcome",
+        "type": "related_to",
+        "reason": "首轮主题互链"
+      },
+      {
+        "to": "repeat-success",
+        "type": "related_to",
+        "reason": "复测记忆收益时，需把有意保留的经验与上轮答案分开。"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "A",
+      "url": "https://www.anthropic.com/research/components-of-agent-memory",
+      "title": "The components of agent memory",
+      "publisher": "Anthropic",
+      "published": "2026-11-06"
+    },
+    {
+      "id": "K",
+      "url": "https://karpathy.github.io/2019/04/25/recipe/",
+      "title": "A Recipe for Training Neural Networks",
+      "publisher": "Andrej Karpathy",
+      "published": "2019-04-25"
+    },
+    {
+      "id": "O2",
+      "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast/",
+      "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
+      "publisher": "OpenAI"
+    }
+  ]
+}

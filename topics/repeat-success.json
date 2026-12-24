@@ -1,0 +1,123 @@
+{
+  "version": "3.0.0",
+  "page": {
+    "slug": "repeat-success",
+    "title": "同一任务重跑 k 次，怎样判断一次好结果能否稳定重现？",
+    "scope": "可重复判定成败的任务，包括历史事故回测和有明确验收条件的随机生成。",
+    "summary": "先确认每轮可见的证据可比，再逐次判定成败。能从多次尝试中挑到好结果，仍可能达不到每次都成功的要求。",
+    "claims": [
+      {
+        "id": "repeat-success-1",
+        "kind": "fact",
+        "text": "OpenAI 的事故回测禁止调查者使用以往调查笔记、阅读事故报告或查看先前运行的结果。",
+        "evidence": [
+          {
+            "source": "O2",
+            "locator": "Evaluating investigations · 第 2 段（历史证据的可见范围）"
+          }
+        ]
+      },
+      {
+        "id": "repeat-success-2",
+        "kind": "fact",
+        "text": "microgpt 每次生成名字都从 BOS 开始，按概率随机抽取一个 token，再把它作为下一步输入，直到再次抽到 BOS 或达到长度上限。",
+        "evidence": [
+          {
+            "source": "K2",
+            "locator": "Inference · 代码块后第 1 段（从 BOS 开始逐步采样）"
+          }
+        ]
+      },
+      {
+        "id": "repeat-success-3",
+        "kind": "fact",
+        "text": "Anthropic 用 pass@k 表示 k 次尝试中至少成功一次的概率，用 pass^k 表示 k 次全部成功的概率。",
+        "evidence": [
+          {
+            "source": "A2",
+            "locator": "How to think about non-determinism in evaluations for agents · pass@k 与 pass^k 的相邻定义段"
+          }
+        ]
+      },
+      {
+        "id": "repeat-success-4",
+        "kind": "synthesis",
+        "text": "先固定任务、可见证据和通过条件，再按预定的 k 次一组重复测试，逐次保留成败。允许从多个候选中选一个时，统计至少一次成功的组占比。要求每次可靠时，统计全过的组占比。若后一次看过前次答案，应另列为带历史的测试。",
+        "evidence": [
+          {
+            "source": "O2",
+            "locator": "Evaluating investigations · 第 2 段（历史证据的可见范围）"
+          },
+          {
+            "source": "A2",
+            "locator": "How to think about non-determinism in evaluations for agents · pass@k 与 pass^k 的相邻定义段"
+          }
+        ]
+      },
+      {
+        "id": "repeat-success-5",
+        "kind": "synthesis",
+        "text": "反例：假设生成任务只要求名字以指定字母开头，两个不同的名字也能双双通过。反过来，只挑出一个合格名字展示，无法判断再次采样能否达标。",
+        "evidence": [
+          {
+            "source": "K2",
+            "locator": "Inference · 代码块后第 1 段（从 BOS 开始逐步采样）"
+          },
+          {
+            "source": "A2",
+            "locator": "How to think about non-determinism in evaluations for agents · pass@k 与 pass^k 的相邻定义段"
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "to": "check-evaluation",
+        "type": "uses",
+        "reason": "比较多轮成功率之前，需确认各轮证据没有过期或泄露答案。"
+      },
+      {
+        "to": "isolate-gain",
+        "type": "related_to",
+        "reason": "复测记忆收益时，需把有意保留的经验与上轮答案分开。"
+      },
+      {
+        "to": "verify-outcome",
+        "type": "extends",
+        "reason": "把一次验收的终点条件用于每轮，才能区分偶尔达标和连续达标。"
+      },
+      {
+        "to": "scarf-simulation",
+        "type": "related_to",
+        "reason": "本页给出单次生成的通过条件，即围巾在连续运动中挂上羊角。若要检验这个动作能否稳定重现，可按重复测试页的方法逐次判定。"
+      }
+    ],
+    "related": [
+      "check-evaluation",
+      "isolate-gain",
+      "verify-outcome",
+      "scarf-simulation"
+    ],
+    "visibility": "public"
+  },
+  "sources": [
+    {
+      "id": "A2",
+      "url": "https://www.anthropic.com/research/demystifying-evals-for-ai-agents",
+      "title": "Demystifying evals for AI agents",
+      "publisher": "Anthropic"
+    },
+    {
+      "id": "K2",
+      "url": "https://karpathy.github.io/2026/02/12/microgpt/",
+      "title": "microgpt",
+      "publisher": "Andrej Karpathy"
+    },
+    {
+      "id": "O2",
+      "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast/",
+      "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
+      "publisher": "OpenAI"
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "version": "3.0.0",
+  "page": {
+    "slug": "check-evaluation",
+    "title": "分数变好之前，怎样确认评估流程可信？",
+    "scope": "神经网络训练调试与应用故障复现",
+    "summary": "先让评估在已知条件下给出预期结果，再用它比较两个版本。",
+    "claims": [
+      {
+        "kind": "synthesis",
+        "text": "先让评估在已知条件下给出预期结果，再用它比较两个版本。",
+        "evidence": [
+          {
+            "source": "K",
+            "locator": "§2 · verify loss @ init / overfit one batch"
+          },
+          {
+            "source": "O",
+            "locator": "Increasing application legibility · git worktree 与 Chrome DevTools 段"
+          }
+        ],
+        "id": "check-evaluation-1"
+      },
+      {
+        "kind": "fact",
+        "text": "Karpathy 建议检查初始化时的损失，再让容量足够的网络拟合极小批次，甚至只用两个样本，观察能否达到可达的最低损失。",
+        "evidence": [
+          {
+            "source": "K",
+            "locator": "§2 · verify loss @ init / overfit one batch"
+          }
+        ],
+        "id": "check-evaluation-2"
+      },
+      {
+        "kind": "fact",
+        "text": "OpenAI 为每个 Git 工作树单独启动应用。Codex 可以操作页面、查看 DOM 快照与截图，复现缺陷并验证修复。",
+        "evidence": [
+          {
+            "source": "O",
+            "locator": "Increasing application legibility · git worktree 与 Chrome DevTools 段"
+          }
+        ],
+        "id": "check-evaluation-3"
+      },
+      {
+        "kind": "synthesis",
+        "text": "训练示例：十分类模型若初始预测均匀，单样本交叉熵应为 ln(10) ≈ 2.303。若偏差很大，先核对输出分布、标签和损失计算。两样本拟合成功后，仍须单独检查验证集。",
+        "evidence": [
+          {
+            "source": "K",
+            "locator": "§2 · verify loss @ init / overfit one batch"
+          },
+          {
+            "source": "K",
+            "locator": "§3 Overfit · two stages 段"
+          }
+        ],
+        "id": "check-evaluation-4"
+      },
+      {
+        "kind": "synthesis",
+        "text": "工程示例：若报告称保存后标题消失，先在旧版执行“保存 → 刷新”并留存页面快照。旧版也显示正确时，把结果记为未复现，暂缓判定修复。",
+        "evidence": [
+          {
+            "source": "O",
+            "locator": "Increasing application legibility · git worktree 与 Chrome DevTools 段"
+          }
+        ],
+        "id": "check-evaluation-5"
+      },
+      {
+        "id": "check-evaluation-6",
+        "kind": "fact",
+        "text": "OpenAI 回测历史事故时会检查调查者能看到哪些证据。指标和追踪数据可能过期，恢复后采集的证据又可能泄露原因，因此团队还会事后检查调查记录。",
+        "evidence": [
+          {
+            "source": "O2",
+            "locator": "Evaluating investigations · 第 2 段（历史证据的可见范围）"
+          }
+        ]
+      },
+      {
+        "id": "check-evaluation-7",
+        "kind": "synthesis",
+        "text": "重跑前列出各轮能查到的证据。若首轮能查到的追踪数据已经过期，把该轮标为条件有变，单列结果，以免把证据缺失误判为能力下降。",
+        "evidence": [
+          {
+            "source": "O2",
+            "locator": "Evaluating investigations · 第 2 段（历史证据的可见范围）"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "isolate-gain",
+      "verify-outcome",
+      "repeat-success",
+      "shadow-validation"
+    ],
+    "visibility": "public",
+    "links": [
+      {
+        "to": "isolate-gain",
+        "type": "related_to",
+        "reason": "首轮主题互链"
+      },
+      {
+        "to": "verify-outcome",
+        "type": "related_to",
+        "reason": "首轮主题互链"
+      },
+      {
+        "to": "repeat-success",
+        "type": "used_by",
+        "reason": "比较多轮成功率之前，需确认各轮证据没有过期或泄露答案。"
+      },
+      {
+        "to": "shadow-validation",
+        "type": "extended_by",
+        "reason": "评估流程页讨论复测时可见的证据是否一致，本页进一步说明如何在真实请求和代码变更中选择对照。"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "K",
+      "url": "https://karpathy.github.io/2019/04/25/recipe/",
+      "title": "A Recipe for Training Neural Networks",
+      "publisher": "Andrej Karpathy",
+      "published": "2019-04-25"
+    },
+    {
+      "id": "O",
+      "url": "https://openai.com/index/harness-engineering/",
+      "title": "Harness engineering: leveraging Codex in an agent-first world",
+      "publisher": "OpenAI",
+      "published": "2026-02-11"
+    },
+    {
+      "id": "O2",
+      "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast/",
+      "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
+      "publisher": "OpenAI"
+    }
+  ]
+}

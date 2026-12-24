@@ -1,0 +1,145 @@
+{
+  "version": "3.0.0",
+  "page": {
+    "slug": "verify-outcome",
+    "title": "修正了内部记录，怎样确认任务真的做得更好？",
+    "scope": "Agent 记忆纠错、软件验收与训练泛化",
+    "summary": "把内部变化和最终结果分开记录，只有目标行为也改善，才把结论写到任务层面。",
+    "claims": [
+      {
+        "kind": "synthesis",
+        "text": "把内部变化和最终结果分开记录，只有目标行为也改善，才把结论写到任务层面。",
+        "evidence": [
+          {
+            "source": "A",
+            "locator": "Dreaming can correct memory · Mt. Moon 对照及末图"
+          },
+          {
+            "source": "O",
+            "locator": "Increasing application legibility · observability 与 800ms 示例"
+          },
+          {
+            "source": "K",
+            "locator": "§3 Overfit · two stages 段"
+          }
+        ],
+        "id": "verify-outcome-1"
+      },
+      {
+        "kind": "fact",
+        "text": "在 Anthropic 的游戏案例中，Claude 把宝可梦中心的位置记错了。离线整理时，它对照会话记录更正笔记，随后重新进山并抵达下一座城市。图中保留错误笔记和无记忆的两次运行都未过山。",
+        "evidence": [
+          {
+            "source": "A",
+            "locator": "Dreaming can correct memory · Mt. Moon 对照及末图"
+          }
+        ],
+        "id": "verify-outcome-2"
+      },
+      {
+        "kind": "fact",
+        "text": "OpenAI 让 Codex 查询隔离环境的日志、指标与追踪数据，并给出“服务启动耗时低于 800 毫秒”的任务示例。",
+        "evidence": [
+          {
+            "source": "O",
+            "locator": "Increasing application legibility · observability 与 800ms 示例"
+          }
+        ],
+        "id": "verify-outcome-3"
+      },
+      {
+        "kind": "fact",
+        "text": "Karpathy 将训练分成两个阶段，先让模型有能力拟合训练集，再通过正则化容许训练损失有所上升，以争取更低的验证损失。",
+        "evidence": [
+          {
+            "source": "K",
+            "locator": "§3 Overfit · two stages 段"
+          }
+        ],
+        "id": "verify-outcome-4"
+      },
+      {
+        "kind": "synthesis",
+        "text": "验收示例：在相同条件下重复测量新旧版启动时间。假设耗时从 950 降至 840 毫秒，应同时写下“更快”和“未达标”。同理，记忆纠错要另记是否抵达终点，训练要另报验证损失。单次通关只支持该次观察。",
+        "evidence": [
+          {
+            "source": "O",
+            "locator": "Increasing application legibility · observability 与 800ms 示例"
+          },
+          {
+            "source": "A",
+            "locator": "Dreaming can correct memory · Mt. Moon 对照及末图"
+          },
+          {
+            "source": "K",
+            "locator": "§3 Overfit · two stages 段"
+          }
+        ],
+        "id": "verify-outcome-5"
+      },
+      {
+        "id": "verify-outcome-6",
+        "kind": "synthesis",
+        "text": "若验收目标是每次都能抵达终点，就逐次记录是否抵达。假设三次中只有一次通关，这组结果满足“至少一次”，却未满足“三次全过”。",
+        "evidence": [
+          {
+            "source": "A2",
+            "locator": "How to think about non-determinism in evaluations for agents · pass@k 与 pass^k 的相邻定义段"
+          }
+        ]
+      }
+    ],
+    "related": [
+      "check-evaluation",
+      "isolate-gain",
+      "repeat-success"
+    ],
+    "visibility": "public",
+    "links": [
+      {
+        "to": "check-evaluation",
+        "type": "related_to",
+        "reason": "首轮主题互链"
+      },
+      {
+        "to": "isolate-gain",
+        "type": "related_to",
+        "reason": "首轮主题互链"
+      },
+      {
+        "to": "repeat-success",
+        "type": "extended_by",
+        "reason": "把一次验收的终点条件用于每轮，才能区分偶尔达标和连续达标。"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "A",
+      "url": "https://www.anthropic.com/research/components-of-agent-memory",
+      "title": "The components of agent memory",
+      "publisher": "Anthropic",
+      "published": "2026-11-06"
+    },
+    {
+      "id": "A2",
+      "url": "https://www.anthropic.com/research/demystifying-evals-for-ai-agents",
+      "title": "Demystifying evals for AI agents",
+      "publisher": "Anthropic"
+    },
+    {
+      "id": "K",
+      "url": "https://karpathy.github.io/2019/04/25/recipe/",
+      "title": "A Recipe for Training Neural Networks",
+      "publisher": "Andrej Karpathy",
+      "published": "2019-04-25"
+    },
+    {
+      "id": "O",
+      "url": "https://openai.com/index/harness-engineering/",
+      "title": "Harness engineering: leveraging Codex in an agent-first world",
+      "publisher": "OpenAI",
+      "published": "2026-02-11"
+    }
+  ]
+}

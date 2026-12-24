@@ -1,0 +1,78 @@
+{
+  "version": "3.0.0",
+  "changes": [
+    {
+      "version": "1.0.0",
+      "event": "import",
+      "sources": [
+        "O",
+        "A",
+        "K"
+      ],
+      "claims": 15,
+      "pages": [
+        "check-evaluation",
+        "isolate-gain",
+        "verify-outcome"
+      ]
+    },
+    {
+      "version": "2.0.0",
+      "event": "increment",
+      "sources": [
+        "O2",
+        "A2",
+        "K2"
+      ],
+      "pages": [
+        "check-evaluation",
+        "isolate-gain",
+        "verify-outcome",
+        "repeat-success"
+      ],
+      "created": [
+        "repeat-success"
+      ],
+      "claims": 9,
+      "claim_ids": [
+        "check-evaluation-6",
+        "check-evaluation-7",
+        "isolate-gain-6",
+        "verify-outcome-6",
+        "repeat-success-1",
+        "repeat-success-2",
+        "repeat-success-3",
+        "repeat-success-4",
+        "repeat-success-5"
+      ]
+    },
+    {
+      "version": "3.0.0",
+      "date": "2026-12-24",
+      "event": "daily",
+      "sources": [
+        "s7c825765ca73",
+        "s69fbec9981f8",
+        "sa68c2200641f"
+      ],
+      "pages": [
+        "scarf-simulation",
+        "shadow-validation"
+      ],
+      "created": [
+        "scarf-simulation",
+        "shadow-validation"
+      ],
+      "claims": 5,
+      "claim_ids": [
+        "scarf-simulation-1",
+        "scarf-simulation-2",
+        "shadow-validation-1",
+        "shadow-validation-2",
+        "shadow-validation-3"
+      ],
+      "corrected": []
+    }
+  ],
+  "corrections": []
+}

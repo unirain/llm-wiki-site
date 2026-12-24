@@ -1,0 +1,73 @@
+{
+  "version": "3.0.0",
+  "page": {
+    "slug": "shadow-validation",
+    "visibility": "public",
+    "title": "用真实流量或真实变更做影子验证时，该和什么比较？",
+    "summary": "验证 API 修复时，Anthropic 比较同类请求在两个版本上的差异出现频率。试用代码审查助手时，团队的实际决策可作为对照。",
+    "scope": "限于 Messages API 迁移中的缺陷复测和代码审查助手试运行。",
+    "claims": [
+      {
+        "id": "shadow-validation-1",
+        "kind": "fact",
+        "text": "Anthropic 将 Messages API 迁移到 Rust 时，记录请求使用的模型和 API 功能，不记录请求正文。智能体据此选出同类请求，比较有无修复的两个 Rust 版本中同一缺陷指纹的出现频率。",
+        "evidence": [
+          {
+            "source": "s69fbec9981f8",
+            "locator": "Outer loop，图 13 前按请求特征比较两个版本的段落"
+          }
+        ]
+      },
+      {
+        "id": "shadow-validation-2",
+        "kind": "fact",
+        "text": "Claude 的开发流程指南建议先用评测集给新智能体打分，再让它只评估真实变更、不执行操作，并将其判断与团队的实际决定逐项对照。",
+        "evidence": [
+          {
+            "source": "sa68c2200641f",
+            "locator": "Step 3 的 Run the change 小节，影子模式试运行步骤"
+          }
+        ]
+      },
+      {
+        "id": "shadow-validation-3",
+        "kind": "synthesis",
+        "text": "影子验证的对照取决于要回答的问题。复测缺陷时，若两个版本处理的请求类型不同，总体差异率下降可能只是请求构成变了。评估审查助手时，与团队判断一致只能说明双方意见相同，不能据此排除双方都漏掉的缺陷。",
+        "evidence": [
+          {
+            "source": "s69fbec9981f8",
+            "locator": "Outer loop，图 13 前按请求特征比较两个版本的段落"
+          },
+          {
+            "source": "sa68c2200641f",
+            "locator": "Step 3 的 Run the change 小节，影子模式试运行步骤"
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "to": "check-evaluation",
+        "type": "extends",
+        "reason": "评估流程页讨论复测时可见的证据是否一致，本页进一步说明如何在真实请求和代码变更中选择对照。"
+      }
+    ],
+    "related": [
+      "check-evaluation"
+    ]
+  },
+  "sources": [
+    {
+      "id": "s69fbec9981f8",
+      "url": "https://www.anthropic.com/research/migrating-api-to-rust",
+      "title": "Migrating our Messages API to Rust",
+      "publisher": "Anthropic"
+    },
+    {
+      "id": "sa68c2200641f",
+      "url": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
+      "title": "The path to an AI-native SDLC: where and how to start",
+      "publisher": "Claude"
+    }
+  ]
+}

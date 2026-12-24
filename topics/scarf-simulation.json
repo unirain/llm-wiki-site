@@ -1,0 +1,52 @@
+{
+  "version": "3.0.0",
+  "page": {
+    "slug": "scarf-simulation",
+    "visibility": "public",
+    "title": "怎样让围巾在飞行中挂上羊角？",
+    "summary": "在 OpenAI 的红围巾镜头中，GPT‑Ada 安排围巾的受力，物理模拟计算布料从飞行到挂上羊角的运动。",
+    "scope": "仅限该镜头的布料模拟，原文未报告多次运行的成功率。",
+    "claims": [
+      {
+        "id": "scarf-simulation-1",
+        "kind": "fact",
+        "text": "OpenAI 在红围巾案例中让 GPT‑Ada 编排作用在围巾上的力，由物理模拟计算布料沿途的反应。围巾挂上羊角的瞬间也发生在同一次连续模拟中。",
+        "evidence": [
+          {
+            "source": "s7c825765ca73",
+            "locator": "From code to screen，红围巾镜头下方关于受力与羊角接触的说明"
+          }
+        ]
+      },
+      {
+        "id": "scarf-simulation-2",
+        "kind": "synthesis",
+        "text": "如果镜头要求围巾在飞行途中挂上羊角，验收时要看接触前后的连续运动。只看围巾停在羊角上的末帧，无法判断它是怎样挂上去的。",
+        "evidence": [
+          {
+            "source": "s7c825765ca73",
+            "locator": "From code to screen，红围巾镜头下方关于受力与羊角接触的说明"
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "to": "repeat-success",
+        "type": "related_to",
+        "reason": "本页给出单次生成的通过条件，即围巾在连续运动中挂上羊角。若要检验这个动作能否稳定重现，可按重复测试页的方法逐次判定。"
+      }
+    ],
+    "related": [
+      "repeat-success"
+    ]
+  },
+  "sources": [
+    {
+      "id": "s7c825765ca73",
+      "url": "https://openai.com/index/animating-worlds",
+      "title": "Animating worlds",
+      "publisher": "OpenAI"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "schema": "wiki/index-v3",
+  "version": "3.0.0",
+  "pages": [
+    {
+      "slug": "check-evaluation",
+      "title": "分数变好之前，怎样确认评估流程可信？",
+      "summary": "先让评估在已知条件下给出预期结果，再用它比较两个版本。",
+      "html": "index.html#check-evaluation",
+      "json": "topics/check-evaluation.json",
+      "added": 0,
+      "corrected": 0
+    },
+    {
+      "slug": "isolate-gain",
+      "title": "怎样判断增益来自输入或记忆？",
+      "summary": "固定任务和评分方式，移除待验证的信息渠道，检查目标指标是否随之下降。",
+      "html": "index.html#isolate-gain",
+      "json": "topics/isolate-gain.json",
+      "added": 0,
+      "corrected": 0
+    },
+    {
+      "slug": "verify-outcome",
+      "title": "修正了内部记录，怎样确认任务真的做得更好？",
+      "summary": "把内部变化和最终结果分开记录，只有目标行为也改善，才把结论写到任务层面。",
+      "html": "index.html#verify-outcome",
+      "json": "topics/verify-outcome.json",
+      "added": 0,
+      "corrected": 0
+    },
+    {
+      "slug": "repeat-success",
+      "title": "同一任务重跑 k 次，怎样判断一次好结果能否稳定重现？",
+      "summary": "先确认每轮可见的证据可比，再逐次判定成败。能从多次尝试中挑到好结果，仍可能达不到每次都成功的要求。",
+      "html": "index.html#repeat-success",
+      "json": "topics/repeat-success.json",
+      "added": 0,
+      "corrected": 0
+    },
+    {
+      "slug": "scarf-simulation",
+      "title": "怎样让围巾在飞行中挂上羊角？",
+      "summary": "在 OpenAI 的红围巾镜头中，GPT‑Ada 安排围巾的受力，物理模拟计算布料从飞行到挂上羊角的运动。",
+      "html": "index.html#scarf-simulation",
+      "json": "topics/scarf-simulation.json",
+      "added": 2,
+      "corrected": 0
+    },
+    {
+      "slug": "shadow-validation",
+      "title": "用真实流量或真实变更做影子验证时，该和什么比较？",
+      "summary": "验证 API 修复时，Anthropic 比较同类请求在两个版本上的差异出现频率。试用代码审查助手时，团队的实际决策可作为对照。",
+      "html": "index.html#shadow-validation",
+      "json": "topics/shadow-validation.json",
+      "added": 3,
+      "corrected": 0
+    }
+  ],
+  "updated": "2026-12-24",
+  "graph": "graph.json",
+  "changes": "changes.json"
+}
