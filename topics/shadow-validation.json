@@ -2,10 +2,22 @@
   "version": "3.0.0",
   "page": {
     "slug": "shadow-validation",
-    "visibility": "public",
     "title": "用真实流量或真实变更做影子验证时，该和什么比较？",
     "summary": "验证 API 修复时，Anthropic 比较同类请求在两个版本上的差异出现频率。试用代码审查助手时，团队的实际决策可作为对照。",
     "scope": "限于 Messages API 迁移中的缺陷复测和代码审查助手试运行。",
+    "category": "topic",
+    "tags": [
+      "shadow-testing",
+      "evaluation",
+      "migration",
+      "sdlc"
+    ],
+    "lifecycle": "draft",
+    "tier": "supporting",
+    "open_questions": [
+      "在影子审查模式下，如何低成本识别“审查助手与人工团队共同漏掉的缺陷”？"
+    ],
+    "visibility": "public",
     "claims": [
       {
         "id": "shadow-validation-1",

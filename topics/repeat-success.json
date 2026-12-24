@@ -3,8 +3,21 @@
   "page": {
     "slug": "repeat-success",
     "title": "同一任务重跑 k 次，怎样判断一次好结果能否稳定重现？",
-    "scope": "可重复判定成败的任务，包括历史事故回测和有明确验收条件的随机生成。",
     "summary": "先确认每轮可见的证据可比，再逐次判定成败。能从多次尝试中挑到好结果，仍可能达不到每次都成功的要求。",
+    "scope": "可重复判定成败的任务，包括历史事故回测和有明确验收条件的随机生成。",
+    "category": "topic",
+    "tags": [
+      "evaluation",
+      "reliability",
+      "inference",
+      "observability"
+    ],
+    "lifecycle": "draft",
+    "tier": "core",
+    "open_questions": [
+      "在成本受限的 Agent 评测中，如何为 pass@k 与 pass^k 选择具有统计区分度的最小 k 值？"
+    ],
+    "visibility": "public",
     "claims": [
       {
         "id": "repeat-success-1",
@@ -97,8 +110,7 @@
       "isolate-gain",
       "verify-outcome",
       "scarf-simulation"
-    ],
-    "visibility": "public"
+    ]
   },
   "sources": [
     {

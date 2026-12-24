@@ -2,10 +2,20 @@
   "version": "3.0.0",
   "page": {
     "slug": "scarf-simulation",
-    "visibility": "public",
     "title": "怎样让围巾在飞行中挂上羊角？",
     "summary": "在 OpenAI 的红围巾镜头中，GPT‑Ada 安排围巾的受力，物理模拟计算布料从飞行到挂上羊角的运动。",
     "scope": "仅限该镜头的布料模拟，原文未报告多次运行的成功率。",
+    "category": "reference",
+    "tags": [
+      "simulation",
+      "evaluation"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "该物理模拟工作流在不同初始条件或多次采样下的成功率表现如何？"
+    ],
+    "visibility": "public",
     "claims": [
       {
         "id": "scarf-simulation-1",

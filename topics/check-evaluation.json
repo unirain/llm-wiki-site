@@ -3,8 +3,21 @@
   "page": {
     "slug": "check-evaluation",
     "title": "分数变好之前，怎样确认评估流程可信？",
-    "scope": "神经网络训练调试与应用故障复现",
     "summary": "先让评估在已知条件下给出预期结果，再用它比较两个版本。",
+    "scope": "神经网络训练调试与应用故障复现",
+    "category": "topic",
+    "tags": [
+      "evaluation",
+      "debugging",
+      "observability",
+      "training"
+    ],
+    "lifecycle": "draft",
+    "tier": "core",
+    "open_questions": [
+      "当历史追踪数据部分过期时，如何界定回测样本仍具可比性的最小证据集合？"
+    ],
+    "visibility": "public",
     "claims": [
       {
         "kind": "synthesis",
@@ -92,13 +105,6 @@
         ]
       }
     ],
-    "related": [
-      "isolate-gain",
-      "verify-outcome",
-      "repeat-success",
-      "shadow-validation"
-    ],
-    "visibility": "public",
     "links": [
       {
         "to": "isolate-gain",
@@ -120,6 +126,12 @@
         "type": "extended_by",
         "reason": "评估流程页讨论复测时可见的证据是否一致，本页进一步说明如何在真实请求和代码变更中选择对照。"
       }
+    ],
+    "related": [
+      "isolate-gain",
+      "verify-outcome",
+      "repeat-success",
+      "shadow-validation"
     ]
   },
   "sources": [

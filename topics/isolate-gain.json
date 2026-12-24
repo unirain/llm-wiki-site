@@ -3,8 +3,21 @@
   "page": {
     "slug": "isolate-gain",
     "title": "怎样判断增益来自输入或记忆？",
-    "scope": "训练输入对照与 Agent 跨会话记忆",
     "summary": "固定任务和评分方式，移除待验证的信息渠道，检查目标指标是否随之下降。",
+    "scope": "训练输入对照与 Agent 跨会话记忆",
+    "category": "topic",
+    "tags": [
+      "evaluation",
+      "agent-memory",
+      "benchmarks",
+      "training"
+    ],
+    "lifecycle": "draft",
+    "tier": "core",
+    "open_questions": [
+      "在不同模型家族上，跨会话记忆收益差异（如 +0.264 与 +0.034）的主要决定因素是什么？"
+    ],
+    "visibility": "public",
     "claims": [
       {
         "kind": "synthesis",
@@ -81,12 +94,6 @@
         ]
       }
     ],
-    "related": [
-      "check-evaluation",
-      "verify-outcome",
-      "repeat-success"
-    ],
-    "visibility": "public",
     "links": [
       {
         "to": "check-evaluation",
@@ -103,6 +110,11 @@
         "type": "related_to",
         "reason": "复测记忆收益时，需把有意保留的经验与上轮答案分开。"
       }
+    ],
+    "related": [
+      "check-evaluation",
+      "verify-outcome",
+      "repeat-success"
     ]
   },
   "sources": [

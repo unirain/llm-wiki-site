@@ -1,0 +1,160 @@
+{
+  "version": "3.0.0",
+  "tags": {
+    "agent-harness": {
+      "label": "Agent 工程脚手架",
+      "description": "围绕编程与执行型 Agent 的隔离环境、可观测性与工具封装",
+      "count": 1,
+      "pages": [
+        "verify-outcome"
+      ]
+    },
+    "agent-memory": {
+      "label": "Agent 记忆",
+      "description": "跨会话记忆、离线整理、经验复用与记忆增益对照",
+      "count": 2,
+      "pages": [
+        "isolate-gain",
+        "verify-outcome"
+      ]
+    },
+    "architecture": {
+      "label": "系统架构",
+      "description": "模型与 Agent 系统的分层设计、状态流与模块边界",
+      "count": 0,
+      "pages": []
+    },
+    "benchmarks": {
+      "label": "基准测试",
+      "description": "公开评测集设计、消融对照与统计波动解读",
+      "count": 1,
+      "pages": [
+        "isolate-gain"
+      ]
+    },
+    "debugging": {
+      "label": "故障复现与排障",
+      "description": "缺陷定位、最小复现、事故回测与根因核实",
+      "count": 1,
+      "pages": [
+        "check-evaluation"
+      ]
+    },
+    "evaluation": {
+      "label": "评估与验证",
+      "description": "模型、Agent 或系统的评估流程、指标设计与可信度检验",
+      "count": 6,
+      "pages": [
+        "check-evaluation",
+        "isolate-gain",
+        "repeat-success",
+        "scarf-simulation",
+        "shadow-validation",
+        "verify-outcome"
+      ]
+    },
+    "inference": {
+      "label": "推理与采样",
+      "description": "解码、概率采样、生成路径与推理阶段行为",
+      "count": 1,
+      "pages": [
+        "repeat-success"
+      ]
+    },
+    "migration": {
+      "label": "系统迁移",
+      "description": "语言重写、服务迁移与兼容性回归验证",
+      "count": 1,
+      "pages": [
+        "shadow-validation"
+      ]
+    },
+    "observability": {
+      "label": "可观测性",
+      "description": "日志、指标、追踪数据与故障回测中的证据管理",
+      "count": 3,
+      "pages": [
+        "check-evaluation",
+        "repeat-success",
+        "verify-outcome"
+      ]
+    },
+    "prompting": {
+      "label": "提示词与规范",
+      "description": "系统指令、技能说明、约束表达与结构化输出",
+      "count": 0,
+      "pages": []
+    },
+    "reasoning": {
+      "label": "推理与规划",
+      "description": "多步推理、计划验证、工具链编排与错误恢复",
+      "count": 0,
+      "pages": []
+    },
+    "reliability": {
+      "label": "稳定性与复现",
+      "description": "非确定性系统的多次重试、pass@k / pass^k 与一致性保障",
+      "count": 1,
+      "pages": [
+        "repeat-success"
+      ]
+    },
+    "retrieval": {
+      "label": "检索与知识库",
+      "description": "知识编译、索引、上下文打包与多跳检索",
+      "count": 0,
+      "pages": []
+    },
+    "safety": {
+      "label": "安全与边界",
+      "description": "沙箱隔离、权限最小化、防注入与输出审计",
+      "count": 0,
+      "pages": []
+    },
+    "sdlc": {
+      "label": "AI 研发流程",
+      "description": "AI 原生软件开发生命周期、代码审查与交付验收",
+      "count": 1,
+      "pages": [
+        "shadow-validation"
+      ]
+    },
+    "shadow-testing": {
+      "label": "影子验证",
+      "description": "使用真实流量或真实变更做离线对照、回放与灰度验证",
+      "count": 1,
+      "pages": [
+        "shadow-validation"
+      ]
+    },
+    "simulation": {
+      "label": "物理与世界模拟",
+      "description": "AI 驱动的物理模拟、动画生成与连续过程约束",
+      "count": 1,
+      "pages": [
+        "scarf-simulation"
+      ]
+    },
+    "systems": {
+      "label": "底层系统与性能",
+      "description": "延迟、吞吐、内存与基础设施优化",
+      "count": 0,
+      "pages": []
+    },
+    "tooling": {
+      "label": "工具与协议",
+      "description": "函数调用、外部接口、浏览器/终端工具集成",
+      "count": 0,
+      "pages": []
+    },
+    "training": {
+      "label": "模型训练",
+      "description": "神经网络训练调试、初始化检查、过拟合与正则化",
+      "count": 2,
+      "pages": [
+        "check-evaluation",
+        "isolate-gain"
+      ]
+    }
+  }
+}

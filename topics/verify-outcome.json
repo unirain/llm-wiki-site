@@ -3,8 +3,21 @@
   "page": {
     "slug": "verify-outcome",
     "title": "修正了内部记录，怎样确认任务真的做得更好？",
-    "scope": "Agent 记忆纠错、软件验收与训练泛化",
     "summary": "把内部变化和最终结果分开记录，只有目标行为也改善，才把结论写到任务层面。",
+    "scope": "Agent 记忆纠错、软件验收与训练泛化",
+    "category": "topic",
+    "tags": [
+      "evaluation",
+      "agent-memory",
+      "agent-harness",
+      "observability"
+    ],
+    "lifecycle": "draft",
+    "tier": "core",
+    "open_questions": [
+      "离线记忆整理引入新错误时，如何在不重跑全部历史任务的前提下及早发现退化？"
+    ],
+    "visibility": "public",
     "claims": [
       {
         "kind": "synthesis",
@@ -89,12 +102,6 @@
         ]
       }
     ],
-    "related": [
-      "check-evaluation",
-      "isolate-gain",
-      "repeat-success"
-    ],
-    "visibility": "public",
     "links": [
       {
         "to": "check-evaluation",
@@ -111,6 +118,11 @@
         "type": "extended_by",
         "reason": "把一次验收的终点条件用于每轮，才能区分偶尔达标和连续达标。"
       }
+    ],
+    "related": [
+      "check-evaluation",
+      "isolate-gain",
+      "repeat-success"
     ]
   },
   "sources": [

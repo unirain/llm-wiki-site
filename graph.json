@@ -3,27 +3,79 @@
   "nodes": [
     {
       "id": "check-evaluation",
-      "title": "分数变好之前，怎样确认评估流程可信？"
+      "title": "分数变好之前，怎样确认评估流程可信？",
+      "category": "topic",
+      "tier": "core",
+      "lifecycle": "draft",
+      "tags": [
+        "evaluation",
+        "debugging",
+        "observability",
+        "training"
+      ]
     },
     {
       "id": "isolate-gain",
-      "title": "怎样判断增益来自输入或记忆？"
+      "title": "怎样判断增益来自输入或记忆？",
+      "category": "topic",
+      "tier": "core",
+      "lifecycle": "draft",
+      "tags": [
+        "evaluation",
+        "agent-memory",
+        "benchmarks",
+        "training"
+      ]
     },
     {
       "id": "verify-outcome",
-      "title": "修正了内部记录，怎样确认任务真的做得更好？"
+      "title": "修正了内部记录，怎样确认任务真的做得更好？",
+      "category": "topic",
+      "tier": "core",
+      "lifecycle": "draft",
+      "tags": [
+        "evaluation",
+        "agent-memory",
+        "agent-harness",
+        "observability"
+      ]
     },
     {
       "id": "repeat-success",
-      "title": "同一任务重跑 k 次，怎样判断一次好结果能否稳定重现？"
+      "title": "同一任务重跑 k 次，怎样判断一次好结果能否稳定重现？",
+      "category": "topic",
+      "tier": "core",
+      "lifecycle": "draft",
+      "tags": [
+        "evaluation",
+        "reliability",
+        "inference",
+        "observability"
+      ]
     },
     {
       "id": "scarf-simulation",
-      "title": "怎样让围巾在飞行中挂上羊角？"
+      "title": "怎样让围巾在飞行中挂上羊角？",
+      "category": "reference",
+      "tier": "peripheral",
+      "lifecycle": "draft",
+      "tags": [
+        "simulation",
+        "evaluation"
+      ]
     },
     {
       "id": "shadow-validation",
-      "title": "用真实流量或真实变更做影子验证时，该和什么比较？"
+      "title": "用真实流量或真实变更做影子验证时，该和什么比较？",
+      "category": "topic",
+      "tier": "supporting",
+      "lifecycle": "draft",
+      "tags": [
+        "shadow-testing",
+        "evaluation",
+        "migration",
+        "sdlc"
+      ]
     }
   ],
   "edges": [
