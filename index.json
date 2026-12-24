@@ -57,6 +57,7 @@
       "corrected": 0
     }
   ],
+  "base_url": "https://unirain.github.io/llm-wiki-site/",
   "updated": "2026-12-24",
   "graph": "graph.json",
   "changes": "changes.json"
