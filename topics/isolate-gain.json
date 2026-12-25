@@ -1,21 +1,23 @@
 {
-  "version": "3.0.0",
+  "version": "3.0.1",
   "page": {
     "slug": "isolate-gain",
     "title": "怎样判断增益来自输入或记忆？",
-    "summary": "固定任务和评分方式，移除待验证的信息渠道，检查目标指标是否随之下降。",
-    "scope": "训练输入对照与 Agent 跨会话记忆",
+    "summary": "固定任务和评分方式，逐项改变模型可用的信息。淘宝团队更换技术方案时比较代码得分，注入企业知识时比较交付达标率。",
+    "scope": "训练输入、智能体跨会话记忆及淘宝存量研发中的技术方案与企业知识对照",
     "category": "topic",
     "tags": [
       "evaluation",
       "agent-memory",
       "benchmarks",
-      "training"
+      "training",
+      "sdlc"
     ],
     "lifecycle": "draft",
     "tier": "core",
     "open_questions": [
-      "在不同模型家族上，跨会话记忆收益差异（如 +0.264 与 +0.034）的主要决定因素是什么？"
+      "在不同模型家族上，跨会话记忆收益差异（如 +0.264 与 +0.034）的主要决定因素是什么？",
+      "固定需求、技术方案和生码模型后，仅在编码阶段注入企业知识，交付达标率还能提高多少？"
     ],
     "visibility": "public",
     "claims": [
@@ -69,8 +71,16 @@
       },
       {
         "kind": "synthesis",
-        "text": "两种对照回答不同问题。全零输入基线检验训练是否用到特征，无状态对照检验历史信息对后续答题的价值，后者无法证明模型权重发生变化。",
+        "text": "全零输入检验训练是否用到特征，无状态对照检验跨题历史的价值。研发任务还要区分上游方案和企业知识。固定生码模型换方案，观察代码分差。比较有无企业知识时，另报交付达标率之差。两种差值的单位不同，不能直接比较大小。跨题记忆或上下文注入带来的收益都不能证明模型权重改变。",
         "evidence": [
+          {
+            "source": "sdd559dd82175",
+            "locator": "第5.4节，双轨评测，固定生码模型的对照"
+          },
+          {
+            "source": "sdd559dd82175",
+            "locator": "第6.1节，消融实验结果，企业研发知识段"
+          },
           {
             "source": "K",
             "locator": "§2 · input-indepent baseline（原文拼写）"
@@ -90,6 +100,28 @@
           {
             "source": "O2",
             "locator": "Evaluating investigations · 第 2 段（历史证据的可见范围）"
+          }
+        ]
+      },
+      {
+        "id": "isolate-gain-7",
+        "kind": "fact",
+        "text": "在淘宝研发场景中，Meta 技术团队在八个案例中固定生成代码的模型，只更换技术方案，所得代码的分差为18至25分。",
+        "evidence": [
+          {
+            "source": "sdd559dd82175",
+            "locator": "第5.4节，双轨评测，固定生码模型的对照"
+          }
+        ]
+      },
+      {
+        "id": "isolate-gain-8",
+        "kind": "fact",
+        "text": "在淘宝研发场景中，Meta 技术团队报告，在其存量研发任务的消融实验中，注入企业研发知识后，交付达标率平均提升超过40个百分点。",
+        "evidence": [
+          {
+            "source": "sdd559dd82175",
+            "locator": "第6.1节，消融实验结果，企业研发知识段"
           }
         ]
       }
@@ -137,6 +169,13 @@
       "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast/",
       "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
       "publisher": "OpenAI"
+    },
+    {
+      "id": "sdd559dd82175",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzOTU0NTQ0MA==&mid=2247563032&idx=1&sn=3e2e27550f737276d7b0819f5512e78d",
+      "title": "从辅助编码到 Agent 主导交付：“懂淘宝技术”的 AI 原生研发系统实战",
+      "publisher": "千问AI平台",
+      "published": "2026-12-18"
     }
   ]
 }

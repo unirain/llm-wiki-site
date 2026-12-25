@@ -1,28 +1,42 @@
 {
-  "version": "3.0.0",
+  "version": "3.0.1",
   "page": {
     "slug": "check-evaluation",
     "title": "分数变好之前，怎样确认评估流程可信？",
     "summary": "先让评估在已知条件下给出预期结果，再用它比较两个版本。",
-    "scope": "神经网络训练调试与应用故障复现",
+    "scope": "神经网络训练调试、应用故障复现与研发智能体的离线代码评测",
     "category": "topic",
     "tags": [
       "evaluation",
       "debugging",
       "observability",
-      "training"
+      "training",
+      "agent-harness"
     ],
     "lifecycle": "draft",
     "tier": "core",
     "open_questions": [
-      "当历史追踪数据部分过期时，如何界定回测样本仍具可比性的最小证据集合？"
+      "当历史追踪数据部分过期时，如何界定回测样本仍具可比性的最小证据集合？",
+      "对同一批已知违规代码，多路聚合与单次评测各漏判多少例？"
     ],
     "visibility": "public",
     "claims": [
       {
         "kind": "synthesis",
-        "text": "先让评估在已知条件下给出预期结果，再用它比较两个版本。",
+        "text": "比较版本前，先用已知结果校验评估流程，例如检查初始损失、复现旧版故障，或让代码评测器给已知违规实现判零分。再固定代码重复评分，量出评分本身的波动。即使波动变小，也要单独检查违规实现是否仍会漏判。",
         "evidence": [
+          {
+            "source": "sdd559dd82175",
+            "locator": "第5.4节，原子评分点设计，红包失效反例"
+          },
+          {
+            "source": "sdd559dd82175",
+            "locator": "第5.4节，证据与判定，稳定性实验设置"
+          },
+          {
+            "source": "sdd559dd82175",
+            "locator": "第5.4节，证据与判定，多路聚合与单次评测对照"
+          },
           {
             "source": "K",
             "locator": "§2 · verify loss @ init / overfit one batch"
@@ -103,6 +117,50 @@
             "locator": "Evaluating investigations · 第 2 段（历史证据的可见范围）"
           }
         ]
+      },
+      {
+        "id": "check-evaluation-8",
+        "kind": "fact",
+        "text": "在淘宝研发平台上，Meta 技术团队可从真实工程快照克隆调试沙盒，在相同起点比较不同的智能体策略。",
+        "evidence": [
+          {
+            "source": "sdd559dd82175",
+            "locator": "第4.3节，秒级克隆排障与调试，真实快照复用段"
+          }
+        ]
+      },
+      {
+        "id": "check-evaluation-9",
+        "kind": "fact",
+        "text": "在淘宝研发场景中，Meta 技术团队把只读旧缓存余额、跳过实时校验的实现列为零分反例，用这段错误代码检查红包失效规则能否拦住它。",
+        "evidence": [
+          {
+            "source": "sdd559dd82175",
+            "locator": "第5.4节，原子评分点设计，红包失效反例"
+          }
+        ]
+      },
+      {
+        "id": "check-evaluation-10",
+        "kind": "fact",
+        "text": "在淘宝研发场景中，Meta 技术团队用来自24个业务需求的769个评测点检验评分稳定性，保持被评代码不变，独立评了五轮。",
+        "evidence": [
+          {
+            "source": "sdd559dd82175",
+            "locator": "第5.4节，证据与判定，稳定性实验设置"
+          }
+        ]
+      },
+      {
+        "id": "check-evaluation-11",
+        "kind": "fact",
+        "text": "在淘宝研发场景中，Meta 技术团队报告，与单次评测相比，聚合多路评测结果后，评分波动的中位数从6.8分降到2.3分。",
+        "evidence": [
+          {
+            "source": "sdd559dd82175",
+            "locator": "第5.4节，证据与判定，多路聚合与单次评测对照"
+          }
+        ]
       }
     ],
     "links": [
@@ -154,6 +212,13 @@
       "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast/",
       "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
       "publisher": "OpenAI"
+    },
+    {
+      "id": "sdd559dd82175",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzOTU0NTQ0MA==&mid=2247563032&idx=1&sn=3e2e27550f737276d7b0819f5512e78d",
+      "title": "从辅助编码到 Agent 主导交付：“懂淘宝技术”的 AI 原生研发系统实战",
+      "publisher": "千问AI平台",
+      "published": "2026-12-18"
     }
   ]
 }

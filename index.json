@@ -1,6 +1,6 @@
 {
   "schema": "wiki/index-v3",
-  "version": "3.0.0",
+  "version": "3.0.1",
   "pages": [
     {
       "slug": "check-evaluation",
@@ -11,36 +11,38 @@
         "evaluation",
         "debugging",
         "observability",
-        "training"
+        "training",
+        "agent-harness"
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 3,
+      "sources_count": 4,
       "html": "index.html#check-evaluation",
       "json": "topics/check-evaluation.json",
-      "added": 0,
+      "added": 4,
       "corrected": 0,
-      "revised": 0
+      "revised": 1
     },
     {
       "slug": "isolate-gain",
       "title": "怎样判断增益来自输入或记忆？",
-      "summary": "固定任务和评分方式，移除待验证的信息渠道，检查目标指标是否随之下降。",
+      "summary": "固定任务和评分方式，逐项改变模型可用的信息。淘宝团队更换技术方案时比较代码得分，注入企业知识时比较交付达标率。",
       "category": "topic",
       "tags": [
         "evaluation",
         "agent-memory",
         "benchmarks",
-        "training"
+        "training",
+        "sdlc"
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 3,
+      "sources_count": 4,
       "html": "index.html#isolate-gain",
       "json": "topics/isolate-gain.json",
-      "added": 0,
+      "added": 2,
       "corrected": 0,
-      "revised": 0
+      "revised": 1
     },
     {
       "slug": "verify-outcome",
@@ -96,7 +98,7 @@
       "sources_count": 1,
       "html": "index.html#scarf-simulation",
       "json": "topics/scarf-simulation.json",
-      "added": 2,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -116,13 +118,13 @@
       "sources_count": 2,
       "html": "index.html#shadow-validation",
       "json": "topics/shadow-validation.json",
-      "added": 3,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     }
   ],
   "base_url": "https://unirain.github.io/llm-wiki-site/",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "graph": "graph.json",
   "changes": "changes.json",
   "taxonomy": "taxonomy.json"

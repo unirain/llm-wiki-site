@@ -1,5 +1,5 @@
 {
-  "version": "3.0.0",
+  "version": "3.0.1",
   "page": {
     "slug": "repeat-success",
     "title": "同一任务重跑 k 次，怎样判断一次好结果能否稳定重现？",

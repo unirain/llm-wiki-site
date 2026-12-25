@@ -1,5 +1,5 @@
 {
-  "version": "3.0.0",
+  "version": "3.0.1",
   "changes": [
     {
       "version": "1.0.0",
@@ -72,7 +72,61 @@
         "shadow-validation-3"
       ],
       "corrected": []
+    },
+    {
+      "version": "3.0.1",
+      "date": "2026-12-25",
+      "event": "daily",
+      "sources": [
+        "sdd559dd82175"
+      ],
+      "pages": [
+        "check-evaluation",
+        "isolate-gain"
+      ],
+      "created": [],
+      "claims": 6,
+      "claim_ids": [
+        "check-evaluation-8",
+        "check-evaluation-9",
+        "check-evaluation-10",
+        "check-evaluation-11",
+        "isolate-gain-7",
+        "isolate-gain-8"
+      ],
+      "corrected": [],
+      "revised": [
+        "check-evaluation-1",
+        "isolate-gain-5"
+      ],
+      "promoted": []
     }
   ],
-  "corrections": []
+  "corrections": [
+    {
+      "id": "check-evaluation-1",
+      "date": "2026-12-25",
+      "reason": "补充研发评测中两项可分开验证的性质，即能否识别已知错误和重复评分是否稳定。"
+    },
+    {
+      "id": "check-evaluation",
+      "date": "2026-12-25",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "isolate-gain-5",
+      "date": "2026-12-25",
+      "reason": "把技术方案和外部知识纳入信息来源对照，区分代码评分的分数和达标率的百分点。"
+    },
+    {
+      "id": "isolate-gain",
+      "date": "2026-12-25",
+      "reason": "随增量证据重新编译summary"
+    },
+    {
+      "id": "isolate-gain",
+      "date": "2026-12-25",
+      "reason": "随增量证据重新编译scope"
+    }
+  ]
 }

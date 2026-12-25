@@ -1,5 +1,5 @@
 {
-  "version": "3.0.0",
+  "version": "3.0.1",
   "page": {
     "slug": "shadow-validation",
     "title": "用真实流量或真实变更做影子验证时，该和什么比较？",

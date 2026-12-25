@@ -1,11 +1,12 @@
 {
-  "version": "3.0.0",
+  "version": "3.0.1",
   "tags": {
     "agent-harness": {
       "label": "Agent 工程脚手架",
       "description": "围绕编程与执行型 Agent 的隔离环境、可观测性与工具封装",
-      "count": 1,
+      "count": 2,
       "pages": [
+        "check-evaluation",
         "verify-outcome"
       ]
     },
@@ -114,8 +115,9 @@
     "sdlc": {
       "label": "AI 研发流程",
       "description": "AI 原生软件开发生命周期、代码审查与交付验收",
-      "count": 1,
+      "count": 2,
       "pages": [
+        "isolate-gain",
         "shadow-validation"
       ]
     },
