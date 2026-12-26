@@ -1,0 +1,100 @@
+{
+  "version": "3.0.2",
+  "page": {
+    "slug": "simplehc-memory-access",
+    "title": "SimpleHC 如何减少宽残差流读写并保留层间依赖？",
+    "summary": "单独移除残差混合没有减少逻辑访存。SimpleHC 让四个子层共享入口读取，再用标量修正传递组内结果。",
+    "scope": "限于 Dots 的超连接实验。15B 组件消融衡量模型表现，宽度为 6144 的实现对照衡量训练开销。",
+    "category": "reference",
+    "tags": [
+      "architecture",
+      "training",
+      "systems"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "固定模型宽度与算子实现后，把每组四个子层改成八个，访存量和验证损失会怎样变化？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "simplehc-memory-access-1",
+        "kind": "fact",
+        "text": "小红书 Dots 团队在 15B 混合专家模型上比较五项基准的均分。采用 Sinkhorn 混合的 mHC 得到 55.0 分，改用恒等残差的 identityHC 得到 55.4 分。",
+        "evidence": [
+          {
+            "source": "sf67040a76109",
+            "locator": "第2节，15B 组件对照的第一项结果"
+          }
+        ]
+      },
+      {
+        "id": "simplehc-memory-access-2",
+        "kind": "fact",
+        "text": "在融合实现中，去掉残差混合的 identityHC 与 mHC 对残差流的逻辑访存量相同，单独删去混合步骤未减少这部分读写。",
+        "evidence": [
+          {
+            "source": "sf67040a76109",
+            "locator": "第3节开头，融合实现的访存对照"
+          }
+        ]
+      },
+      {
+        "id": "simplehc-memory-access-3",
+        "kind": "fact",
+        "text": "SimpleHC 将四个子层分成一组。各层从同一入口状态计算门控，但每层单独保留门控参数。",
+        "evidence": [
+          {
+            "source": "sf67040a76109",
+            "locator": "第3节，组入口读取"
+          }
+        ]
+      },
+      {
+        "id": "simplehc-memory-access-4",
+        "kind": "fact",
+        "text": "SimpleHC 按顺序执行组内子层，用标量加权把前面子层的输出传给后续子层。文中的代数等价以门控给定为前提。",
+        "evidence": [
+          {
+            "source": "sf67040a76109",
+            "locator": "第3节，标量修正与顺序依赖"
+          }
+        ]
+      },
+      {
+        "id": "simplehc-memory-access-5",
+        "kind": "fact",
+        "text": "在团队的 15B 消融实验中，删去组内标量修正后，基准均分由 55.0 降至 47.9。",
+        "evidence": [
+          {
+            "source": "sf67040a76109",
+            "locator": "第3节，移除标量修正的消融"
+          }
+        ]
+      },
+      {
+        "id": "simplehc-memory-access-6",
+        "kind": "fact",
+        "text": "模型宽度为 6144 时，以普通残差连接为基准，SimpleHC 的额外训练开销在 PyTorch 版为 22.5%，使用定制算子后为 2.4%。",
+        "evidence": [
+          {
+            "source": "sf67040a76109",
+            "locator": "第4节，宽度为6144的算子对照"
+          }
+        ]
+      }
+    ],
+    "links": [],
+    "related": []
+  },
+  "sources": [
+    {
+      "id": "sf67040a76109",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4OTc2MzczNg==&mid=2247497554&idx=1&sn=faa67ad2be7e002ac54e3113a4cec135",
+      "title": "面向下一代基础模型架构，小红书 Dots 提出 SimpleHC！",
+      "publisher": "小红书技术REDtech",
+      "published": "2026-12-23"
+    }
+  ]
+}

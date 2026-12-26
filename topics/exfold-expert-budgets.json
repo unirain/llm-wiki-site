@@ -1,0 +1,99 @@
+{
+  "version": "3.0.2",
+  "page": {
+    "slug": "exfold-expert-budgets",
+    "title": "ExFold 如何为预填充和解码分配专家预算？",
+    "summary": "预填充按词元选专家，解码按批次选专家。两阶段都用保留专家的缩放输出近似省去的贡献。",
+    "scope": "限于 ExFold 的推理设计和团队在 vLLM 上的 Qwen3-30B-A3B 测试。平均首字延迟与最低解码耗时分开报告。",
+    "category": "reference",
+    "tags": [
+      "inference",
+      "systems"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "固定输入长度和并发量后，缩小批次专家池会怎样影响每词元延迟和各项任务得分？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "exfold-expert-budgets-1",
+        "kind": "fact",
+        "text": "小红书大模型基建部与北京大学、上海交通大学等机构联合开源了免训练的混合专家推理框架 ExFold。",
+        "evidence": [
+          {
+            "source": "sb803928da54f",
+            "locator": "导读，框架发布段"
+          }
+        ]
+      },
+      {
+        "id": "exfold-expert-budgets-2",
+        "kind": "fact",
+        "text": "ExFold 在预填充时为每个词元限定专家数量，解码时则限制整批请求共同使用的专家总数。",
+        "evidence": [
+          {
+            "source": "sb803928da54f",
+            "locator": "第1节末，两阶段的预算单位"
+          }
+        ]
+      },
+      {
+        "id": "exfold-expert-budgets-3",
+        "kind": "fact",
+        "text": "ExFold 从保留的专家中挑选替代者，缩放其输出来近似被跳过的专家贡献。",
+        "evidence": [
+          {
+            "source": "sb803928da54f",
+            "locator": "第2节，替代专家的选择"
+          }
+        ]
+      },
+      {
+        "id": "exfold-expert-budgets-4",
+        "kind": "fact",
+        "text": "团队用无标签文本做前向计算，离线记录每对专家按指定方向替代时的缩放系数和匹配误差。",
+        "evidence": [
+          {
+            "source": "sb803928da54f",
+            "locator": "第2节，离线校准段"
+          }
+        ]
+      },
+      {
+        "id": "exfold-expert-budgets-5",
+        "kind": "fact",
+        "text": "团队在 vLLM 上测试 Qwen3-30B-A3B，输入长度为 8K 时，平均首字延迟从 397 毫秒降至 283 毫秒。",
+        "evidence": [
+          {
+            "source": "sb803928da54f",
+            "locator": "第3节，Qwen3-30B-A3B 在线首字延迟"
+          }
+        ]
+      },
+      {
+        "id": "exfold-expert-budgets-6",
+        "kind": "fact",
+        "text": "同一团队在 vLLM 上测得 Qwen3-30B-A3B 的解码基线为每词元 23.5 毫秒，ExFold 最低为 9.58 毫秒。",
+        "evidence": [
+          {
+            "source": "sb803928da54f",
+            "locator": "第3节，Qwen3-30B-A3B 在线解码延迟"
+          }
+        ]
+      }
+    ],
+    "links": [],
+    "related": []
+  },
+  "sources": [
+    {
+      "id": "sb803928da54f",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4OTc2MzczNg==&mid=2247497590&idx=1&sn=3973b9fa18fa093060315c4ecee6c1a2",
+      "title": "预填充提升至 1.41 倍、解码提升至 2.45 倍！小红书 AAAI 2027 开源 MoE 免训练统一加速框架 ExFold",
+      "publisher": "小红书技术REDtech",
+      "published": "2026-12-25"
+    }
+  ]
+}

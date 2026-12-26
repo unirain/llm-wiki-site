@@ -1,12 +1,13 @@
 {
-  "version": "3.0.1",
+  "version": "3.0.2",
   "tags": {
     "agent-harness": {
       "label": "Agent 工程脚手架",
       "description": "围绕编程与执行型 Agent 的隔离环境、可观测性与工具封装",
-      "count": 2,
+      "count": 3,
       "pages": [
         "check-evaluation",
+        "tidal-scheduling",
         "verify-outcome"
       ]
     },
@@ -22,15 +23,18 @@
     "architecture": {
       "label": "系统架构",
       "description": "模型与 Agent 系统的分层设计、状态流与模块边界",
-      "count": 0,
-      "pages": []
+      "count": 1,
+      "pages": [
+        "simplehc-memory-access"
+      ]
     },
     "benchmarks": {
       "label": "基准测试",
       "description": "公开评测集设计、消融对照与统计波动解读",
-      "count": 1,
+      "count": 2,
       "pages": [
-        "isolate-gain"
+        "isolate-gain",
+        "lifearena-preferences"
       ]
     },
     "debugging": {
@@ -44,10 +48,11 @@
     "evaluation": {
       "label": "评估与验证",
       "description": "模型、Agent 或系统的评估流程、指标设计与可信度检验",
-      "count": 6,
+      "count": 7,
       "pages": [
         "check-evaluation",
         "isolate-gain",
+        "lifearena-preferences",
         "repeat-success",
         "scarf-simulation",
         "shadow-validation",
@@ -57,8 +62,9 @@
     "inference": {
       "label": "推理与采样",
       "description": "解码、概率采样、生成路径与推理阶段行为",
-      "count": 1,
+      "count": 2,
       "pages": [
+        "exfold-expert-budgets",
         "repeat-success"
       ]
     },
@@ -95,9 +101,10 @@
     "reliability": {
       "label": "稳定性与复现",
       "description": "非确定性系统的多次重试、pass@k / pass^k 与一致性保障",
-      "count": 1,
+      "count": 2,
       "pages": [
-        "repeat-success"
+        "repeat-success",
+        "tidal-scheduling"
       ]
     },
     "retrieval": {
@@ -140,8 +147,12 @@
     "systems": {
       "label": "底层系统与性能",
       "description": "延迟、吞吐、内存与基础设施优化",
-      "count": 0,
-      "pages": []
+      "count": 3,
+      "pages": [
+        "exfold-expert-budgets",
+        "simplehc-memory-access",
+        "tidal-scheduling"
+      ]
     },
     "tooling": {
       "label": "工具与协议",
@@ -152,10 +163,11 @@
     "training": {
       "label": "模型训练",
       "description": "神经网络训练调试、初始化检查、过拟合与正则化",
-      "count": 2,
+      "count": 3,
       "pages": [
         "check-evaluation",
-        "isolate-gain"
+        "isolate-gain",
+        "simplehc-memory-access"
       ]
     }
   }

@@ -1,0 +1,74 @@
+{
+  "version": "3.0.2",
+  "page": {
+    "slug": "lifearena-preferences",
+    "title": "LifeArena 怎样把作品盲评转成赛道排名？",
+    "summary": "评委比较同一任务的匿名作品，平台分赛道估计相对偏好。首期六个赛道的冠军分属四个模型。",
+    "scope": "仅涉及 LifeArena 首期的人类相对偏好，排名不能直接解释为单项任务的完成概率。",
+    "category": "reference",
+    "tags": [
+      "benchmarks",
+      "evaluation"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "固定作品和任务后，更换评委组会使各赛道的前两名互换多少次？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "lifearena-preferences-1",
+        "kind": "fact",
+        "text": "小红书 Dots 团队的 LifeArena 让评委在同一任务的两件匿名作品中选出更喜欢的一件，参评模型使用相同的智能体框架、系统提示和执行环境。",
+        "evidence": [
+          {
+            "source": "s90016726bed4",
+            "locator": "第1节，匿名盲评流程"
+          }
+        ]
+      },
+      {
+        "id": "lifearena-preferences-2",
+        "kind": "fact",
+        "text": "LifeArena 按赛道分别用 Bradley-Terry 模型拟合偏好数据，再将相对表现换算为 Elo 排名。",
+        "evidence": [
+          {
+            "source": "s90016726bed4",
+            "locator": "第1节，相对表现拟合段"
+          }
+        ]
+      },
+      {
+        "id": "lifearena-preferences-3",
+        "kind": "fact",
+        "text": "LifeArena 首期六个赛道共有四个模型拿到过第一名，没有模型包揽六项。",
+        "evidence": [
+          {
+            "source": "s90016726bed4",
+            "locator": "第1节，首期结果段"
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "to": "repeat-success",
+        "type": "related_to",
+        "reason": "作品对比记录评委偏好，重复成功率需要逐次判定是否达标。若要从盲评转向可靠性测试，须另定通过条件。"
+      }
+    ],
+    "related": [
+      "repeat-success"
+    ]
+  },
+  "sources": [
+    {
+      "id": "s90016726bed4",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4OTc2MzczNg==&mid=2247497589&idx=1&sn=6c275ccde0efcdcf3979f09855e7faf1",
+      "title": "从创造力评测到生活世界引擎：Dots 发布 LifeArena 与 LifeWorld",
+      "publisher": "小红书技术REDtech",
+      "published": "2026-12-24"
+    }
+  ]
+}

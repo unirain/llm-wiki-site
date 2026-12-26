@@ -1,5 +1,5 @@
 {
-  "version": "3.0.1",
+  "version": "3.0.2",
   "changes": [
     {
       "version": "1.0.0",
@@ -100,6 +100,61 @@
         "isolate-gain-5"
       ],
       "promoted": []
+    },
+    {
+      "version": "3.0.2",
+      "date": "2026-12-27",
+      "event": "daily",
+      "sources": [
+        "sb803928da54f",
+        "s90016726bed4",
+        "sf67040a76109",
+        "sc4ea03cac317"
+      ],
+      "pages": [
+        "exfold-expert-budgets",
+        "lifearena-preferences",
+        "simplehc-memory-access",
+        "tidal-scheduling",
+        "verify-outcome"
+      ],
+      "created": [
+        "exfold-expert-budgets",
+        "lifearena-preferences",
+        "simplehc-memory-access",
+        "tidal-scheduling"
+      ],
+      "claims": 23,
+      "claim_ids": [
+        "exfold-expert-budgets-1",
+        "exfold-expert-budgets-2",
+        "exfold-expert-budgets-3",
+        "exfold-expert-budgets-4",
+        "exfold-expert-budgets-5",
+        "exfold-expert-budgets-6",
+        "lifearena-preferences-1",
+        "lifearena-preferences-2",
+        "lifearena-preferences-3",
+        "simplehc-memory-access-1",
+        "simplehc-memory-access-2",
+        "simplehc-memory-access-3",
+        "simplehc-memory-access-4",
+        "simplehc-memory-access-5",
+        "simplehc-memory-access-6",
+        "tidal-scheduling-1",
+        "tidal-scheduling-2",
+        "tidal-scheduling-3",
+        "tidal-scheduling-4",
+        "verify-outcome-7",
+        "verify-outcome-8",
+        "verify-outcome-9",
+        "verify-outcome-10"
+      ],
+      "corrected": [],
+      "revised": [
+        "verify-outcome-1"
+      ],
+      "promoted": []
     }
   ],
   "corrections": [
@@ -126,6 +181,21 @@
     {
       "id": "isolate-gain",
       "date": "2026-12-25",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "verify-outcome-1",
+      "date": "2026-12-27",
+      "reason": "退款发起与到账存在时间差，排期预测也可能偏离实际执行。补充终点证据的选择和授权核查。"
+    },
+    {
+      "id": "verify-outcome",
+      "date": "2026-12-27",
+      "reason": "随增量证据重新编译summary"
+    },
+    {
+      "id": "verify-outcome",
+      "date": "2026-12-27",
       "reason": "随增量证据重新编译scope"
     }
   ]

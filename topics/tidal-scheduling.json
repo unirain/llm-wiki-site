@@ -1,0 +1,86 @@
+{
+  "version": "3.0.2",
+  "page": {
+    "slug": "tidal-scheduling",
+    "title": "小红书推荐系统如何用夜间余量安排召回任务？",
+    "summary": "调度器逐段预留线上容量。智能体先只读试排，明确申报后才登记任务，投递超时则按原任务号查证。",
+    "scope": "限于小红书推荐系统的夜间调度和个人售卖召回试排。",
+    "category": "reference",
+    "tags": [
+      "systems",
+      "agent-harness",
+      "reliability"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "按半小时对齐实际自然流量与预留量后，有多少时段出现容量不足？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "tidal-scheduling-1",
+        "kind": "fact",
+        "text": "小红书推荐系统的潮汐计算智能体试排时不占额度，也不生成执行单。业务方明确申报后，智能体才可写入任务池。",
+        "evidence": [
+          {
+            "source": "sc4ea03cac317",
+            "locator": "第3.1节，工具读写边界"
+          }
+        ]
+      },
+      {
+        "id": "tidal-scheduling-2",
+        "kind": "fact",
+        "text": "调度器把夜间划成十六个半小时窗口，逐段比较前一天和一周前同期的自然流量均值，将较高值向上取整后留给线上业务。",
+        "evidence": [
+          {
+            "source": "sc4ea03cac317",
+            "locator": "第3.2节，夜间容量预留"
+          }
+        ]
+      },
+      {
+        "id": "tidal-scheduling-3",
+        "kind": "fact",
+        "text": "小红书推荐团队在个人售卖召回实验中试排得到的 1800 万次成功请求是预计完成量，实际完成量须另查执行记录。",
+        "evidence": [
+          {
+            "source": "sc4ea03cac317",
+            "locator": "第3.2节，新增召回实验试排"
+          }
+        ]
+      },
+      {
+        "id": "tidal-scheduling-4",
+        "kind": "fact",
+        "text": "小红书的调度中心按业务日期和任务池条目生成固定任务号。投递超时后跳过已确认的派发，状态不明时用原号核对并重试。",
+        "evidence": [
+          {
+            "source": "sc4ea03cac317",
+            "locator": "第4节，投递超时处理"
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "to": "verify-outcome",
+        "type": "extends",
+        "reason": "夜间任务在申报和执行之间冻结一次预测值，次日据此区分排期缺口与执行偏差。"
+      }
+    ],
+    "related": [
+      "verify-outcome"
+    ]
+  },
+  "sources": [
+    {
+      "id": "sc4ea03cac317",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4OTc2MzczNg==&mid=2247497537&idx=1&sn=cfbe101da1ce8a60a85abd604f662576",
+      "title": "小红书推荐系统潮汐计算 Agent：让闲置算力持续创造业务价值",
+      "publisher": "小红书技术REDtech",
+      "published": "2026-12-22"
+    }
+  ]
+}

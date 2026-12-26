@@ -1,6 +1,6 @@
 {
   "schema": "wiki/index-v3",
-  "version": "3.0.1",
+  "version": "3.0.2",
   "pages": [
     {
       "slug": "check-evaluation",
@@ -19,9 +19,9 @@
       "sources_count": 4,
       "html": "index.html#check-evaluation",
       "json": "topics/check-evaluation.json",
-      "added": 4,
+      "added": 0,
       "corrected": 0,
-      "revised": 1
+      "revised": 0
     },
     {
       "slug": "isolate-gain",
@@ -40,14 +40,14 @@
       "sources_count": 4,
       "html": "index.html#isolate-gain",
       "json": "topics/isolate-gain.json",
-      "added": 2,
+      "added": 0,
       "corrected": 0,
-      "revised": 1
+      "revised": 0
     },
     {
       "slug": "verify-outcome",
       "title": "修正了内部记录，怎样确认任务真的做得更好？",
-      "summary": "把内部变化和最终结果分开记录，只有目标行为也改善，才把结论写到任务层面。",
+      "summary": "先区分中间状态和任务终点。跨系统任务还要核对最终记录由谁产生，操作是否在授权范围内。",
       "category": "topic",
       "tags": [
         "evaluation",
@@ -57,12 +57,12 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 4,
+      "sources_count": 6,
       "html": "index.html#verify-outcome",
       "json": "topics/verify-outcome.json",
-      "added": 0,
+      "added": 4,
       "corrected": 0,
-      "revised": 0
+      "revised": 1
     },
     {
       "slug": "repeat-success",
@@ -121,10 +121,84 @@
       "added": 0,
       "corrected": 0,
       "revised": 0
+    },
+    {
+      "slug": "exfold-expert-budgets",
+      "title": "ExFold 如何为预填充和解码分配专家预算？",
+      "summary": "预填充按词元选专家，解码按批次选专家。两阶段都用保留专家的缩放输出近似省去的贡献。",
+      "category": "reference",
+      "tags": [
+        "inference",
+        "systems"
+      ],
+      "lifecycle": "draft",
+      "tier": "peripheral",
+      "sources_count": 1,
+      "html": "index.html#exfold-expert-budgets",
+      "json": "topics/exfold-expert-budgets.json",
+      "added": 6,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "lifearena-preferences",
+      "title": "LifeArena 怎样把作品盲评转成赛道排名？",
+      "summary": "评委比较同一任务的匿名作品，平台分赛道估计相对偏好。首期六个赛道的冠军分属四个模型。",
+      "category": "reference",
+      "tags": [
+        "benchmarks",
+        "evaluation"
+      ],
+      "lifecycle": "draft",
+      "tier": "peripheral",
+      "sources_count": 1,
+      "html": "index.html#lifearena-preferences",
+      "json": "topics/lifearena-preferences.json",
+      "added": 3,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "simplehc-memory-access",
+      "title": "SimpleHC 如何减少宽残差流读写并保留层间依赖？",
+      "summary": "单独移除残差混合没有减少逻辑访存。SimpleHC 让四个子层共享入口读取，再用标量修正传递组内结果。",
+      "category": "reference",
+      "tags": [
+        "architecture",
+        "training",
+        "systems"
+      ],
+      "lifecycle": "draft",
+      "tier": "peripheral",
+      "sources_count": 1,
+      "html": "index.html#simplehc-memory-access",
+      "json": "topics/simplehc-memory-access.json",
+      "added": 6,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "tidal-scheduling",
+      "title": "小红书推荐系统如何用夜间余量安排召回任务？",
+      "summary": "调度器逐段预留线上容量。智能体先只读试排，明确申报后才登记任务，投递超时则按原任务号查证。",
+      "category": "reference",
+      "tags": [
+        "systems",
+        "agent-harness",
+        "reliability"
+      ],
+      "lifecycle": "draft",
+      "tier": "peripheral",
+      "sources_count": 1,
+      "html": "index.html#tidal-scheduling",
+      "json": "topics/tidal-scheduling.json",
+      "added": 4,
+      "corrected": 0,
+      "revised": 0
     }
   ],
   "base_url": "https://unirain.github.io/llm-wiki-site/",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "graph": "graph.json",
   "changes": "changes.json",
   "taxonomy": "taxonomy.json"

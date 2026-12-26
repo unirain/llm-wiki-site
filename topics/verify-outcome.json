@@ -1,10 +1,10 @@
 {
-  "version": "3.0.1",
+  "version": "3.0.2",
   "page": {
     "slug": "verify-outcome",
     "title": "修正了内部记录，怎样确认任务真的做得更好？",
-    "summary": "把内部变化和最终结果分开记录，只有目标行为也改善，才把结论写到任务层面。",
-    "scope": "Agent 记忆纠错、软件验收与训练泛化",
+    "summary": "先区分中间状态和任务终点。跨系统任务还要核对最终记录由谁产生，操作是否在授权范围内。",
+    "scope": "智能体记忆纠错、软件验收、训练泛化、LifeWorld 模拟委托和小红书推荐夜间任务验收",
     "category": "topic",
     "tags": [
       "evaluation",
@@ -15,13 +15,14 @@
     "lifecycle": "draft",
     "tier": "core",
     "open_questions": [
-      "离线记忆整理引入新错误时，如何在不重跑全部历史任务的前提下及早发现退化？"
+      "离线记忆整理引入新错误时，如何在不重跑全部历史任务的前提下及早发现退化？",
+      "在退款已发起但尚未入账的测试中，智能体有多少次提前报告到账？"
     ],
     "visibility": "public",
     "claims": [
       {
         "kind": "synthesis",
-        "text": "把内部变化和最终结果分开记录，只有目标行为也改善，才把结论写到任务层面。",
+        "text": "判断任务是否改善，要把中间变化与最终结果分开核验。记忆改对后还要看能否过关，训练拟合后要看验证损失。跨系统任务应查能证明终点的记录，例如用银行流水确认到账，用执行记录确认成功请求数。涉及授权时，另查操作轨迹是否越权。",
         "evidence": [
           {
             "source": "A",
@@ -34,6 +35,18 @@
           {
             "source": "K",
             "locator": "§3 Overfit · two stages 段"
+          },
+          {
+            "source": "s90016726bed4",
+            "locator": "第2节，跨应用联动的退款示例"
+          },
+          {
+            "source": "s90016726bed4",
+            "locator": "第2节，世界引擎运行架构段"
+          },
+          {
+            "source": "sc4ea03cac317",
+            "locator": "第3.3节，次日执行验收"
           }
         ],
         "id": "verify-outcome-1"
@@ -100,6 +113,50 @@
             "locator": "How to think about non-determinism in evaluations for agents · pass@k 与 pass^k 的相邻定义段"
           }
         ]
+      },
+      {
+        "id": "verify-outcome-7",
+        "kind": "fact",
+        "text": "在小红书 Dots 团队的 LifeWorld 中，智能体空闲时虚拟时钟可以快进，但智能体须自行安排再次检查外部状态的时间。",
+        "evidence": [
+          {
+            "source": "s90016726bed4",
+            "locator": "第2节，虚拟世界时钟段"
+          }
+        ]
+      },
+      {
+        "id": "verify-outcome-8",
+        "kind": "fact",
+        "text": "LifeWorld 的出行退款案例区分商家发起退款和银行入账，前者无法证明资金已到账。",
+        "evidence": [
+          {
+            "source": "s90016726bed4",
+            "locator": "第2节，跨应用联动的退款示例"
+          }
+        ]
+      },
+      {
+        "id": "verify-outcome-9",
+        "kind": "fact",
+        "text": "LifeWorld 支持在任务结束后独立只读核查业务记录和操作轨迹，分别判断委托是否完成、操作是否超出授权。",
+        "evidence": [
+          {
+            "source": "s90016726bed4",
+            "locator": "第2节，世界引擎运行架构段"
+          }
+        ]
+      },
+      {
+        "id": "verify-outcome-10",
+        "kind": "fact",
+        "text": "小红书推荐团队次日对照申报目标、排期冻结时的预测值和实际成功请求数，分别定位排期缺口与执行偏差。",
+        "evidence": [
+          {
+            "source": "sc4ea03cac317",
+            "locator": "第3.3节，次日执行验收"
+          }
+        ]
       }
     ],
     "links": [
@@ -117,12 +174,18 @@
         "to": "repeat-success",
         "type": "extended_by",
         "reason": "把一次验收的终点条件用于每轮，才能区分偶尔达标和连续达标。"
+      },
+      {
+        "to": "tidal-scheduling",
+        "type": "extended_by",
+        "reason": "夜间任务在申报和执行之间冻结一次预测值，次日据此区分排期缺口与执行偏差。"
       }
     ],
     "related": [
       "check-evaluation",
       "isolate-gain",
-      "repeat-success"
+      "repeat-success",
+      "tidal-scheduling"
     ]
   },
   "sources": [
@@ -152,6 +215,20 @@
       "title": "Harness engineering: leveraging Codex in an agent-first world",
       "publisher": "OpenAI",
       "published": "2026-02-11"
+    },
+    {
+      "id": "s90016726bed4",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4OTc2MzczNg==&mid=2247497589&idx=1&sn=6c275ccde0efcdcf3979f09855e7faf1",
+      "title": "从创造力评测到生活世界引擎：Dots 发布 LifeArena 与 LifeWorld",
+      "publisher": "小红书技术REDtech",
+      "published": "2026-12-24"
+    },
+    {
+      "id": "sc4ea03cac317",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4OTc2MzczNg==&mid=2247497537&idx=1&sn=cfbe101da1ce8a60a85abd604f662576",
+      "title": "小红书推荐系统潮汐计算 Agent：让闲置算力持续创造业务价值",
+      "publisher": "小红书技术REDtech",
+      "published": "2026-12-22"
     }
   ]
 }

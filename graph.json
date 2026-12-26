@@ -1,5 +1,5 @@
 {
-  "version": "3.0.1",
+  "version": "3.0.2",
   "nodes": [
     {
       "id": "check-evaluation",
@@ -78,6 +78,52 @@
         "migration",
         "sdlc"
       ]
+    },
+    {
+      "id": "exfold-expert-budgets",
+      "title": "ExFold 如何为预填充和解码分配专家预算？",
+      "category": "reference",
+      "tier": "peripheral",
+      "lifecycle": "draft",
+      "tags": [
+        "inference",
+        "systems"
+      ]
+    },
+    {
+      "id": "lifearena-preferences",
+      "title": "LifeArena 怎样把作品盲评转成赛道排名？",
+      "category": "reference",
+      "tier": "peripheral",
+      "lifecycle": "draft",
+      "tags": [
+        "benchmarks",
+        "evaluation"
+      ]
+    },
+    {
+      "id": "simplehc-memory-access",
+      "title": "SimpleHC 如何减少宽残差流读写并保留层间依赖？",
+      "category": "reference",
+      "tier": "peripheral",
+      "lifecycle": "draft",
+      "tags": [
+        "architecture",
+        "training",
+        "systems"
+      ]
+    },
+    {
+      "id": "tidal-scheduling",
+      "title": "小红书推荐系统如何用夜间余量安排召回任务？",
+      "category": "reference",
+      "tier": "peripheral",
+      "lifecycle": "draft",
+      "tags": [
+        "systems",
+        "agent-harness",
+        "reliability"
+      ]
     }
   ],
   "edges": [
@@ -142,6 +188,12 @@
       "reason": "把一次验收的终点条件用于每轮，才能区分偶尔达标和连续达标。"
     },
     {
+      "from": "verify-outcome",
+      "to": "tidal-scheduling",
+      "type": "extended_by",
+      "reason": "夜间任务在申报和执行之间冻结一次预测值，次日据此区分排期缺口与执行偏差。"
+    },
+    {
       "from": "repeat-success",
       "to": "check-evaluation",
       "type": "uses",
@@ -166,6 +218,12 @@
       "reason": "本页给出单次生成的通过条件，即围巾在连续运动中挂上羊角。若要检验这个动作能否稳定重现，可按重复测试页的方法逐次判定。"
     },
     {
+      "from": "repeat-success",
+      "to": "lifearena-preferences",
+      "type": "related_to",
+      "reason": "作品对比记录评委偏好，重复成功率需要逐次判定是否达标。若要从盲评转向可靠性测试，须另定通过条件。"
+    },
+    {
       "from": "scarf-simulation",
       "to": "repeat-success",
       "type": "related_to",
@@ -176,6 +234,18 @@
       "to": "check-evaluation",
       "type": "extends",
       "reason": "评估流程页讨论复测时可见的证据是否一致，本页进一步说明如何在真实请求和代码变更中选择对照。"
+    },
+    {
+      "from": "lifearena-preferences",
+      "to": "repeat-success",
+      "type": "related_to",
+      "reason": "作品对比记录评委偏好，重复成功率需要逐次判定是否达标。若要从盲评转向可靠性测试，须另定通过条件。"
+    },
+    {
+      "from": "tidal-scheduling",
+      "to": "verify-outcome",
+      "type": "extends",
+      "reason": "夜间任务在申报和执行之间冻结一次预测值，次日据此区分排期缺口与执行偏差。"
     }
   ]
 }

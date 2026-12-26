@@ -13,10 +13,14 @@
 
 - [分数变好之前，怎样确认评估流程可信？](https://unirain.github.io/llm-wiki-site/topics/check-evaluation.json) (topic, core) [evaluation, debugging, observability, training, agent-harness]: 先让评估在已知条件下给出预期结果，再用它比较两个版本。
 - [怎样判断增益来自输入或记忆？](https://unirain.github.io/llm-wiki-site/topics/isolate-gain.json) (topic, core) [evaluation, agent-memory, benchmarks, training, sdlc]: 固定任务和评分方式，逐项改变模型可用的信息。淘宝团队更换技术方案时比较代码得分，注入企业知识时比较交付达标率。
-- [修正了内部记录，怎样确认任务真的做得更好？](https://unirain.github.io/llm-wiki-site/topics/verify-outcome.json) (topic, core) [evaluation, agent-memory, agent-harness, observability]: 把内部变化和最终结果分开记录，只有目标行为也改善，才把结论写到任务层面。
+- [修正了内部记录，怎样确认任务真的做得更好？](https://unirain.github.io/llm-wiki-site/topics/verify-outcome.json) (topic, core) [evaluation, agent-memory, agent-harness, observability]: 先区分中间状态和任务终点。跨系统任务还要核对最终记录由谁产生，操作是否在授权范围内。
 - [同一任务重跑 k 次，怎样判断一次好结果能否稳定重现？](https://unirain.github.io/llm-wiki-site/topics/repeat-success.json) (topic, core) [evaluation, reliability, inference, observability]: 先确认每轮可见的证据可比，再逐次判定成败。能从多次尝试中挑到好结果，仍可能达不到每次都成功的要求。
 - [用真实流量或真实变更做影子验证时，该和什么比较？](https://unirain.github.io/llm-wiki-site/topics/shadow-validation.json) (topic, supporting) [shadow-testing, evaluation, migration, sdlc]: 验证 API 修复时，Anthropic 比较同类请求在两个版本上的差异出现频率。试用代码审查助手时，团队的实际决策可作为对照。
 
 ## Single-Source References
 
 - [怎样让围巾在飞行中挂上羊角？](https://unirain.github.io/llm-wiki-site/topics/scarf-simulation.json) (reference) [simulation, evaluation]: 在 OpenAI 的红围巾镜头中，GPT‑Ada 安排围巾的受力，物理模拟计算布料从飞行到挂上羊角的运动。
+- [ExFold 如何为预填充和解码分配专家预算？](https://unirain.github.io/llm-wiki-site/topics/exfold-expert-budgets.json) (reference) [inference, systems]: 预填充按词元选专家，解码按批次选专家。两阶段都用保留专家的缩放输出近似省去的贡献。
+- [LifeArena 怎样把作品盲评转成赛道排名？](https://unirain.github.io/llm-wiki-site/topics/lifearena-preferences.json) (reference) [benchmarks, evaluation]: 评委比较同一任务的匿名作品，平台分赛道估计相对偏好。首期六个赛道的冠军分属四个模型。
+- [SimpleHC 如何减少宽残差流读写并保留层间依赖？](https://unirain.github.io/llm-wiki-site/topics/simplehc-memory-access.json) (reference) [architecture, training, systems]: 单独移除残差混合没有减少逻辑访存。SimpleHC 让四个子层共享入口读取，再用标量修正传递组内结果。
+- [小红书推荐系统如何用夜间余量安排召回任务？](https://unirain.github.io/llm-wiki-site/topics/tidal-scheduling.json) (reference) [systems, agent-harness, reliability]: 调度器逐段预留线上容量。智能体先只读试排，明确申报后才登记任务，投递超时则按原任务号查证。
