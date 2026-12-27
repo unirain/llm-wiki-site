@@ -1,5 +1,5 @@
 {
-  "version": "3.0.6",
+  "version": "3.0.7",
   "changes": [
     {
       "version": "1.0.0",
@@ -380,6 +380,35 @@
         "agent-interruption-recovery-5"
       ],
       "promoted": []
+    },
+    {
+      "version": "3.0.7",
+      "date": "2026-12-28",
+      "event": "daily",
+      "sources": [
+        "seaa95a74db38"
+      ],
+      "pages": [
+        "check-evaluation",
+        "repeat-success"
+      ],
+      "created": [],
+      "claims": 7,
+      "claim_ids": [
+        "repeat-success-7",
+        "repeat-success-8",
+        "check-evaluation-22",
+        "check-evaluation-23",
+        "check-evaluation-24",
+        "check-evaluation-25",
+        "check-evaluation-26"
+      ],
+      "corrected": [],
+      "revised": [
+        "repeat-success-5",
+        "check-evaluation-5"
+      ],
+      "promoted": []
     }
   ],
   "corrections": [
@@ -561,6 +590,26 @@
     {
       "id": "agent-interruption-recovery",
       "date": "2026-12-27",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "repeat-success-5",
+      "date": "2026-12-28",
+      "reason": "海报案例补充了两组选样方式不同的情形，需区分展示效果与逐次达标率。"
+    },
+    {
+      "id": "repeat-success",
+      "date": "2026-12-28",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "check-evaluation-5",
+      "date": "2026-12-28",
+      "reason": "模拟响应曾漏掉接口问题，QuizHub 的正常页面截图也无法验证失败处理。将入口可见和恢复可用分开验收。"
+    },
+    {
+      "id": "check-evaluation",
+      "date": "2026-12-28",
       "reason": "随增量证据重新编译scope"
     }
   ]

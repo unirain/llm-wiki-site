@@ -1,10 +1,10 @@
 {
-  "version": "3.0.6",
+  "version": "3.0.7",
   "page": {
     "slug": "check-evaluation",
     "title": "分数变好之前，怎样确认评估流程可信？",
     "summary": "先用已知条件检验评估流程，再用独立证据或未见样本比较版本。用开发错例选优时，另查原先正确的任务是否退化。",
-    "scope": "涵盖训练调试、故障回放、代码评审、渲染验收、图像质检、技能首路由与智能体独立评测的已记录案例。",
+    "scope": "涵盖训练调试、故障回放、代码评审、渲染验收、图像质检、技能首路由与智能体独立评测的已记录案例，以及网页改版中的加载失败、操作入口和滚动检查。",
     "category": "topic",
     "tags": [
       "evaluation",
@@ -100,8 +100,16 @@
       },
       {
         "kind": "synthesis",
-        "text": "工程示例：若报告称保存后标题消失，先在旧版执行“保存 → 刷新”并留存页面快照。旧版也显示正确时，把结果记为未复现，暂缓判定修复。",
+        "text": "复现页面故障时，先在旧版执行触发操作并保存快照。若保存再刷新后标题仍在，先记为未复现。对 QuizHub 这类加载故障，可让新旧版的首次请求都失败，再恢复服务。分别检查失败提示、重试入口和重试后能否开始答题。",
         "evidence": [
+          {
+            "source": "seaa95a74db38",
+            "locator": "第二节，QuizHub 题库加载失败与重试"
+          },
+          {
+            "source": "sa67e47a07731",
+            "locator": "第6节，第二轮自审，模拟响应漏检段"
+          },
           {
             "source": "O",
             "locator": "Increasing application legibility · git worktree 与 Chrome DevTools 段"
@@ -300,6 +308,69 @@
             "locator": "第03节，图像编辑质检留出实验，配对盲测结果段"
           }
         ]
+      },
+      {
+        "id": "check-evaluation-22",
+        "kind": "fact",
+        "text": "据 Datawhale 介绍，unslop-anything 作者改造 QuizHub 时，将题量和预计用时并列显示，并在开始按钮上重复提示所选配置。",
+        "evidence": [
+          {
+            "source": "seaa95a74db38",
+            "locator": "第二节，QuizHub 题量选项与开始按钮"
+          }
+        ]
+      },
+      {
+        "id": "check-evaluation-23",
+        "kind": "fact",
+        "text": "QuizHub 原先在题库加载失败时显示空选单，用户无法开始答题。项目作者改版后增加了失败说明和重试入口。",
+        "evidence": [
+          {
+            "source": "seaa95a74db38",
+            "locator": "第二节，QuizHub 题库加载失败与重试"
+          }
+        ]
+      },
+      {
+        "id": "check-evaluation-24",
+        "kind": "fact",
+        "text": "Datawhale 介绍的另一项域名管理改版把搜索和解析状态放在首页，并将常用操作放到对应域名旁。",
+        "evidence": [
+          {
+            "source": "seaa95a74db38",
+            "locator": "第二节，域名管理界面改版对照"
+          }
+        ]
+      },
+      {
+        "id": "check-evaluation-25",
+        "kind": "fact",
+        "text": "据 Datawhale 介绍，Scrolltide 的截图脚本在桌面和手机两种尺寸下，从页首到页尾每隔四分之一滚动进度截取一次画面。",
+        "evidence": [
+          {
+            "source": "seaa95a74db38",
+            "locator": "第五节，Scrolltide 滚动截图检查"
+          }
+        ]
+      },
+      {
+        "id": "check-evaluation-26",
+        "kind": "synthesis",
+        "text": "检查滚动效果时，可先按屏幕尺寸和滚动位置配对截图，再为关键位置指定独立的预期画面，例如产品细节何时应当出现。抽查位置都符合预期，仍需单独检查两次截图之间的过渡。",
+        "evidence": [
+          {
+            "source": "seaa95a74db38",
+            "locator": "第五节，Scrolltide 滚动截图检查"
+          },
+          {
+            "source": "s4c33aa93dbfc",
+            "locator": "Code2Video 帧级验收示例，脚本分离与参考帧"
+          },
+          {
+            "source": "s4c33aa93dbfc",
+            "locator": "生成模型与代码渲染对照表，结果稳定性行"
+          }
+        ]
       }
     ],
     "links": [
@@ -387,6 +458,13 @@
       "published": "2026-12-10"
     },
     {
+      "id": "sa67e47a07731",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&mid=2247698766&idx=1&sn=ee36864586e3ac845240d955848f2204",
+      "title": "当程序员当上了三个Agent的项目经理：AI自动接力实践",
+      "publisher": "腾讯云开发者",
+      "published": "2026-12-24"
+    },
+    {
       "id": "sd2628db3c1a4",
       "url": "https://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&mid=2247698741&idx=1&sn=7ec82255fa4ca63352380a7cc656a5c5",
       "title": "微信团队的Harness实践：不改模型参数，准确率拉高20%～30%",
@@ -399,6 +477,13 @@
       "title": "从辅助编码到 Agent 主导交付：“懂淘宝技术”的 AI 原生研发系统实战",
       "publisher": "千问AI平台",
       "published": "2026-12-18"
+    },
+    {
+      "id": "seaa95a74db38",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247732038&idx=1&sn=25325af1413b80e33101426031639a83",
+      "title": "推荐 6 个免费skill，让 AI 做的网页不再千篇一律！",
+      "publisher": "Datawhale",
+      "published": "2026-12-27"
     }
   ]
 }

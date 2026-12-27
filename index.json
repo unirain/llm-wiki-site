@@ -1,6 +1,6 @@
 {
   "schema": "wiki/index-v3",
-  "version": "3.0.6",
+  "version": "3.0.7",
   "pages": [
     {
       "slug": "check-evaluation",
@@ -16,12 +16,12 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 9,
+      "sources_count": 11,
       "html": "index.html#check-evaluation",
       "json": "topics/check-evaluation.json",
-      "added": 4,
+      "added": 5,
       "corrected": 0,
-      "revised": 0
+      "revised": 1
     },
     {
       "slug": "isolate-gain",
@@ -60,7 +60,7 @@
       "sources_count": 11,
       "html": "index.html#verify-outcome",
       "json": "topics/verify-outcome.json",
-      "added": 5,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -77,12 +77,12 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 4,
+      "sources_count": 5,
       "html": "index.html#repeat-success",
       "json": "topics/repeat-success.json",
-      "added": 0,
+      "added": 2,
       "corrected": 0,
-      "revised": 0
+      "revised": 1
     },
     {
       "slug": "scarf-simulation",
@@ -118,9 +118,9 @@
       "sources_count": 3,
       "html": "index.html#shadow-validation",
       "json": "topics/shadow-validation.json",
-      "added": 2,
+      "added": 0,
       "corrected": 0,
-      "revised": 1
+      "revised": 0
     },
     {
       "slug": "exfold-expert-budgets",
@@ -356,9 +356,9 @@
       "sources_count": 5,
       "html": "index.html#agent-interruption-recovery",
       "json": "topics/agent-interruption-recovery.json",
-      "added": 3,
+      "added": 0,
       "corrected": 0,
-      "revised": 1
+      "revised": 0
     },
     {
       "slug": "systop-recorded-performance",
@@ -431,7 +431,7 @@
       "sources_count": 1,
       "html": "index.html#qwen-svg-multimodal-demo",
       "json": "topics/qwen-svg-multimodal-demo.json",
-      "added": 2,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -450,13 +450,13 @@
       "sources_count": 1,
       "html": "index.html#redrsi-serve-validation",
       "json": "topics/redrsi-serve-validation.json",
-      "added": 2,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     }
   ],
   "base_url": "https://unirain.github.io/llm-wiki-site/",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "graph": "graph.json",
   "changes": "changes.json",
   "taxonomy": "taxonomy.json"

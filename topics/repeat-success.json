@@ -1,10 +1,10 @@
 {
-  "version": "3.0.6",
+  "version": "3.0.7",
   "page": {
     "slug": "repeat-success",
     "title": "同一任务重跑 k 次，怎样判断一次好结果能否稳定重现？",
     "summary": "先确认每轮可见的证据可比，再逐次判定成败。能从多次尝试中挑到好结果，仍可能达不到每次都成功的要求。",
-    "scope": "可重复判定成败的任务，包括历史事故回测和有明确验收条件的随机生成。",
+    "scope": "涵盖历史事故回测和随机生成任务。海报展示仅用于说明选样方式对重复性判断的限制。",
     "category": "topic",
     "tags": [
       "evaluation",
@@ -16,7 +16,8 @@
     "tier": "core",
     "open_questions": [
       "在成本受限的 Agent 评测中，如何为 pass@k 与 pass^k 选择具有统计区分度的最小 k 值？",
-      "对同一拼图任务按难度预先分层、限制相同操作预算后，两版模型的全组通过率怎样变化？"
+      "对同一拼图任务按难度预先分层、限制相同操作预算后，两版模型的全组通过率怎样变化？",
+      "固定提示词和生成次数，按预先约定的构图重复标准评审全部海报，两组的重复比例各是多少？"
     ],
     "visibility": "public",
     "claims": [
@@ -75,8 +76,16 @@
       {
         "id": "repeat-success-5",
         "kind": "synthesis",
-        "text": "反例：假设生成任务只要求名字以指定字母开头，两个不同的名字也能双双通过。反过来，只挑出一个合格名字展示，无法判断再次采样能否达标。",
+        "text": "先定义每次生成怎样算通过。若只要求名字以指定字母开头，不同名字都可能合格。若要求海报构图有变化，应预先约定重复标准，保留两组的全部输出。用一组精选海报和另一组连续输出比较，无法估计启用技能后每次生成达标的概率。",
         "evidence": [
+          {
+            "source": "seaa95a74db38",
+            "locator": "第一节，音乐海报对比，上排生成过程"
+          },
+          {
+            "source": "seaa95a74db38",
+            "locator": "第一节，音乐海报对比，下排选样过程"
+          },
           {
             "source": "K2",
             "locator": "Inference · 代码块后第 1 段（从 BOS 开始逐步采样）"
@@ -95,6 +104,28 @@
           {
             "source": "s25d3be6ae4e3",
             "locator": "第一节，144 块拼图对照，难度选择段"
+          }
+        ]
+      },
+      {
+        "id": "repeat-success-7",
+        "kind": "fact",
+        "text": "Datawhale 转述的音乐海报演示中，项目作者未启用 antialgorithm 时连续生成了六张海报作为上排样本。",
+        "evidence": [
+          {
+            "source": "seaa95a74db38",
+            "locator": "第一节，音乐海报对比，上排生成过程"
+          }
+        ]
+      },
+      {
+        "id": "repeat-success-8",
+        "kind": "fact",
+        "text": "同一演示的下排样本由作者在开发 antialgorithm 期间从约十次生成结果中选出。",
+        "evidence": [
+          {
+            "source": "seaa95a74db38",
+            "locator": "第一节，音乐海报对比，下排选样过程"
           }
         ]
       }
@@ -159,6 +190,13 @@
       "title": "刚刚，Claude Opus 5.6 官方使用指南发布！",
       "publisher": "Datawhale",
       "published": "2026-12-23"
+    },
+    {
+      "id": "seaa95a74db38",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247732038&idx=1&sn=25325af1413b80e33101426031639a83",
+      "title": "推荐 6 个免费skill，让 AI 做的网页不再千篇一律！",
+      "publisher": "Datawhale",
+      "published": "2026-12-27"
     }
   ]
 }
