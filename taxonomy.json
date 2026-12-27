@@ -1,13 +1,14 @@
 {
-  "version": "3.0.3",
+  "version": "3.0.4",
   "tags": {
     "agent-harness": {
       "label": "Agent 工程脚手架",
       "description": "围绕编程与执行型 Agent 的隔离环境、可观测性与工具封装",
-      "count": 4,
+      "count": 5,
       "pages": [
         "agent-task-isolation",
         "check-evaluation",
+        "live-compact",
         "tidal-scheduling",
         "verify-outcome"
       ]
@@ -24,9 +25,10 @@
     "architecture": {
       "label": "系统架构",
       "description": "模型与 Agent 系统的分层设计、状态流与模块边界",
-      "count": 3,
+      "count": 4,
       "pages": [
         "agent-task-isolation",
+        "metric-source-routing",
         "simplehc-memory-access",
         "taomate-audio-face-restoration"
       ]
@@ -43,9 +45,10 @@
     "debugging": {
       "label": "故障复现与排障",
       "description": "缺陷定位、最小复现、事故回测与根因核实",
-      "count": 1,
+      "count": 2,
       "pages": [
-        "check-evaluation"
+        "check-evaluation",
+        "sre-host-comparison"
       ]
     },
     "evaluation": {
@@ -85,10 +88,11 @@
     "observability": {
       "label": "可观测性",
       "description": "日志、指标、追踪数据与故障回测中的证据管理",
-      "count": 3,
+      "count": 4,
       "pages": [
         "check-evaluation",
         "repeat-success",
+        "sre-host-comparison",
         "verify-outcome"
       ]
     },
@@ -116,8 +120,10 @@
     "retrieval": {
       "label": "检索与知识库",
       "description": "知识编译、索引、上下文打包与多跳检索",
-      "count": 1,
+      "count": 3,
       "pages": [
+        "metric-source-routing",
+        "opensearcher-question-viability",
         "spear-search-rewriting"
       ]
     },
@@ -157,9 +163,10 @@
     "systems": {
       "label": "底层系统与性能",
       "description": "延迟、吞吐、内存与基础设施优化",
-      "count": 3,
+      "count": 4,
       "pages": [
         "exfold-expert-budgets",
+        "live-compact",
         "simplehc-memory-access",
         "tidal-scheduling"
       ]
@@ -173,10 +180,11 @@
     "training": {
       "label": "模型训练",
       "description": "神经网络训练调试、初始化检查、过拟合与正则化",
-      "count": 4,
+      "count": 5,
       "pages": [
         "check-evaluation",
         "isolate-gain",
+        "opensearcher-question-viability",
         "simplehc-memory-access",
         "spear-search-rewriting"
       ]

@@ -1,0 +1,55 @@
+{
+  "version": "3.0.4",
+  "page": {
+    "slug": "live-compact",
+    "title": "Live Compact 怎样在压缩对话时复用缓存？",
+    "summary": "前缀稳定时逐字节复用旧摘录卡。一次六轮审计对照中，切分后仍有额外的累计未命中输入。",
+    "scope": "限于得物技术 2026 年 12 月发布的 Live Compact 实现及单个 Codex CLI 源码审计任务的对照记录。",
+    "category": "reference",
+    "tags": [
+      "agent-harness",
+      "systems"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "固定模型和任务，随轮数增加，缓存未命中输入的累计差额何时反转？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "live-compact-1",
+        "kind": "fact",
+        "text": "Live Compact 在历史前缀没有变化时逐字节复用已生成的摘录卡。",
+        "evidence": [
+          {
+            "source": "s41de828bdb4f",
+            "locator": "第三节，内容指纹账本，逐字节回放段"
+          }
+        ]
+      },
+      {
+        "id": "live-compact-2",
+        "kind": "fact",
+        "text": "作者在六轮源码审计对照中报告，使用 Live Compact 后，累计未命中缓存的输入比对照组多近五万词元。",
+        "evidence": [
+          {
+            "source": "s41de828bdb4f",
+            "locator": "第四节，真实实测，六轮累计与单轮开销段"
+          }
+        ]
+      }
+    ],
+    "links": [],
+    "related": []
+  },
+  "sources": [
+    {
+      "id": "s41de828bdb4f",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkxNTE3ODU0NA==&mid=2247547976&idx=1&sn=5f5c6e6000aad71340e5d357a73894a2",
+      "title": "AI Agent 上下文越聊越长？我给 Agent 腾出了 4 万 Token｜得物技术",
+      "publisher": "得物技术",
+      "published": "2026-12-16"
+    }
+  ]
+}

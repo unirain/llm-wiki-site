@@ -1,5 +1,5 @@
 {
-  "version": "3.0.3",
+  "version": "3.0.4",
   "changes": [
     {
       "version": "1.0.0",
@@ -213,6 +213,72 @@
       "promoted": [
         "scarf-simulation"
       ]
+    },
+    {
+      "version": "3.0.4",
+      "date": "2026-12-27",
+      "event": "daily",
+      "sources": [
+        "s11b12424c4ca",
+        "sa67e47a07731",
+        "sae7975624cde",
+        "sc398914c5038",
+        "s8228cbbb0182",
+        "s019c03288c1c",
+        "s41de828bdb4f",
+        "s112a31aa2108",
+        "s94d0fe775f6c",
+        "sd9431fe2de25",
+        "s25d3be6ae4e3"
+      ],
+      "pages": [
+        "agent-task-isolation",
+        "check-evaluation",
+        "isolate-gain",
+        "live-compact",
+        "metric-source-routing",
+        "opensearcher-question-viability",
+        "repeat-success",
+        "sre-host-comparison",
+        "verify-outcome"
+      ],
+      "created": [
+        "metric-source-routing",
+        "live-compact",
+        "opensearcher-question-viability",
+        "sre-host-comparison"
+      ],
+      "claims": 20,
+      "claim_ids": [
+        "isolate-gain-11",
+        "isolate-gain-12",
+        "isolate-gain-13",
+        "verify-outcome-11",
+        "verify-outcome-12",
+        "verify-outcome-13",
+        "agent-task-isolation-6",
+        "agent-task-isolation-7",
+        "agent-task-isolation-8",
+        "check-evaluation-14",
+        "check-evaluation-15",
+        "repeat-success-6",
+        "metric-source-routing-1",
+        "metric-source-routing-2",
+        "metric-source-routing-3",
+        "metric-source-routing-4",
+        "live-compact-1",
+        "live-compact-2",
+        "opensearcher-question-viability-1",
+        "sre-host-comparison-1"
+      ],
+      "corrected": [],
+      "revised": [
+        "isolate-gain-5",
+        "verify-outcome-1",
+        "agent-task-isolation-5",
+        "repeat-success-4"
+      ],
+      "promoted": []
     }
   ],
   "corrections": [
@@ -295,6 +361,41 @@
       "id": "scarf-simulation",
       "date": "2026-12-27",
       "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "isolate-gain-5",
+      "date": "2026-12-27",
+      "reason": "访谈增加了知识使用方式的成本证据，小红书案例补充了固定模型和任务条件的知识配置对照。"
+    },
+    {
+      "id": "verify-outcome-1",
+      "date": "2026-12-27",
+      "reason": "淘天应急处置和目录误删复盘补充了业务恢复与副作用的独立核验边界。"
+    },
+    {
+      "id": "verify-outcome",
+      "date": "2026-12-27",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "agent-task-isolation-5",
+      "date": "2026-12-27",
+      "reason": "两个分工案例补充独立审阅的材料边界，误删复盘补充受保护目录的权限验收。"
+    },
+    {
+      "id": "agent-task-isolation",
+      "date": "2026-12-27",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "check-evaluation",
+      "date": "2026-12-27",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "repeat-success-4",
+      "date": "2026-12-27",
+      "reason": "拼图演示说明即使重复试验，难度选择仍会限定结果适用范围。"
     }
   ]
 }

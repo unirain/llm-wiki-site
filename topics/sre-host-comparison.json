@@ -1,0 +1,44 @@
+{
+  "version": "3.0.4",
+  "page": {
+    "slug": "sre-host-comparison",
+    "title": "淘天压测如何选择 CPU 告警的排查对照？",
+    "summary": "淘天 SRE 团队先比较高低 CPU 水位的实例，并核对承受的业务负载是否相近。",
+    "scope": "限于淘天 SRE 团队 2026 年 12 月记载的双十一详情服务全链路压测案例。",
+    "category": "reference",
+    "tags": [
+      "observability",
+      "debugging"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "在后续压测中，控制业务负载与宿主机配置后，同类实例的 CPU 水位差复现了多少次？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "sre-host-comparison-1",
+        "kind": "fact",
+        "text": "在详情服务压测案例中，淘天 SRE 团队把高低 CPU 水位的实例分组对照，观察到两组业务负载相近。",
+        "evidence": [
+          {
+            "source": "s112a31aa2108",
+            "locator": "诊断，双十一详情服务压测，高低水位实例比较段"
+          }
+        ]
+      }
+    ],
+    "links": [],
+    "related": []
+  },
+  "sources": [
+    {
+      "id": "s112a31aa2108",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzAxNDEwNjk5OQ==&mid=2650547548&idx=1&sn=5abd18a15a2e4a0998bef08a2794c37d",
+      "title": "淘天 SRE Agent 实践：75% 的应用全托管，是怎么做到的？",
+      "publisher": "大淘宝技术",
+      "published": "2026-12-21"
+    }
+  ]
+}

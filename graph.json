@@ -1,5 +1,5 @@
 {
-  "version": "3.0.3",
+  "version": "3.0.4",
   "nodes": [
     {
       "id": "check-evaluation",
@@ -169,6 +169,50 @@
         "training",
         "evaluation"
       ]
+    },
+    {
+      "id": "metric-source-routing",
+      "title": "同一指标何时可以走多条取数路径？",
+      "category": "topic",
+      "tier": "supporting",
+      "lifecycle": "draft",
+      "tags": [
+        "architecture",
+        "retrieval"
+      ]
+    },
+    {
+      "id": "live-compact",
+      "title": "Live Compact 怎样在压缩对话时复用缓存？",
+      "category": "reference",
+      "tier": "peripheral",
+      "lifecycle": "draft",
+      "tags": [
+        "agent-harness",
+        "systems"
+      ]
+    },
+    {
+      "id": "opensearcher-question-viability",
+      "title": "OpenSearcher 怎样验证合成搜索问题的答案唯一性？",
+      "category": "reference",
+      "tier": "peripheral",
+      "lifecycle": "draft",
+      "tags": [
+        "training",
+        "retrieval"
+      ]
+    },
+    {
+      "id": "sre-host-comparison",
+      "title": "淘天压测如何选择 CPU 告警的排查对照？",
+      "category": "reference",
+      "tier": "peripheral",
+      "lifecycle": "draft",
+      "tags": [
+        "observability",
+        "debugging"
+      ]
     }
   ],
   "edges": [
@@ -213,6 +257,12 @@
       "to": "repeat-success",
       "type": "related_to",
       "reason": "复测记忆收益时，需把有意保留的经验与上轮答案分开。"
+    },
+    {
+      "from": "isolate-gain",
+      "to": "metric-source-routing",
+      "type": "related_to",
+      "reason": "小红书用固定题目、模型和日期的知识配置对照，检验包含语义路由在内的知识对生成 SQL 的影响。"
     },
     {
       "from": "verify-outcome",
@@ -303,6 +353,12 @@
       "to": "verify-outcome",
       "type": "uses",
       "reason": "子任务的权限是否生效，需要通过最终操作记录独立核查。"
+    },
+    {
+      "from": "metric-source-routing",
+      "to": "isolate-gain",
+      "type": "related_to",
+      "reason": "小红书用固定题目、模型和日期的知识配置对照，检验包含语义路由在内的知识对生成 SQL 的影响。"
     }
   ]
 }

@@ -18,6 +18,7 @@
 - [用代码生成动画时，怎样验收模拟和连续镜头？](https://unirain.github.io/llm-wiki-site/topics/scarf-simulation.json) (topic, supporting) [simulation, evaluation]: 围巾案例用布料模拟生成连续动作，山水短片案例用代码计算三维场景。两案提供了从动作过渡和逐帧检查入手的验收线索。
 - [用真实流量或真实变更做影子验证时，该和什么比较？](https://unirain.github.io/llm-wiki-site/topics/shadow-validation.json) (topic, supporting) [shadow-testing, evaluation, migration, sdlc]: 验证 API 修复时，Anthropic 比较同类请求在两个版本上的差异出现频率。试用代码审查助手时，团队的实际决策可作为对照。
 - [何时拆分智能体任务，怎样限制子任务的上下文与权限？](https://unirain.github.io/llm-wiki-site/topics/agent-task-isolation.json) (topic, core) [agent-harness, architecture, safety]: 以实测串行耗时作为拆分依据之一。拆分后用独立上下文和受限的运行权限约束子任务。
+- [同一指标何时可以走多条取数路径？](https://unirain.github.io/llm-wiki-site/topics/metric-source-routing.json) (topic, supporting) [architecture, retrieval]: 小红书交易数仓先校验维度，再在合格路径中比较读取成本。淘宝闪购对离线原子指标绑定单一来源，对多实时表要求持续对账。
 
 ## Single-Source References
 
@@ -28,3 +29,6 @@
 - [快乐虾米 2.0 如何指定歌曲的局部修改？](https://unirain.github.io/llm-wiki-site/topics/happyshrimp-local-editing.json) (reference) [inference]: 发布说明列出局部替换歌词与调整旋律两种编辑模式。
 - [TaoMate-FVSR 怎样把人脸修复和重配音放入同一次推理？](https://unirain.github.io/llm-wiki-site/topics/taomate-audio-face-restoration.json) (reference) [inference, architecture]: 沿用原音轨时做原声修复，换入目标语音时同时修复画质并重构口型。
 - [SPEAR 怎样把社区搜索改写接入召回训练？](https://unirain.github.io/llm-wiki-site/topics/spear-search-rewriting.json) (reference) [retrieval, training, evaluation]: 得物社区搜索团队与新加坡国立大学的案例把候选改写的选择和内容召回放在同一训练流程中。
+- [Live Compact 怎样在压缩对话时复用缓存？](https://unirain.github.io/llm-wiki-site/topics/live-compact.json) (reference) [agent-harness, systems]: 前缀稳定时逐字节复用旧摘录卡。一次六轮审计对照中，切分后仍有额外的累计未命中输入。
+- [OpenSearcher 怎样验证合成搜索问题的答案唯一性？](https://unirain.github.io/llm-wiki-site/topics/opensearcher-question-viability.json) (reference) [training, retrieval]: 小红书 Dots 后训练团队介绍了用结构化约束筛查合成题答案的流程。
+- [淘天压测如何选择 CPU 告警的排查对照？](https://unirain.github.io/llm-wiki-site/topics/sre-host-comparison.json) (reference) [observability, debugging]: 淘天 SRE 团队先比较高低 CPU 水位的实例，并核对承受的业务负载是否相近。

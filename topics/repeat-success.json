@@ -1,5 +1,5 @@
 {
-  "version": "3.0.3",
+  "version": "3.0.4",
   "page": {
     "slug": "repeat-success",
     "title": "同一任务重跑 k 次，怎样判断一次好结果能否稳定重现？",
@@ -15,7 +15,8 @@
     "lifecycle": "draft",
     "tier": "core",
     "open_questions": [
-      "在成本受限的 Agent 评测中，如何为 pass@k 与 pass^k 选择具有统计区分度的最小 k 值？"
+      "在成本受限的 Agent 评测中，如何为 pass@k 与 pass^k 选择具有统计区分度的最小 k 值？",
+      "对同一拼图任务按难度预先分层、限制相同操作预算后，两版模型的全组通过率怎样变化？"
     ],
     "visibility": "public",
     "claims": [
@@ -55,8 +56,12 @@
       {
         "id": "repeat-success-4",
         "kind": "synthesis",
-        "text": "先固定任务、可见证据和通过条件，再按预定的 k 次一组重复测试，逐次保留成败。允许从多个候选中选一个时，统计至少一次成功的组占比。要求每次可靠时，统计全过的组占比。若后一次看过前次答案，应另列为带历史的测试。",
+        "text": "先固定任务、可见证据和通过条件，按预定次数分组重跑并记录每次成败。选一个可用候选时看至少一次通过的组占比，持续执行时看每次都通过的组占比。后一次能看到前次答案时单列。若演示专挑旧版失手的难度，外推前还需用其他难度复测。",
         "evidence": [
+          {
+            "source": "s25d3be6ae4e3",
+            "locator": "第一节，144 块拼图对照，难度选择段"
+          },
           {
             "source": "O2",
             "locator": "Evaluating investigations · 第 2 段（历史证据的可见范围）"
@@ -79,6 +84,17 @@
           {
             "source": "A2",
             "locator": "How to think about non-determinism in evaluations for agents · pass@k 与 pass^k 的相邻定义段"
+          }
+        ]
+      },
+      {
+        "id": "repeat-success-6",
+        "kind": "fact",
+        "text": "Datawhale 2026 年 12 月转述的拼图演示选用了旧版模型无法完成的难度，同时提到该模型能完成 24 块拼图。",
+        "evidence": [
+          {
+            "source": "s25d3be6ae4e3",
+            "locator": "第一节，144 块拼图对照，难度选择段"
           }
         ]
       }
@@ -136,6 +152,13 @@
       "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast/",
       "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
       "publisher": "OpenAI"
+    },
+    {
+      "id": "s25d3be6ae4e3",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247731928&idx=1&sn=035f84cfff8bb6b3c8318c126260711a",
+      "title": "刚刚，Claude Opus 5.6 官方使用指南发布！",
+      "publisher": "Datawhale",
+      "published": "2026-12-23"
     }
   ]
 }

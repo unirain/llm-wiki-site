@@ -1,6 +1,6 @@
 {
   "schema": "wiki/index-v3",
-  "version": "3.0.3",
+  "version": "3.0.4",
   "pages": [
     {
       "slug": "check-evaluation",
@@ -16,12 +16,12 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 5,
+      "sources_count": 6,
       "html": "index.html#check-evaluation",
       "json": "topics/check-evaluation.json",
       "added": 2,
       "corrected": 0,
-      "revised": 1
+      "revised": 0
     },
     {
       "slug": "isolate-gain",
@@ -37,10 +37,10 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 5,
+      "sources_count": 8,
       "html": "index.html#isolate-gain",
       "json": "topics/isolate-gain.json",
-      "added": 2,
+      "added": 3,
       "corrected": 0,
       "revised": 1
     },
@@ -57,12 +57,12 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 6,
+      "sources_count": 9,
       "html": "index.html#verify-outcome",
       "json": "topics/verify-outcome.json",
-      "added": 0,
+      "added": 3,
       "corrected": 0,
-      "revised": 0
+      "revised": 1
     },
     {
       "slug": "repeat-success",
@@ -77,12 +77,12 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 3,
+      "sources_count": 4,
       "html": "index.html#repeat-success",
       "json": "topics/repeat-success.json",
-      "added": 0,
+      "added": 1,
       "corrected": 0,
-      "revised": 0
+      "revised": 1
     },
     {
       "slug": "scarf-simulation",
@@ -98,7 +98,7 @@
       "sources_count": 2,
       "html": "index.html#scarf-simulation",
       "json": "topics/scarf-simulation.json",
-      "added": 3,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -208,12 +208,12 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 3,
+      "sources_count": 6,
       "html": "index.html#agent-task-isolation",
       "json": "topics/agent-task-isolation.json",
-      "added": 5,
+      "added": 3,
       "corrected": 0,
-      "revised": 0
+      "revised": 1
     },
     {
       "slug": "happyshrimp-local-editing",
@@ -228,7 +228,7 @@
       "sources_count": 1,
       "html": "index.html#happyshrimp-local-editing",
       "json": "topics/happyshrimp-local-editing.json",
-      "added": 1,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -246,7 +246,7 @@
       "sources_count": 1,
       "html": "index.html#taomate-audio-face-restoration",
       "json": "topics/taomate-audio-face-restoration.json",
-      "added": 2,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -265,7 +265,79 @@
       "sources_count": 1,
       "html": "index.html#spear-search-rewriting",
       "json": "topics/spear-search-rewriting.json",
+      "added": 0,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "metric-source-routing",
+      "title": "同一指标何时可以走多条取数路径？",
+      "summary": "小红书交易数仓先校验维度，再在合格路径中比较读取成本。淘宝闪购对离线原子指标绑定单一来源，对多实时表要求持续对账。",
+      "category": "topic",
+      "tags": [
+        "architecture",
+        "retrieval"
+      ],
+      "lifecycle": "draft",
+      "tier": "supporting",
+      "sources_count": 2,
+      "html": "index.html#metric-source-routing",
+      "json": "topics/metric-source-routing.json",
+      "added": 4,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "live-compact",
+      "title": "Live Compact 怎样在压缩对话时复用缓存？",
+      "summary": "前缀稳定时逐字节复用旧摘录卡。一次六轮审计对照中，切分后仍有额外的累计未命中输入。",
+      "category": "reference",
+      "tags": [
+        "agent-harness",
+        "systems"
+      ],
+      "lifecycle": "draft",
+      "tier": "peripheral",
+      "sources_count": 1,
+      "html": "index.html#live-compact",
+      "json": "topics/live-compact.json",
       "added": 2,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "opensearcher-question-viability",
+      "title": "OpenSearcher 怎样验证合成搜索问题的答案唯一性？",
+      "summary": "小红书 Dots 后训练团队介绍了用结构化约束筛查合成题答案的流程。",
+      "category": "reference",
+      "tags": [
+        "training",
+        "retrieval"
+      ],
+      "lifecycle": "draft",
+      "tier": "peripheral",
+      "sources_count": 1,
+      "html": "index.html#opensearcher-question-viability",
+      "json": "topics/opensearcher-question-viability.json",
+      "added": 1,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "sre-host-comparison",
+      "title": "淘天压测如何选择 CPU 告警的排查对照？",
+      "summary": "淘天 SRE 团队先比较高低 CPU 水位的实例，并核对承受的业务负载是否相近。",
+      "category": "reference",
+      "tags": [
+        "observability",
+        "debugging"
+      ],
+      "lifecycle": "draft",
+      "tier": "peripheral",
+      "sources_count": 1,
+      "html": "index.html#sre-host-comparison",
+      "json": "topics/sre-host-comparison.json",
+      "added": 1,
       "corrected": 0,
       "revised": 0
     }

@@ -1,0 +1,44 @@
+{
+  "version": "3.0.4",
+  "page": {
+    "slug": "opensearcher-question-viability",
+    "title": "OpenSearcher 怎样验证合成搜索问题的答案唯一性？",
+    "summary": "小红书 Dots 后训练团队介绍了用结构化约束筛查合成题答案的流程。",
+    "scope": "限于 2026 年 12 月发布的 OpenSearcher 离线深度搜索训练案例中的问题合成。",
+    "category": "reference",
+    "tags": [
+      "training",
+      "retrieval"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "在程序验证为唯一解的合成题中，由独立人工复核判为仍有歧义的比例是多少？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "opensearcher-question-viability-1",
+        "kind": "fact",
+        "text": "OpenSearcher 用程序检验合成题在结构化约束下是否只有一个答案。",
+        "evidence": [
+          {
+            "source": "sd9431fe2de25",
+            "locator": "第5节，OpenSearcher，程序化验证和自然语言过滤段"
+          }
+        ]
+      }
+    ],
+    "links": [],
+    "related": []
+  },
+  "sources": [
+    {
+      "id": "sd9431fe2de25",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4OTc2MzczNg==&mid=2247497465&idx=1&sn=2fb66258c080ffc578588fca44d2c171",
+      "title": "小红书 dots 后训练团队 5 篇论文入选 NeurIPS 2026",
+      "publisher": "小红书技术REDtech",
+      "published": "2026-12-16"
+    }
+  ]
+}

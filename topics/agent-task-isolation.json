@@ -1,10 +1,10 @@
 {
-  "version": "3.0.3",
+  "version": "3.0.4",
   "page": {
     "slug": "agent-task-isolation",
     "title": "何时拆分智能体任务，怎样限制子任务的上下文与权限？",
     "summary": "以实测串行耗时作为拆分依据之一。拆分后用独立上下文和受限的运行权限约束子任务。",
-    "scope": "限于通用智能体架构的工程建议和最小脚手架演示。轻量演示仅支撑上下文行为。",
+    "scope": "覆盖通用智能体架构建议、最小脚手架演示、前端需求交付、个人审阅工作流和只读代码评审事故。",
     "category": "topic",
     "tags": [
       "agent-harness",
@@ -15,7 +15,8 @@
     "tier": "core",
     "open_questions": [
       "对同一批无强依赖的任务，计入交接与重试开销后，并行执行能节省多少时间？",
-      "子任务只需查询时，能否覆盖其所有工具调用入口并验证写操作均被拒绝？"
+      "子任务只需查询时，能否覆盖其所有工具调用入口并验证写操作均被拒绝？",
+      "固定需求与成品后，隐藏前序讨论会使独立审阅员多发现或少发现多少项真实问题？"
     ],
     "visibility": "public",
     "claims": [
@@ -66,8 +67,20 @@
       {
         "id": "agent-task-isolation-5",
         "kind": "synthesis",
-        "text": "父任务可委派独立工作以减少主对话中的中间信息。验收时应分别测试信息隔离和操作权限，例如用只读权限运行无需写入的子任务，并核对真实记录中是否发生了写入。",
+        "text": "父任务可为独立工作划分上下文。若希望审阅员独立检验交付，可只给原始需求和成品。权限隔离要另验，例如为只需读的任务限制写入，再核对真实操作记录和受保护目录的状态。",
         "evidence": [
+          {
+            "source": "sa67e47a07731",
+            "locator": "第2.1节，人和 Agent 怎么分工，开工后段"
+          },
+          {
+            "source": "sc398914c5038",
+            "locator": "第一节，五岗编排，独立审阅和资料整理段"
+          },
+          {
+            "source": "s94d0fe775f6c",
+            "locator": "第7.3节，防护建议，受保护目录的权限边界段"
+          },
           {
             "source": "sb00860121163",
             "locator": "第11节，子智能体，主会话视角段"
@@ -79,6 +92,39 @@
           {
             "source": "sc4ea03cac317",
             "locator": "第3.1节，工具读写边界"
+          }
+        ]
+      },
+      {
+        "id": "agent-task-isolation-6",
+        "kind": "fact",
+        "text": "在腾讯云开发者 2026 年 12 月发布的前端需求案例中，主智能体负责实现和调度，两个独立岗位分别承担代码审查和浏览器验证。",
+        "evidence": [
+          {
+            "source": "sa67e47a07731",
+            "locator": "第2.1节，人和 Agent 怎么分工，开工后段"
+          }
+        ]
+      },
+      {
+        "id": "agent-task-isolation-7",
+        "kind": "fact",
+        "text": "Datawhale 2026 年 12 月发布的个人 OpenCode 教程让交付审阅员读取原始需求和成品，前序讨论不传给该岗位。",
+        "evidence": [
+          {
+            "source": "sc398914c5038",
+            "locator": "第一节，五岗编排，独立审阅和资料整理段"
+          }
+        ]
+      },
+      {
+        "id": "agent-task-isolation-8",
+        "kind": "fact",
+        "text": "代码误删复盘作者建议在沙箱内外均通过权限或只读挂载保护目标目录。",
+        "evidence": [
+          {
+            "source": "s94d0fe775f6c",
+            "locator": "第7.3节，防护建议，受保护目录的权限边界段"
           }
         ]
       }
@@ -103,11 +149,32 @@
       "published": "2026-12-25"
     },
     {
+      "id": "s94d0fe775f6c",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&mid=2247698762&idx=1&sn=9d61aed37226ccc953bf89ccc47b9d04",
+      "title": "大模型误删代码库：7分钟零报错，一次无声失控的复盘",
+      "publisher": "腾讯云开发者",
+      "published": "2026-12-23"
+    },
+    {
+      "id": "sa67e47a07731",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&mid=2247698766&idx=1&sn=ee36864586e3ac845240d955848f2204",
+      "title": "当程序员当上了三个Agent的项目经理：AI自动接力实践",
+      "publisher": "腾讯云开发者",
+      "published": "2026-12-24"
+    },
+    {
       "id": "sb00860121163",
       "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649812348&idx=1&sn=777283e18e45bce159d330ea0e69e891",
       "title": "从0到1手搓一个 Agent Harness",
       "publisher": "腾讯技术工程",
       "published": "2026-12-24"
+    },
+    {
+      "id": "sc398914c5038",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247731930&idx=1&sn=93acdcc8ff1ffd3b87e3ebbd7a071a4c",
+      "title": "我把DeepSeek、Qwen、GLM编成了一支 AI 团队，小白教程来了！",
+      "publisher": "Datawhale",
+      "published": "2026-12-23"
     },
     {
       "id": "sc4ea03cac317",

@@ -1,10 +1,10 @@
 {
-  "version": "3.0.3",
+  "version": "3.0.4",
   "page": {
     "slug": "check-evaluation",
     "title": "分数变好之前，怎样确认评估流程可信？",
     "summary": "先让评估在已知条件下给出预期结果，再用它比较两个版本。",
-    "scope": "神经网络训练调试、应用故障复现、研发智能体离线代码评测及代码渲染的帧级验收。",
+    "scope": "覆盖神经网络训练调试、历史故障与录制回放、研发智能体离线代码评测及代码渲染的帧级验收。",
     "category": "topic",
     "tags": [
       "evaluation",
@@ -16,7 +16,7 @@
     "lifecycle": "draft",
     "tier": "core",
     "open_questions": [
-      "历史追踪数据部分过期时，哪些证据必须保留才能比较回测结果？",
+      "历史回放中，新模型的合理查询因记录覆盖不足而未命中的比例是多少？",
       "对同一批已知违规代码，多路聚合与单次评测各漏判多少例？",
       "在跨环境复现代码动效时，哪些帧断言需要为字体或渲染器的差异留容差？"
     ],
@@ -188,6 +188,32 @@
             "locator": "生成模型与代码渲染对照表，结果稳定性行"
           }
         ]
+      },
+      {
+        "id": "check-evaluation-14",
+        "kind": "fact",
+        "text": "淘天 SRE 团队在 2026 年 12 月报告用已录制的工具响应和故障文件重放历史诊断现场，让新模型重新运行多轮诊断。",
+        "evidence": [
+          {
+            "source": "s112a31aa2108",
+            "locator": "训完模型后怎么判断模型是真的变好了，录制回放段"
+          }
+        ]
+      },
+      {
+        "id": "check-evaluation-15",
+        "kind": "synthesis",
+        "text": "用历史事故比较诊断版本时，先记录回放样本能支持哪些查询。新模型走了一条录制未覆盖的排查路径时，应把缺少观测列出来，再区分工具问题与诊断失误。",
+        "evidence": [
+          {
+            "source": "s112a31aa2108",
+            "locator": "训完模型后怎么判断模型是真的变好了，录制回放段"
+          },
+          {
+            "source": "O2",
+            "locator": "Evaluating investigations · 第 2 段（历史证据的可见范围）"
+          }
+        ]
       }
     ],
     "links": [
@@ -239,6 +265,13 @@
       "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast/",
       "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
       "publisher": "OpenAI"
+    },
+    {
+      "id": "s112a31aa2108",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzAxNDEwNjk5OQ==&mid=2650547548&idx=1&sn=5abd18a15a2e4a0998bef08a2794c37d",
+      "title": "淘天 SRE Agent 实践：75% 的应用全托管，是怎么做到的？",
+      "publisher": "大淘宝技术",
+      "published": "2026-12-21"
     },
     {
       "id": "s4c33aa93dbfc",

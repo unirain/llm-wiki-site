@@ -1,10 +1,10 @@
 {
-  "version": "3.0.3",
+  "version": "3.0.4",
   "page": {
     "slug": "verify-outcome",
     "title": "修正了内部记录，怎样确认任务真的做得更好？",
     "summary": "先区分中间状态和任务终点。跨系统任务还要核对最终记录由谁产生，操作是否在授权范围内。",
-    "scope": "智能体记忆纠错、软件验收、训练泛化、LifeWorld 模拟委托和小红书推荐夜间任务验收",
+    "scope": "适用于智能体记忆纠错、软件和生产运维验收、训练泛化、LifeWorld 模拟委托和推荐夜间任务验收。",
     "category": "topic",
     "tags": [
       "evaluation",
@@ -16,14 +16,23 @@
     "tier": "core",
     "open_questions": [
       "离线记忆整理引入新错误时，如何在不重跑全部历史任务的前提下及早发现退化？",
-      "在退款已发起但尚未入账的测试中，智能体有多少次提前报告到账？"
+      "在退款已发起但尚未入账的测试中，智能体有多少次提前报告到账？",
+      "回滚或清理后，哪些业务指标和受保护资源应在验收时独立抽查？"
     ],
     "visibility": "public",
     "claims": [
       {
         "kind": "synthesis",
-        "text": "判断任务是否改善，要把中间变化与最终结果分开核验。记忆改对后还要看能否过关，训练拟合后要看验证损失。跨系统任务应查能证明终点的记录，例如用银行流水确认到账，用执行记录确认成功请求数。涉及授权时，另查操作轨迹是否越权。",
+        "text": "验收前先定义任务终点和可独立核对的记录。例如，退款看入账流水，夜间任务看成功请求记录，训练更改看验证集损失。自动处置还要查看业务指标和受保护资源的状态。处置流程完成后，可分别判定业务是否有效恢复、相邻资源是否受损，以及操作是否在授权范围内。",
         "evidence": [
+          {
+            "source": "s11b12424c4ca",
+            "locator": "从诊断故障到接管生产系统，执行与验证约束段"
+          },
+          {
+            "source": "s94d0fe775f6c",
+            "locator": "第4.4节，验证只看了自己那侧，清理后检查段"
+          },
           {
             "source": "A",
             "locator": "Dreaming can correct memory · Mt. Moon 对照及末图"
@@ -157,6 +166,39 @@
             "locator": "第3.3节，次日执行验收"
           }
         ]
+      },
+      {
+        "id": "verify-outcome-11",
+        "kind": "fact",
+        "text": "2026 年 12 月访谈提到，淘天 SRE 团队对支持灰度的应急操作先小范围执行，再依据业务指标决定是否继续，高风险操作仍由人审批。",
+        "evidence": [
+          {
+            "source": "s11b12424c4ca",
+            "locator": "从诊断故障到接管生产系统，执行与验证约束段"
+          }
+        ]
+      },
+      {
+        "id": "verify-outcome-12",
+        "kind": "fact",
+        "text": "腾讯云开发者 2026 年 12 月发布的前端需求交付记录中，第二轮自审发现代码误解了接口响应结构，此前的模拟数据未暴露该问题。",
+        "evidence": [
+          {
+            "source": "sa67e47a07731",
+            "locator": "第6节，第二轮自审，模拟响应漏检段"
+          }
+        ]
+      },
+      {
+        "id": "verify-outcome-13",
+        "kind": "fact",
+        "text": "腾讯云开发者 2026 年 12 月发布的一次代码评审事故复盘称，清理后的核验只覆盖评审工作区，未发现相邻的 Java 仓库已被清空。",
+        "evidence": [
+          {
+            "source": "s94d0fe775f6c",
+            "locator": "第4.4节，验证只看了自己那侧，清理后检查段"
+          }
+        ]
       }
     ],
     "links": [
@@ -223,10 +265,31 @@
       "published": "2026-02-11"
     },
     {
+      "id": "s11b12424c4ca",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzAxNDEwNjk5OQ==&mid=2650547606&idx=1&sn=1dac48ff7e2809c7e38d68bdd9159235",
+      "title": "【InfoQ 专访】当 Agent 成为研发主体，淘宝如何重构企业级研发体系？",
+      "publisher": "大淘宝技术",
+      "published": "2026-12-24"
+    },
+    {
       "id": "s90016726bed4",
       "url": "https://mp.weixin.qq.com/s?__biz=Mzg4OTc2MzczNg==&mid=2247497589&idx=1&sn=6c275ccde0efcdcf3979f09855e7faf1",
       "title": "从创造力评测到生活世界引擎：Dots 发布 LifeArena 与 LifeWorld",
       "publisher": "小红书技术REDtech",
+      "published": "2026-12-24"
+    },
+    {
+      "id": "s94d0fe775f6c",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&mid=2247698762&idx=1&sn=9d61aed37226ccc953bf89ccc47b9d04",
+      "title": "大模型误删代码库：7分钟零报错，一次无声失控的复盘",
+      "publisher": "腾讯云开发者",
+      "published": "2026-12-23"
+    },
+    {
+      "id": "sa67e47a07731",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&mid=2247698766&idx=1&sn=ee36864586e3ac845240d955848f2204",
+      "title": "当程序员当上了三个Agent的项目经理：AI自动接力实践",
+      "publisher": "腾讯云开发者",
       "published": "2026-12-24"
     },
     {

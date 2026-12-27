@@ -1,0 +1,100 @@
+{
+  "version": "3.0.4",
+  "page": {
+    "slug": "metric-source-routing",
+    "title": "同一指标何时可以走多条取数路径？",
+    "summary": "小红书交易数仓先校验维度，再在合格路径中比较读取成本。淘宝闪购对离线原子指标绑定单一来源，对多实时表要求持续对账。",
+    "scope": "限于 2026 年 12 月的小红书交易数仓 DWA 和淘宝闪购语义平台。小红书的 DGMV 查询为虚构示例。",
+    "category": "topic",
+    "tags": [
+      "architecture",
+      "retrieval"
+    ],
+    "lifecycle": "draft",
+    "tier": "supporting",
+    "open_questions": [
+      "将同一业务指标固定到相同时间窗和分组维度后，不同粒度来源会在哪些迟到数据或去重场景下产生差异？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "metric-source-routing-1",
+        "kind": "fact",
+        "text": "小红书交易数仓的虚构 DGMV 查询先排除缺失目标分析维度的物理路径，再比较其余路径的读取成本。",
+        "evidence": [
+          {
+            "source": "sae7975624cde",
+            "locator": "第3节，DWA 数仓语义层，虚构 DGMV 查询选路段"
+          }
+        ]
+      },
+      {
+        "id": "metric-source-routing-2",
+        "kind": "fact",
+        "text": "淘宝闪购语义平台为离线原子指标声明唯一物理表来源。",
+        "evidence": [
+          {
+            "source": "s8228cbbb0182",
+            "locator": "语义平台建模实践，指标与表绑定，单物理来源段"
+          }
+        ]
+      },
+      {
+        "id": "metric-source-routing-3",
+        "kind": "fact",
+        "text": "淘宝闪购语义平台对一个实时指标绑定多表的情况要求定期比较不同粒度的聚合结果，并对不一致发出告警。",
+        "evidence": [
+          {
+            "source": "s8228cbbb0182",
+            "locator": "语义平台建模实践，多张实时表的治理要求，应做一致性校验段"
+          }
+        ]
+      },
+      {
+        "id": "metric-source-routing-4",
+        "kind": "synthesis",
+        "text": "单来源约束便于明确离线口径的责任。保留多路径时，先校验各候选能回答同一个分组问题，再比较读取成本。实时多表还需持续核对各粒度的汇总值。",
+        "evidence": [
+          {
+            "source": "sae7975624cde",
+            "locator": "第3节，DWA 数仓语义层，虚构 DGMV 查询选路段"
+          },
+          {
+            "source": "s8228cbbb0182",
+            "locator": "语义平台建模实践，指标与表绑定，单物理来源段"
+          },
+          {
+            "source": "s8228cbbb0182",
+            "locator": "语义平台建模实践，多张实时表的治理要求，应做一致性校验段"
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "to": "isolate-gain",
+        "type": "related_to",
+        "reason": "小红书用固定题目、模型和日期的知识配置对照，检验包含语义路由在内的知识对生成 SQL 的影响。"
+      }
+    ],
+    "related": [
+      "isolate-gain"
+    ]
+  },
+  "sources": [
+    {
+      "id": "s8228cbbb0182",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247513155&idx=1&sn=b9a792b64a6be7b050ba9a27ddd2b518",
+      "title": "淘宝闪购语义平台·语义模型实践：语义层的骨架及AI取数的基石",
+      "publisher": "阿里技术",
+      "published": "2026-12-22"
+    },
+    {
+      "id": "sae7975624cde",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4OTc2MzczNg==&mid=2247497487&idx=1&sn=b3bcdb96e42fbf2032fbd7e075c25a02",
+      "title": "小红书数据开发 AI 化实践：借助知识工程与本体语义层，让 AI 读懂数据开发",
+      "publisher": "小红书技术REDtech",
+      "published": "2026-12-17"
+    }
+  ]
+}
