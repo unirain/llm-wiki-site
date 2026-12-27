@@ -1,5 +1,5 @@
 {
-  "version": "3.0.2",
+  "version": "3.0.3",
   "nodes": [
     {
       "id": "check-evaluation",
@@ -57,9 +57,9 @@
     },
     {
       "id": "scarf-simulation",
-      "title": "怎样让围巾在飞行中挂上羊角？",
-      "category": "reference",
-      "tier": "peripheral",
+      "title": "用代码生成动画时，怎样验收模拟和连续镜头？",
+      "category": "topic",
+      "tier": "supporting",
       "lifecycle": "draft",
       "tags": [
         "simulation",
@@ -123,6 +123,51 @@
         "systems",
         "agent-harness",
         "reliability"
+      ]
+    },
+    {
+      "id": "agent-task-isolation",
+      "title": "何时拆分智能体任务，怎样限制子任务的上下文与权限？",
+      "category": "topic",
+      "tier": "core",
+      "lifecycle": "draft",
+      "tags": [
+        "agent-harness",
+        "architecture",
+        "safety"
+      ]
+    },
+    {
+      "id": "happyshrimp-local-editing",
+      "title": "快乐虾米 2.0 如何指定歌曲的局部修改？",
+      "category": "reference",
+      "tier": "peripheral",
+      "lifecycle": "draft",
+      "tags": [
+        "inference"
+      ]
+    },
+    {
+      "id": "taomate-audio-face-restoration",
+      "title": "TaoMate-FVSR 怎样把人脸修复和重配音放入同一次推理？",
+      "category": "reference",
+      "tier": "peripheral",
+      "lifecycle": "draft",
+      "tags": [
+        "inference",
+        "architecture"
+      ]
+    },
+    {
+      "id": "spear-search-rewriting",
+      "title": "SPEAR 怎样把社区搜索改写接入召回训练？",
+      "category": "reference",
+      "tier": "peripheral",
+      "lifecycle": "draft",
+      "tags": [
+        "retrieval",
+        "training",
+        "evaluation"
       ]
     }
   ],
@@ -194,6 +239,12 @@
       "reason": "夜间任务在申报和执行之间冻结一次预测值，次日据此区分排期缺口与执行偏差。"
     },
     {
+      "from": "verify-outcome",
+      "to": "agent-task-isolation",
+      "type": "used_by",
+      "reason": "子任务的权限是否生效，需要通过最终操作记录独立核查。"
+    },
+    {
       "from": "repeat-success",
       "to": "check-evaluation",
       "type": "uses",
@@ -246,6 +297,12 @@
       "to": "verify-outcome",
       "type": "extends",
       "reason": "夜间任务在申报和执行之间冻结一次预测值，次日据此区分排期缺口与执行偏差。"
+    },
+    {
+      "from": "agent-task-isolation",
+      "to": "verify-outcome",
+      "type": "uses",
+      "reason": "子任务的权限是否生效，需要通过最终操作记录独立核查。"
     }
   ]
 }

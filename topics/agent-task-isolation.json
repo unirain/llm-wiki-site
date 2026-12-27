@@ -1,0 +1,120 @@
+{
+  "version": "3.0.3",
+  "page": {
+    "slug": "agent-task-isolation",
+    "title": "何时拆分智能体任务，怎样限制子任务的上下文与权限？",
+    "summary": "以实测串行耗时作为拆分依据之一。拆分后用独立上下文和受限的运行权限约束子任务。",
+    "scope": "限于通用智能体架构的工程建议和最小脚手架演示。轻量演示仅支撑上下文行为。",
+    "category": "topic",
+    "tags": [
+      "agent-harness",
+      "architecture",
+      "safety"
+    ],
+    "lifecycle": "draft",
+    "tier": "core",
+    "open_questions": [
+      "对同一批无强依赖的任务，计入交接与重试开销后，并行执行能节省多少时间？",
+      "子任务只需查询时，能否覆盖其所有工具调用入口并验证写操作均被拒绝？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "agent-task-isolation-1",
+        "kind": "fact",
+        "text": "腾讯技术工程的架构文章把已测得串行耗时超过业务阈值、且任务相互独立的情况列为考虑拆分的条件。",
+        "evidence": [
+          {
+            "source": "s1560f2b4869a",
+            "locator": "第2.6节，拆不拆多个 Agent，拆分证据段"
+          }
+        ]
+      },
+      {
+        "id": "agent-task-isolation-2",
+        "kind": "fact",
+        "text": "该架构文章建议对子智能体分别约束上下文、文件、凭证、工具、预算和执行轨迹。",
+        "evidence": [
+          {
+            "source": "s1560f2b4869a",
+            "locator": "第2.6节，拆不拆多个 Agent，子 Agent 隔离段"
+          }
+        ]
+      },
+      {
+        "id": "agent-task-isolation-3",
+        "kind": "fact",
+        "text": "腾讯技术工程发布的最小脚手架演示通过把新消息逐轮追加到请求上下文来延续对话。",
+        "evidence": [
+          {
+            "source": "sb00860121163",
+            "locator": "第3.1节，多轮对话，追加消息段"
+          }
+        ]
+      },
+      {
+        "id": "agent-task-isolation-4",
+        "kind": "fact",
+        "text": "这套最小脚手架把独立子任务放在单独的模型上下文中执行。",
+        "evidence": [
+          {
+            "source": "sb00860121163",
+            "locator": "第11节，子智能体，主会话视角段"
+          }
+        ]
+      },
+      {
+        "id": "agent-task-isolation-5",
+        "kind": "synthesis",
+        "text": "父任务可委派独立工作以减少主对话中的中间信息。验收时应分别测试信息隔离和操作权限，例如用只读权限运行无需写入的子任务，并核对真实记录中是否发生了写入。",
+        "evidence": [
+          {
+            "source": "sb00860121163",
+            "locator": "第11节，子智能体，主会话视角段"
+          },
+          {
+            "source": "s1560f2b4869a",
+            "locator": "第2.6节，拆不拆多个 Agent，子 Agent 隔离段"
+          },
+          {
+            "source": "sc4ea03cac317",
+            "locator": "第3.1节，工具读写边界"
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "to": "verify-outcome",
+        "type": "uses",
+        "reason": "子任务的权限是否生效，需要通过最终操作记录独立核查。"
+      }
+    ],
+    "related": [
+      "verify-outcome"
+    ]
+  },
+  "sources": [
+    {
+      "id": "s1560f2b4869a",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649812397&idx=1&sn=110f8dfea0ce19e6cd93f6e36315d688",
+      "title": "边界比能力更早决定 Agent 的成败",
+      "publisher": "腾讯技术工程",
+      "published": "2026-12-25"
+    },
+    {
+      "id": "sb00860121163",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649812348&idx=1&sn=777283e18e45bce159d330ea0e69e891",
+      "title": "从0到1手搓一个 Agent Harness",
+      "publisher": "腾讯技术工程",
+      "published": "2026-12-24"
+    },
+    {
+      "id": "sc4ea03cac317",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4OTc2MzczNg==&mid=2247497537&idx=1&sn=cfbe101da1ce8a60a85abd604f662576",
+      "title": "小红书推荐系统潮汐计算 Agent：让闲置算力持续创造业务价值",
+      "publisher": "小红书技术REDtech",
+      "published": "2026-12-22"
+    }
+  ]
+}

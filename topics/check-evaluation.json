@@ -1,10 +1,10 @@
 {
-  "version": "3.0.2",
+  "version": "3.0.3",
   "page": {
     "slug": "check-evaluation",
     "title": "分数变好之前，怎样确认评估流程可信？",
     "summary": "先让评估在已知条件下给出预期结果，再用它比较两个版本。",
-    "scope": "神经网络训练调试、应用故障复现与研发智能体的离线代码评测",
+    "scope": "神经网络训练调试、应用故障复现、研发智能体离线代码评测及代码渲染的帧级验收。",
     "category": "topic",
     "tags": [
       "evaluation",
@@ -16,15 +16,20 @@
     "lifecycle": "draft",
     "tier": "core",
     "open_questions": [
-      "当历史追踪数据部分过期时，如何界定回测样本仍具可比性的最小证据集合？",
-      "对同一批已知违规代码，多路聚合与单次评测各漏判多少例？"
+      "历史追踪数据部分过期时，哪些证据必须保留才能比较回测结果？",
+      "对同一批已知违规代码，多路聚合与单次评测各漏判多少例？",
+      "在跨环境复现代码动效时，哪些帧断言需要为字体或渲染器的差异留容差？"
     ],
     "visibility": "public",
     "claims": [
       {
         "kind": "synthesis",
-        "text": "比较版本前，先用已知结果校验评估流程，例如检查初始损失、复现旧版故障，或让代码评测器给已知违规实现判零分。再固定代码重复评分，量出评分本身的波动。即使波动变小，也要单独检查违规实现是否仍会漏判。",
+        "text": "比较版本前，用已知结果检验评估流程，例如检查初始损失、复现旧版故障，或确认已知违规的代码实现得零分。帧级验收可从参考片独立读取预期值，避免用渲染实现自身生成预期结果。固定待评代码重复评分可以量出波动，已知违规样本的漏判仍须另测。",
         "evidence": [
+          {
+            "source": "s4c33aa93dbfc",
+            "locator": "Code2Video 帧级验收示例，脚本分离与参考帧"
+          },
           {
             "source": "sdd559dd82175",
             "locator": "第5.4节，原子评分点设计，红包失效反例"
@@ -161,6 +166,28 @@
             "locator": "第5.4节，证据与判定，多路聚合与单次评测对照"
           }
         ]
+      },
+      {
+        "id": "check-evaluation-12",
+        "kind": "fact",
+        "text": "阿里 Qoder 团队验收一段代码渲染动效时，用参考片的帧读数 14 编写测试，据此发现渲染曲线偏离预期。",
+        "evidence": [
+          {
+            "source": "s4c33aa93dbfc",
+            "locator": "Code2Video 帧级验收示例，脚本分离与参考帧"
+          }
+        ]
+      },
+      {
+        "id": "check-evaluation-13",
+        "kind": "fact",
+        "text": "Qoder 团队的工程实践将输入素材、时间轴、字体、依赖和随机输入固定，便于重现并核对指定的渲染帧。",
+        "evidence": [
+          {
+            "source": "s4c33aa93dbfc",
+            "locator": "生成模型与代码渲染对照表，结果稳定性行"
+          }
+        ]
       }
     ],
     "links": [
@@ -212,6 +239,13 @@
       "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast/",
       "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
       "publisher": "OpenAI"
+    },
+    {
+      "id": "s4c33aa93dbfc",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247513184&idx=1&sn=b60ab270c71d7c1c612ed3c06f7bdf61",
+      "title": "Qoder 工程实践：视频 AI 正站在 Coding Agent 曾经的十字路口",
+      "publisher": "阿里技术",
+      "published": "2026-12-24"
     },
     {
       "id": "sdd559dd82175",

@@ -1,11 +1,12 @@
 {
-  "version": "3.0.2",
+  "version": "3.0.3",
   "tags": {
     "agent-harness": {
       "label": "Agent 工程脚手架",
       "description": "围绕编程与执行型 Agent 的隔离环境、可观测性与工具封装",
-      "count": 3,
+      "count": 4,
       "pages": [
+        "agent-task-isolation",
         "check-evaluation",
         "tidal-scheduling",
         "verify-outcome"
@@ -23,9 +24,11 @@
     "architecture": {
       "label": "系统架构",
       "description": "模型与 Agent 系统的分层设计、状态流与模块边界",
-      "count": 1,
+      "count": 3,
       "pages": [
-        "simplehc-memory-access"
+        "agent-task-isolation",
+        "simplehc-memory-access",
+        "taomate-audio-face-restoration"
       ]
     },
     "benchmarks": {
@@ -48,7 +51,7 @@
     "evaluation": {
       "label": "评估与验证",
       "description": "模型、Agent 或系统的评估流程、指标设计与可信度检验",
-      "count": 7,
+      "count": 8,
       "pages": [
         "check-evaluation",
         "isolate-gain",
@@ -56,16 +59,19 @@
         "repeat-success",
         "scarf-simulation",
         "shadow-validation",
+        "spear-search-rewriting",
         "verify-outcome"
       ]
     },
     "inference": {
       "label": "推理与采样",
       "description": "解码、概率采样、生成路径与推理阶段行为",
-      "count": 2,
+      "count": 4,
       "pages": [
         "exfold-expert-budgets",
-        "repeat-success"
+        "happyshrimp-local-editing",
+        "repeat-success",
+        "taomate-audio-face-restoration"
       ]
     },
     "migration": {
@@ -110,14 +116,18 @@
     "retrieval": {
       "label": "检索与知识库",
       "description": "知识编译、索引、上下文打包与多跳检索",
-      "count": 0,
-      "pages": []
+      "count": 1,
+      "pages": [
+        "spear-search-rewriting"
+      ]
     },
     "safety": {
       "label": "安全与边界",
       "description": "沙箱隔离、权限最小化、防注入与输出审计",
-      "count": 0,
-      "pages": []
+      "count": 1,
+      "pages": [
+        "agent-task-isolation"
+      ]
     },
     "sdlc": {
       "label": "AI 研发流程",
@@ -163,11 +173,12 @@
     "training": {
       "label": "模型训练",
       "description": "神经网络训练调试、初始化检查、过拟合与正则化",
-      "count": 3,
+      "count": 4,
       "pages": [
         "check-evaluation",
         "isolate-gain",
-        "simplehc-memory-access"
+        "simplehc-memory-access",
+        "spear-search-rewriting"
       ]
     }
   }

@@ -1,5 +1,5 @@
 {
-  "version": "3.0.2",
+  "version": "3.0.3",
   "changes": [
     {
       "version": "1.0.0",
@@ -155,6 +155,64 @@
         "verify-outcome-1"
       ],
       "promoted": []
+    },
+    {
+      "version": "3.0.3",
+      "date": "2026-12-27",
+      "event": "daily",
+      "sources": [
+        "s4c33aa93dbfc",
+        "s1560f2b4869a",
+        "sc6dc120d6401",
+        "s875c952c660a",
+        "sf379acbbc6ff",
+        "s0e6b777be26e",
+        "sb00860121163",
+        "s7a570691a1ac"
+      ],
+      "pages": [
+        "agent-task-isolation",
+        "check-evaluation",
+        "happyshrimp-local-editing",
+        "isolate-gain",
+        "scarf-simulation",
+        "spear-search-rewriting",
+        "taomate-audio-face-restoration"
+      ],
+      "created": [
+        "agent-task-isolation",
+        "happyshrimp-local-editing",
+        "taomate-audio-face-restoration",
+        "spear-search-rewriting"
+      ],
+      "claims": 17,
+      "claim_ids": [
+        "check-evaluation-12",
+        "check-evaluation-13",
+        "isolate-gain-9",
+        "isolate-gain-10",
+        "scarf-simulation-3",
+        "scarf-simulation-4",
+        "scarf-simulation-5",
+        "agent-task-isolation-1",
+        "agent-task-isolation-2",
+        "agent-task-isolation-3",
+        "agent-task-isolation-4",
+        "agent-task-isolation-5",
+        "happyshrimp-local-editing-1",
+        "taomate-audio-face-restoration-1",
+        "taomate-audio-face-restoration-2",
+        "spear-search-rewriting-1",
+        "spear-search-rewriting-2"
+      ],
+      "corrected": [],
+      "revised": [
+        "check-evaluation-1",
+        "isolate-gain-1"
+      ],
+      "promoted": [
+        "scarf-simulation"
+      ]
     }
   ],
   "corrections": [
@@ -195,6 +253,46 @@
     },
     {
       "id": "verify-outcome",
+      "date": "2026-12-27",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "check-evaluation-1",
+      "date": "2026-12-27",
+      "reason": "Qoder 的参考帧案例补充了如何取得独立于被评实现的预期值。"
+    },
+    {
+      "id": "check-evaluation",
+      "date": "2026-12-27",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "isolate-gain-1",
+      "date": "2026-12-27",
+      "reason": "用 RednoteMT 的静态评估器对照细化信息渠道消融，明确评估准确率与译文质量对应不同阶段。"
+    },
+    {
+      "id": "isolate-gain",
+      "date": "2026-12-27",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "scarf-simulation",
+      "date": "2026-12-27",
+      "reason": "获得多来源佐证，由单篇参考提升为综合页"
+    },
+    {
+      "id": "scarf-simulation",
+      "date": "2026-12-27",
+      "reason": "主题升级后更新标题"
+    },
+    {
+      "id": "scarf-simulation",
+      "date": "2026-12-27",
+      "reason": "随增量证据重新编译summary"
+    },
+    {
+      "id": "scarf-simulation",
       "date": "2026-12-27",
       "reason": "随增量证据重新编译scope"
     }

@@ -1,0 +1,43 @@
+{
+  "version": "3.0.3",
+  "page": {
+    "slug": "happyshrimp-local-editing",
+    "title": "快乐虾米 2.0 如何指定歌曲的局部修改？",
+    "summary": "发布说明列出局部替换歌词与调整旋律两种编辑模式。",
+    "scope": "限于阿里巴巴快乐虾米 2.0 的发布说明所描述的功能。",
+    "category": "reference",
+    "tags": [
+      "inference"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "同一首歌多次编辑后，目标区间以外的音色及配器能保持到什么程度？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "happyshrimp-local-editing-1",
+        "kind": "fact",
+        "text": "千问 AI 平台的发布说明称，阿里巴巴快乐虾米 2.0 支持只改指定片段的歌词或旋律，并将原音色、配器和歌曲结构作为保留目标。",
+        "evidence": [
+          {
+            "source": "sc6dc120d6401",
+            "locator": "精细编辑场景，歌词与旋律编辑模式段"
+          }
+        ]
+      }
+    ],
+    "links": [],
+    "related": []
+  },
+  "sources": [
+    {
+      "id": "sc6dc120d6401",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzOTU0NTQ0MA==&mid=2247563069&idx=1&sn=19252361b9954bc1360d604d40aef16f",
+      "title": "阿里快乐虾米2.0发布， AI音乐从抽卡走向精编",
+      "publisher": "千问AI平台",
+      "published": "2026-12-25"
+    }
+  ]
+}

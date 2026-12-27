@@ -1,5 +1,5 @@
 {
-  "version": "3.0.2",
+  "version": "3.0.3",
   "page": {
     "slug": "verify-outcome",
     "title": "修正了内部记录，怎样确认任务真的做得更好？",
@@ -179,13 +179,19 @@
         "to": "tidal-scheduling",
         "type": "extended_by",
         "reason": "夜间任务在申报和执行之间冻结一次预测值，次日据此区分排期缺口与执行偏差。"
+      },
+      {
+        "to": "agent-task-isolation",
+        "type": "used_by",
+        "reason": "子任务的权限是否生效，需要通过最终操作记录独立核查。"
       }
     ],
     "related": [
       "check-evaluation",
       "isolate-gain",
       "repeat-success",
-      "tidal-scheduling"
+      "tidal-scheduling",
+      "agent-task-isolation"
     ]
   },
   "sources": [

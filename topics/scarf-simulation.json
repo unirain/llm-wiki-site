@@ -1,19 +1,20 @@
 {
-  "version": "3.0.2",
+  "version": "3.0.3",
   "page": {
     "slug": "scarf-simulation",
-    "title": "怎样让围巾在飞行中挂上羊角？",
-    "summary": "在 OpenAI 的红围巾镜头中，GPT‑Ada 安排围巾的受力，物理模拟计算布料从飞行到挂上羊角的运动。",
-    "scope": "仅限该镜头的布料模拟，原文未报告多次运行的成功率。",
-    "category": "reference",
+    "title": "用代码生成动画时，怎样验收模拟和连续镜头？",
+    "summary": "围巾案例用布料模拟生成连续动作，山水短片案例用代码计算三维场景。两案提供了从动作过渡和逐帧检查入手的验收线索。",
+    "scope": "限于 OpenAI 布料镜头及 Datawhale 发布的个人三维山水短片案例。两案均为案例展示。",
+    "category": "topic",
     "tags": [
       "simulation",
       "evaluation"
     ],
     "lifecycle": "draft",
-    "tier": "peripheral",
+    "tier": "supporting",
     "open_questions": [
-      "该物理模拟工作流在不同初始条件或多次采样下的成功率表现如何？"
+      "固定验收区间后，更换初始条件重跑布料模拟，围巾仍能挂住的比例是多少？",
+      "复验山水短片时，逐帧检查能发现哪些单张关键帧漏掉的连续性问题？"
     ],
     "visibility": "public",
     "claims": [
@@ -38,6 +39,43 @@
             "locator": "From code to screen，红围巾镜头下方关于受力与羊角接触的说明"
           }
         ]
+      },
+      {
+        "id": "scarf-simulation-3",
+        "kind": "fact",
+        "text": "Datawhale 发布的个人创作记录称，山水短片的三维画面由 GPT-6.3 Astra 编写代码计算。",
+        "evidence": [
+          {
+            "source": "s0e6b777be26e",
+            "locator": "第1节，成片实现说明，三维场景段"
+          }
+        ]
+      },
+      {
+        "id": "scarf-simulation-4",
+        "kind": "fact",
+        "text": "这份山水短片创作记录描述的流程包含编写材质着色器、搭建渲染管线和逐帧验收。",
+        "evidence": [
+          {
+            "source": "s0e6b777be26e",
+            "locator": "导读，执行与验证过程段"
+          }
+        ]
+      },
+      {
+        "id": "scarf-simulation-5",
+        "kind": "synthesis",
+        "text": "当作品要求动作随时间连续发生时，可把逐帧验收集中在事件前后的帧序列。例如检查围巾接触羊角前的运动和接触后的状态，留存这一段的检查结果。",
+        "evidence": [
+          {
+            "source": "s0e6b777be26e",
+            "locator": "导读，执行与验证过程段"
+          },
+          {
+            "source": "s7c825765ca73",
+            "locator": "From code to screen，红围巾镜头下方关于受力与羊角接触的说明"
+          }
+        ]
       }
     ],
     "links": [
@@ -52,6 +90,13 @@
     ]
   },
   "sources": [
+    {
+      "id": "s0e6b777be26e",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247731981&idx=1&sn=f27db4be957d26e13e9adf4fda8e9ba2",
+      "title": "我用 GPT-6.3 Astra 重现九百年前的《千里江山图》，完整提示词来了！",
+      "publisher": "Datawhale",
+      "published": "2026-12-24"
+    },
     {
       "id": "s7c825765ca73",
       "url": "https://openai.com/index/animating-worlds",

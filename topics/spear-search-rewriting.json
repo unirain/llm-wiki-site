@@ -1,0 +1,56 @@
+{
+  "version": "3.0.3",
+  "page": {
+    "slug": "spear-search-rewriting",
+    "title": "SPEAR 怎样把社区搜索改写接入召回训练？",
+    "summary": "得物社区搜索团队与新加坡国立大学的案例把候选改写的选择和内容召回放在同一训练流程中。",
+    "scope": "限于得物社区搜索的改写路径与召回联合训练，以及团队报告的线上点击指标对照。",
+    "category": "reference",
+    "tags": [
+      "retrieval",
+      "training",
+      "evaluation"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "固定候选池和在线流量后，联合训练对长尾查询的相关性和点击率有怎样的影响？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "spear-search-rewriting-1",
+        "kind": "fact",
+        "text": "在得物社区搜索的 SPEAR 实践中，训练同时调整候选改写路径的权重和用于召回的向量表征。",
+        "evidence": [
+          {
+            "source": "s7a570691a1ac",
+            "locator": "第2节，打通端到端消费反馈，路径建模段"
+          }
+        ]
+      },
+      {
+        "id": "spear-search-rewriting-2",
+        "kind": "fact",
+        "text": "SPEAR 的得物社区搜索线上对照报告列出的点击指标变化为 QVCTR 增长 0.259%、UVCTR 增长 0.337%。",
+        "evidence": [
+          {
+            "source": "s7a570691a1ac",
+            "locator": "第5节，线上 A/B 与人工评估，点击指标行"
+          }
+        ]
+      }
+    ],
+    "links": [],
+    "related": []
+  },
+  "sources": [
+    {
+      "id": "s7a570691a1ac",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkxNTE3ODU0NA==&mid=2247548420&idx=1&sn=7e811e2ca8093c2e375075d6094fe00d",
+      "title": "点击&相关性双提升！得物社区搜索端到端改写召回框架 SPEAR 入选 RecSys 2026 Main Track Oral",
+      "publisher": "得物技术",
+      "published": "2026-12-23"
+    }
+  ]
+}

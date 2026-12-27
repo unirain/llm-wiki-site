@@ -1,6 +1,6 @@
 {
   "schema": "wiki/index-v3",
-  "version": "3.0.2",
+  "version": "3.0.3",
   "pages": [
     {
       "slug": "check-evaluation",
@@ -16,12 +16,12 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 4,
+      "sources_count": 5,
       "html": "index.html#check-evaluation",
       "json": "topics/check-evaluation.json",
-      "added": 0,
+      "added": 2,
       "corrected": 0,
-      "revised": 0
+      "revised": 1
     },
     {
       "slug": "isolate-gain",
@@ -37,12 +37,12 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 4,
+      "sources_count": 5,
       "html": "index.html#isolate-gain",
       "json": "topics/isolate-gain.json",
-      "added": 0,
+      "added": 2,
       "corrected": 0,
-      "revised": 0
+      "revised": 1
     },
     {
       "slug": "verify-outcome",
@@ -60,9 +60,9 @@
       "sources_count": 6,
       "html": "index.html#verify-outcome",
       "json": "topics/verify-outcome.json",
-      "added": 4,
+      "added": 0,
       "corrected": 0,
-      "revised": 1
+      "revised": 0
     },
     {
       "slug": "repeat-success",
@@ -86,19 +86,19 @@
     },
     {
       "slug": "scarf-simulation",
-      "title": "怎样让围巾在飞行中挂上羊角？",
-      "summary": "在 OpenAI 的红围巾镜头中，GPT‑Ada 安排围巾的受力，物理模拟计算布料从飞行到挂上羊角的运动。",
-      "category": "reference",
+      "title": "用代码生成动画时，怎样验收模拟和连续镜头？",
+      "summary": "围巾案例用布料模拟生成连续动作，山水短片案例用代码计算三维场景。两案提供了从动作过渡和逐帧检查入手的验收线索。",
+      "category": "topic",
       "tags": [
         "simulation",
         "evaluation"
       ],
       "lifecycle": "draft",
-      "tier": "peripheral",
-      "sources_count": 1,
+      "tier": "supporting",
+      "sources_count": 2,
       "html": "index.html#scarf-simulation",
       "json": "topics/scarf-simulation.json",
-      "added": 0,
+      "added": 3,
       "corrected": 0,
       "revised": 0
     },
@@ -136,7 +136,7 @@
       "sources_count": 1,
       "html": "index.html#exfold-expert-budgets",
       "json": "topics/exfold-expert-budgets.json",
-      "added": 6,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -154,7 +154,7 @@
       "sources_count": 1,
       "html": "index.html#lifearena-preferences",
       "json": "topics/lifearena-preferences.json",
-      "added": 3,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -173,7 +173,7 @@
       "sources_count": 1,
       "html": "index.html#simplehc-memory-access",
       "json": "topics/simplehc-memory-access.json",
-      "added": 6,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -192,7 +192,80 @@
       "sources_count": 1,
       "html": "index.html#tidal-scheduling",
       "json": "topics/tidal-scheduling.json",
-      "added": 4,
+      "added": 0,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "agent-task-isolation",
+      "title": "何时拆分智能体任务，怎样限制子任务的上下文与权限？",
+      "summary": "以实测串行耗时作为拆分依据之一。拆分后用独立上下文和受限的运行权限约束子任务。",
+      "category": "topic",
+      "tags": [
+        "agent-harness",
+        "architecture",
+        "safety"
+      ],
+      "lifecycle": "draft",
+      "tier": "core",
+      "sources_count": 3,
+      "html": "index.html#agent-task-isolation",
+      "json": "topics/agent-task-isolation.json",
+      "added": 5,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "happyshrimp-local-editing",
+      "title": "快乐虾米 2.0 如何指定歌曲的局部修改？",
+      "summary": "发布说明列出局部替换歌词与调整旋律两种编辑模式。",
+      "category": "reference",
+      "tags": [
+        "inference"
+      ],
+      "lifecycle": "draft",
+      "tier": "peripheral",
+      "sources_count": 1,
+      "html": "index.html#happyshrimp-local-editing",
+      "json": "topics/happyshrimp-local-editing.json",
+      "added": 1,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "taomate-audio-face-restoration",
+      "title": "TaoMate-FVSR 怎样把人脸修复和重配音放入同一次推理？",
+      "summary": "沿用原音轨时做原声修复，换入目标语音时同时修复画质并重构口型。",
+      "category": "reference",
+      "tags": [
+        "inference",
+        "architecture"
+      ],
+      "lifecycle": "draft",
+      "tier": "peripheral",
+      "sources_count": 1,
+      "html": "index.html#taomate-audio-face-restoration",
+      "json": "topics/taomate-audio-face-restoration.json",
+      "added": 2,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "spear-search-rewriting",
+      "title": "SPEAR 怎样把社区搜索改写接入召回训练？",
+      "summary": "得物社区搜索团队与新加坡国立大学的案例把候选改写的选择和内容召回放在同一训练流程中。",
+      "category": "reference",
+      "tags": [
+        "retrieval",
+        "training",
+        "evaluation"
+      ],
+      "lifecycle": "draft",
+      "tier": "peripheral",
+      "sources_count": 1,
+      "html": "index.html#spear-search-rewriting",
+      "json": "topics/spear-search-rewriting.json",
+      "added": 2,
       "corrected": 0,
       "revised": 0
     }

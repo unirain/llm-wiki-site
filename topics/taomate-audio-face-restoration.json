@@ -1,0 +1,55 @@
+{
+  "version": "3.0.3",
+  "page": {
+    "slug": "taomate-audio-face-restoration",
+    "title": "TaoMate-FVSR 怎样把人脸修复和重配音放入同一次推理？",
+    "summary": "沿用原音轨时做原声修复，换入目标语音时同时修复画质并重构口型。",
+    "scope": "限于淘天集团直播 AIGC 团队的模型设计与原生生成视频同帧对照。",
+    "category": "reference",
+    "tags": [
+      "inference",
+      "architecture"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "在相同外观参考与输入质量下，跨镜头的口型同步误差怎样变化？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "taomate-audio-face-restoration-1",
+        "kind": "fact",
+        "text": "淘天集团直播 AIGC 团队的 TaoMate-FVSR 用同一模型处理两种输入：原音轨用于修复，目标音轨用于在修复画质的同时重构口型。",
+        "evidence": [
+          {
+            "source": "s875c952c660a",
+            "locator": "核心亮点，单模型双任务段"
+          }
+        ]
+      },
+      {
+        "id": "taomate-audio-face-restoration-2",
+        "kind": "fact",
+        "text": "该团队分别在原声修复和跨音频配音场景中展示了特定音素时刻的同帧对照。",
+        "evidence": [
+          {
+            "source": "s875c952c660a",
+            "locator": "效果演示，原生 AIGC 场景同帧定性对比前说明"
+          }
+        ]
+      }
+    ],
+    "links": [],
+    "related": []
+  },
+  "sources": [
+    {
+      "id": "s875c952c660a",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzAxNDEwNjk5OQ==&mid=2650547611&idx=1&sn=0141ecac468be3b924ce355953d5e8ed",
+      "title": "淘宝 TaoMate-FVSR 开源：让视频人脸修复与重配音一步到位",
+      "publisher": "大淘宝技术",
+      "published": "2026-12-25"
+    }
+  ]
+}
