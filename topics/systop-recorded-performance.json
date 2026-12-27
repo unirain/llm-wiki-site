@@ -1,0 +1,56 @@
+{
+  "version": "3.0.5",
+  "page": {
+    "slug": "systop-recorded-performance",
+    "title": "systop 怎样回放间歇性性能故障？",
+    "summary": "systop 录制性能指标，回放时按索引跳转，将启用的事件触发日志对齐到同一时间轴。",
+    "scope": "限于 OpenCloudOS 社区在 2026 年 12 月发布的 systop 录制与回放设计。",
+    "category": "reference",
+    "tags": [
+      "observability",
+      "debugging",
+      "systems"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "在相同负载下，启用事件记录后，每小时磁盘用量和服务尾延迟会变化多少？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "systop-recorded-performance-1",
+        "kind": "fact",
+        "text": "OpenCloudOS 社区介绍，systop 通过分块索引定位录制时刻，只按需解压数据，回看数 GB 的记录时无需整体载入。",
+        "evidence": [
+          {
+            "source": "s80672c4abeb6",
+            "locator": "第二节第1项，常驻录制与逐帧回放，时间定位段"
+          }
+        ]
+      },
+      {
+        "id": "systop-recorded-performance-2",
+        "kind": "fact",
+        "text": "在 systop 中，触发日志会显示为回放时间轴上的事件标记。",
+        "evidence": [
+          {
+            "source": "s80672c4abeb6",
+            "locator": "第二节第3项，事件触发，回放联动段"
+          }
+        ]
+      }
+    ],
+    "links": [],
+    "related": []
+  },
+  "sources": [
+    {
+      "id": "s80672c4abeb6",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&mid=2247698741&idx=2&sn=ea813d35c3c9322fbea2837d37164b34",
+      "title": "抖动转瞬即逝，现场如何保全？OC 正式开源持续性能剖析工具 systop",
+      "publisher": "腾讯云开发者",
+      "published": "2026-12-22"
+    }
+  ]
+}

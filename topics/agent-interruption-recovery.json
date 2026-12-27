@@ -1,0 +1,124 @@
+{
+  "version": "3.0.5",
+  "page": {
+    "slug": "agent-interruption-recovery",
+    "title": "智能体暂停或中断后，如何恢复执行并核对外部结果？",
+    "summary": "得物选表恢复时沿用原会话并重跑节点。腾讯 WeClaw 的发布示例在响应丢失后先查远端状态。",
+    "scope": "以得物 Text2SQL 的人工选表与腾讯 WeClaw 的服务发布中断示例为主，兼及小红书夜间任务的投递超时。",
+    "category": "topic",
+    "tags": [
+      "agent-harness",
+      "reliability",
+      "architecture"
+    ],
+    "lifecycle": "draft",
+    "tier": "core",
+    "open_questions": [
+      "原候选快照过期后，恢复流程有多少次需要用户重新选表？",
+      "注入外部操作成功但客户端超时的故障时，远端状态可查和暂不可查两组各产生多少次重复操作？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "agent-interruption-recovery-1",
+        "kind": "fact",
+        "text": "2026 年 12 月，得物 Text2SQL 团队报告，接到用户选择后，执行层会沿用原来的图会话恢复，并重新执行选表节点。",
+        "evidence": [
+          {
+            "source": "s1b98580a77e5",
+            "locator": "第五节，答案完整往返，原图会话恢复与选表节点段"
+          }
+        ]
+      },
+      {
+        "id": "agent-interruption-recovery-2",
+        "kind": "fact",
+        "text": "得物 Text2SQL 在暂停前以选表动作标识保存题目快照，保留用户看到的原始候选项。",
+        "evidence": [
+          {
+            "source": "s1b98580a77e5",
+            "locator": "第七节第1项，节点重跑导致候选变化，暂停前缓存段"
+          }
+        ]
+      },
+      {
+        "id": "agent-interruption-recovery-3",
+        "kind": "fact",
+        "text": "腾讯 WeClaw 团队在 2026 年 12 月记载，检查点保存执行到某个边界时的状态，供中断后恢复。",
+        "evidence": [
+          {
+            "source": "sb66751ae4123",
+            "locator": "第六节，会话状态与恢复边界，检查点定义段"
+          }
+        ]
+      },
+      {
+        "id": "agent-interruption-recovery-4",
+        "kind": "fact",
+        "text": "在 WeClaw 的推理服务发布中断示例中，恢复端先查询远端集群，确认实例就绪后再进入压测。",
+        "evidence": [
+          {
+            "source": "sb66751ae4123",
+            "locator": "第六节，会话状态与恢复边界，推理服务发布中断示例"
+          }
+        ]
+      },
+      {
+        "id": "agent-interruption-recovery-5",
+        "kind": "synthesis",
+        "text": "恢复时分别核对本地执行位置和已发生的操作。需要重跑选表节点时，用暂停时的候选快照校验原选择。发布或投递的响应丢失时，先用外部系统的状态或原任务号确认结果，再决定是否重试。",
+        "evidence": [
+          {
+            "source": "s1b98580a77e5",
+            "locator": "第五节，答案完整往返，原图会话恢复与选表节点段"
+          },
+          {
+            "source": "s1b98580a77e5",
+            "locator": "第七节第1项，节点重跑导致候选变化，暂停前缓存段"
+          },
+          {
+            "source": "sb66751ae4123",
+            "locator": "第六节，会话状态与恢复边界，推理服务发布中断示例"
+          },
+          {
+            "source": "sc4ea03cac317",
+            "locator": "第4节，投递超时处理"
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "to": "verify-outcome",
+        "type": "extends",
+        "reason": "恢复工作流把任务终点的独立核查用在重试决策上，先查外部操作结果，再决定是否重新提交。"
+      }
+    ],
+    "related": [
+      "verify-outcome"
+    ]
+  },
+  "sources": [
+    {
+      "id": "s1b98580a77e5",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkxNTE3ODU0NA==&mid=2247547953&idx=1&sn=69fc34bdae8c06ebce5cc5ffd757bec9",
+      "title": "得物 Text2SQL 的 HITL 实战：从一次选表看暂停与恢复",
+      "publisher": "得物技术",
+      "published": "2026-12-09"
+    },
+    {
+      "id": "sb66751ae4123",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649812289&idx=1&sn=b452590bfc0dc45dcd47720af5193cb9",
+      "title": "从 Prompt 到 Agent Runtime：WeClaw 从零开始做Agent",
+      "publisher": "腾讯技术工程",
+      "published": "2026-12-22"
+    },
+    {
+      "id": "sc4ea03cac317",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4OTc2MzczNg==&mid=2247497537&idx=1&sn=cfbe101da1ce8a60a85abd604f662576",
+      "title": "小红书推荐系统潮汐计算 Agent：让闲置算力持续创造业务价值",
+      "publisher": "小红书技术REDtech",
+      "published": "2026-12-22"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "version": "3.0.4",
+  "version": "3.0.5",
   "changes": [
     {
       "version": "1.0.0",
@@ -279,6 +279,53 @@
         "repeat-success-4"
       ],
       "promoted": []
+    },
+    {
+      "version": "3.0.5",
+      "date": "2026-12-27",
+      "event": "daily",
+      "sources": [
+        "sb66751ae4123",
+        "s80672c4abeb6",
+        "sa470acad2151",
+        "s1b98580a77e5",
+        "sd40309adf240",
+        "sd2628db3c1a4"
+      ],
+      "pages": [
+        "agent-interruption-recovery",
+        "auditagent-process-credit",
+        "check-evaluation",
+        "orca-local-assistant",
+        "systop-recorded-performance"
+      ],
+      "created": [
+        "agent-interruption-recovery",
+        "systop-recorded-performance",
+        "auditagent-process-credit",
+        "orca-local-assistant"
+      ],
+      "claims": 13,
+      "claim_ids": [
+        "agent-interruption-recovery-1",
+        "agent-interruption-recovery-2",
+        "agent-interruption-recovery-3",
+        "agent-interruption-recovery-4",
+        "agent-interruption-recovery-5",
+        "systop-recorded-performance-1",
+        "systop-recorded-performance-2",
+        "auditagent-process-credit-1",
+        "auditagent-process-credit-2",
+        "orca-local-assistant-1",
+        "orca-local-assistant-2",
+        "check-evaluation-16",
+        "check-evaluation-17"
+      ],
+      "corrected": [],
+      "revised": [
+        "check-evaluation-1"
+      ],
+      "promoted": []
     }
   ],
   "corrections": [
@@ -396,6 +443,21 @@
       "id": "repeat-success-4",
       "date": "2026-12-27",
       "reason": "拼图演示说明即使重复试验，难度选择仍会限定结果适用范围。"
+    },
+    {
+      "id": "check-evaluation-1",
+      "date": "2026-12-27",
+      "reason": "微信图像质检实验把寻找改动的错例与决定是否合入的盲测样本分开，补上评估器通过已知样本校验之后的版本比较条件。"
+    },
+    {
+      "id": "check-evaluation",
+      "date": "2026-12-27",
+      "reason": "随增量证据重新编译summary"
+    },
+    {
+      "id": "check-evaluation",
+      "date": "2026-12-27",
+      "reason": "随增量证据重新编译scope"
     }
   ]
 }

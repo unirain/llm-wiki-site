@@ -1,5 +1,5 @@
 {
-  "version": "3.0.4",
+  "version": "3.0.5",
   "nodes": [
     {
       "id": "check-evaluation",
@@ -213,6 +213,54 @@
         "observability",
         "debugging"
       ]
+    },
+    {
+      "id": "agent-interruption-recovery",
+      "title": "智能体暂停或中断后，如何恢复执行并核对外部结果？",
+      "category": "topic",
+      "tier": "core",
+      "lifecycle": "draft",
+      "tags": [
+        "agent-harness",
+        "reliability",
+        "architecture"
+      ]
+    },
+    {
+      "id": "systop-recorded-performance",
+      "title": "systop 怎样回放间歇性性能故障？",
+      "category": "reference",
+      "tier": "peripheral",
+      "lifecycle": "draft",
+      "tags": [
+        "observability",
+        "debugging",
+        "systems"
+      ]
+    },
+    {
+      "id": "auditagent-process-credit",
+      "title": "AuditAgent 怎样比较训练样本筛选与过程奖励？",
+      "category": "reference",
+      "tier": "peripheral",
+      "lifecycle": "draft",
+      "tags": [
+        "training",
+        "reasoning",
+        "evaluation"
+      ]
+    },
+    {
+      "id": "orca-local-assistant",
+      "title": "Orca Bot 怎样在本地组织个人研发工作？",
+      "category": "reference",
+      "tier": "peripheral",
+      "lifecycle": "draft",
+      "tags": [
+        "agent-harness",
+        "architecture",
+        "retrieval"
+      ]
     }
   ],
   "edges": [
@@ -295,6 +343,12 @@
       "reason": "子任务的权限是否生效，需要通过最终操作记录独立核查。"
     },
     {
+      "from": "verify-outcome",
+      "to": "agent-interruption-recovery",
+      "type": "extended_by",
+      "reason": "恢复工作流把任务终点的独立核查用在重试决策上，先查外部操作结果，再决定是否重新提交。"
+    },
+    {
       "from": "repeat-success",
       "to": "check-evaluation",
       "type": "uses",
@@ -359,6 +413,12 @@
       "to": "isolate-gain",
       "type": "related_to",
       "reason": "小红书用固定题目、模型和日期的知识配置对照，检验包含语义路由在内的知识对生成 SQL 的影响。"
+    },
+    {
+      "from": "agent-interruption-recovery",
+      "to": "verify-outcome",
+      "type": "extends",
+      "reason": "恢复工作流把任务终点的独立核查用在重试决策上，先查外部操作结果，再决定是否重新提交。"
     }
   ]
 }

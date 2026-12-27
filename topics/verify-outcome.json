@@ -1,5 +1,5 @@
 {
-  "version": "3.0.4",
+  "version": "3.0.5",
   "page": {
     "slug": "verify-outcome",
     "title": "修正了内部记录，怎样确认任务真的做得更好？",
@@ -226,6 +226,11 @@
         "to": "agent-task-isolation",
         "type": "used_by",
         "reason": "子任务的权限是否生效，需要通过最终操作记录独立核查。"
+      },
+      {
+        "to": "agent-interruption-recovery",
+        "type": "extended_by",
+        "reason": "恢复工作流把任务终点的独立核查用在重试决策上，先查外部操作结果，再决定是否重新提交。"
       }
     ],
     "related": [
@@ -233,7 +238,8 @@
       "isolate-gain",
       "repeat-success",
       "tidal-scheduling",
-      "agent-task-isolation"
+      "agent-task-isolation",
+      "agent-interruption-recovery"
     ]
   },
   "sources": [

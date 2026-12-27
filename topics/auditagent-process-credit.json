@@ -1,0 +1,56 @@
+{
+  "version": "3.0.5",
+  "page": {
+    "slug": "auditagent-process-credit",
+    "title": "AuditAgent 怎样比较训练样本筛选与过程奖励？",
+    "summary": "小红书审核团队报告了精筛样本的结果，并在同一精筛数据上比较终局奖励和 ASCA。",
+    "scope": "限于小红书审核团队在 2026 年 12 月报告的 AuditAgent 内部评测。",
+    "category": "reference",
+    "tags": [
+      "training",
+      "reasoning",
+      "evaluation"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "固定精筛数据与训练预算后，ASCA 带来的精确标签准确率增量在各队列和多次训练之间有多大波动？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "auditagent-process-credit-1",
+        "kind": "fact",
+        "text": "小红书审核团队报告，其精确标签准确率在零样本、约一万条样本扩量和约三千条精筛样本三种设置下分别为 68.80%、69.34% 和 72.96%。",
+        "evidence": [
+          {
+            "source": "sa470acad2151",
+            "locator": "第03节，数据信号密度，三组精确标签准确率对照段"
+          }
+        ]
+      },
+      {
+        "id": "auditagent-process-credit-2",
+        "kind": "fact",
+        "text": "小红书审核团队报告，在约三千条精筛数据的同组对照中，采用审核状态信用分配方法 ASCA 后，精确标签准确率为 73.86%，通过与违规的二分类准确率为 80.11%。",
+        "evidence": [
+          {
+            "source": "sa470acad2151",
+            "locator": "第04节，审核状态信用分配，同一精筛数据对照段"
+          }
+        ]
+      }
+    ],
+    "links": [],
+    "related": []
+  },
+  "sources": [
+    {
+      "id": "sa470acad2151",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4OTc2MzczNg==&mid=2247497453&idx=1&sn=1c22be3706ad7a524c49a70ca4d58a14",
+      "title": "让审核轨迹「赏罚分明」：小红书 AuditAgent 长程推理与跨场景泛化的后训练技术突破",
+      "publisher": "小红书技术REDtech",
+      "published": "2026-12-15"
+    }
+  ]
+}

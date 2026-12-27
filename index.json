@@ -1,11 +1,11 @@
 {
   "schema": "wiki/index-v3",
-  "version": "3.0.4",
+  "version": "3.0.5",
   "pages": [
     {
       "slug": "check-evaluation",
       "title": "分数变好之前，怎样确认评估流程可信？",
-      "summary": "先让评估在已知条件下给出预期结果，再用它比较两个版本。",
+      "summary": "先用已知条件校验评估流程，再用独立证据或未见样本比较版本。",
       "category": "topic",
       "tags": [
         "evaluation",
@@ -16,12 +16,12 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 6,
+      "sources_count": 7,
       "html": "index.html#check-evaluation",
       "json": "topics/check-evaluation.json",
       "added": 2,
       "corrected": 0,
-      "revised": 0
+      "revised": 1
     },
     {
       "slug": "isolate-gain",
@@ -40,9 +40,9 @@
       "sources_count": 8,
       "html": "index.html#isolate-gain",
       "json": "topics/isolate-gain.json",
-      "added": 3,
+      "added": 0,
       "corrected": 0,
-      "revised": 1
+      "revised": 0
     },
     {
       "slug": "verify-outcome",
@@ -60,9 +60,9 @@
       "sources_count": 9,
       "html": "index.html#verify-outcome",
       "json": "topics/verify-outcome.json",
-      "added": 3,
+      "added": 0,
       "corrected": 0,
-      "revised": 1
+      "revised": 0
     },
     {
       "slug": "repeat-success",
@@ -80,9 +80,9 @@
       "sources_count": 4,
       "html": "index.html#repeat-success",
       "json": "topics/repeat-success.json",
-      "added": 1,
+      "added": 0,
       "corrected": 0,
-      "revised": 1
+      "revised": 0
     },
     {
       "slug": "scarf-simulation",
@@ -211,9 +211,9 @@
       "sources_count": 6,
       "html": "index.html#agent-task-isolation",
       "json": "topics/agent-task-isolation.json",
-      "added": 3,
+      "added": 0,
       "corrected": 0,
-      "revised": 1
+      "revised": 0
     },
     {
       "slug": "happyshrimp-local-editing",
@@ -283,7 +283,7 @@
       "sources_count": 2,
       "html": "index.html#metric-source-routing",
       "json": "topics/metric-source-routing.json",
-      "added": 4,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -301,7 +301,7 @@
       "sources_count": 1,
       "html": "index.html#live-compact",
       "json": "topics/live-compact.json",
-      "added": 2,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -319,7 +319,7 @@
       "sources_count": 1,
       "html": "index.html#opensearcher-question-viability",
       "json": "topics/opensearcher-question-viability.json",
-      "added": 1,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -337,7 +337,83 @@
       "sources_count": 1,
       "html": "index.html#sre-host-comparison",
       "json": "topics/sre-host-comparison.json",
-      "added": 1,
+      "added": 0,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "agent-interruption-recovery",
+      "title": "智能体暂停或中断后，如何恢复执行并核对外部结果？",
+      "summary": "得物选表恢复时沿用原会话并重跑节点。腾讯 WeClaw 的发布示例在响应丢失后先查远端状态。",
+      "category": "topic",
+      "tags": [
+        "agent-harness",
+        "reliability",
+        "architecture"
+      ],
+      "lifecycle": "draft",
+      "tier": "core",
+      "sources_count": 3,
+      "html": "index.html#agent-interruption-recovery",
+      "json": "topics/agent-interruption-recovery.json",
+      "added": 5,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "systop-recorded-performance",
+      "title": "systop 怎样回放间歇性性能故障？",
+      "summary": "systop 录制性能指标，回放时按索引跳转，将启用的事件触发日志对齐到同一时间轴。",
+      "category": "reference",
+      "tags": [
+        "observability",
+        "debugging",
+        "systems"
+      ],
+      "lifecycle": "draft",
+      "tier": "peripheral",
+      "sources_count": 1,
+      "html": "index.html#systop-recorded-performance",
+      "json": "topics/systop-recorded-performance.json",
+      "added": 2,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "auditagent-process-credit",
+      "title": "AuditAgent 怎样比较训练样本筛选与过程奖励？",
+      "summary": "小红书审核团队报告了精筛样本的结果，并在同一精筛数据上比较终局奖励和 ASCA。",
+      "category": "reference",
+      "tags": [
+        "training",
+        "reasoning",
+        "evaluation"
+      ],
+      "lifecycle": "draft",
+      "tier": "peripheral",
+      "sources_count": 1,
+      "html": "index.html#auditagent-process-credit",
+      "json": "topics/auditagent-process-credit.json",
+      "added": 2,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "orca-local-assistant",
+      "title": "Orca Bot 怎样在本地组织个人研发工作？",
+      "summary": "个人案例将对话、工作区派活和待处理回执归到同一入口，正式知识与临时会话记忆分开保存。",
+      "category": "reference",
+      "tags": [
+        "agent-harness",
+        "architecture",
+        "retrieval"
+      ],
+      "lifecycle": "draft",
+      "tier": "peripheral",
+      "sources_count": 1,
+      "html": "index.html#orca-local-assistant",
+      "json": "topics/orca-local-assistant.json",
+      "added": 2,
       "corrected": 0,
       "revised": 0
     }

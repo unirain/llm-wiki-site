@@ -1,10 +1,10 @@
 {
-  "version": "3.0.4",
+  "version": "3.0.5",
   "page": {
     "slug": "check-evaluation",
     "title": "分数变好之前，怎样确认评估流程可信？",
-    "summary": "先让评估在已知条件下给出预期结果，再用它比较两个版本。",
-    "scope": "覆盖神经网络训练调试、历史故障与录制回放、研发智能体离线代码评测及代码渲染的帧级验收。",
+    "summary": "先用已知条件校验评估流程，再用独立证据或未见样本比较版本。",
+    "scope": "覆盖神经网络训练调试、历史故障回放、研发智能体离线代码评测、代码渲染帧级验收及微信团队的图像质检候选盲测。",
     "category": "topic",
     "tags": [
       "evaluation",
@@ -18,13 +18,13 @@
     "open_questions": [
       "历史回放中，新模型的合理查询因记录覆盖不足而未命中的比例是多少？",
       "对同一批已知违规代码，多路聚合与单次评测各漏判多少例？",
-      "在跨环境复现代码动效时，哪些帧断言需要为字体或渲染器的差异留容差？"
+      "扩大图像质检留出批次并重做配对盲测时，原本入选的改动有多少仍能通过？"
     ],
     "visibility": "public",
     "claims": [
       {
         "kind": "synthesis",
-        "text": "比较版本前，用已知结果检验评估流程，例如检查初始损失、复现旧版故障，或确认已知违规的代码实现得零分。帧级验收可从参考片独立读取预期值，避免用渲染实现自身生成预期结果。固定待评代码重复评分可以量出波动，已知违规样本的漏判仍须另测。",
+        "text": "比较版本前，先用已知结果检验评估器，例如检查初始损失、复现旧版故障，或确认已知违规的实现会得零分。帧级验收可从参考片独立取得预期值。固定待评代码重复打分可测波动，已知违规样本的漏判须另测。若用错例产生质检改动，再把基线和候选放到未见样本上做同题比较。",
         "evidence": [
           {
             "source": "s4c33aa93dbfc",
@@ -49,6 +49,14 @@
           {
             "source": "O",
             "locator": "Increasing application legibility · git worktree 与 Chrome DevTools 段"
+          },
+          {
+            "source": "sd2628db3c1a4",
+            "locator": "第03节，自动化迭代流程，候选合入标准段"
+          },
+          {
+            "source": "sd2628db3c1a4",
+            "locator": "第03节，图像编辑质检留出实验，配对盲测结果段"
           }
         ],
         "id": "check-evaluation-1"
@@ -214,6 +222,28 @@
             "locator": "Evaluating investigations · 第 2 段（历史证据的可见范围）"
           }
         ]
+      },
+      {
+        "id": "check-evaluation-16",
+        "kind": "fact",
+        "text": "2026 年 12 月发布的微信团队实践把未见样本上的净胜设为智能体改动的合入条件。",
+        "evidence": [
+          {
+            "source": "sd2628db3c1a4",
+            "locator": "第03节，自动化迭代流程，候选合入标准段"
+          }
+        ]
+      },
+      {
+        "id": "check-evaluation-17",
+        "kind": "fact",
+        "text": "微信团队报告，其图像编辑质检实验的 22 次跨步配对盲测拦下了 12 次未取得优势的改动。",
+        "evidence": [
+          {
+            "source": "sd2628db3c1a4",
+            "locator": "第03节，图像编辑质检留出实验，配对盲测结果段"
+          }
+        ]
       }
     ],
     "links": [
@@ -279,6 +309,13 @@
       "title": "Qoder 工程实践：视频 AI 正站在 Coding Agent 曾经的十字路口",
       "publisher": "阿里技术",
       "published": "2026-12-24"
+    },
+    {
+      "id": "sd2628db3c1a4",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&mid=2247698741&idx=1&sn=7ec82255fa4ca63352380a7cc656a5c5",
+      "title": "微信团队的Harness实践：不改模型参数，准确率拉高20%～30%",
+      "publisher": "腾讯云开发者",
+      "published": "2026-12-22"
     },
     {
       "id": "sdd559dd82175",

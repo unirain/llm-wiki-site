@@ -1,0 +1,56 @@
+{
+  "version": "3.0.5",
+  "page": {
+    "slug": "orca-local-assistant",
+    "title": "Orca Bot 怎样在本地组织个人研发工作？",
+    "summary": "个人案例将对话、工作区派活和待处理回执归到同一入口，正式知识与临时会话记忆分开保存。",
+    "scope": "限于淘天集团用户与内容技术团队成员在 2026 年 12 月分享的个人研发工作流及其选型记录。",
+    "category": "reference",
+    "tags": [
+      "agent-harness",
+      "architecture",
+      "retrieval"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "为相同的历史决策查询做盲评时，分开索引比混合索引能多召回多少条正确记录？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "orca-local-assistant-1",
+        "kind": "fact",
+        "text": "这位淘天集团用户与内容技术团队成员在个人研发中采用本地 Orca Bot，将对话、分派到各项目工作区的任务和待处理回执整合在同一入口。",
+        "evidence": [
+          {
+            "source": "sd40309adf240",
+            "locator": "第五节，四种底座比较后的一体编排方案段"
+          }
+        ]
+      },
+      {
+        "id": "orca-local-assistant-2",
+        "kind": "fact",
+        "text": "该个人案例将维护的正式知识库与临时会话记忆分开，目的是减少后者对正式知识检索排序的干扰。",
+        "evidence": [
+          {
+            "source": "sd40309adf240",
+            "locator": "第5.5节，知识库选型，正式知识与会话记忆分层段"
+          }
+        ]
+      }
+    ],
+    "links": [],
+    "related": []
+  },
+  "sources": [
+    {
+      "id": "sd40309adf240",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzAxNDEwNjk5OQ==&mid=2650547496&idx=1&sn=47f2f41ebbc8c3d4630e9c8449c2d5f4",
+      "title": "我的本地个人助理实践：Super-Agent 从理论到落地",
+      "publisher": "大淘宝技术",
+      "published": "2026-12-16"
+    }
+  ]
+}
