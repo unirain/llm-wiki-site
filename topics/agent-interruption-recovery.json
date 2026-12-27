@@ -1,10 +1,10 @@
 {
-  "version": "3.0.5",
+  "version": "3.0.6",
   "page": {
     "slug": "agent-interruption-recovery",
     "title": "智能体暂停或中断后，如何恢复执行并核对外部结果？",
-    "summary": "得物选表恢复时沿用原会话并重跑节点。腾讯 WeClaw 的发布示例在响应丢失后先查远端状态。",
-    "scope": "以得物 Text2SQL 的人工选表与腾讯 WeClaw 的服务发布中断示例为主，兼及小红书夜间任务的投递超时。",
+    "summary": "将恢复执行所需的历史与外部操作结果分别核对。续接用户决定时，保留原候选或待确认命题。工具结果未知时查证后再决定是否重试。",
+    "scope": "涵盖得物 Text2SQL 人工选表、腾讯 WeClaw 发布示例、小红书投递超时、DeepSeek Harness 源码解析和多轮归属状态案例。",
     "category": "topic",
     "tags": [
       "agent-harness",
@@ -15,7 +15,8 @@
     "tier": "core",
     "open_questions": [
       "原候选快照过期后，恢复流程有多少次需要用户重新选表？",
-      "注入外部操作成功但客户端超时的故障时，远端状态可查和暂不可查两组各产生多少次重复操作？"
+      "注入外部操作成功但客户端超时的故障时，远端状态可查和暂不可查两组各产生多少次重复操作？",
+      "回放相同的肯定答复时，保留待确认命题可减少多少错误的置信度升级？"
     ],
     "visibility": "public",
     "claims": [
@@ -66,7 +67,7 @@
       {
         "id": "agent-interruption-recovery-5",
         "kind": "synthesis",
-        "text": "恢复时分别核对本地执行位置和已发生的操作。需要重跑选表节点时，用暂停时的候选快照校验原选择。发布或投递的响应丢失时，先用外部系统的状态或原任务号确认结果，再决定是否重试。",
+        "text": "恢复时分别核对执行位置、等待回应的事项和已发生的操作。重跑选表节点时，用暂停时的候选快照校验原选择。承接简短确认时，用上轮命题解释答复。日志若将工具结果标为未知，可像发布中断或投递超时示例那样先查外部状态或原任务号，再决定是否重试。",
         "evidence": [
           {
             "source": "s1b98580a77e5",
@@ -83,6 +84,47 @@
           {
             "source": "sc4ea03cac317",
             "locator": "第4节，投递超时处理"
+          },
+          {
+            "source": "s7449779a3699",
+            "locator": "第4节第3项，进程崩溃，语义恢复段"
+          },
+          {
+            "source": "s917e50f52d5a",
+            "locator": "多轮主体归属，系统状态字段段落"
+          }
+        ]
+      },
+      {
+        "id": "agent-interruption-recovery-6",
+        "kind": "fact",
+        "text": "腾讯技术工程 2026 年 12 月发布的源码解析称，DeepSeek Harness 从日志筛选对模型可见的事件，按顺序构造请求消息。",
+        "evidence": [
+          {
+            "source": "s7449779a3699",
+            "locator": "第3.5节，调用模型，冻结请求段"
+          }
+        ]
+      },
+      {
+        "id": "agent-interruption-recovery-7",
+        "kind": "fact",
+        "text": "按该解析，DeepSeek Harness 重新载入崩溃会话时，会为缺少结果的工具调用补记结果未知。",
+        "evidence": [
+          {
+            "source": "s7449779a3699",
+            "locator": "第4节第3项，进程崩溃，语义恢复段"
+          }
+        ]
+      },
+      {
+        "id": "agent-interruption-recovery-8",
+        "kind": "fact",
+        "text": "阿里技术 2026 年 12 月的多轮归属案例把对象的证据快照、有效选择及上轮待确认命题保存在状态中。",
+        "evidence": [
+          {
+            "source": "s917e50f52d5a",
+            "locator": "多轮主体归属，系统状态字段段落"
           }
         ]
       }
@@ -105,6 +147,20 @@
       "title": "得物 Text2SQL 的 HITL 实战：从一次选表看暂停与恢复",
       "publisher": "得物技术",
       "published": "2026-12-09"
+    },
+    {
+      "id": "s7449779a3699",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649812211&idx=1&sn=f7a675689d737f06437d4624c8552cf3",
+      "title": "按下回车之后，Agent 到底做了什么？——从 DeepSeek Harness 源码看一次完整执行",
+      "publisher": "腾讯技术工程",
+      "published": "2026-12-18"
+    },
+    {
+      "id": "s917e50f52d5a",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247513085&idx=1&sn=acd5d6c73c3f82b7c5191a9ab3b4fe75",
+      "title": "可规模化的 Verifier 是 RSI 的核心：通过实战讲述如何使用形式化验证与 Critic Model 驾驭 Agent Swarm（纯干货）",
+      "publisher": "阿里技术",
+      "published": "2026-12-10"
     },
     {
       "id": "sb66751ae4123",

@@ -1,0 +1,64 @@
+{
+  "version": "3.0.6",
+  "page": {
+    "slug": "redrsi-serve-validation",
+    "title": "RedRSI-Serve 如何在推理调优中保护评测并缩短验证？",
+    "summary": "小红书大模型基建部为可修改的推理引擎划定边界，将权重和评测框架设为只读，并报告了单轮测试时间对照。",
+    "scope": "仅限小红书大模型基建部 2026 年 12 月发布的 RedRSI-Serve 工程记录与受测场景。",
+    "category": "reference",
+    "tags": [
+      "systems",
+      "inference",
+      "evaluation"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "固定模型、硬件和请求后，策略热更新、局部代码替换和拓扑重启的单轮测试耗时分别如何分布？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "redrsi-serve-validation-1",
+        "kind": "fact",
+        "text": "RedRSI-Serve 将可修改的引擎代码与只读区域隔开，后者包含模型权重、评测框架和部署参考。",
+        "evidence": [
+          {
+            "source": "s15fc0689fcbf",
+            "locator": "第4.2节，修改边界和端到端无损验收"
+          }
+        ]
+      },
+      {
+        "id": "redrsi-serve-validation-2",
+        "kind": "fact",
+        "text": "小红书大模型基建部在其调优效率对照中报告，完整单轮测试从约 188 秒缩短到约 24 秒。",
+        "evidence": [
+          {
+            "source": "s15fc0689fcbf",
+            "locator": "第5.2节，受控调优耗时对照"
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "to": "check-evaluation",
+        "type": "extends",
+        "reason": "将评测独立性的要求落实为推理引擎调优时的只读评测框架和冻结参考。"
+      }
+    ],
+    "related": [
+      "check-evaluation"
+    ]
+  },
+  "sources": [
+    {
+      "id": "s15fc0689fcbf",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4OTc2MzczNg==&mid=2247497384&idx=1&sn=905126ea8630bb8207c6f738f6398629",
+      "title": "昇腾 950DT 吞吐翻 3 倍、在线加速最高 4.73×！小红书正式开源自进化推理加速系统 RedRSI-Serve",
+      "publisher": "小红书技术REDtech",
+      "published": "2026-12-11"
+    }
+  ]
+}

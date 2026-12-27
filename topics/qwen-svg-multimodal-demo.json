@@ -1,0 +1,55 @@
+{
+  "version": "3.0.6",
+  "page": {
+    "slug": "qwen-svg-multimodal-demo",
+    "title": "Qwen-SVG 如何在同一文件中组织动作、字幕和声音？",
+    "summary": "Qwen 团队在一个对白演示中用同一 SVG 文件保存画面、动画、字幕和音频表示，另用蝴蝶演示不同动作的关键帧分工。",
+    "scope": "仅限阿里技术 2026 年 12 月发布的 Qwen-SVG 演示及其渲染说明。",
+    "category": "reference",
+    "tags": [
+      "architecture",
+      "inference"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "将音频和动画放在同一文件时，长片段跨浏览器播放的音画同步误差是多少？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "qwen-svg-multimodal-demo-1",
+        "kind": "fact",
+        "text": "在阿里技术发布的 Qwen-SVG 对白演示中，视觉、动画、文本和音频表示共用一个 SVG 文件，浏览器负责渲染，音频由 JavaScript 解码。",
+        "evidence": [
+          {
+            "source": "s06b086e37328",
+            "locator": "喝茶对白演示，同一文件渲染段"
+          }
+        ]
+      },
+      {
+        "id": "qwen-svg-multimodal-demo-2",
+        "kind": "fact",
+        "text": "Qwen-SVG 的蝴蝶动画示例使用不同的关键帧规则分别控制扇翅、身体姿态和整体移动。",
+        "evidence": [
+          {
+            "source": "s06b086e37328",
+            "locator": "CodeVideo 蝴蝶动画示例，关键帧分工段"
+          }
+        ]
+      }
+    ],
+    "links": [],
+    "related": []
+  },
+  "sources": [
+    {
+      "id": "s06b086e37328",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247513100&idx=1&sn=aa328f15757365ee6fee2d285fa52ca2",
+      "title": "Qwen-SVG：统一代码表征，码出万形万声",
+      "publisher": "阿里技术",
+      "published": "2026-12-16"
+    }
+  ]
+}

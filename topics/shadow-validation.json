@@ -1,10 +1,10 @@
 {
-  "version": "3.0.5",
+  "version": "3.0.6",
   "page": {
     "slug": "shadow-validation",
     "title": "用真实流量或真实变更做影子验证时，该和什么比较？",
-    "summary": "验证 API 修复时，Anthropic 比较同类请求在两个版本上的差异出现频率。试用代码审查助手时，团队的实际决策可作为对照。",
-    "scope": "限于 Messages API 迁移中的缺陷复测和代码审查助手试运行。",
+    "summary": "按验证问题选择对照。API 修复比较同类请求，代码审查试运行可对照团队决策，推荐调参在相同历史样本上比较候选与基线，再走线上对照。",
+    "scope": "限于 Anthropic 的 Messages API 迁移、代码审查助手试运行指南及淘天集团天猫技术部算法团队的首页推荐策略案例。",
     "category": "topic",
     "tags": [
       "shadow-testing",
@@ -13,9 +13,10 @@
       "sdlc"
     ],
     "lifecycle": "draft",
-    "tier": "supporting",
+    "tier": "core",
     "open_questions": [
-      "在影子审查模式下，如何低成本识别“审查助手与人工团队共同漏掉的缺陷”？"
+      "在影子审查模式下，如何低成本识别“审查助手与人工团队共同漏掉的缺陷”？",
+      "推荐影子回放筛出的候选，在真实流量对照中有多少保持了相同的变化方向？"
     ],
     "visibility": "public",
     "claims": [
@@ -44,7 +45,7 @@
       {
         "id": "shadow-validation-3",
         "kind": "synthesis",
-        "text": "影子验证的对照取决于要回答的问题。复测缺陷时，若两个版本处理的请求类型不同，总体差异率下降可能只是请求构成变了。评估审查助手时，与团队判断一致只能说明双方意见相同，不能据此排除双方都漏掉的缺陷。",
+        "text": "复测 API 缺陷时，按请求特征对齐样本，再比较两个版本的缺陷指纹出现频率。试运行代码审查助手时，团队决策可作一致性参照，双方共同漏检仍需另查。筛选推荐参数时，在相同历史样本上做配对回放，候选的真实流量效果由线上对照评估。",
         "evidence": [
           {
             "source": "s69fbec9981f8",
@@ -53,6 +54,36 @@
           {
             "source": "sa68c2200641f",
             "locator": "Step 3 的 Run the change 小节，影子模式试运行步骤"
+          },
+          {
+            "source": "sb891b46448df",
+            "locator": "策略 Agent 架构与核心流程，影子评测段"
+          },
+          {
+            "source": "sb891b46448df",
+            "locator": "双循环，真实流量验证段"
+          }
+        ]
+      },
+      {
+        "id": "shadow-validation-4",
+        "kind": "fact",
+        "text": "淘天集团天猫技术部算法团队于 2026 年 12 月记录，推荐策略影子评测使用同一批历史样本比较基线与候选，衡量效率和体验。",
+        "evidence": [
+          {
+            "source": "sb891b46448df",
+            "locator": "策略 Agent 架构与核心流程，影子评测段"
+          }
+        ]
+      },
+      {
+        "id": "shadow-validation-5",
+        "kind": "fact",
+        "text": "在该团队描述的双循环中，离线筛出的候选仍须进入线上对照实验，以真实流量判断效果。",
+        "evidence": [
+          {
+            "source": "sb891b46448df",
+            "locator": "双循环，真实流量验证段"
           }
         ]
       }
@@ -80,6 +111,13 @@
       "url": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
       "title": "The path to an AI-native SDLC: where and how to start",
       "publisher": "Claude"
+    },
+    {
+      "id": "sb891b46448df",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzAxNDEwNjk5OQ==&mid=2650547461&idx=1&sn=04f8fafafde012779c4cd08ec825370a",
+      "title": "手猫推荐策略 Agent 的 RSI 框架设计与实践",
+      "publisher": "大淘宝技术",
+      "published": "2026-12-14"
     }
   ]
 }

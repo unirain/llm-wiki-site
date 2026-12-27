@@ -1,5 +1,5 @@
 {
-  "version": "3.0.5",
+  "version": "3.0.6",
   "changes": [
     {
       "version": "1.0.0",
@@ -326,6 +326,60 @@
         "check-evaluation-1"
       ],
       "promoted": []
+    },
+    {
+      "version": "3.0.6",
+      "date": "2026-12-27",
+      "event": "daily",
+      "sources": [
+        "s06b086e37328",
+        "s7449779a3699",
+        "sdb66df6912cb",
+        "sb891b46448df",
+        "s15fc0689fcbf",
+        "s076c135312f1",
+        "s917e50f52d5a",
+        "s5f845bf45e76"
+      ],
+      "pages": [
+        "agent-interruption-recovery",
+        "check-evaluation",
+        "qwen-svg-multimodal-demo",
+        "redrsi-serve-validation",
+        "shadow-validation",
+        "verify-outcome"
+      ],
+      "created": [
+        "qwen-svg-multimodal-demo",
+        "redrsi-serve-validation"
+      ],
+      "claims": 18,
+      "claim_ids": [
+        "check-evaluation-18",
+        "check-evaluation-19",
+        "check-evaluation-20",
+        "check-evaluation-21",
+        "shadow-validation-4",
+        "shadow-validation-5",
+        "verify-outcome-14",
+        "verify-outcome-15",
+        "verify-outcome-16",
+        "verify-outcome-17",
+        "verify-outcome-18",
+        "agent-interruption-recovery-6",
+        "agent-interruption-recovery-7",
+        "agent-interruption-recovery-8",
+        "qwen-svg-multimodal-demo-1",
+        "qwen-svg-multimodal-demo-2",
+        "redrsi-serve-validation-1",
+        "redrsi-serve-validation-2"
+      ],
+      "corrected": [],
+      "revised": [
+        "shadow-validation-3",
+        "agent-interruption-recovery-5"
+      ],
+      "promoted": []
     }
   ],
   "corrections": [
@@ -456,6 +510,56 @@
     },
     {
       "id": "check-evaluation",
+      "date": "2026-12-27",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "check-evaluation",
+      "date": "2026-12-27",
+      "reason": "随增量证据重新编译summary"
+    },
+    {
+      "id": "check-evaluation",
+      "date": "2026-12-27",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "shadow-validation-3",
+      "date": "2026-12-27",
+      "reason": "推荐案例补充了同批历史样本配对筛选与线上效果验证两种不同的对照。"
+    },
+    {
+      "id": "shadow-validation",
+      "date": "2026-12-27",
+      "reason": "随增量证据重新编译summary"
+    },
+    {
+      "id": "shadow-validation",
+      "date": "2026-12-27",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "verify-outcome",
+      "date": "2026-12-27",
+      "reason": "随增量证据重新编译summary"
+    },
+    {
+      "id": "verify-outcome",
+      "date": "2026-12-27",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "agent-interruption-recovery-5",
+      "date": "2026-12-27",
+      "reason": "新增调用结果未知的记录方式，并补充跨轮确认需要保留的语义状态。"
+    },
+    {
+      "id": "agent-interruption-recovery",
+      "date": "2026-12-27",
+      "reason": "随增量证据重新编译summary"
+    },
+    {
+      "id": "agent-interruption-recovery",
       "date": "2026-12-27",
       "reason": "随增量证据重新编译scope"
     }

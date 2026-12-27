@@ -1,10 +1,10 @@
 {
-  "version": "3.0.5",
+  "version": "3.0.6",
   "page": {
     "slug": "verify-outcome",
     "title": "修正了内部记录，怎样确认任务真的做得更好？",
-    "summary": "先区分中间状态和任务终点。跨系统任务还要核对最终记录由谁产生，操作是否在授权范围内。",
-    "scope": "适用于智能体记忆纠错、软件和生产运维验收、训练泛化、LifeWorld 模拟委托和推荐夜间任务验收。",
+    "summary": "先区分中间状态和任务终点。跨系统验收追踪最终记录及权限，交付验收还需覆盖用户实际使用条件。",
+    "scope": "覆盖记忆纠错、研发与运维验收、训练泛化、LifeWorld 模拟委托、推荐夜间任务和 VS Code 无障碍案例。",
     "category": "topic",
     "tags": [
       "evaluation",
@@ -17,7 +17,7 @@
     "open_questions": [
       "离线记忆整理引入新错误时，如何在不重跑全部历史任务的前提下及早发现退化？",
       "在退款已发起但尚未入账的测试中，智能体有多少次提前报告到账？",
-      "回滚或清理后，哪些业务指标和受保护资源应在验收时独立抽查？"
+      "在得物门禁记录中，请求到达后有多少结果未落库或无法从原入口复跑？"
     ],
     "visibility": "public",
     "claims": [
@@ -199,6 +199,65 @@
             "locator": "第4.4节，验证只看了自己那侧，清理后检查段"
           }
         ]
+      },
+      {
+        "id": "verify-outcome-14",
+        "kind": "fact",
+        "text": "得物技术 2026 年 12 月记录的 qa-gate 在聚合结果时，分别标记执行异常、主动跳过、无变更和实际风险。",
+        "evidence": [
+          {
+            "source": "sdb66df6912cb",
+            "locator": "第2节，六步链路，聚合结论"
+          }
+        ]
+      },
+      {
+        "id": "verify-outcome-15",
+        "kind": "fact",
+        "text": "得物 qa-gate 分别验收到达、落库、页面显示和复跑四个环节。",
+        "evidence": [
+          {
+            "source": "sdb66df6912cb",
+            "locator": "第5节，结果闭环，回读核验段"
+          }
+        ]
+      },
+      {
+        "id": "verify-outcome-16",
+        "kind": "fact",
+        "text": "Datawhale 2026 年 12 月发布的访谈中，Gamma 用团队次日就能亲自试用新功能来解释开发工具的吸引力。",
+        "evidence": [
+          {
+            "source": "s076c135312f1",
+            "locator": "第1节，Monaco 团队自用后的访谈回忆"
+          }
+        ]
+      },
+      {
+        "id": "verify-outcome-17",
+        "kind": "fact",
+        "text": "同一篇 VS Code 团队访谈记录，团队把部分无障碍要求写入自动化测试，测试未通过可影响合并。",
+        "evidence": [
+          {
+            "source": "s076c135312f1",
+            "locator": "第3节，读屏反馈与合并前测试"
+          }
+        ]
+      },
+      {
+        "id": "verify-outcome-18",
+        "kind": "synthesis",
+        "text": "跨系统交付可逐站核对用户依赖的终点。LifeWorld 的退款案例以银行入账为终点，得物门禁以结果可回读和可复跑完成交接。",
+        "evidence": [
+          {
+            "source": "s90016726bed4",
+            "locator": "第2节，跨应用联动的退款示例"
+          },
+          {
+            "source": "sdb66df6912cb",
+            "locator": "第5节，结果闭环，回读核验段"
+          }
+        ]
       }
     ],
     "links": [
@@ -271,6 +330,13 @@
       "published": "2026-02-11"
     },
     {
+      "id": "s076c135312f1",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247731800&idx=1&sn=791f18f37114c15a0cb94544f58f19fd",
+      "title": "重磅！Datawhale 独家对谈 VS Code 团队，完整实录来了！",
+      "publisher": "Datawhale",
+      "published": "2026-12-20"
+    },
+    {
       "id": "s11b12424c4ca",
       "url": "https://mp.weixin.qq.com/s?__biz=MzAxNDEwNjk5OQ==&mid=2650547606&idx=1&sn=1dac48ff7e2809c7e38d68bdd9159235",
       "title": "【InfoQ 专访】当 Agent 成为研发主体，淘宝如何重构企业级研发体系？",
@@ -304,6 +370,13 @@
       "title": "小红书推荐系统潮汐计算 Agent：让闲置算力持续创造业务价值",
       "publisher": "小红书技术REDtech",
       "published": "2026-12-22"
+    },
+    {
+      "id": "sdb66df6912cb",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkxNTE3ODU0NA==&mid=2247547918&idx=1&sn=cbb481f8553bb3f76fea9853971c0648",
+      "title": "AI时代的CI/CD：准入准出Agent的工程实现与演进｜得物技术",
+      "publisher": "得物技术",
+      "published": "2026-12-02"
     }
   ]
 }

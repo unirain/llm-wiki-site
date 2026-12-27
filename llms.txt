@@ -11,15 +11,15 @@
 
 ## Compiled Topics, Concepts & Skills
 
-- [分数变好之前，怎样确认评估流程可信？](https://unirain.github.io/llm-wiki-site/topics/check-evaluation.json) (topic, core) [evaluation, debugging, observability, training, agent-harness]: 先用已知条件校验评估流程，再用独立证据或未见样本比较版本。
+- [分数变好之前，怎样确认评估流程可信？](https://unirain.github.io/llm-wiki-site/topics/check-evaluation.json) (topic, core) [evaluation, debugging, observability, training, agent-harness]: 先用已知条件检验评估流程，再用独立证据或未见样本比较版本。用开发错例选优时，另查原先正确的任务是否退化。
 - [怎样判断增益来自输入或记忆？](https://unirain.github.io/llm-wiki-site/topics/isolate-gain.json) (topic, core) [evaluation, agent-memory, benchmarks, training, sdlc]: 固定任务和评分方式，逐项改变模型可用的信息。淘宝团队更换技术方案时比较代码得分，注入企业知识时比较交付达标率。
-- [修正了内部记录，怎样确认任务真的做得更好？](https://unirain.github.io/llm-wiki-site/topics/verify-outcome.json) (topic, core) [evaluation, agent-memory, agent-harness, observability]: 先区分中间状态和任务终点。跨系统任务还要核对最终记录由谁产生，操作是否在授权范围内。
+- [修正了内部记录，怎样确认任务真的做得更好？](https://unirain.github.io/llm-wiki-site/topics/verify-outcome.json) (topic, core) [evaluation, agent-memory, agent-harness, observability]: 先区分中间状态和任务终点。跨系统验收追踪最终记录及权限，交付验收还需覆盖用户实际使用条件。
 - [同一任务重跑 k 次，怎样判断一次好结果能否稳定重现？](https://unirain.github.io/llm-wiki-site/topics/repeat-success.json) (topic, core) [evaluation, reliability, inference, observability]: 先确认每轮可见的证据可比，再逐次判定成败。能从多次尝试中挑到好结果，仍可能达不到每次都成功的要求。
 - [用代码生成动画时，怎样验收模拟和连续镜头？](https://unirain.github.io/llm-wiki-site/topics/scarf-simulation.json) (topic, supporting) [simulation, evaluation]: 围巾案例用布料模拟生成连续动作，山水短片案例用代码计算三维场景。两案提供了从动作过渡和逐帧检查入手的验收线索。
-- [用真实流量或真实变更做影子验证时，该和什么比较？](https://unirain.github.io/llm-wiki-site/topics/shadow-validation.json) (topic, supporting) [shadow-testing, evaluation, migration, sdlc]: 验证 API 修复时，Anthropic 比较同类请求在两个版本上的差异出现频率。试用代码审查助手时，团队的实际决策可作为对照。
+- [用真实流量或真实变更做影子验证时，该和什么比较？](https://unirain.github.io/llm-wiki-site/topics/shadow-validation.json) (topic, core) [shadow-testing, evaluation, migration, sdlc]: 按验证问题选择对照。API 修复比较同类请求，代码审查试运行可对照团队决策，推荐调参在相同历史样本上比较候选与基线，再走线上对照。
 - [何时拆分智能体任务，怎样限制子任务的上下文与权限？](https://unirain.github.io/llm-wiki-site/topics/agent-task-isolation.json) (topic, core) [agent-harness, architecture, safety]: 以实测串行耗时作为拆分依据之一。拆分后用独立上下文和受限的运行权限约束子任务。
 - [同一指标何时可以走多条取数路径？](https://unirain.github.io/llm-wiki-site/topics/metric-source-routing.json) (topic, supporting) [architecture, retrieval]: 小红书交易数仓先校验维度，再在合格路径中比较读取成本。淘宝闪购对离线原子指标绑定单一来源，对多实时表要求持续对账。
-- [智能体暂停或中断后，如何恢复执行并核对外部结果？](https://unirain.github.io/llm-wiki-site/topics/agent-interruption-recovery.json) (topic, core) [agent-harness, reliability, architecture]: 得物选表恢复时沿用原会话并重跑节点。腾讯 WeClaw 的发布示例在响应丢失后先查远端状态。
+- [智能体暂停或中断后，如何恢复执行并核对外部结果？](https://unirain.github.io/llm-wiki-site/topics/agent-interruption-recovery.json) (topic, core) [agent-harness, reliability, architecture]: 将恢复执行所需的历史与外部操作结果分别核对。续接用户决定时，保留原候选或待确认命题。工具结果未知时查证后再决定是否重试。
 
 ## Single-Source References
 
@@ -36,3 +36,5 @@
 - [systop 怎样回放间歇性性能故障？](https://unirain.github.io/llm-wiki-site/topics/systop-recorded-performance.json) (reference) [observability, debugging, systems]: systop 录制性能指标，回放时按索引跳转，将启用的事件触发日志对齐到同一时间轴。
 - [AuditAgent 怎样比较训练样本筛选与过程奖励？](https://unirain.github.io/llm-wiki-site/topics/auditagent-process-credit.json) (reference) [training, reasoning, evaluation]: 小红书审核团队报告了精筛样本的结果，并在同一精筛数据上比较终局奖励和 ASCA。
 - [Orca Bot 怎样在本地组织个人研发工作？](https://unirain.github.io/llm-wiki-site/topics/orca-local-assistant.json) (reference) [agent-harness, architecture, retrieval]: 个人案例将对话、工作区派活和待处理回执归到同一入口，正式知识与临时会话记忆分开保存。
+- [Qwen-SVG 如何在同一文件中组织动作、字幕和声音？](https://unirain.github.io/llm-wiki-site/topics/qwen-svg-multimodal-demo.json) (reference) [architecture, inference]: Qwen 团队在一个对白演示中用同一 SVG 文件保存画面、动画、字幕和音频表示，另用蝴蝶演示不同动作的关键帧分工。
+- [RedRSI-Serve 如何在推理调优中保护评测并缩短验证？](https://unirain.github.io/llm-wiki-site/topics/redrsi-serve-validation.json) (reference) [systems, inference, evaluation]: 小红书大模型基建部为可修改的推理引擎划定边界，将权重和评测框架设为只读，并报告了单轮测试时间对照。

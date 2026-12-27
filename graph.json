@@ -1,5 +1,5 @@
 {
-  "version": "3.0.5",
+  "version": "3.0.6",
   "nodes": [
     {
       "id": "check-evaluation",
@@ -70,7 +70,7 @@
       "id": "shadow-validation",
       "title": "用真实流量或真实变更做影子验证时，该和什么比较？",
       "category": "topic",
-      "tier": "supporting",
+      "tier": "core",
       "lifecycle": "draft",
       "tags": [
         "shadow-testing",
@@ -261,6 +261,29 @@
         "architecture",
         "retrieval"
       ]
+    },
+    {
+      "id": "qwen-svg-multimodal-demo",
+      "title": "Qwen-SVG 如何在同一文件中组织动作、字幕和声音？",
+      "category": "reference",
+      "tier": "peripheral",
+      "lifecycle": "draft",
+      "tags": [
+        "architecture",
+        "inference"
+      ]
+    },
+    {
+      "id": "redrsi-serve-validation",
+      "title": "RedRSI-Serve 如何在推理调优中保护评测并缩短验证？",
+      "category": "reference",
+      "tier": "peripheral",
+      "lifecycle": "draft",
+      "tags": [
+        "systems",
+        "inference",
+        "evaluation"
+      ]
     }
   ],
   "edges": [
@@ -287,6 +310,12 @@
       "to": "shadow-validation",
       "type": "extended_by",
       "reason": "评估流程页讨论复测时可见的证据是否一致，本页进一步说明如何在真实请求和代码变更中选择对照。"
+    },
+    {
+      "from": "check-evaluation",
+      "to": "redrsi-serve-validation",
+      "type": "extended_by",
+      "reason": "将评测独立性的要求落实为推理引擎调优时的只读评测框架和冻结参考。"
     },
     {
       "from": "isolate-gain",
@@ -419,6 +448,12 @@
       "to": "verify-outcome",
       "type": "extends",
       "reason": "恢复工作流把任务终点的独立核查用在重试决策上，先查外部操作结果，再决定是否重新提交。"
+    },
+    {
+      "from": "redrsi-serve-validation",
+      "to": "check-evaluation",
+      "type": "extends",
+      "reason": "将评测独立性的要求落实为推理引擎调优时的只读评测框架和冻结参考。"
     }
   ]
 }

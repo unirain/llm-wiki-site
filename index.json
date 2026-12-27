@@ -1,11 +1,11 @@
 {
   "schema": "wiki/index-v3",
-  "version": "3.0.5",
+  "version": "3.0.6",
   "pages": [
     {
       "slug": "check-evaluation",
       "title": "分数变好之前，怎样确认评估流程可信？",
-      "summary": "先用已知条件校验评估流程，再用独立证据或未见样本比较版本。",
+      "summary": "先用已知条件检验评估流程，再用独立证据或未见样本比较版本。用开发错例选优时，另查原先正确的任务是否退化。",
       "category": "topic",
       "tags": [
         "evaluation",
@@ -16,12 +16,12 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 7,
+      "sources_count": 9,
       "html": "index.html#check-evaluation",
       "json": "topics/check-evaluation.json",
-      "added": 2,
+      "added": 4,
       "corrected": 0,
-      "revised": 1
+      "revised": 0
     },
     {
       "slug": "isolate-gain",
@@ -47,7 +47,7 @@
     {
       "slug": "verify-outcome",
       "title": "修正了内部记录，怎样确认任务真的做得更好？",
-      "summary": "先区分中间状态和任务终点。跨系统任务还要核对最终记录由谁产生，操作是否在授权范围内。",
+      "summary": "先区分中间状态和任务终点。跨系统验收追踪最终记录及权限，交付验收还需覆盖用户实际使用条件。",
       "category": "topic",
       "tags": [
         "evaluation",
@@ -57,10 +57,10 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 9,
+      "sources_count": 11,
       "html": "index.html#verify-outcome",
       "json": "topics/verify-outcome.json",
-      "added": 0,
+      "added": 5,
       "corrected": 0,
       "revised": 0
     },
@@ -105,7 +105,7 @@
     {
       "slug": "shadow-validation",
       "title": "用真实流量或真实变更做影子验证时，该和什么比较？",
-      "summary": "验证 API 修复时，Anthropic 比较同类请求在两个版本上的差异出现频率。试用代码审查助手时，团队的实际决策可作为对照。",
+      "summary": "按验证问题选择对照。API 修复比较同类请求，代码审查试运行可对照团队决策，推荐调参在相同历史样本上比较候选与基线，再走线上对照。",
       "category": "topic",
       "tags": [
         "shadow-testing",
@@ -114,13 +114,13 @@
         "sdlc"
       ],
       "lifecycle": "draft",
-      "tier": "supporting",
-      "sources_count": 2,
+      "tier": "core",
+      "sources_count": 3,
       "html": "index.html#shadow-validation",
       "json": "topics/shadow-validation.json",
-      "added": 0,
+      "added": 2,
       "corrected": 0,
-      "revised": 0
+      "revised": 1
     },
     {
       "slug": "exfold-expert-budgets",
@@ -344,7 +344,7 @@
     {
       "slug": "agent-interruption-recovery",
       "title": "智能体暂停或中断后，如何恢复执行并核对外部结果？",
-      "summary": "得物选表恢复时沿用原会话并重跑节点。腾讯 WeClaw 的发布示例在响应丢失后先查远端状态。",
+      "summary": "将恢复执行所需的历史与外部操作结果分别核对。续接用户决定时，保留原候选或待确认命题。工具结果未知时查证后再决定是否重试。",
       "category": "topic",
       "tags": [
         "agent-harness",
@@ -353,12 +353,12 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 3,
+      "sources_count": 5,
       "html": "index.html#agent-interruption-recovery",
       "json": "topics/agent-interruption-recovery.json",
-      "added": 5,
+      "added": 3,
       "corrected": 0,
-      "revised": 0
+      "revised": 1
     },
     {
       "slug": "systop-recorded-performance",
@@ -375,7 +375,7 @@
       "sources_count": 1,
       "html": "index.html#systop-recorded-performance",
       "json": "topics/systop-recorded-performance.json",
-      "added": 2,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -394,7 +394,7 @@
       "sources_count": 1,
       "html": "index.html#auditagent-process-credit",
       "json": "topics/auditagent-process-credit.json",
-      "added": 2,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -413,6 +413,43 @@
       "sources_count": 1,
       "html": "index.html#orca-local-assistant",
       "json": "topics/orca-local-assistant.json",
+      "added": 0,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "qwen-svg-multimodal-demo",
+      "title": "Qwen-SVG 如何在同一文件中组织动作、字幕和声音？",
+      "summary": "Qwen 团队在一个对白演示中用同一 SVG 文件保存画面、动画、字幕和音频表示，另用蝴蝶演示不同动作的关键帧分工。",
+      "category": "reference",
+      "tags": [
+        "architecture",
+        "inference"
+      ],
+      "lifecycle": "draft",
+      "tier": "peripheral",
+      "sources_count": 1,
+      "html": "index.html#qwen-svg-multimodal-demo",
+      "json": "topics/qwen-svg-multimodal-demo.json",
+      "added": 2,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "redrsi-serve-validation",
+      "title": "RedRSI-Serve 如何在推理调优中保护评测并缩短验证？",
+      "summary": "小红书大模型基建部为可修改的推理引擎划定边界，将权重和评测框架设为只读，并报告了单轮测试时间对照。",
+      "category": "reference",
+      "tags": [
+        "systems",
+        "inference",
+        "evaluation"
+      ],
+      "lifecycle": "draft",
+      "tier": "peripheral",
+      "sources_count": 1,
+      "html": "index.html#redrsi-serve-validation",
+      "json": "topics/redrsi-serve-validation.json",
       "added": 2,
       "corrected": 0,
       "revised": 0
