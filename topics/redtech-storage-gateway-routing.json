@@ -1,0 +1,109 @@
+{
+  "version": "3.0.11",
+  "page": {
+    "slug": "redtech-storage-gateway-routing",
+    "title": "统一网关怎样处理存储位置与访问边界",
+    "summary": "小红书存储与数据库团队在 RedBaaS 中用统一后端入口连接底座，在多云存储网关中用融合访问衔接新旧存储。访问范围和回源条件随服务而定。",
+    "scope": "限于小红书存储与数据库团队 2026 年 11 月和 12 月披露的多云存储网关及 RedBaaS。前者关注迁移期间的读取，后者关注应用后端接入及社区小工具隔离。",
+    "category": "topic",
+    "tags": [
+      "architecture",
+      "systems",
+      "migration"
+    ],
+    "lifecycle": "draft",
+    "tier": "supporting",
+    "open_questions": [
+      "多云融合访问在增量迁移高峰期回源占比和尾延迟如何变化？",
+      "RedBaaS 社区侧按用户与工具分区时，热点工具的限流效果如何验证？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "redtech-storage-gateway-routing-1",
+        "kind": "fact",
+        "text": "小红书存储与数据库团队于 2026 年 12 月介绍的 RedBaaS 是连接 RedDB、PostgreSQL 和对象存储的后端服务层。",
+        "evidence": [
+          {
+            "source": "s60dfe91cbe61",
+            "locator": "导读，存储体系与 RedBaaS 的位置"
+          }
+        ]
+      },
+      {
+        "id": "redtech-storage-gateway-routing-2",
+        "kind": "fact",
+        "text": "RedBaaS 的社区小工具使用共享存储，数据按用户与工具的组合隔离。",
+        "evidence": [
+          {
+            "source": "s60dfe91cbe61",
+            "locator": "第 4 节，规模与成本"
+          }
+        ]
+      },
+      {
+        "id": "redtech-storage-gateway-routing-3",
+        "kind": "fact",
+        "text": "小红书存储与数据库团队 2026 年 11 月介绍的融合访问用路由和列表合并，让已切换入口的业务仍能访问迁移期间的新旧数据。",
+        "evidence": [
+          {
+            "source": "s54bc5b3e07e9",
+            "locator": "第 4 节，统一接入方式"
+          }
+        ]
+      },
+      {
+        "id": "redtech-storage-gateway-routing-4",
+        "kind": "fact",
+        "text": "该多云存储网关在迁移时会区分目标端明确返回对象不存在、请求超时和权限错误。后两种响应不会被判成对象不存在。",
+        "evidence": [
+          {
+            "source": "s54bc5b3e07e9",
+            "locator": "第 4.2 节，主动同步与镜像回源"
+          }
+        ]
+      },
+      {
+        "id": "redtech-storage-gateway-routing-5",
+        "kind": "synthesis",
+        "text": "两个案例都在访问层隐藏部分存储位置细节。RedBaaS 封装应用所用的存储底座，多云网关则在迁移期间协调新旧存储的位置与列表。",
+        "evidence": [
+          {
+            "source": "s60dfe91cbe61",
+            "locator": "导读，存储体系与 RedBaaS 的位置"
+          },
+          {
+            "source": "s54bc5b3e07e9",
+            "locator": "第 4 节，统一接入方式"
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "to": "agent-interruption-recovery",
+        "type": "related_to",
+        "reason": "工作流重试和迁移回源都以操作结果是否明确为前提。多云存储案例具体区分了对象不存在、超时和权限错误。"
+      }
+    ],
+    "related": [
+      "agent-interruption-recovery"
+    ]
+  },
+  "sources": [
+    {
+      "id": "s54bc5b3e07e9",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4OTc2MzczNg==&mid=2247497258&idx=1&sn=4a2127e667444ab3c6642a911bb65f8e",
+      "title": "拆解小红书存储底座 09｜多云存储网关在小红书的落地实践",
+      "publisher": "小红书技术REDtech",
+      "published": "2026-11-26"
+    },
+    {
+      "id": "s60dfe91cbe61",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4OTc2MzczNg==&mid=2247497274&idx=1&sn=5fe8f6d0d62e40bc3e3a7a8a53b138e2",
+      "title": "拆解小红书存储底座 10｜RedBaaS：小红书自研 AI 原生 BaaS 服务在企业内部和社区的设计与实践",
+      "publisher": "小红书技术REDtech",
+      "published": "2026-12-01"
+    }
+  ]
+}

@@ -1,10 +1,10 @@
 {
-  "version": "3.0.10",
+  "version": "3.0.11",
   "page": {
     "slug": "desktop-agent-feedback",
     "title": "桌面智能体如何取得动作后的界面反馈？",
     "summary": "截图循环可在执行后等待变化的新帧。采用连续桌面视频时，观察可与动作执行重叠。界面变化之后仍需核对预期结果。",
-    "scope": "限于得物桌面自动化案例及 Datawhale 2026 年 12 月对 Freefall、Skydive 的实现说明和发布转述。两篇 Datawhale 文章对 Skydive 的报道属于同一次发布。",
+    "scope": "限于得物桌面自动化案例及 Datawhale 2026 年 12 月对 Freefall、Skydive 的实现说明和发布转述。两篇 Datawhale 文章对 Skydive 的报道属于同一次发布。 另含同期 Flash 发布转述中的桌面权限和 OSWorld 成绩。",
     "category": "topic",
     "tags": [
       "agent-harness",
@@ -14,7 +14,8 @@
     "lifecycle": "draft",
     "tier": "core",
     "open_questions": [
-      "固定模型和桌面任务后，静态截图与连续视频对动作响应时延和完整任务成功率分别有何影响？"
+      "固定模型和桌面任务后，静态截图与连续视频对动作响应时延和完整任务成功率分别有何影响？",
+      "在统一的桌面自动化框架和动作权限下，Flash 两版本的 OSWorld 成绩差距能否复现？"
     ],
     "visibility": "public",
     "claims": [
@@ -65,8 +66,12 @@
       {
         "id": "desktop-agent-feedback-5",
         "kind": "synthesis",
-        "text": "可以按动作后取帧或连续视频组织桌面反馈。拿到新帧后，仍应检查与委托相关的可见结果，例如得物网盘示例用日期、名称与内容确认目标文件。",
+        "text": "桌面反馈可在动作之后取帧，也可采用连续视频。观察和动作可能依赖不同系统权限，例如该版 DeepSeek Harness 在 macOS 上分别申请读取画面和点击输入的权限。获取新帧之后，仍应核对与委托相关的结果，例如得物网盘示例中的目标文件日期、名称和内容。",
         "evidence": [
+          {
+            "source": "sa0b8062484a2",
+            "locator": "方法一，第 2 步，Mac 系统权限"
+          },
           {
             "source": "s99db677c2d4b",
             "locator": "第三节，Freefall 如何处理截图，帧环段"
@@ -82,6 +87,28 @@
           {
             "source": "s143ce98b5aaf",
             "locator": "第五部分，总结中的结果核验"
+          }
+        ]
+      },
+      {
+        "id": "desktop-agent-feedback-6",
+        "kind": "fact",
+        "text": "Datawhale 2026 年 12 月转述的发布数据中，DeepSeek Flash 1214 版在 OSWorld V2.1 上得 83.3，1017 版得 74.9。",
+        "evidence": [
+          {
+            "source": "sa0b8062484a2",
+            "locator": "发布段，比较 1017 和 1214 版本"
+          }
+        ]
+      },
+      {
+        "id": "desktop-agent-feedback-7",
+        "kind": "fact",
+        "text": "Datawhale 当时记录的 macOS 版 DeepSeek Harness 配置中，辅助功能权限供点击和输入使用，屏幕录制权限供读取应用画面使用。",
+        "evidence": [
+          {
+            "source": "sa0b8062484a2",
+            "locator": "方法一，第 2 步，Mac 系统权限"
           }
         ]
       }
@@ -118,6 +145,13 @@
       "title": "这是一篇把\"Computer Use\"讲明白的科普级综述！",
       "publisher": "Datawhale",
       "published": "2026-12-16"
+    },
+    {
+      "id": "sa0b8062484a2",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247731620&idx=1&sn=1477339d96c883dea5d53d2f7785d4ce",
+      "title": "刚刚！DeepSeek重磅更新，秒变控制电脑神器！（附教程）",
+      "publisher": "Datawhale",
+      "published": "2026-12-14"
     }
   ]
 }

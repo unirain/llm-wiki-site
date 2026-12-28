@@ -1,0 +1,55 @@
+{
+  "version": "3.0.11",
+  "page": {
+    "slug": "polygen-mesh-topology-release",
+    "title": "腾讯混元 PolyGen 3.0 网格拓扑案例",
+    "summary": "腾讯混元 3D 发布材料比较了五组样例中的四边面比例，并展示了由多个高面数网格组成的场景。",
+    "scope": "限于腾讯技术工程 2026 年 12 月发布的 PolyGen 3.0 网格样例对照和展示场景。四边面占比为发布方报告的小样本结果。",
+    "category": "reference",
+    "tags": [
+      "evaluation",
+      "tooling"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "在未展示的新样本上复测时，两版模型的四边面占比与关节变形误差分别如何分布？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "polygen-mesh-topology-release-1",
+        "kind": "fact",
+        "text": "腾讯混元 3D 的五组发布样例中，PolyGen 3.0 的平均四边面比例为 88.6％，旧版为 58.7％。",
+        "evidence": [
+          {
+            "source": "s26cee2f93b0a",
+            "locator": "美术级布线，五组案例的四边面比例"
+          }
+        ]
+      },
+      {
+        "id": "polygen-mesh-topology-release-2",
+        "kind": "fact",
+        "text": "腾讯混元 3D 发布材料的展示场景由多个单件六万面的生成网格组成。",
+        "evidence": [
+          {
+            "source": "s26cee2f93b0a",
+            "locator": "六万面上限，展示场景图注"
+          }
+        ]
+      }
+    ],
+    "links": [],
+    "related": []
+  },
+  "sources": [
+    {
+      "id": "s26cee2f93b0a",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649810137&idx=1&sn=ab461531eaab5c72de0bdfa92fa2e3e6",
+      "title": "Hy3D PolyGen 3.0 上线，一键直出美术级低模",
+      "publisher": "腾讯技术工程",
+      "published": "2026-12-09"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "schema": "wiki/index-v3",
-  "version": "3.0.10",
+  "version": "3.0.11",
   "pages": [
     {
       "slug": "check-evaluation",
@@ -16,12 +16,12 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 14,
+      "sources_count": 15,
       "html": "index.html#check-evaluation",
       "json": "topics/check-evaluation.json",
-      "added": 0,
+      "added": 2,
       "corrected": 0,
-      "revised": 0
+      "revised": 1
     },
     {
       "slug": "isolate-gain",
@@ -40,9 +40,9 @@
       "sources_count": 9,
       "html": "index.html#isolate-gain",
       "json": "topics/isolate-gain.json",
-      "added": 1,
+      "added": 0,
       "corrected": 0,
-      "revised": 1
+      "revised": 0
     },
     {
       "slug": "verify-outcome",
@@ -57,12 +57,12 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 15,
+      "sources_count": 16,
       "html": "index.html#verify-outcome",
       "json": "topics/verify-outcome.json",
-      "added": 0,
+      "added": 1,
       "corrected": 0,
-      "revised": 0
+      "revised": 1
     },
     {
       "slug": "repeat-success",
@@ -208,10 +208,10 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 7,
+      "sources_count": 10,
       "html": "index.html#agent-task-isolation",
       "json": "topics/agent-task-isolation.json",
-      "added": 2,
+      "added": 4,
       "corrected": 0,
       "revised": 1
     },
@@ -283,9 +283,9 @@
       "sources_count": 4,
       "html": "index.html#metric-source-routing",
       "json": "topics/metric-source-routing.json",
-      "added": 2,
+      "added": 0,
       "corrected": 0,
-      "revised": 1
+      "revised": 0
     },
     {
       "slug": "live-compact",
@@ -353,10 +353,10 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 6,
+      "sources_count": 7,
       "html": "index.html#agent-interruption-recovery",
       "json": "topics/agent-interruption-recovery.json",
-      "added": 0,
+      "added": 2,
       "corrected": 0,
       "revised": 0
     },
@@ -578,7 +578,7 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 4,
+      "sources_count": 6,
       "html": "index.html#agent-knowledge-maintenance",
       "json": "topics/agent-knowledge-maintenance.json",
       "added": 2,
@@ -597,12 +597,12 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 3,
+      "sources_count": 4,
       "html": "index.html#desktop-agent-feedback",
       "json": "topics/desktop-agent-feedback.json",
-      "added": 0,
+      "added": 2,
       "corrected": 0,
-      "revised": 0
+      "revised": 1
     },
     {
       "slug": "tencent-ad-code-retirement",
@@ -656,7 +656,7 @@
       "sources_count": 1,
       "html": "index.html#gcore-training-stack",
       "json": "topics/gcore-training-stack.json",
-      "added": 2,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -675,6 +675,61 @@
       "sources_count": 1,
       "html": "index.html#nebula-distributed-pic",
       "json": "topics/nebula-distributed-pic.json",
+      "added": 0,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "redtech-storage-gateway-routing",
+      "title": "统一网关怎样处理存储位置与访问边界",
+      "summary": "小红书存储与数据库团队在 RedBaaS 中用统一后端入口连接底座，在多云存储网关中用融合访问衔接新旧存储。访问范围和回源条件随服务而定。",
+      "category": "topic",
+      "tags": [
+        "architecture",
+        "systems",
+        "migration"
+      ],
+      "lifecycle": "draft",
+      "tier": "supporting",
+      "sources_count": 2,
+      "html": "index.html#redtech-storage-gateway-routing",
+      "json": "topics/redtech-storage-gateway-routing.json",
+      "added": 5,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "model-cold-start-phase-timing",
+      "title": "7B 模型服务冷启动的分段计时",
+      "summary": "阿里技术刊载的 7B 模型服务案例报告了从启动准备到首次回答的分段计时。该组组合优化将完整流程耗时从 43.12 秒降到 11.74 秒。",
+      "category": "reference",
+      "tags": [
+        "systems",
+        "inference"
+      ],
+      "lifecycle": "draft",
+      "tier": "peripheral",
+      "sources_count": 1,
+      "html": "index.html#model-cold-start-phase-timing",
+      "json": "topics/model-cold-start-phase-timing.json",
+      "added": 2,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "polygen-mesh-topology-release",
+      "title": "腾讯混元 PolyGen 3.0 网格拓扑案例",
+      "summary": "腾讯混元 3D 发布材料比较了五组样例中的四边面比例，并展示了由多个高面数网格组成的场景。",
+      "category": "reference",
+      "tags": [
+        "evaluation",
+        "tooling"
+      ],
+      "lifecycle": "draft",
+      "tier": "peripheral",
+      "sources_count": 1,
+      "html": "index.html#polygen-mesh-topology-release",
+      "json": "topics/polygen-mesh-topology-release.json",
       "added": 2,
       "corrected": 0,
       "revised": 0

@@ -1,5 +1,5 @@
 {
-  "version": "3.0.10",
+  "version": "3.0.11",
   "nodes": [
     {
       "id": "check-evaluation",
@@ -425,6 +425,40 @@
         "systems",
         "architecture"
       ]
+    },
+    {
+      "id": "redtech-storage-gateway-routing",
+      "title": "统一网关怎样处理存储位置与访问边界",
+      "category": "topic",
+      "tier": "supporting",
+      "lifecycle": "draft",
+      "tags": [
+        "architecture",
+        "systems",
+        "migration"
+      ]
+    },
+    {
+      "id": "model-cold-start-phase-timing",
+      "title": "7B 模型服务冷启动的分段计时",
+      "category": "reference",
+      "tier": "peripheral",
+      "lifecycle": "draft",
+      "tags": [
+        "systems",
+        "inference"
+      ]
+    },
+    {
+      "id": "polygen-mesh-topology-release",
+      "title": "腾讯混元 PolyGen 3.0 网格拓扑案例",
+      "category": "reference",
+      "tier": "peripheral",
+      "lifecycle": "draft",
+      "tags": [
+        "evaluation",
+        "tooling"
+      ]
     }
   ],
   "edges": [
@@ -609,6 +643,12 @@
       "reason": "恢复工作流把任务终点的独立核查用在重试决策上，先查外部操作结果，再决定是否重新提交。"
     },
     {
+      "from": "agent-interruption-recovery",
+      "to": "redtech-storage-gateway-routing",
+      "type": "related_to",
+      "reason": "工作流重试和迁移回源都以操作结果是否明确为前提。多云存储案例具体区分了对象不存在、超时和权限错误。"
+    },
+    {
       "from": "orca-local-assistant",
       "to": "agent-knowledge-maintenance",
       "type": "related_to",
@@ -643,6 +683,12 @@
       "to": "verify-outcome",
       "type": "uses",
       "reason": "动作后的新界面提供核查依据，任务是否完成还取决于事先定义的终态。"
+    },
+    {
+      "from": "redtech-storage-gateway-routing",
+      "to": "agent-interruption-recovery",
+      "type": "related_to",
+      "reason": "工作流重试和迁移回源都以操作结果是否明确为前提。多云存储案例具体区分了对象不存在、超时和权限错误。"
     }
   ]
 }

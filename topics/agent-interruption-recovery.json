@@ -1,10 +1,10 @@
 {
-  "version": "3.0.10",
+  "version": "3.0.11",
   "page": {
     "slug": "agent-interruption-recovery",
     "title": "智能体暂停或中断后，如何恢复执行并核对外部结果？",
     "summary": "分别核对会话记录、等待回应的事项、执行进度和外部结果。具备检查点的流程可按记录续跑，工具结果未知时先查证再决定是否重试。",
-    "scope": "涵盖得物 Text2SQL 人工选表、腾讯 WeClaw 发布示例、小红书投递超时、DeepSeek Harness 源码解析和多轮归属状态案例。另含小红书 Leto 服务切换时的会话重建与检查点续跑。",
+    "scope": "涵盖得物 Text2SQL 人工选表、腾讯 WeClaw 发布示例、小红书投递超时、DeepSeek Harness 源码解析和多轮归属状态案例。另含小红书 Leto 服务切换时的会话重建与检查点续跑。 得物巡检材料另讨论共享看板的租约接管设计。",
     "category": "topic",
     "tags": [
       "agent-harness",
@@ -16,7 +16,7 @@
     "open_questions": [
       "原候选快照过期后，恢复流程有多少次需要用户重新选表？",
       "注入外部操作成功但客户端超时的故障时，远端状态可查和暂不可查两组各产生多少次重复操作？",
-      "Leto 切换执行者时，流程版本不兼容的任务会以何种状态结束，待处理操作如何对账？"
+      "巡检看板的工作智能体中断后，等待租约到期对完工时延和重复提交分别有多大影响？"
     ],
     "visibility": "public",
     "claims": [
@@ -153,6 +153,32 @@
             "locator": "第3节，上下文与状态，会话事件和图进度段"
           }
         ]
+      },
+      {
+        "id": "agent-interruption-recovery-11",
+        "kind": "fact",
+        "text": "得物技术的中间件巡检演进方案让其他工作智能体在中断任务的租约到期后接手未完成批次。",
+        "evidence": [
+          {
+            "source": "s30b5489137a6",
+            "locator": "第 5 节，组件巡检的任务看板方案"
+          }
+        ]
+      },
+      {
+        "id": "agent-interruption-recovery-12",
+        "kind": "synthesis",
+        "text": "会话中断可按持久化进度定位续跑点。对于已拆分并登记的并行批次，得物巡检方案另用租约到期移交未完成的批次。",
+        "evidence": [
+          {
+            "source": "s30b5489137a6",
+            "locator": "第 5 节，组件巡检的任务看板方案"
+          },
+          {
+            "source": "sb66751ae4123",
+            "locator": "第六节，会话状态与恢复边界，推理服务发布中断示例"
+          }
+        ]
       }
     ],
     "links": [
@@ -160,10 +186,16 @@
         "to": "verify-outcome",
         "type": "extends",
         "reason": "恢复工作流把任务终点的独立核查用在重试决策上，先查外部操作结果，再决定是否重新提交。"
+      },
+      {
+        "to": "redtech-storage-gateway-routing",
+        "type": "related_to",
+        "reason": "工作流重试和迁移回源都以操作结果是否明确为前提。多云存储案例具体区分了对象不存在、超时和权限错误。"
       }
     ],
     "related": [
-      "verify-outcome"
+      "verify-outcome",
+      "redtech-storage-gateway-routing"
     ]
   },
   "sources": [
@@ -173,6 +205,13 @@
       "title": "得物 Text2SQL 的 HITL 实战：从一次选表看暂停与恢复",
       "publisher": "得物技术",
       "published": "2026-12-09"
+    },
+    {
+      "id": "s30b5489137a6",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkxNTE3ODU0NA==&mid=2247547547&idx=1&sn=29d59aedf6f185f365e2c214889fc01f",
+      "title": "多 Agent 架构的三次反转：从中心调度到自驱协作｜得物技术",
+      "publisher": "得物技术",
+      "published": "2026-11-04"
     },
     {
       "id": "s7449779a3699",

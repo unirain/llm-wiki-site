@@ -1,5 +1,5 @@
 {
-  "version": "3.0.10",
+  "version": "3.0.11",
   "changes": [
     {
       "version": "1.0.0",
@@ -592,6 +592,73 @@
         "agent-task-isolation-5"
       ],
       "promoted": []
+    },
+    {
+      "version": "3.0.11",
+      "date": "2026-12-28",
+      "event": "daily",
+      "sources": [
+        "s60dfe91cbe61",
+        "sa0b8062484a2",
+        "sd539c6a04012",
+        "s26cee2f93b0a",
+        "s2826ca393d2b",
+        "s54bc5b3e07e9",
+        "s36ab3a71cf50",
+        "sb1931e834953",
+        "sd1f35347d7fb",
+        "s30b5489137a6"
+      ],
+      "pages": [
+        "agent-interruption-recovery",
+        "agent-knowledge-maintenance",
+        "agent-task-isolation",
+        "check-evaluation",
+        "desktop-agent-feedback",
+        "model-cold-start-phase-timing",
+        "polygen-mesh-topology-release",
+        "redtech-storage-gateway-routing",
+        "verify-outcome"
+      ],
+      "created": [
+        "redtech-storage-gateway-routing",
+        "model-cold-start-phase-timing",
+        "polygen-mesh-topology-release"
+      ],
+      "claims": 22,
+      "claim_ids": [
+        "check-evaluation-32",
+        "check-evaluation-33",
+        "desktop-agent-feedback-6",
+        "desktop-agent-feedback-7",
+        "agent-task-isolation-11",
+        "agent-task-isolation-12",
+        "agent-task-isolation-13",
+        "agent-task-isolation-14",
+        "agent-interruption-recovery-11",
+        "agent-interruption-recovery-12",
+        "verify-outcome-26",
+        "agent-knowledge-maintenance-8",
+        "agent-knowledge-maintenance-9",
+        "redtech-storage-gateway-routing-1",
+        "redtech-storage-gateway-routing-2",
+        "redtech-storage-gateway-routing-3",
+        "redtech-storage-gateway-routing-4",
+        "redtech-storage-gateway-routing-5",
+        "model-cold-start-phase-timing-1",
+        "model-cold-start-phase-timing-2",
+        "polygen-mesh-topology-release-1",
+        "polygen-mesh-topology-release-2"
+      ],
+      "corrected": [],
+      "revised": [
+        "check-evaluation-15",
+        "desktop-agent-feedback-5",
+        "agent-task-isolation-5",
+        "verify-outcome-1",
+        "agent-knowledge-maintenance-5"
+      ],
+      "promoted": []
     }
   ],
   "corrections": [
@@ -922,6 +989,61 @@
     },
     {
       "id": "agent-task-isolation",
+      "date": "2026-12-28",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "check-evaluation-15",
+      "date": "2026-12-28",
+      "reason": "补充得物压测平台的固定工具证据做法，保留回放覆盖范围和运行态验收边界。"
+    },
+    {
+      "id": "check-evaluation",
+      "date": "2026-12-28",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "desktop-agent-feedback-5",
+      "date": "2026-12-28",
+      "reason": "把桌面反馈取得的前提与执行后的结果验收写进同一判断。"
+    },
+    {
+      "id": "desktop-agent-feedback",
+      "date": "2026-12-28",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "agent-task-isolation-5",
+      "date": "2026-12-28",
+      "reason": "结合链式委托的设计建议，明确子任务授权范围与工具执行限制各自需要落实。"
+    },
+    {
+      "id": "agent-task-isolation",
+      "date": "2026-12-28",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "agent-interruption-recovery",
+      "date": "2026-12-28",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "verify-outcome-1",
+      "date": "2026-12-28",
+      "reason": "将可由程序判定的投放前约束纳入验收判断，保留各类任务的验收依据。"
+    },
+    {
+      "id": "verify-outcome",
+      "date": "2026-12-28",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "agent-knowledge-maintenance-5",
+      "date": "2026-12-28",
+      "reason": "加入持续任务中识别候选规则的办法，保留确认与版本追溯两道维护环节。"
+    },
+    {
+      "id": "agent-knowledge-maintenance",
       "date": "2026-12-28",
       "reason": "随增量证据重新编译scope"
     }

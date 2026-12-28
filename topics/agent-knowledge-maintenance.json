@@ -1,10 +1,10 @@
 {
-  "version": "3.0.10",
+  "version": "3.0.11",
   "page": {
     "slug": "agent-knowledge-maintenance",
     "title": "研发团队如何维护可跨会话与执行工具复用的知识？",
     "summary": "把可复用知识与临时会话分开维护。提炼和复核候选时固定证据版本，确认规则变更后保留旧记录的替换关系。",
-    "scope": "涵盖 2026 年 11 月得物 Akashic、同年 12 月淘天集团交易业务技术团队的跨工具协作，以及 Octop Memory 的研发记忆维护与固定题库回归。",
+    "scope": "涵盖 2026 年 11 月得物 Akashic、同年 12 月淘天集团交易业务技术团队的跨工具协作，以及 Octop Memory 的研发记忆维护与固定题库回归。 包含同年 12 月持续任务的反馈升级示例及软件概念一致性观点。",
     "category": "topic",
     "tags": [
       "agent-memory",
@@ -16,7 +16,7 @@
     "open_questions": [
       "为同一批跨仓研发任务启用团队知识前后，重复解释业务背景的轮次有何变化？",
       "对同一批候选做双人复核时，固定证据版本能减少多少由基线变动产生的分歧？",
-      "固定题库外，历史约定与现行约定被同时召回时，选中失效版本的比例是多少？"
+      "以重复驳回为升级信号时，经人工确认写入的规则在下一批任务中能减少多少同类返工？"
     ],
     "visibility": "public",
     "claims": [
@@ -67,8 +67,12 @@
       {
         "id": "agent-knowledge-maintenance-5",
         "kind": "synthesis",
-        "text": "跨工具复用的业务规则可独立维护，临时会话与正式知识可分开索引。从会话提炼候选时，可按得物案例固定提炼和复核使用的会话、源码和知识版本。规则变更获确认后，可按 Octop Memory 案例另存新记录并停用旧记录，保留版本演进供追溯。",
+        "text": "将可跨工具复用的业务约定与临时会话分开维护。从会话提炼候选时，可按得物案例固定提炼和复核使用的证据版本。持续任务中的重复驳回可以作为发现候选规则的信号，是否通用仍需确认。规则变更确认后，可按 Octop Memory 的做法保存新记录并停用旧记录。",
         "evidence": [
+          {
+            "source": "s36ab3a71cf50",
+            "locator": "第 1 节，编辑反馈写入规则的示例"
+          },
           {
             "source": "se942c5448c78",
             "locator": "第 2.2 节，记忆治理与变更，追加及停用旧卡段"
@@ -108,6 +112,28 @@
             "locator": "第 3 节，消融对比数据，测试说明段"
           }
         ]
+      },
+      {
+        "id": "agent-knowledge-maintenance-8",
+        "kind": "fact",
+        "text": "Datawhale 给出的持续任务流程示例把同一问题两次遭到驳回作为记录长期规则的触发条件。",
+        "evidence": [
+          {
+            "source": "s36ab3a71cf50",
+            "locator": "第 1 节，编辑反馈写入规则的示例"
+          }
+        ]
+      },
+      {
+        "id": "agent-knowledge-maintenance-9",
+        "kind": "fact",
+        "text": "腾讯技术工程刊载的评论用概念完整性解释统一设计约定，主张不同模块遇到同类问题时采用一致的处理方式。",
+        "evidence": [
+          {
+            "source": "sd1f35347d7fb",
+            "locator": "定律三，概念完整性，统一解法段"
+          }
+        ]
       }
     ],
     "links": [
@@ -130,11 +156,25 @@
       "published": "2026-12-02"
     },
     {
+      "id": "s36ab3a71cf50",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247731581&idx=1&sn=035c333efabfe7100c654df11cf997fa",
+      "title": "让 Agent 持续做好一件事，实操指南来了！",
+      "publisher": "Datawhale",
+      "published": "2026-12-13"
+    },
+    {
       "id": "s8ca4cb1e9005",
       "url": "https://mp.weixin.qq.com/s?__biz=MzkxNTE3ODU0NA==&mid=2247547753&idx=1&sn=cb228982ab9aa9a11b41ef7523b1e460",
       "title": "从研发经验到团队知识：Akashic知识工程实践｜得物技术",
       "publisher": "得物技术",
       "published": "2026-11-18"
+    },
+    {
+      "id": "sd1f35347d7fb",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649810115&idx=1&sn=fb3cf27ceb545db353d495b50e8a1380",
+      "title": "AI时代的《人月神话》",
+      "publisher": "腾讯技术工程",
+      "published": "2026-12-08"
     },
     {
       "id": "sd40309adf240",

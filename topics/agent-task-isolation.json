@@ -1,10 +1,10 @@
 {
-  "version": "3.0.10",
+  "version": "3.0.11",
   "page": {
     "slug": "agent-task-isolation",
     "title": "何时拆分智能体任务，怎样限制子任务的上下文与权限？",
     "summary": "以实测串行耗时作为拆分依据之一。拆分后用独立上下文和受限的运行权限约束子任务。",
-    "scope": "覆盖通用智能体架构建议、最小脚手架演示、前端需求交付、个人审阅工作流和只读代码评审事故。另含 2026 年 12 月 DeepSeek Harness 源码解析中的逐步工具约束。",
+    "scope": "覆盖通用智能体架构建议、最小脚手架演示、前端需求交付、个人审阅工作流和只读代码评审事故。另含 2026 年 12 月 DeepSeek Harness 源码解析中的逐步工具约束。 另含得物中间件巡检的共享任务状态设计和阿里技术对委托权限的建议。",
     "category": "topic",
     "tags": [
       "agent-harness",
@@ -16,7 +16,7 @@
     "open_questions": [
       "对同一批无强依赖的任务，计入交接与重试开销后，并行执行能节省多少时间？",
       "子任务只需查询时，能否覆盖其所有工具调用入口并验证写操作均被拒绝？",
-      "固定需求与成品后，隐藏前序讨论会使独立审阅员多发现或少发现多少项真实问题？"
+      "在模拟多跳委托中，子任务结束或租期届满后，原先许可的工具操作能否被统一拒绝？"
     ],
     "visibility": "public",
     "claims": [
@@ -67,8 +67,12 @@
       {
         "id": "agent-task-isolation-5",
         "kind": "synthesis",
-        "text": "父任务可为独立工作划分上下文，独立审阅可只给原始需求和成品。权限隔离还需检查执行边界。DeepSeek Harness 的解析给出一个做法，即从当步作用域筛出工具，并用同一集合生成模型可见定义和约束执行。只读任务还需检查实际操作记录和受保护目录的状态。",
+        "text": "为独立工作划分上下文，独立审阅可只提供原始需求和成品。对受委托的子任务，可按任务缩小授权范围，并检查执行入口是否落实这一边界。DeepSeek Harness 源码解析展示了用同一作用域下的工具集合同时定义模型可见工具并约束实际执行的做法。只读任务可再核对操作记录和受保护目录的状态。",
         "evidence": [
+          {
+            "source": "sb1931e834953",
+            "locator": "执行可约束，链式委托小节"
+          },
           {
             "source": "s5d6e6610a730",
             "locator": "第 3 节，定工具，只读工具集合与执行白名单段"
@@ -157,6 +161,50 @@
             "locator": "第 7 节，工具从哪来，四层架构补充说明"
           }
         ]
+      },
+      {
+        "id": "agent-task-isolation-11",
+        "kind": "fact",
+        "text": "阿里技术 2026 年 11 月刊载的设计建议主张，主智能体向子智能体委托任务时应进一步缩小权限范围。",
+        "evidence": [
+          {
+            "source": "sb1931e834953",
+            "locator": "执行可约束，链式委托小节"
+          }
+        ]
+      },
+      {
+        "id": "agent-task-isolation-12",
+        "kind": "fact",
+        "text": "同一材料建议按场景为智能体发放限定范围、有到期时间的令牌。",
+        "evidence": [
+          {
+            "source": "sb1931e834953",
+            "locator": "边界可信任，动态令牌小节"
+          }
+        ]
+      },
+      {
+        "id": "agent-task-isolation-13",
+        "kind": "fact",
+        "text": "腾讯技术工程 2026 年 12 月刊载的《人月神话》评论提出，拆得开的工作才适合交给多个智能体并行推进。",
+        "evidence": [
+          {
+            "source": "sd1f35347d7fb",
+            "locator": "定律一，加人搞不定，智能体的串行依赖段"
+          }
+        ]
+      },
+      {
+        "id": "agent-task-isolation-14",
+        "kind": "fact",
+        "text": "得物技术 2026 年 11 月的多智能体架构文章用中间件巡检解释共享看板。巡检单元发布分析任务，工作智能体从看板领取可执行的任务。",
+        "evidence": [
+          {
+            "source": "s30b5489137a6",
+            "locator": "第 5 节，组件巡检的共享看板分工"
+          }
+        ]
       }
     ],
     "links": [
@@ -177,6 +225,13 @@
       "title": "边界比能力更早决定 Agent 的成败",
       "publisher": "腾讯技术工程",
       "published": "2026-12-25"
+    },
+    {
+      "id": "s30b5489137a6",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkxNTE3ODU0NA==&mid=2247547547&idx=1&sn=29d59aedf6f185f365e2c214889fc01f",
+      "title": "多 Agent 架构的三次反转：从中心调度到自驱协作｜得物技术",
+      "publisher": "得物技术",
+      "published": "2026-11-04"
     },
     {
       "id": "s5d6e6610a730",
@@ -207,6 +262,13 @@
       "published": "2026-12-24"
     },
     {
+      "id": "sb1931e834953",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247512957&idx=1&sn=e018f76617777f9304e13650b3381024",
+      "title": "智能体身份与授权：智能体生态的信任底座",
+      "publisher": "阿里技术",
+      "published": "2026-11-26"
+    },
+    {
       "id": "sc398914c5038",
       "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247731930&idx=1&sn=93acdcc8ff1ffd3b87e3ebbd7a071a4c",
       "title": "我把DeepSeek、Qwen、GLM编成了一支 AI 团队，小白教程来了！",
@@ -219,6 +281,13 @@
       "title": "小红书推荐系统潮汐计算 Agent：让闲置算力持续创造业务价值",
       "publisher": "小红书技术REDtech",
       "published": "2026-12-22"
+    },
+    {
+      "id": "sd1f35347d7fb",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649810115&idx=1&sn=fb3cf27ceb545db353d495b50e8a1380",
+      "title": "AI时代的《人月神话》",
+      "publisher": "腾讯技术工程",
+      "published": "2026-12-08"
     }
   ]
 }

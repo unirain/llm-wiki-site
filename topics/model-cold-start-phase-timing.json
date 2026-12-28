@@ -1,0 +1,56 @@
+{
+  "version": "3.0.11",
+  "page": {
+    "slug": "model-cold-start-phase-timing",
+    "title": "7B 模型服务冷启动的分段计时",
+    "summary": "阿里技术刊载的 7B 模型服务案例报告了从启动准备到首次回答的分段计时。该组组合优化将完整流程耗时从 43.12 秒降到 11.74 秒。",
+    "scope": "限于阿里技术 2026 年 11 月刊载的 7B 模型服务正文表及该表的优化前后对照。",
+    "category": "reference",
+    "tags": [
+      "systems",
+      "inference"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "相同优化在冷文件页条件下各阶段分别耗时多久？",
+      "延后导入与并行初始化各自减少了多少启动耗时？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "model-cold-start-phase-timing-1",
+        "kind": "fact",
+        "text": "阿里技术所刊 7B 服务案例的分段计时表中，启动准备从 29.11 秒降到 3.36 秒。",
+        "evidence": [
+          {
+            "source": "sd539c6a04012",
+            "locator": "正文计时表，启动准备行"
+          }
+        ]
+      },
+      {
+        "id": "model-cold-start-phase-timing-2",
+        "kind": "fact",
+        "text": "该案例的完整冷启动流程耗时由 43.12 秒缩短至 11.74 秒。",
+        "evidence": [
+          {
+            "source": "sd539c6a04012",
+            "locator": "正文计时表，完整流程行"
+          }
+        ]
+      }
+    ],
+    "links": [],
+    "related": []
+  },
+  "sources": [
+    {
+      "id": "sd539c6a04012",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247512965&idx=1&sn=586669b4c9bf2dd547b6766a6953e1a9",
+      "title": "一个 7B 模型服务冷启动要 2 分半，我们把它压进了 12 秒",
+      "publisher": "阿里技术",
+      "published": "2026-11-27"
+    }
+  ]
+}
