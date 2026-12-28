@@ -1,10 +1,10 @@
 {
-  "version": "3.0.11",
+  "version": "3.0.12",
   "page": {
     "slug": "verify-outcome",
     "title": "修正了内部记录，怎样确认任务真的做得更好？",
     "summary": "先区分中间状态和任务终点。跨系统验收追踪最终记录及权限，交付验收还需覆盖用户实际使用条件。",
-    "scope": "覆盖记忆纠错、研发运维、训练泛化、模拟委托、夜间任务、无障碍，以及浏览器和移动端交互任务的终态验收。另含淘天营销质量团队 2026 年双11的优惠预演与覆盖判定。 另含长期目标的广告投放前校验示例。",
+    "scope": "覆盖记忆纠错、研发运维、训练泛化、模拟委托、夜间任务、无障碍，以及浏览器和移动端交互任务。含淘天 2026 年双11优惠预演、TaoDesign 设计验收及长期目标的广告投放前校验。",
     "category": "topic",
     "tags": [
       "evaluation",
@@ -17,7 +17,7 @@
     "open_questions": [
       "在退款已发起但尚未入账的测试中，智能体有多少次提前报告到账？",
       "在得物门禁记录中，请求到达后有多少结果未落库或无法从原入口复跑？",
-      "采用投放前程序校验后，找不到有效优惠对应记录的广告拦截率是多少？"
+      "在同一批设计变更中，逐条触发空态、异常态和流转路径能发现多少静态视觉检查漏掉的问题？"
     ],
     "visibility": "public",
     "claims": [
@@ -366,6 +366,43 @@
             "locator": "第 3 节，广告目标的验收约束"
           }
         ]
+      },
+      {
+        "id": "verify-outcome-27",
+        "kind": "fact",
+        "text": "淘天体验设计团队在 2026 年 11 月的 TaoDesign 案例中，用节点和边记录商家界面不同页面及状态之间的跳转。",
+        "evidence": [
+          {
+            "source": "s2978fdc299ac",
+            "locator": "让设计上下文成为需求交付链条上的共同依据，用图结构与节点批注表达上下文"
+          }
+        ]
+      },
+      {
+        "id": "verify-outcome-28",
+        "kind": "fact",
+        "text": "该团队描述的设计验收同时核对视觉还原、状态触发、页面流转和异常处理。",
+        "evidence": [
+          {
+            "source": "s2978fdc299ac",
+            "locator": "让设计上下文成为需求交付链条上的共同依据，设计验收段"
+          }
+        ]
+      },
+      {
+        "id": "verify-outcome-29",
+        "kind": "synthesis",
+        "text": "交互需求的验收可以沿状态分支核对用户可见结果。TaoDesign 检查触发条件及跳转路径，淘天营销优惠预演在下单环节继续检查订单金额和优惠分配。",
+        "evidence": [
+          {
+            "source": "s2978fdc299ac",
+            "locator": "让设计上下文成为需求交付链条上的共同依据，设计验收段"
+          },
+          {
+            "source": "se63b4a3f9e68",
+            "locator": "用一条多商品用例，把模型输出串起来，执行与校验段"
+          }
+        ]
       }
     ],
     "links": [
@@ -408,6 +445,11 @@
         "to": "desktop-agent-feedback",
         "type": "used_by",
         "reason": "动作后的新界面提供核查依据，任务是否完成还取决于事先定义的终态。"
+      },
+      {
+        "to": "three-d-code-factory-validation",
+        "type": "related_to",
+        "reason": "该管线通过实际操作前后的状态变化判定三维场景交互是否生效，对应任务终态验收。"
       }
     ],
     "related": [
@@ -418,7 +460,8 @@
       "agent-task-isolation",
       "agent-interruption-recovery",
       "typed-agent-decisions",
-      "desktop-agent-feedback"
+      "desktop-agent-feedback",
+      "three-d-code-factory-validation"
     ]
   },
   "sources": [
@@ -476,6 +519,13 @@
       "title": "Computer Use与Browser Use：揭秘Agent如何操作电脑和浏览器｜得物技术",
       "publisher": "得物技术",
       "published": "2026-11-25"
+    },
+    {
+      "id": "s2978fdc299ac",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzAxNDEwNjk5OQ==&mid=2650547166&idx=1&sn=bde8139cdeb253d696b9aa289b06ac96",
+      "title": "当设计经验开始自我进化：TaoDesign 的探索与实践",
+      "publisher": "大淘宝技术",
+      "published": "2026-11-23"
     },
     {
       "id": "s36ab3a71cf50",

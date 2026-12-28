@@ -1,10 +1,10 @@
 {
-  "version": "3.0.11",
+  "version": "3.0.12",
   "page": {
     "slug": "agent-task-isolation",
     "title": "何时拆分智能体任务，怎样限制子任务的上下文与权限？",
     "summary": "以实测串行耗时作为拆分依据之一。拆分后用独立上下文和受限的运行权限约束子任务。",
-    "scope": "覆盖通用智能体架构建议、最小脚手架演示、前端需求交付、个人审阅工作流和只读代码评审事故。另含 2026 年 12 月 DeepSeek Harness 源码解析中的逐步工具约束。 另含得物中间件巡检的共享任务状态设计和阿里技术对委托权限的建议。",
+    "scope": "覆盖通用智能体架构建议、最小脚手架演示、前端需求交付、个人审阅工作流和只读代码评审事故。另含 2026 年 12 月 DeepSeek Harness 源码解析中的逐步工具约束。另含得物中间件巡检的共享任务状态设计和阿里技术对委托权限的建议。 含腾讯技术工程同期对统一调度入口的架构分析。",
     "category": "topic",
     "tags": [
       "agent-harness",
@@ -205,6 +205,32 @@
             "locator": "第 5 节，组件巡检的共享看板分工"
           }
         ]
+      },
+      {
+        "id": "agent-task-isolation-15",
+        "kind": "fact",
+        "text": "腾讯技术工程 2026 年 12 月的 Super Agent 架构分析将任务拆分、跟进与汇总交给路由层，将具体任务放到独立上下文的执行层。",
+        "evidence": [
+          {
+            "source": "s486a36912441",
+            "locator": "第 3.4 节，Worker 的任务执行，调度与执行对照表职责栏"
+          }
+        ]
+      },
+      {
+        "id": "agent-task-isolation-16",
+        "kind": "synthesis",
+        "text": "把进度跟踪交给统一调度入口属于协作设计。是否拆分执行仍可按任务依赖和已测串行时长判断。",
+        "evidence": [
+          {
+            "source": "s486a36912441",
+            "locator": "开篇，多会话与统一入口的示意图说明"
+          },
+          {
+            "source": "s1560f2b4869a",
+            "locator": "第2.6节，拆不拆多个 Agent，拆分证据段"
+          }
+        ]
       }
     ],
     "links": [
@@ -232,6 +258,13 @@
       "title": "多 Agent 架构的三次反转：从中心调度到自驱协作｜得物技术",
       "publisher": "得物技术",
       "published": "2026-11-04"
+    },
+    {
+      "id": "s486a36912441",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649810062&idx=1&sn=0bc4ee2a7a51e1a9dfaf2ae3d02638c0",
+      "title": "Super Agent到底「超级」在哪？一文拆解核心能力与架构",
+      "publisher": "腾讯技术工程",
+      "published": "2026-12-07"
     },
     {
       "id": "s5d6e6610a730",

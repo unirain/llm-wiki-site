@@ -1,10 +1,10 @@
 {
-  "version": "3.0.11",
+  "version": "3.0.12",
   "page": {
     "slug": "check-evaluation",
     "title": "分数变好之前，怎样确认评估流程可信？",
     "summary": "先用已知条件检验评估流程，再用独立证据或未见样本比较版本。用开发错例选优时，另查原先正确的任务是否退化。",
-    "scope": "涵盖训练调试、故障回放、代码评审、渲染验收、图像质检、技能路由、智能体评测和界面验证。社区安全基准案例讨论评判方式和缩减题量的适用范围。RCA 对照还区分历史证据回放与运行系统中的缓解验证。 得物压测回测涉及工具证据回放与线上追踪。",
+    "scope": "涵盖训练调试、事故回放、代码与界面验收、技能路由、图像质检、智能体评测及代理性能对照。事故回放区分历史证据与可执行的缓解验证。存储案例限于 RedKV 的历史实验。",
     "category": "topic",
     "tags": [
       "evaluation",
@@ -18,7 +18,7 @@
     "open_questions": [
       "历史回放中，新模型的合理查询因记录覆盖不足而未命中的比例是多少？",
       "技能路由候选在未见请求上复测时，各入口的命中率和关键保护例的退化率是多少？",
-      "得物固定证据回测中，合理但未录制的查询有多少，补录后版本比较结果是否改变？"
+      "性能优化在多线程和混合读写负载下复测时，每请求 CPU 开销、吞吐和尾延迟是否仍同向变化？"
     ],
     "visibility": "public",
     "claims": [
@@ -301,8 +301,16 @@
       {
         "id": "check-evaluation-21",
         "kind": "synthesis",
-        "text": "技能简介改写可以用开发错例和保护例做回归筛选。若要检验选中的改动能否推广到未见任务，可参考微信图像质检的候选合入流程，在另留的同一批未见样本上比较基线与候选。",
+        "text": "用开发样本调整智能体时，同时检查要修复的错例和原先通过的保护例。选定候选后，再用留出的发布案例复测，或像微信图像质检一样让候选与基线在同一批未见样本上配对比较。",
         "evidence": [
+          {
+            "source": "s5491a451aa72",
+            "locator": "整理评测集，发布前留出案例段"
+          },
+          {
+            "source": "s5491a451aa72",
+            "locator": "找出 Agent 反复犯的错，第 4 步"
+          },
           {
             "source": "s5f845bf45e76",
             "locator": "用回归结果检验修改，先测目标与保护例"
@@ -468,6 +476,50 @@
             "locator": "第 4 节，固定问题现场回测方案"
           }
         ]
+      },
+      {
+        "id": "check-evaluation-34",
+        "kind": "fact",
+        "text": "Datawhale 在 2026 年 12 月转述 Anthropic 的企业落地建议时，描述了将发布评测案例留出、在日常调整提示词和技能时避开这些案例的做法。",
+        "evidence": [
+          {
+            "source": "s5491a451aa72",
+            "locator": "整理评测集，发布前留出案例段"
+          }
+        ]
+      },
+      {
+        "id": "check-evaluation-35",
+        "kind": "fact",
+        "text": "这份转述中的回归步骤要求改动后重跑全套案例，同时检查目标错误及原来通过的任务。",
+        "evidence": [
+          {
+            "source": "s5491a451aa72",
+            "locator": "找出 Agent 反复犯的错，第 4 步"
+          }
+        ]
+      },
+      {
+        "id": "check-evaluation-36",
+        "kind": "fact",
+        "text": "小红书非关系型数据库团队的 RedKV Proxy 历史对照交替运行改动前后版本，跟踪请求吞吐、每请求 CPU 时间、P99 和错误数。",
+        "evidence": [
+          {
+            "source": "s39dfca0c7b41",
+            "locator": "第 1 节，沿着一次请求找到真正的成本，收益验证段"
+          }
+        ]
+      },
+      {
+        "id": "check-evaluation-37",
+        "kind": "fact",
+        "text": "该团队报告，直接交付解压回复的试验中用户态 CPU 指标下降，两种 GET 大小的吞吐也下降。",
+        "evidence": [
+          {
+            "source": "s39dfca0c7b41",
+            "locator": "第 5 节，用端到端实验决定保留什么，撤回实验段"
+          }
+        ]
       }
     ],
     "links": [
@@ -547,6 +599,13 @@
       "published": "2026-11-11"
     },
     {
+      "id": "s39dfca0c7b41",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4OTc2MzczNg==&mid=2247497216&idx=1&sn=8f63447eb5378a400503a6d25cfce6a0",
+      "title": "拆解小红书存储底座 08｜RedKV Proxy 性能优化实战",
+      "publisher": "小红书技术REDtech",
+      "published": "2026-11-24"
+    },
+    {
       "id": "s4c33aa93dbfc",
       "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247513184&idx=1&sn=b60ab270c71d7c1c612ed3c06f7bdf61",
       "title": "Qoder 工程实践：视频 AI 正站在 Coding Agent 曾经的十字路口",
@@ -559,6 +618,13 @@
       "title": "AgoraEthos：社区AI基模价值观基准",
       "publisher": "小红书技术REDtech",
       "published": "2026-12-09"
+    },
+    {
+      "id": "s5491a451aa72",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247731556&idx=1&sn=25cb3995bc1328230923a35e766c5857",
+      "title": "重磅！Anthropic 公开企业 Agent 落地手册！",
+      "publisher": "Datawhale",
+      "published": "2026-12-13"
     },
     {
       "id": "s5f845bf45e76",

@@ -21,7 +21,7 @@
 - [同一指标何时可以走多条取数路径？](https://unirain.github.io/llm-wiki-site/topics/metric-source-routing.json) (topic, core) [architecture, retrieval]: 先确认指标口径并筛选能满足口径的物理路径。多条实时路径并存时持续对账，查询完成后保留可回放的执行证据。
 - [智能体暂停或中断后，如何恢复执行并核对外部结果？](https://unirain.github.io/llm-wiki-site/topics/agent-interruption-recovery.json) (topic, core) [agent-harness, reliability, architecture]: 分别核对会话记录、等待回应的事项、执行进度和外部结果。具备检查点的流程可按记录续跑，工具结果未知时先查证再决定是否重试。
 - [类型化决策怎样控制智能体的下一步？](https://unirain.github.io/llm-wiki-site/topics/typed-agent-decisions.json) (topic, core) [agent-harness, architecture, reasoning]: TencentDB 用 Jev 筛选待深度诊断的告警，淘宝直播用调用方限定真机决策候选，规则引擎的形参绑定则可将未达阈值的选择留给人工。
-- [研发团队如何维护可跨会话与执行工具复用的知识？](https://unirain.github.io/llm-wiki-site/topics/agent-knowledge-maintenance.json) (topic, core) [agent-memory, retrieval, sdlc]: 把可复用知识与临时会话分开维护。提炼和复核候选时固定证据版本，确认规则变更后保留旧记录的替换关系。
+- [研发团队如何维护可跨会话与执行工具复用的知识？](https://unirain.github.io/llm-wiki-site/topics/agent-knowledge-maintenance.json) (topic, core) [agent-memory, retrieval, sdlc]: 分开维护正式知识与临时会话。固定提炼和复核的证据版本，使用时回源判断当前任务是否仍适用，候选经审批后才成为正式知识。
 - [桌面智能体如何取得动作后的界面反馈？](https://unirain.github.io/llm-wiki-site/topics/desktop-agent-feedback.json) (topic, core) [agent-harness, tooling, evaluation]: 截图循环可在执行后等待变化的新帧。采用连续桌面视频时，观察可与动作执行重叠。界面变化之后仍需核对预期结果。
 - [统一网关怎样处理存储位置与访问边界](https://unirain.github.io/llm-wiki-site/topics/redtech-storage-gateway-routing.json) (topic, supporting) [architecture, systems, migration]: 小红书存储与数据库团队在 RedBaaS 中用统一后端入口连接底座，在多云存储网关中用融合访问衔接新旧存储。访问范围和回源条件随服务而定。
 
@@ -53,3 +53,4 @@
 - [Nebula 怎样复用未命中前缀缓存的片段？](https://unirain.github.io/llm-wiki-site/topics/nebula-distributed-pic.json) (reference) [inference, systems, architecture]: Nebula 对前缀未覆盖的可复用片段做位置无关匹配。项目团队按原先未命中前缀缓存的词元计算回收率。
 - [7B 模型服务冷启动的分段计时](https://unirain.github.io/llm-wiki-site/topics/model-cold-start-phase-timing.json) (reference) [systems, inference]: 阿里技术刊载的 7B 模型服务案例报告了从启动准备到首次回答的分段计时。该组组合优化将完整流程耗时从 43.12 秒降到 11.74 秒。
 - [腾讯混元 PolyGen 3.0 网格拓扑案例](https://unirain.github.io/llm-wiki-site/topics/polygen-mesh-topology-release.json) (reference) [evaluation, tooling]: 腾讯混元 3D 发布材料比较了五组样例中的四边面比例，并展示了由多个高面数网格组成的场景。
+- [3DCodeFactory 如何为合成三维任务设定和执行验收？](https://unirain.github.io/llm-wiki-site/topics/three-d-code-factory-validation.json) (reference) [simulation, training, evaluation]: 小红书 Dots 后训练团队以合成参考图为任务和评分准则的共同依据，再通过实际操作检验交互状态变化。

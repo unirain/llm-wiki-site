@@ -1,0 +1,64 @@
+{
+  "version": "3.0.12",
+  "page": {
+    "slug": "three-d-code-factory-validation",
+    "title": "3DCodeFactory 如何为合成三维任务设定和执行验收？",
+    "summary": "小红书 Dots 后训练团队以合成参考图为任务和评分准则的共同依据，再通过实际操作检验交互状态变化。",
+    "scope": "限于小红书 Dots 后训练团队 2026 年 11 月发布的 3DCodeFactory 数据合成和沙箱验收流程。",
+    "category": "reference",
+    "tags": [
+      "simulation",
+      "training",
+      "evaluation"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "在未参与筛选器开发的独立三维任务上，分开统计视觉和功能缺陷时，各自的漏判率是多少？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "three-d-code-factory-validation-1",
+        "kind": "fact",
+        "text": "小红书 Dots 后训练团队在 3DCodeFactory 中用合成参考图同时约束三维任务需求和评分准则。",
+        "evidence": [
+          {
+            "source": "s2a1e51173b3d",
+            "locator": "3DCodeFactory 三阶段管线，第 2 步，参考图引导的任务与评分准则合成"
+          }
+        ]
+      },
+      {
+        "id": "three-d-code-factory-validation-2",
+        "kind": "fact",
+        "text": "该框架在交互功能验收时实际操作各个控件，核对操作前后的状态和画面变化。",
+        "evidence": [
+          {
+            "source": "s2a1e51173b3d",
+            "locator": "3DCodeFactory 三阶段管线，第 3 步，规格与功能评估"
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "to": "verify-outcome",
+        "type": "related_to",
+        "reason": "该管线通过实际操作前后的状态变化判定三维场景交互是否生效，对应任务终态验收。"
+      }
+    ],
+    "related": [
+      "verify-outcome"
+    ]
+  },
+  "sources": [
+    {
+      "id": "s2a1e51173b3d",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4OTc2MzczNg==&mid=2247497241&idx=1&sn=a61dd75ab206dca94419055ef76dd1e4",
+      "title": "一句话让AI创造3D世界：小红书开源 3DCodeFactory",
+      "publisher": "小红书技术REDtech",
+      "published": "2026-11-25"
+    }
+  ]
+}

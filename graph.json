@@ -1,5 +1,5 @@
 {
-  "version": "3.0.11",
+  "version": "3.0.12",
   "nodes": [
     {
       "id": "check-evaluation",
@@ -459,6 +459,18 @@
         "evaluation",
         "tooling"
       ]
+    },
+    {
+      "id": "three-d-code-factory-validation",
+      "title": "3DCodeFactory 如何为合成三维任务设定和执行验收？",
+      "category": "reference",
+      "tier": "peripheral",
+      "lifecycle": "draft",
+      "tags": [
+        "simulation",
+        "training",
+        "evaluation"
+      ]
     }
   ],
   "edges": [
@@ -569,6 +581,12 @@
       "to": "desktop-agent-feedback",
       "type": "used_by",
       "reason": "动作后的新界面提供核查依据，任务是否完成还取决于事先定义的终态。"
+    },
+    {
+      "from": "verify-outcome",
+      "to": "three-d-code-factory-validation",
+      "type": "related_to",
+      "reason": "该管线通过实际操作前后的状态变化判定三维场景交互是否生效，对应任务终态验收。"
     },
     {
       "from": "repeat-success",
@@ -689,6 +707,12 @@
       "to": "agent-interruption-recovery",
       "type": "related_to",
       "reason": "工作流重试和迁移回源都以操作结果是否明确为前提。多云存储案例具体区分了对象不存在、超时和权限错误。"
+    },
+    {
+      "from": "three-d-code-factory-validation",
+      "to": "verify-outcome",
+      "type": "related_to",
+      "reason": "该管线通过实际操作前后的状态变化判定三维场景交互是否生效，对应任务终态验收。"
     }
   ]
 }

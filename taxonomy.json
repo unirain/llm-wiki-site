@@ -1,5 +1,5 @@
 {
-  "version": "3.0.11",
+  "version": "3.0.12",
   "tags": {
     "agent-harness": {
       "label": "Agent 工程脚手架",
@@ -72,7 +72,7 @@
     "evaluation": {
       "label": "评估与验证",
       "description": "模型、Agent 或系统的评估流程、指标设计与可信度检验",
-      "count": 14,
+      "count": 15,
       "pages": [
         "auditagent-process-credit",
         "check-evaluation",
@@ -87,6 +87,7 @@
         "shadow-validation",
         "spear-search-rewriting",
         "tencent-ad-code-retirement",
+        "three-d-code-factory-validation",
         "verify-outcome"
       ]
     },
@@ -201,9 +202,10 @@
     "simulation": {
       "label": "物理与世界模拟",
       "description": "AI 驱动的物理模拟、动画生成与连续过程约束",
-      "count": 1,
+      "count": 2,
       "pages": [
-        "scarf-simulation"
+        "scarf-simulation",
+        "three-d-code-factory-validation"
       ]
     },
     "systems": {
@@ -237,7 +239,7 @@
     "training": {
       "label": "模型训练",
       "description": "神经网络训练调试、初始化检查、过拟合与正则化",
-      "count": 7,
+      "count": 8,
       "pages": [
         "auditagent-process-credit",
         "check-evaluation",
@@ -245,7 +247,8 @@
         "isolate-gain",
         "opensearcher-question-viability",
         "simplehc-memory-access",
-        "spear-search-rewriting"
+        "spear-search-rewriting",
+        "three-d-code-factory-validation"
       ]
     }
   }

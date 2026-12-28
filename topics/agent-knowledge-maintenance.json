@@ -1,10 +1,10 @@
 {
-  "version": "3.0.11",
+  "version": "3.0.12",
   "page": {
     "slug": "agent-knowledge-maintenance",
     "title": "研发团队如何维护可跨会话与执行工具复用的知识？",
-    "summary": "把可复用知识与临时会话分开维护。提炼和复核候选时固定证据版本，确认规则变更后保留旧记录的替换关系。",
-    "scope": "涵盖 2026 年 11 月得物 Akashic、同年 12 月淘天集团交易业务技术团队的跨工具协作，以及 Octop Memory 的研发记忆维护与固定题库回归。 包含同年 12 月持续任务的反馈升级示例及软件概念一致性观点。",
+    "summary": "分开维护正式知识与临时会话。固定提炼和复核的证据版本，使用时回源判断当前任务是否仍适用，候选经审批后才成为正式知识。",
+    "scope": "涵盖 2026 年 11 月得物 Akashic、淘宝直播互动团队 LiveX Wiki，以及同年 12 月淘天交易研发跨工具协作、Octop Memory、个人记忆插件和持续任务反馈升级案例。",
     "category": "topic",
     "tags": [
       "agent-memory",
@@ -16,7 +16,7 @@
     "open_questions": [
       "为同一批跨仓研发任务启用团队知识前后，重复解释业务背景的轮次有何变化？",
       "对同一批候选做双人复核时，固定证据版本能减少多少由基线变动产生的分歧？",
-      "以重复驳回为升级信号时，经人工确认写入的规则在下一批任务中能减少多少同类返工？"
+      "对近期没有代码提交的场景，定期回源能发现多少仅由配置或实验变化导致的知识失配？"
     ],
     "visibility": "public",
     "claims": [
@@ -67,11 +67,15 @@
       {
         "id": "agent-knowledge-maintenance-5",
         "kind": "synthesis",
-        "text": "将可跨工具复用的业务约定与临时会话分开维护。从会话提炼候选时，可按得物案例固定提炼和复核使用的证据版本。持续任务中的重复驳回可以作为发现候选规则的信号，是否通用仍需确认。规则变更确认后，可按 Octop Memory 的做法保存新记录并停用旧记录。",
+        "text": "将可复用知识与临时会话分开维护。得物 Akashic 在提炼和复核候选时使用同一份会话及固定的源码与知识版本。任务使用侧可按 LiveX Wiki 的做法报告失配，由获授权的流程修订。持续任务中的重复驳回可用来发现候选规则，是否适用于其他任务仍需确认。个人记忆插件的抽取结果经人工批准后才生效，已确认的规则替换可按 Octop Memory 的做法保留旧记录。",
         "evidence": [
           {
-            "source": "s36ab3a71cf50",
-            "locator": "第 1 节，编辑反馈写入规则的示例"
+            "source": "sd86b6becf6c5",
+            "locator": "知识生命周期总览，生产、消费和维护的衔接段"
+          },
+          {
+            "source": "s57da10db8fdc",
+            "locator": "第 4 节，决策四，自动抽取候选与人工审批"
           },
           {
             "source": "se942c5448c78",
@@ -88,6 +92,10 @@
           {
             "source": "sd40309adf240",
             "locator": "第5.5节，知识库选型，正式知识与会话记忆分层段"
+          },
+          {
+            "source": "s36ab3a71cf50",
+            "locator": "第 1 节，编辑反馈写入规则的示例"
           }
         ]
       },
@@ -134,6 +142,50 @@
             "locator": "定律三，概念完整性，统一解法段"
           }
         ]
+      },
+      {
+        "id": "agent-knowledge-maintenance-10",
+        "kind": "fact",
+        "text": "淘宝直播互动团队 2026 年 11 月的 LiveX Wiki 案例中，执行侧读取已发布知识并报告失配，取得维护授权后才进入修订流程。",
+        "evidence": [
+          {
+            "source": "sd86b6becf6c5",
+            "locator": "知识生命周期总览，生产、消费和维护的衔接段"
+          }
+        ]
+      },
+      {
+        "id": "agent-knowledge-maintenance-11",
+        "kind": "fact",
+        "text": "该团队将近期没有代码提交的场景也纳入定期审查，因为运行控制仍可能改变。",
+        "evidence": [
+          {
+            "source": "sd86b6becf6c5",
+            "locator": "第 5.3 节，知识自审查，检查范围与运行控制段"
+          }
+        ]
+      },
+      {
+        "id": "agent-knowledge-maintenance-12",
+        "kind": "fact",
+        "text": "腾讯云开发者 2026 年 12 月刊载的个人记忆插件案例将索引与正文分开，模型通过工具按需读取正文。",
+        "evidence": [
+          {
+            "source": "s57da10db8fdc",
+            "locator": "第 4 节，决策一，索引与正文分离"
+          }
+        ]
+      },
+      {
+        "id": "agent-knowledge-maintenance-13",
+        "kind": "fact",
+        "text": "在该插件中，模型抽取的内容先进入单独的候选表，经人工明确批准才成为正式记忆。",
+        "evidence": [
+          {
+            "source": "s57da10db8fdc",
+            "locator": "第 4 节，决策四，自动抽取候选与人工审批"
+          }
+        ]
       }
     ],
     "links": [
@@ -163,6 +215,13 @@
       "published": "2026-12-13"
     },
     {
+      "id": "s57da10db8fdc",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&mid=2247698446&idx=1&sn=6262b02d291f2f7572dade30c533c951",
+      "title": "从0到1，打造Agent记忆系统",
+      "publisher": "腾讯云开发者",
+      "published": "2026-12-03"
+    },
+    {
       "id": "s8ca4cb1e9005",
       "url": "https://mp.weixin.qq.com/s?__biz=MzkxNTE3ODU0NA==&mid=2247547753&idx=1&sn=cb228982ab9aa9a11b41ef7523b1e460",
       "title": "从研发经验到团队知识：Akashic知识工程实践｜得物技术",
@@ -182,6 +241,13 @@
       "title": "我的本地个人助理实践：Super-Agent 从理论到落地",
       "publisher": "大淘宝技术",
       "published": "2026-12-16"
+    },
+    {
+      "id": "sd86b6becf6c5",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzAxNDEwNjk5OQ==&mid=2650547154&idx=1&sn=0de514e7cac1b4e3fe62a89b2a073c2a",
+      "title": "基于 LLM Wiki、OKF 与 Git 的Agent知识库：淘宝直播互动团队的AI Coding实践",
+      "publisher": "大淘宝技术",
+      "published": "2026-11-20"
     },
     {
       "id": "se942c5448c78",

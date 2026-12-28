@@ -1,6 +1,6 @@
 {
   "schema": "wiki/index-v3",
-  "version": "3.0.11",
+  "version": "3.0.12",
   "pages": [
     {
       "slug": "check-evaluation",
@@ -16,10 +16,10 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 15,
+      "sources_count": 17,
       "html": "index.html#check-evaluation",
       "json": "topics/check-evaluation.json",
-      "added": 2,
+      "added": 4,
       "corrected": 0,
       "revised": 1
     },
@@ -57,12 +57,12 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 16,
+      "sources_count": 17,
       "html": "index.html#verify-outcome",
       "json": "topics/verify-outcome.json",
-      "added": 1,
+      "added": 3,
       "corrected": 0,
-      "revised": 1
+      "revised": 0
     },
     {
       "slug": "repeat-success",
@@ -208,12 +208,12 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 10,
+      "sources_count": 11,
       "html": "index.html#agent-task-isolation",
       "json": "topics/agent-task-isolation.json",
-      "added": 4,
+      "added": 2,
       "corrected": 0,
-      "revised": 1
+      "revised": 0
     },
     {
       "slug": "happyshrimp-local-editing",
@@ -356,7 +356,7 @@
       "sources_count": 7,
       "html": "index.html#agent-interruption-recovery",
       "json": "topics/agent-interruption-recovery.json",
-      "added": 2,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -466,12 +466,12 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 3,
+      "sources_count": 4,
       "html": "index.html#typed-agent-decisions",
       "json": "topics/typed-agent-decisions.json",
-      "added": 0,
+      "added": 2,
       "corrected": 0,
-      "revised": 0
+      "revised": 1
     },
     {
       "slug": "persona-vector-bias",
@@ -569,7 +569,7 @@
     {
       "slug": "agent-knowledge-maintenance",
       "title": "研发团队如何维护可跨会话与执行工具复用的知识？",
-      "summary": "把可复用知识与临时会话分开维护。提炼和复核候选时固定证据版本，确认规则变更后保留旧记录的替换关系。",
+      "summary": "分开维护正式知识与临时会话。固定提炼和复核的证据版本，使用时回源判断当前任务是否仍适用，候选经审批后才成为正式知识。",
       "category": "topic",
       "tags": [
         "agent-memory",
@@ -578,10 +578,10 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 6,
+      "sources_count": 8,
       "html": "index.html#agent-knowledge-maintenance",
       "json": "topics/agent-knowledge-maintenance.json",
-      "added": 2,
+      "added": 4,
       "corrected": 0,
       "revised": 1
     },
@@ -600,9 +600,9 @@
       "sources_count": 4,
       "html": "index.html#desktop-agent-feedback",
       "json": "topics/desktop-agent-feedback.json",
-      "added": 2,
+      "added": 0,
       "corrected": 0,
-      "revised": 1
+      "revised": 0
     },
     {
       "slug": "tencent-ad-code-retirement",
@@ -694,7 +694,7 @@
       "sources_count": 2,
       "html": "index.html#redtech-storage-gateway-routing",
       "json": "topics/redtech-storage-gateway-routing.json",
-      "added": 5,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -712,7 +712,7 @@
       "sources_count": 1,
       "html": "index.html#model-cold-start-phase-timing",
       "json": "topics/model-cold-start-phase-timing.json",
-      "added": 2,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -730,6 +730,25 @@
       "sources_count": 1,
       "html": "index.html#polygen-mesh-topology-release",
       "json": "topics/polygen-mesh-topology-release.json",
+      "added": 0,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "three-d-code-factory-validation",
+      "title": "3DCodeFactory 如何为合成三维任务设定和执行验收？",
+      "summary": "小红书 Dots 后训练团队以合成参考图为任务和评分准则的共同依据，再通过实际操作检验交互状态变化。",
+      "category": "reference",
+      "tags": [
+        "simulation",
+        "training",
+        "evaluation"
+      ],
+      "lifecycle": "draft",
+      "tier": "peripheral",
+      "sources_count": 1,
+      "html": "index.html#three-d-code-factory-validation",
+      "json": "topics/three-d-code-factory-validation.json",
       "added": 2,
       "corrected": 0,
       "revised": 0
