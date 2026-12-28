@@ -19,8 +19,10 @@
 - [用真实流量或真实变更做影子验证时，该和什么比较？](https://unirain.github.io/llm-wiki-site/topics/shadow-validation.json) (topic, core) [shadow-testing, evaluation, migration, sdlc]: 按验证问题选择对照。API 修复比较同类请求，代码审查试运行可对照团队决策，推荐调参在相同历史样本上比较候选与基线，再走线上对照。
 - [何时拆分智能体任务，怎样限制子任务的上下文与权限？](https://unirain.github.io/llm-wiki-site/topics/agent-task-isolation.json) (topic, core) [agent-harness, architecture, safety]: 以实测串行耗时作为拆分依据之一。拆分后用独立上下文和受限的运行权限约束子任务。
 - [同一指标何时可以走多条取数路径？](https://unirain.github.io/llm-wiki-site/topics/metric-source-routing.json) (topic, core) [architecture, retrieval]: 先确认指标口径，再选择能够按该口径取数的物理路径。多条实时路径并存时持续比较聚合结果。
-- [智能体暂停或中断后，如何恢复执行并核对外部结果？](https://unirain.github.io/llm-wiki-site/topics/agent-interruption-recovery.json) (topic, core) [agent-harness, reliability, architecture]: 将恢复执行所需的历史与外部操作结果分别核对。续接用户决定时，保留原候选或待确认命题。工具结果未知时查证后再决定是否重试。
-- [类型化决策怎样控制智能体的下一步？](https://unirain.github.io/llm-wiki-site/topics/typed-agent-decisions.json) (topic, supporting) [agent-harness, architecture, reasoning]: TencentDB 用 JEV 判断告警是否进入深度诊断。淘宝直播案例由调用方限定决策候选，并在执行结束后独立核验终态。
+- [智能体暂停或中断后，如何恢复执行并核对外部结果？](https://unirain.github.io/llm-wiki-site/topics/agent-interruption-recovery.json) (topic, core) [agent-harness, reliability, architecture]: 分别核对会话记录、等待回应的事项、执行进度和外部结果。具备检查点的流程可按记录续跑，工具结果未知时先查证再决定是否重试。
+- [类型化决策怎样控制智能体的下一步？](https://unirain.github.io/llm-wiki-site/topics/typed-agent-decisions.json) (topic, core) [agent-harness, architecture, reasoning]: TencentDB 用 Jev 筛选待深度诊断的告警，淘宝直播用调用方限定真机决策候选，规则引擎的形参绑定则可将未达阈值的选择留给人工。
+- [研发团队如何维护可跨会话与执行工具复用的知识？](https://unirain.github.io/llm-wiki-site/topics/agent-knowledge-maintenance.json) (topic, core) [agent-memory, retrieval, sdlc]: 得物将任务知识分层，并让候选提炼与复核使用同一套证据版本。淘天交易团队把业务知识放在可跨执行工具使用的团队工作台。
+- [桌面智能体如何取得动作后的界面反馈？](https://unirain.github.io/llm-wiki-site/topics/desktop-agent-feedback.json) (topic, core) [agent-harness, tooling, evaluation]: 截图循环可在执行后等待变化的新帧。采用连续桌面视频时，观察可与动作执行重叠。界面变化之后仍需核对预期结果。
 
 ## Single-Source References
 
@@ -43,3 +45,6 @@
 - [HappyWan 发布说明怎样描述参考输入和局部编辑？](https://unirain.github.io/llm-wiki-site/topics/happywan-reference-editing.json) (reference) [inference, tooling]: 阿里发布说明列出了图像、视频及音频参考输入的数量，并描述按时间戳编辑镜头或动作。
 - [WorkBuddy 将机密推理和自有模型访问放在哪些边界？](https://unirain.github.io/llm-wiki-site/topics/workbuddy-confidential-inference.json) (reference) [safety, architecture, inference]: 腾讯的案例分别描述推理内容的解密边界和企业自有模型按组织开放的配置。
 - [Qwen4-35B-A3B 发布说明披露了哪些架构与基准结果？](https://unirain.github.io/llm-wiki-site/topics/qwen4-35b-release-evidence.json) (reference) [architecture, benchmarks, inference]: 阿里披露模型总参数和激活参数规模，并报告相对 Qwen3.8-27B 的逐项基准比较。
+- [小红书创新业务如何把社区公开讨论整理为可追踪议题？](https://unirain.github.io/llm-wiki-site/topics/community-topic-tracking.json) (reference) [architecture, retrieval]: 一条链路用群体兴趣与端内留存做聚合对照，另一条将公开讨论按产品和功能归入可跨天追踪的标准议题。
+- [腾讯广告素材库如何给代码下线改动设评审门槛？](https://unirain.github.io/llm-wiki-site/topics/tencent-ad-code-retirement.json) (reference) [sdlc, architecture, evaluation]: 团队用工程健康度跟踪治理进度，按变更行核对证据，证据缺失则转人工确认。
+- [Protobuf RPC 的演示如何添加和移除可选字段？](https://unirain.github.io/llm-wiki-site/topics/protobuf-rpc-field-evolution.json) (reference) [systems, migration]: 在演示的二进制协议中，旧版可跳过未知字段。移除字段后可保留原编号和名称，由编译器阻止复用。

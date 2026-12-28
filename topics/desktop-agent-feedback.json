@@ -1,0 +1,123 @@
+{
+  "version": "3.0.9",
+  "page": {
+    "slug": "desktop-agent-feedback",
+    "title": "桌面智能体如何取得动作后的界面反馈？",
+    "summary": "截图循环可在执行后等待变化的新帧。采用连续桌面视频时，观察可与动作执行重叠。界面变化之后仍需核对预期结果。",
+    "scope": "限于得物桌面自动化案例及 Datawhale 2026 年 12 月对 Freefall、Skydive 的实现说明和发布转述。两篇 Datawhale 文章对 Skydive 的报道属于同一次发布。",
+    "category": "topic",
+    "tags": [
+      "agent-harness",
+      "tooling",
+      "evaluation"
+    ],
+    "lifecycle": "draft",
+    "tier": "core",
+    "open_questions": [
+      "固定模型和桌面任务后，静态截图与连续视频对动作响应时延和完整任务成功率分别有何影响？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "desktop-agent-feedback-1",
+        "kind": "fact",
+        "text": "Datawhale 在 2026 年 12 月的桌面智能体综述中，把动作后的屏幕复查列为确认该动作是否有效的一环。",
+        "evidence": [
+          {
+            "source": "s99db677c2d4b",
+            "locator": "第一节，桌面操作循环，执行后观察段"
+          }
+        ]
+      },
+      {
+        "id": "desktop-agent-feedback-2",
+        "kind": "fact",
+        "text": "据该综述，Freefall 执行动作后可等待帧缓存里出现画面变化后的新帧。",
+        "evidence": [
+          {
+            "source": "s99db677c2d4b",
+            "locator": "第三节，Freefall 如何处理截图，帧环段"
+          }
+        ]
+      },
+      {
+        "id": "desktop-agent-feedback-3",
+        "kind": "fact",
+        "text": "Datawhale 在 2026 年 12 月转述，Skydive 经 WebRTC 向模型持续传送桌面视频。",
+        "evidence": [
+          {
+            "source": "s0e98af20d974",
+            "locator": "第二节，折纸演示后，桌面画面传输段"
+          }
+        ]
+      },
+      {
+        "id": "desktop-agent-feedback-4",
+        "kind": "fact",
+        "text": "同一篇发布转述记载，当时 macOS 版 ChatGPT 与 Codex 已开始推送 Skydive。",
+        "evidence": [
+          {
+            "source": "s0e98af20d974",
+            "locator": "写在最后，推出范围段"
+          }
+        ]
+      },
+      {
+        "id": "desktop-agent-feedback-5",
+        "kind": "synthesis",
+        "text": "可以按动作后取帧或连续视频组织桌面反馈。拿到新帧后，仍应检查与委托相关的可见结果，例如得物网盘示例用日期、名称与内容确认目标文件。",
+        "evidence": [
+          {
+            "source": "s99db677c2d4b",
+            "locator": "第三节，Freefall 如何处理截图，帧环段"
+          },
+          {
+            "source": "s0e98af20d974",
+            "locator": "第二节，折纸演示后，桌面画面传输段"
+          },
+          {
+            "source": "s143ce98b5aaf",
+            "locator": "第四部分，网盘示例的执行分工"
+          },
+          {
+            "source": "s143ce98b5aaf",
+            "locator": "第五部分，总结中的结果核验"
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "to": "verify-outcome",
+        "type": "uses",
+        "reason": "动作后的新界面提供核查依据，任务是否完成还取决于事先定义的终态。"
+      }
+    ],
+    "related": [
+      "verify-outcome"
+    ]
+  },
+  "sources": [
+    {
+      "id": "s0e98af20d974",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247731702&idx=1&sn=838b1bdf90451d39a1e06b1c3ab6493f",
+      "title": "OpenAI Skydive一夜爆火，我们整理了11个最火新玩法！",
+      "publisher": "Datawhale",
+      "published": "2026-12-15"
+    },
+    {
+      "id": "s143ce98b5aaf",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkxNTE3ODU0NA==&mid=2247547849&idx=1&sn=a2855c50171a3910dc0bf1fe2b3e70ac",
+      "title": "Computer Use与Browser Use：揭秘Agent如何操作电脑和浏览器｜得物技术",
+      "publisher": "得物技术",
+      "published": "2026-11-25"
+    },
+    {
+      "id": "s99db677c2d4b",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247731719&idx=1&sn=3ba78abc3832112c3af16aa1a145a152",
+      "title": "这是一篇把\"Computer Use\"讲明白的科普级综述！",
+      "publisher": "Datawhale",
+      "published": "2026-12-16"
+    }
+  ]
+}

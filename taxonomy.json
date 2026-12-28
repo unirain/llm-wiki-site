@@ -1,14 +1,15 @@
 {
-  "version": "3.0.8",
+  "version": "3.0.9",
   "tags": {
     "agent-harness": {
       "label": "Agent 工程脚手架",
       "description": "围绕编程与执行型 Agent 的隔离环境、可观测性与工具封装",
-      "count": 8,
+      "count": 9,
       "pages": [
         "agent-interruption-recovery",
         "agent-task-isolation",
         "check-evaluation",
+        "desktop-agent-feedback",
         "live-compact",
         "orca-local-assistant",
         "tidal-scheduling",
@@ -19,8 +20,9 @@
     "agent-memory": {
       "label": "Agent 记忆",
       "description": "跨会话记忆、离线整理、经验复用与记忆增益对照",
-      "count": 2,
+      "count": 3,
       "pages": [
+        "agent-knowledge-maintenance",
         "isolate-gain",
         "verify-outcome"
       ]
@@ -28,16 +30,18 @@
     "architecture": {
       "label": "系统架构",
       "description": "模型与 Agent 系统的分层设计、状态流与模块边界",
-      "count": 10,
+      "count": 12,
       "pages": [
         "agent-interruption-recovery",
         "agent-task-isolation",
+        "community-topic-tracking",
         "metric-source-routing",
         "orca-local-assistant",
         "qwen-svg-multimodal-demo",
         "qwen4-35b-release-evidence",
         "simplehc-memory-access",
         "taomate-audio-face-restoration",
+        "tencent-ad-code-retirement",
         "typed-agent-decisions",
         "workbuddy-confidential-inference"
       ]
@@ -65,10 +69,11 @@
     "evaluation": {
       "label": "评估与验证",
       "description": "模型、Agent 或系统的评估流程、指标设计与可信度检验",
-      "count": 11,
+      "count": 13,
       "pages": [
         "auditagent-process-credit",
         "check-evaluation",
+        "desktop-agent-feedback",
         "isolate-gain",
         "lifearena-preferences",
         "persona-vector-bias",
@@ -77,6 +82,7 @@
         "scarf-simulation",
         "shadow-validation",
         "spear-search-rewriting",
+        "tencent-ad-code-retirement",
         "verify-outcome"
       ]
     },
@@ -100,8 +106,9 @@
     "migration": {
       "label": "系统迁移",
       "description": "语言重写、服务迁移与兼容性回归验证",
-      "count": 1,
+      "count": 2,
       "pages": [
+        "protobuf-rpc-field-evolution",
         "shadow-validation"
       ]
     },
@@ -145,8 +152,10 @@
     "retrieval": {
       "label": "检索与知识库",
       "description": "知识编译、索引、上下文打包与多跳检索",
-      "count": 4,
+      "count": 6,
       "pages": [
+        "agent-knowledge-maintenance",
+        "community-topic-tracking",
         "metric-source-routing",
         "opensearcher-question-viability",
         "orca-local-assistant",
@@ -166,10 +175,12 @@
     "sdlc": {
       "label": "AI 研发流程",
       "description": "AI 原生软件开发生命周期、代码审查与交付验收",
-      "count": 2,
+      "count": 4,
       "pages": [
+        "agent-knowledge-maintenance",
         "isolate-gain",
-        "shadow-validation"
+        "shadow-validation",
+        "tencent-ad-code-retirement"
       ]
     },
     "shadow-testing": {
@@ -191,10 +202,11 @@
     "systems": {
       "label": "底层系统与性能",
       "description": "延迟、吞吐、内存与基础设施优化",
-      "count": 6,
+      "count": 7,
       "pages": [
         "exfold-expert-budgets",
         "live-compact",
+        "protobuf-rpc-field-evolution",
         "redrsi-serve-validation",
         "simplehc-memory-access",
         "systop-recorded-performance",
@@ -204,8 +216,9 @@
     "tooling": {
       "label": "工具与协议",
       "description": "函数调用、外部接口、浏览器/终端工具集成",
-      "count": 1,
+      "count": 2,
       "pages": [
+        "desktop-agent-feedback",
         "happywan-reference-editing"
       ]
     },

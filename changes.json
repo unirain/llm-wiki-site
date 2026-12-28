@@ -1,5 +1,5 @@
 {
-  "version": "3.0.8",
+  "version": "3.0.9",
   "changes": [
     {
       "version": "1.0.0",
@@ -474,6 +474,77 @@
         "metric-source-routing-4"
       ],
       "promoted": []
+    },
+    {
+      "version": "3.0.9",
+      "date": "2026-12-28",
+      "event": "daily",
+      "sources": [
+        "se63b4a3f9e68",
+        "sda0f86017051",
+        "s05a32afa2a58",
+        "s99db677c2d4b",
+        "sdf569afdc7f4",
+        "s25623f77c833",
+        "s8ca4cb1e9005",
+        "s1c209eb5e725",
+        "s3f805133c7fa",
+        "seba6b7404cde",
+        "s0e98af20d974"
+      ],
+      "pages": [
+        "agent-interruption-recovery",
+        "agent-knowledge-maintenance",
+        "check-evaluation",
+        "community-topic-tracking",
+        "desktop-agent-feedback",
+        "protobuf-rpc-field-evolution",
+        "tencent-ad-code-retirement",
+        "typed-agent-decisions",
+        "verify-outcome"
+      ],
+      "created": [
+        "community-topic-tracking",
+        "agent-knowledge-maintenance",
+        "desktop-agent-feedback",
+        "tencent-ad-code-retirement",
+        "protobuf-rpc-field-evolution"
+      ],
+      "claims": 24,
+      "claim_ids": [
+        "verify-outcome-24",
+        "verify-outcome-25",
+        "typed-agent-decisions-5",
+        "typed-agent-decisions-6",
+        "check-evaluation-30",
+        "check-evaluation-31",
+        "agent-interruption-recovery-9",
+        "agent-interruption-recovery-10",
+        "community-topic-tracking-1",
+        "community-topic-tracking-2",
+        "agent-knowledge-maintenance-1",
+        "agent-knowledge-maintenance-2",
+        "agent-knowledge-maintenance-3",
+        "agent-knowledge-maintenance-4",
+        "agent-knowledge-maintenance-5",
+        "desktop-agent-feedback-1",
+        "desktop-agent-feedback-2",
+        "desktop-agent-feedback-3",
+        "desktop-agent-feedback-4",
+        "desktop-agent-feedback-5",
+        "tencent-ad-code-retirement-1",
+        "tencent-ad-code-retirement-2",
+        "protobuf-rpc-field-evolution-1",
+        "protobuf-rpc-field-evolution-2"
+      ],
+      "corrected": [],
+      "revised": [
+        "verify-outcome-18",
+        "typed-agent-decisions-4",
+        "check-evaluation-15",
+        "agent-interruption-recovery-5"
+      ],
+      "promoted": []
     }
   ],
   "corrections": [
@@ -704,6 +775,56 @@
     },
     {
       "id": "check-evaluation",
+      "date": "2026-12-28",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "verify-outcome-18",
+      "date": "2026-12-28",
+      "reason": "淘天双11复盘增加了业务特征的覆盖判据，可把原终态判断细化到一笔订单的具体校验项。"
+    },
+    {
+      "id": "verify-outcome",
+      "date": "2026-12-28",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "typed-agent-decisions-4",
+      "date": "2026-12-28",
+      "reason": "形参绑定案例给出了候选受限后仍需拒收低置信结果的处理条件。"
+    },
+    {
+      "id": "typed-agent-decisions",
+      "date": "2026-12-28",
+      "reason": "随增量证据重新编译summary"
+    },
+    {
+      "id": "typed-agent-decisions",
+      "date": "2026-12-28",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "check-evaluation-15",
+      "date": "2026-12-28",
+      "reason": "本轮的根因分析评测对照补充了两条路线各自能检验的结果。"
+    },
+    {
+      "id": "check-evaluation",
+      "date": "2026-12-28",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "agent-interruption-recovery-5",
+      "date": "2026-12-28",
+      "reason": "Leto 生产案例说明会话重建和节点续跑依赖的记录各自不同。"
+    },
+    {
+      "id": "agent-interruption-recovery",
+      "date": "2026-12-28",
+      "reason": "随增量证据重新编译summary"
+    },
+    {
+      "id": "agent-interruption-recovery",
       "date": "2026-12-28",
       "reason": "随增量证据重新编译scope"
     }

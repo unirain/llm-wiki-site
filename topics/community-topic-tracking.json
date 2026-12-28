@@ -1,0 +1,55 @@
+{
+  "version": "3.0.9",
+  "page": {
+    "slug": "community-topic-tracking",
+    "title": "小红书创新业务如何把社区公开讨论整理为可追踪议题？",
+    "summary": "一条链路用群体兴趣与端内留存做聚合对照，另一条将公开讨论按产品和功能归入可跨天追踪的标准议题。",
+    "scope": "限于小红书中台技术部商业与创新数据组 2026 年 12 月发布的 One App 创新业务案例。",
+    "category": "reference",
+    "tags": [
+      "architecture",
+      "retrieval"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "随机抽取同一批跨日社区讨论进行人工标注时，议题归并的漏并率和错并率各有多高？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "community-topic-tracking-1",
+        "kind": "fact",
+        "text": "小红书商业与创新数据组在 One App 案例中，将社区侧群体兴趣分布与端内留存表现做聚合交叉分析。",
+        "evidence": [
+          {
+            "source": "s05a32afa2a58",
+            "locator": "第4.2节，群体特征与端内留存聚合分析段"
+          }
+        ]
+      },
+      {
+        "id": "community-topic-tracking-2",
+        "kind": "fact",
+        "text": "该团队在社区公开讨论流水线中将候选与历史标准议题做语义对齐，再决定沿用已有标识、合并同批候选或新建议题。",
+        "evidence": [
+          {
+            "source": "s05a32afa2a58",
+            "locator": "第4.2节，三轮原声流水线的语义归并段"
+          }
+        ]
+      }
+    ],
+    "links": [],
+    "related": []
+  },
+  "sources": [
+    {
+      "id": "s05a32afa2a58",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4OTc2MzczNg==&mid=2247497327&idx=1&sn=2339ce31a6d751799e87897202c4c5f3",
+      "title": "从数据底座到驱动增长：小红书创新业务数仓的 AI 实践",
+      "publisher": "小红书技术REDtech",
+      "published": "2026-12-08"
+    }
+  ]
+}

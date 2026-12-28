@@ -1,0 +1,56 @@
+{
+  "version": "3.0.9",
+  "page": {
+    "slug": "tencent-ad-code-retirement",
+    "title": "腾讯广告素材库如何给代码下线改动设评审门槛？",
+    "summary": "团队用工程健康度跟踪治理进度，按变更行核对证据，证据缺失则转人工确认。",
+    "scope": "限于腾讯广告技术团队素材库后端工程。来源发布于 2026 年 12 月，案例结果来自同年 5 月至 10 月。健康度为团队使用的工程指标。",
+    "category": "reference",
+    "tags": [
+      "sdlc",
+      "architecture",
+      "evaluation"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "转人工确认的下线变更中，有多少属于证据采集故障，有多少最终证实不可下线？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "tencent-ad-code-retirement-1",
+        "kind": "fact",
+        "text": "腾讯广告素材库后端案例报告，在 2026 年 5 月至 10 月的治理期间，团队计算的架构健康度总分由 53.5 升至 69.1。",
+        "evidence": [
+          {
+            "source": "s25623f77c833",
+            "locator": "摘要，素材库后端工程代码治理结果表，架构健康度一行"
+          }
+        ]
+      },
+      {
+        "id": "tencent-ad-code-retirement-2",
+        "kind": "fact",
+        "text": "该团队规定，只要一个变更行缺少核查证据，整份合并请求就转入人工确认。",
+        "evidence": [
+          {
+            "source": "s25623f77c833",
+            "locator": "第5章第6节，逐行评审，一票否决段"
+          }
+        ]
+      }
+    ],
+    "links": [],
+    "related": []
+  },
+  "sources": [
+    {
+      "id": "s25623f77c833",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649810914&idx=1&sn=96c511faf3048a85d0636c221519ad63",
+      "title": "大家都在用AI写代码，我们却用AI删掉了30万行代码",
+      "publisher": "腾讯技术工程",
+      "published": "2026-12-14"
+    }
+  ]
+}

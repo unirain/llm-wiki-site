@@ -1,10 +1,10 @@
 {
-  "version": "3.0.8",
+  "version": "3.0.9",
   "page": {
     "slug": "typed-agent-decisions",
     "title": "类型化决策怎样控制智能体的下一步？",
-    "summary": "TencentDB 用 JEV 判断告警是否进入深度诊断。淘宝直播案例由调用方限定决策候选，并在执行结束后独立核验终态。",
-    "scope": "限于 2026 年 12 月的腾讯云 TencentDB 告警处理和大淘宝技术 Android 真机演示。两篇均介绍 JEV，各自承担不同决策环节。",
+    "summary": "TencentDB 用 Jev 筛选待深度诊断的告警，淘宝直播用调用方限定真机决策候选，规则引擎的形参绑定则可将未达阈值的选择留给人工。",
+    "scope": "限于 2026 年 12 月的腾讯云 TencentDB 告警处理和大淘宝技术 Android 真机演示。两篇均介绍 JEV，各自承担不同决策环节。另纳入腾讯云开发者同期披露的规则执行引擎形参绑定案例。",
     "category": "topic",
     "tags": [
       "agent-harness",
@@ -12,10 +12,11 @@
       "reasoning"
     ],
     "lifecycle": "draft",
-    "tier": "supporting",
+    "tier": "core",
     "open_questions": [
       "以相同告警回放集比较前置筛选和直接诊断，漏诊率及处理延迟分别如何变化？",
-      "在同一组移动端目标中，可见控件缺失时有多少任务无法将正确动作纳入候选？"
+      "在同一组移动端目标中，可见控件缺失时有多少任务无法将正确动作纳入候选？",
+      "在同一组形参绑定样本上，不同置信度阈值对应的误绑定率和人工处理比例是多少？"
     ],
     "visibility": "public",
     "claims": [
@@ -55,7 +56,7 @@
       {
         "id": "typed-agent-decisions-4",
         "kind": "synthesis",
-        "text": "可以把类型化决策放在两种不同的流程边界。TencentDB 用它控制是否启动诊断，大淘宝的真机示例用它约束逐步决策的候选范围。交互任务是否完成仍可由主智能体单独核查。",
+        "text": "类型化选择可以决定是否进入下一阶段，也可以约束阶段内的候选。TencentDB 将其用作深度诊断入口，淘宝直播演示用它限制真机操作的候选，并独立核验终态。规则引擎的形参绑定按置信度阈值决定采纳还是交给人工，采纳条件应与候选范围分别规定。",
         "evidence": [
           {
             "source": "s297093c11911",
@@ -68,6 +69,32 @@
           {
             "source": "s0f69a7a360c7",
             "locator": "真机方案，进房演示的终态核验"
+          },
+          {
+            "source": "sda0f86017051",
+            "locator": "第4.3节，置信度闸门段"
+          }
+        ]
+      },
+      {
+        "id": "typed-agent-decisions-5",
+        "kind": "fact",
+        "text": "腾讯云开发者在 2026 年 12 月刊载的规则引擎形参绑定案例中，Jev 的返回按类型定义，无需从自由文本解析选择。",
+        "evidence": [
+          {
+            "source": "sda0f86017051",
+            "locator": "第三节，System One 返回类型段"
+          }
+        ]
+      },
+      {
+        "id": "typed-agent-decisions-6",
+        "kind": "fact",
+        "text": "该案例仅接受通过置信度阈值的真实候选，其他情形将形参留待人工处理。",
+        "evidence": [
+          {
+            "source": "sda0f86017051",
+            "locator": "第4.3节，置信度闸门段"
           }
         ]
       }
@@ -97,6 +124,13 @@
       "title": "JEV决策模型落地TencentDB Agent实践：从凌晨三点告警说起",
       "publisher": "腾讯云开发者",
       "published": "2026-12-17"
+    },
+    {
+      "id": "sda0f86017051",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&mid=2247698611&idx=1&sn=958b2a45ea65db6d258c42d6c012b835",
+      "title": "别拿LLM做选择题：从23s到1.7s的Jev判断层工程实践",
+      "publisher": "腾讯云开发者",
+      "published": "2026-12-15"
     }
   ]
 }

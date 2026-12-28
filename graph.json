@@ -1,5 +1,5 @@
 {
-  "version": "3.0.8",
+  "version": "3.0.9",
   "nodes": [
     {
       "id": "check-evaluation",
@@ -289,7 +289,7 @@
       "id": "typed-agent-decisions",
       "title": "类型化决策怎样控制智能体的下一步？",
       "category": "topic",
-      "tier": "supporting",
+      "tier": "core",
       "lifecycle": "draft",
       "tags": [
         "agent-harness",
@@ -342,6 +342,64 @@
         "architecture",
         "benchmarks",
         "inference"
+      ]
+    },
+    {
+      "id": "community-topic-tracking",
+      "title": "小红书创新业务如何把社区公开讨论整理为可追踪议题？",
+      "category": "reference",
+      "tier": "peripheral",
+      "lifecycle": "draft",
+      "tags": [
+        "architecture",
+        "retrieval"
+      ]
+    },
+    {
+      "id": "agent-knowledge-maintenance",
+      "title": "研发团队如何维护可跨会话与执行工具复用的知识？",
+      "category": "topic",
+      "tier": "core",
+      "lifecycle": "draft",
+      "tags": [
+        "agent-memory",
+        "retrieval",
+        "sdlc"
+      ]
+    },
+    {
+      "id": "desktop-agent-feedback",
+      "title": "桌面智能体如何取得动作后的界面反馈？",
+      "category": "topic",
+      "tier": "core",
+      "lifecycle": "draft",
+      "tags": [
+        "agent-harness",
+        "tooling",
+        "evaluation"
+      ]
+    },
+    {
+      "id": "tencent-ad-code-retirement",
+      "title": "腾讯广告素材库如何给代码下线改动设评审门槛？",
+      "category": "reference",
+      "tier": "peripheral",
+      "lifecycle": "draft",
+      "tags": [
+        "sdlc",
+        "architecture",
+        "evaluation"
+      ]
+    },
+    {
+      "id": "protobuf-rpc-field-evolution",
+      "title": "Protobuf RPC 的演示如何添加和移除可选字段？",
+      "category": "reference",
+      "tier": "peripheral",
+      "lifecycle": "draft",
+      "tags": [
+        "systems",
+        "migration"
       ]
     }
   ],
@@ -449,6 +507,12 @@
       "reason": "移动端案例将逐步决策与任务终态核验分开，终态验收沿用独立检查结果的做法。"
     },
     {
+      "from": "verify-outcome",
+      "to": "desktop-agent-feedback",
+      "type": "used_by",
+      "reason": "动作后的新界面提供核查依据，任务是否完成还取决于事先定义的终态。"
+    },
+    {
       "from": "repeat-success",
       "to": "check-evaluation",
       "type": "uses",
@@ -521,6 +585,12 @@
       "reason": "恢复工作流把任务终点的独立核查用在重试决策上，先查外部操作结果，再决定是否重新提交。"
     },
     {
+      "from": "orca-local-assistant",
+      "to": "agent-knowledge-maintenance",
+      "type": "related_to",
+      "reason": "Orca 的个人案例分开保存正式知识与临时会话，本页关注团队如何维护可跨工具复用的正式知识。"
+    },
+    {
       "from": "redrsi-serve-validation",
       "to": "check-evaluation",
       "type": "extends",
@@ -537,6 +607,18 @@
       "to": "check-evaluation",
       "type": "related_to",
       "reason": "该实验分别测量内部向量相似度和完整回答的行为变化，体现代理指标需要结合任务结果核查。"
+    },
+    {
+      "from": "agent-knowledge-maintenance",
+      "to": "orca-local-assistant",
+      "type": "related_to",
+      "reason": "Orca 的个人案例分开保存正式知识与临时会话，本页关注团队如何维护可跨工具复用的正式知识。"
+    },
+    {
+      "from": "desktop-agent-feedback",
+      "to": "verify-outcome",
+      "type": "uses",
+      "reason": "动作后的新界面提供核查依据，任务是否完成还取决于事先定义的终态。"
     }
   ]
 }

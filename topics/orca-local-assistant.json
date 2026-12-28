@@ -1,5 +1,5 @@
 {
-  "version": "3.0.8",
+  "version": "3.0.9",
   "page": {
     "slug": "orca-local-assistant",
     "title": "Orca Bot 怎样在本地组织个人研发工作？",
@@ -41,8 +41,16 @@
         ]
       }
     ],
-    "links": [],
-    "related": []
+    "links": [
+      {
+        "to": "agent-knowledge-maintenance",
+        "type": "related_to",
+        "reason": "Orca 的个人案例分开保存正式知识与临时会话，本页关注团队如何维护可跨工具复用的正式知识。"
+      }
+    ],
+    "related": [
+      "agent-knowledge-maintenance"
+    ]
   },
   "sources": [
     {

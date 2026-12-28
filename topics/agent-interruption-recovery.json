@@ -1,10 +1,10 @@
 {
-  "version": "3.0.8",
+  "version": "3.0.9",
   "page": {
     "slug": "agent-interruption-recovery",
     "title": "智能体暂停或中断后，如何恢复执行并核对外部结果？",
-    "summary": "将恢复执行所需的历史与外部操作结果分别核对。续接用户决定时，保留原候选或待确认命题。工具结果未知时查证后再决定是否重试。",
-    "scope": "涵盖得物 Text2SQL 人工选表、腾讯 WeClaw 发布示例、小红书投递超时、DeepSeek Harness 源码解析和多轮归属状态案例。",
+    "summary": "分别核对会话记录、等待回应的事项、执行进度和外部结果。具备检查点的流程可按记录续跑，工具结果未知时先查证再决定是否重试。",
+    "scope": "涵盖得物 Text2SQL 人工选表、腾讯 WeClaw 发布示例、小红书投递超时、DeepSeek Harness 源码解析和多轮归属状态案例。另含小红书 Leto 服务切换时的会话重建与检查点续跑。",
     "category": "topic",
     "tags": [
       "agent-harness",
@@ -16,7 +16,7 @@
     "open_questions": [
       "原候选快照过期后，恢复流程有多少次需要用户重新选表？",
       "注入外部操作成功但客户端超时的故障时，远端状态可查和暂不可查两组各产生多少次重复操作？",
-      "回放相同的肯定答复时，保留待确认命题可减少多少错误的置信度升级？"
+      "Leto 切换执行者时，流程版本不兼容的任务会以何种状态结束，待处理操作如何对账？"
     ],
     "visibility": "public",
     "claims": [
@@ -67,7 +67,7 @@
       {
         "id": "agent-interruption-recovery-5",
         "kind": "synthesis",
-        "text": "恢复时分别核对执行位置、等待回应的事项和已发生的操作。重跑选表节点时，用暂停时的候选快照校验原选择。承接简短确认时，用上轮命题解释答复。日志若将工具结果标为未知，可像发布中断或投递超时示例那样先查外部状态或原任务号，再决定是否重试。",
+        "text": "恢复时分别核对执行位置、等待回应的事项和已发生的外部操作。Leto 用快照和增量事件重建会话，具备检查点的流程可以续跑。得物重跑选表节点时用暂停快照核对原选择，简短答复需结合上轮待确认命题。工具结果未知时，先查外部状态或原任务号，再决定是否重试。",
         "evidence": [
           {
             "source": "s1b98580a77e5",
@@ -92,6 +92,10 @@
           {
             "source": "s917e50f52d5a",
             "locator": "多轮主体归属，系统状态字段段落"
+          },
+          {
+            "source": "seba6b7404cde",
+            "locator": "第4节，取消与恢复，服务切换段"
           }
         ]
       },
@@ -125,6 +129,28 @@
           {
             "source": "s917e50f52d5a",
             "locator": "多轮主体归属，系统状态字段段落"
+          }
+        ]
+      },
+      {
+        "id": "agent-interruption-recovery-9",
+        "kind": "fact",
+        "text": "小红书引擎架构部在 2026 年 12 月介绍，Leto 在服务切换后用快照和增量事件重建会话，支持检查点的流程可从记录的进度续跑。",
+        "evidence": [
+          {
+            "source": "seba6b7404cde",
+            "locator": "第4节，取消与恢复，服务切换段"
+          }
+        ]
+      },
+      {
+        "id": "agent-interruption-recovery-10",
+        "kind": "fact",
+        "text": "Leto 将会话状态记入追加式事件记录，另用检查点保存执行图的进度。",
+        "evidence": [
+          {
+            "source": "seba6b7404cde",
+            "locator": "第3节，上下文与状态，会话事件和图进度段"
           }
         ]
       }
@@ -175,6 +201,13 @@
       "title": "小红书推荐系统潮汐计算 Agent：让闲置算力持续创造业务价值",
       "publisher": "小红书技术REDtech",
       "published": "2026-12-22"
+    },
+    {
+      "id": "seba6b7404cde",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4OTc2MzczNg==&mid=2247497310&idx=1&sn=3486fe7fcf94e0c54c3ce05a56777246",
+      "title": "小红书自研 Agent Harness 支撑复杂 C 端业务生产落地",
+      "publisher": "小红书技术REDtech",
+      "published": "2026-12-04"
     }
   ]
 }

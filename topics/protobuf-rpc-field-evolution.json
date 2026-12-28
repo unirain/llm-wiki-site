@@ -1,0 +1,55 @@
+{
+  "version": "3.0.9",
+  "page": {
+    "slug": "protobuf-rpc-field-evolution",
+    "title": "Protobuf RPC 的演示如何添加和移除可选字段？",
+    "summary": "在演示的二进制协议中，旧版可跳过未知字段。移除字段后可保留原编号和名称，由编译器阻止复用。",
+    "scope": "限于腾讯云开发者 2026 年 12 月刊载的 proto2 RPC 教学示例，涉及请求标识的新增和移除。",
+    "category": "reference",
+    "tags": [
+      "systems",
+      "migration"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "用旧客户端与新服务端混跑时，缺失请求标识与明确传入零值是否经过独立测试？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "protobuf-rpc-field-evolution-1",
+        "kind": "fact",
+        "text": "腾讯云开发者的 proto2 RPC 教学示例中，旧版读取程序能按二进制编码规则跳过后来加入的编号 2 字段。",
+        "evidence": [
+          {
+            "source": "s3f805133c7fa",
+            "locator": "第七节，新增可选请求标识的旧版解析示例"
+          }
+        ]
+      },
+      {
+        "id": "protobuf-rpc-field-evolution-2",
+        "kind": "fact",
+        "text": "该示例演示了移除请求标识后保留原编号和名称，用编译期检查拦截后续复用。",
+        "evidence": [
+          {
+            "source": "s3f805133c7fa",
+            "locator": "第七节，移除请求标识，保留编号和名称段"
+          }
+        ]
+      }
+    ],
+    "links": [],
+    "related": []
+  },
+  "sources": [
+    {
+      "id": "s3f805133c7fa",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&mid=2247698607&idx=1&sn=791e82a81ce7cfd547e86b8f248e823f",
+      "title": "一文读懂RPC工程：一句welcome背后的门道",
+      "publisher": "腾讯云开发者",
+      "published": "2026-12-11"
+    }
+  ]
+}

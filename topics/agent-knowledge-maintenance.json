@@ -1,0 +1,120 @@
+{
+  "version": "3.0.9",
+  "page": {
+    "slug": "agent-knowledge-maintenance",
+    "title": "研发团队如何维护可跨会话与执行工具复用的知识？",
+    "summary": "得物将任务知识分层，并让候选提炼与复核使用同一套证据版本。淘天交易团队把业务知识放在可跨执行工具使用的团队工作台。",
+    "scope": "限于得物 2026 年 11 月的 Akashic 工程实践与淘天集团交易业务技术团队同年 12 月介绍的跨工具协作。",
+    "category": "topic",
+    "tags": [
+      "agent-memory",
+      "retrieval",
+      "sdlc"
+    ],
+    "lifecycle": "draft",
+    "tier": "core",
+    "open_questions": [
+      "为同一批跨仓研发任务启用团队知识前后，重复解释业务背景的轮次有何变化？",
+      "对同一批候选做双人复核时，固定证据版本能减少多少由基线变动产生的分歧？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "agent-knowledge-maintenance-1",
+        "kind": "fact",
+        "text": "得物 Akashic 将任务间可复用的知识与随代码演进的具体实现约束放在不同层级。",
+        "evidence": [
+          {
+            "source": "s8ca4cb1e9005",
+            "locator": "第三节，知识库结构，分层原则段"
+          }
+        ]
+      },
+      {
+        "id": "agent-knowledge-maintenance-2",
+        "kind": "fact",
+        "text": "得物在提炼与复核研发对话中的候选知识时，使用同一会话快照和固定版本的源码及已有知识。",
+        "evidence": [
+          {
+            "source": "s8ca4cb1e9005",
+            "locator": "第五节，对话知识回写，固定输入段"
+          }
+        ]
+      },
+      {
+        "id": "agent-knowledge-maintenance-3",
+        "kind": "fact",
+        "text": "淘天交易业务技术团队在 2026 年 12 月文章中将执行与调试环境、团队业务知识列为智能体开展研发的不同工作条件。",
+        "evidence": [
+          {
+            "source": "s1c209eb5e725",
+            "locator": "那我们应该做什么，内部平台与执行环境段"
+          }
+        ]
+      },
+      {
+        "id": "agent-knowledge-maintenance-4",
+        "kind": "fact",
+        "text": "该团队记录的共用工作台允许替换底层执行智能体，并在不同工具间复用团队积累的业务规则与经验。",
+        "evidence": [
+          {
+            "source": "s1c209eb5e725",
+            "locator": "如何从个人提效转向组织提效，第二步，共用工作台段"
+          }
+        ]
+      },
+      {
+        "id": "agent-knowledge-maintenance-5",
+        "kind": "synthesis",
+        "text": "跨工具复用的业务规则可作为独立知识维护。若从会话提炼候选，可按得物案例固定提炼与复核所依据的会话、源码和知识版本。个人工作流另可把临时会话与正式知识分开索引。",
+        "evidence": [
+          {
+            "source": "s1c209eb5e725",
+            "locator": "如何从个人提效转向组织提效，第二步，共用工作台段"
+          },
+          {
+            "source": "s8ca4cb1e9005",
+            "locator": "第五节，对话知识回写，固定输入段"
+          },
+          {
+            "source": "sd40309adf240",
+            "locator": "第5.5节，知识库选型，正式知识与会话记忆分层段"
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "to": "orca-local-assistant",
+        "type": "related_to",
+        "reason": "Orca 的个人案例分开保存正式知识与临时会话，本页关注团队如何维护可跨工具复用的正式知识。"
+      }
+    ],
+    "related": [
+      "orca-local-assistant"
+    ]
+  },
+  "sources": [
+    {
+      "id": "s1c209eb5e725",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzAxNDEwNjk5OQ==&mid=2650547253&idx=1&sn=75a351da622c1621a8690c1e486aeab7",
+      "title": "授人以鱼不如授人以渔：我对企业级 AI 研发提效的思考与实践",
+      "publisher": "大淘宝技术",
+      "published": "2026-12-02"
+    },
+    {
+      "id": "s8ca4cb1e9005",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkxNTE3ODU0NA==&mid=2247547753&idx=1&sn=cb228982ab9aa9a11b41ef7523b1e460",
+      "title": "从研发经验到团队知识：Akashic知识工程实践｜得物技术",
+      "publisher": "得物技术",
+      "published": "2026-11-18"
+    },
+    {
+      "id": "sd40309adf240",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzAxNDEwNjk5OQ==&mid=2650547496&idx=1&sn=47f2f41ebbc8c3d4630e9c8449c2d5f4",
+      "title": "我的本地个人助理实践：Super-Agent 从理论到落地",
+      "publisher": "大淘宝技术",
+      "published": "2026-12-16"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "schema": "wiki/index-v3",
-  "version": "3.0.8",
+  "version": "3.0.9",
   "pages": [
     {
       "slug": "check-evaluation",
@@ -16,12 +16,12 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 13,
+      "sources_count": 14,
       "html": "index.html#check-evaluation",
       "json": "topics/check-evaluation.json",
-      "added": 3,
+      "added": 2,
       "corrected": 0,
-      "revised": 0
+      "revised": 1
     },
     {
       "slug": "isolate-gain",
@@ -57,10 +57,10 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 14,
+      "sources_count": 15,
       "html": "index.html#verify-outcome",
       "json": "topics/verify-outcome.json",
-      "added": 5,
+      "added": 2,
       "corrected": 0,
       "revised": 1
     },
@@ -283,9 +283,9 @@
       "sources_count": 3,
       "html": "index.html#metric-source-routing",
       "json": "topics/metric-source-routing.json",
-      "added": 2,
+      "added": 0,
       "corrected": 0,
-      "revised": 1
+      "revised": 0
     },
     {
       "slug": "live-compact",
@@ -344,7 +344,7 @@
     {
       "slug": "agent-interruption-recovery",
       "title": "智能体暂停或中断后，如何恢复执行并核对外部结果？",
-      "summary": "将恢复执行所需的历史与外部操作结果分别核对。续接用户决定时，保留原候选或待确认命题。工具结果未知时查证后再决定是否重试。",
+      "summary": "分别核对会话记录、等待回应的事项、执行进度和外部结果。具备检查点的流程可按记录续跑，工具结果未知时先查证再决定是否重试。",
       "category": "topic",
       "tags": [
         "agent-harness",
@@ -353,12 +353,12 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 5,
+      "sources_count": 6,
       "html": "index.html#agent-interruption-recovery",
       "json": "topics/agent-interruption-recovery.json",
-      "added": 0,
+      "added": 2,
       "corrected": 0,
-      "revised": 0
+      "revised": 1
     },
     {
       "slug": "systop-recorded-performance",
@@ -457,7 +457,7 @@
     {
       "slug": "typed-agent-decisions",
       "title": "类型化决策怎样控制智能体的下一步？",
-      "summary": "TencentDB 用 JEV 判断告警是否进入深度诊断。淘宝直播案例由调用方限定决策候选，并在执行结束后独立核验终态。",
+      "summary": "TencentDB 用 Jev 筛选待深度诊断的告警，淘宝直播用调用方限定真机决策候选，规则引擎的形参绑定则可将未达阈值的选择留给人工。",
       "category": "topic",
       "tags": [
         "agent-harness",
@@ -465,13 +465,13 @@
         "reasoning"
       ],
       "lifecycle": "draft",
-      "tier": "supporting",
-      "sources_count": 2,
+      "tier": "core",
+      "sources_count": 3,
       "html": "index.html#typed-agent-decisions",
       "json": "topics/typed-agent-decisions.json",
-      "added": 4,
+      "added": 2,
       "corrected": 0,
-      "revised": 0
+      "revised": 1
     },
     {
       "slug": "persona-vector-bias",
@@ -488,7 +488,7 @@
       "sources_count": 1,
       "html": "index.html#persona-vector-bias",
       "json": "topics/persona-vector-bias.json",
-      "added": 2,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -506,7 +506,7 @@
       "sources_count": 1,
       "html": "index.html#happywan-reference-editing",
       "json": "topics/happywan-reference-editing.json",
-      "added": 2,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -525,7 +525,7 @@
       "sources_count": 1,
       "html": "index.html#workbuddy-confidential-inference",
       "json": "topics/workbuddy-confidential-inference.json",
-      "added": 2,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -544,6 +544,99 @@
       "sources_count": 1,
       "html": "index.html#qwen4-35b-release-evidence",
       "json": "topics/qwen4-35b-release-evidence.json",
+      "added": 0,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "community-topic-tracking",
+      "title": "小红书创新业务如何把社区公开讨论整理为可追踪议题？",
+      "summary": "一条链路用群体兴趣与端内留存做聚合对照，另一条将公开讨论按产品和功能归入可跨天追踪的标准议题。",
+      "category": "reference",
+      "tags": [
+        "architecture",
+        "retrieval"
+      ],
+      "lifecycle": "draft",
+      "tier": "peripheral",
+      "sources_count": 1,
+      "html": "index.html#community-topic-tracking",
+      "json": "topics/community-topic-tracking.json",
+      "added": 2,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "agent-knowledge-maintenance",
+      "title": "研发团队如何维护可跨会话与执行工具复用的知识？",
+      "summary": "得物将任务知识分层，并让候选提炼与复核使用同一套证据版本。淘天交易团队把业务知识放在可跨执行工具使用的团队工作台。",
+      "category": "topic",
+      "tags": [
+        "agent-memory",
+        "retrieval",
+        "sdlc"
+      ],
+      "lifecycle": "draft",
+      "tier": "core",
+      "sources_count": 3,
+      "html": "index.html#agent-knowledge-maintenance",
+      "json": "topics/agent-knowledge-maintenance.json",
+      "added": 5,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "desktop-agent-feedback",
+      "title": "桌面智能体如何取得动作后的界面反馈？",
+      "summary": "截图循环可在执行后等待变化的新帧。采用连续桌面视频时，观察可与动作执行重叠。界面变化之后仍需核对预期结果。",
+      "category": "topic",
+      "tags": [
+        "agent-harness",
+        "tooling",
+        "evaluation"
+      ],
+      "lifecycle": "draft",
+      "tier": "core",
+      "sources_count": 3,
+      "html": "index.html#desktop-agent-feedback",
+      "json": "topics/desktop-agent-feedback.json",
+      "added": 5,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "tencent-ad-code-retirement",
+      "title": "腾讯广告素材库如何给代码下线改动设评审门槛？",
+      "summary": "团队用工程健康度跟踪治理进度，按变更行核对证据，证据缺失则转人工确认。",
+      "category": "reference",
+      "tags": [
+        "sdlc",
+        "architecture",
+        "evaluation"
+      ],
+      "lifecycle": "draft",
+      "tier": "peripheral",
+      "sources_count": 1,
+      "html": "index.html#tencent-ad-code-retirement",
+      "json": "topics/tencent-ad-code-retirement.json",
+      "added": 2,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "protobuf-rpc-field-evolution",
+      "title": "Protobuf RPC 的演示如何添加和移除可选字段？",
+      "summary": "在演示的二进制协议中，旧版可跳过未知字段。移除字段后可保留原编号和名称，由编译器阻止复用。",
+      "category": "reference",
+      "tags": [
+        "systems",
+        "migration"
+      ],
+      "lifecycle": "draft",
+      "tier": "peripheral",
+      "sources_count": 1,
+      "html": "index.html#protobuf-rpc-field-evolution",
+      "json": "topics/protobuf-rpc-field-evolution.json",
       "added": 2,
       "corrected": 0,
       "revised": 0

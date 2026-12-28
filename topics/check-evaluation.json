@@ -1,10 +1,10 @@
 {
-  "version": "3.0.8",
+  "version": "3.0.9",
   "page": {
     "slug": "check-evaluation",
     "title": "分数变好之前，怎样确认评估流程可信？",
     "summary": "先用已知条件检验评估流程，再用独立证据或未见样本比较版本。用开发错例选优时，另查原先正确的任务是否退化。",
-    "scope": "涵盖训练调试、故障回放、代码评审、渲染验收、图像质检、技能路由、智能体评测和界面验证。社区安全基准案例讨论评判方式和缩减题量的适用范围。",
+    "scope": "涵盖训练调试、故障回放、代码评审、渲染验收、图像质检、技能路由、智能体评测和界面验证。社区安全基准案例讨论评判方式和缩减题量的适用范围。RCA 对照还区分历史证据回放与运行系统中的缓解验证。",
     "category": "topic",
     "tags": [
       "evaluation",
@@ -18,7 +18,7 @@
     "open_questions": [
       "历史回放中，新模型的合理查询因记录覆盖不足而未命中的比例是多少？",
       "技能路由候选在未见请求上复测时，各入口的命中率和关键保护例的退化率是多少？",
-      "按原有四个模型选出的 AgoraEthos 子集，对未参与选题的新模型能否复现全量排名？"
+      "对同一类事故并行运行回放和可重建环境时，两条路线对诊断质量的排序有多大差异？"
     ],
     "visibility": "public",
     "claims": [
@@ -219,7 +219,7 @@
       {
         "id": "check-evaluation-15",
         "kind": "synthesis",
-        "text": "用历史事故比较诊断版本时，先记录回放样本能支持哪些查询。新模型走了一条录制未覆盖的排查路径时，应把缺少观测列出来，再区分工具问题与诊断失误。",
+        "text": "用历史事故比较诊断版本时，登记回放支持的查询，并把合理查询超出记录范围的情形与实际诊断错误分开统计。若目标还包括验证缓解动作，应在可执行动作的环境中检查故障是否消除、系统是否恢复健康。",
         "evidence": [
           {
             "source": "s112a31aa2108",
@@ -228,6 +228,14 @@
           {
             "source": "O2",
             "locator": "Evaluating investigations · 第 2 段（历史证据的可见范围）"
+          },
+          {
+            "source": "sdf569afdc7f4",
+            "locator": "评测集比较表，Cloud-OpsBench 评价项"
+          },
+          {
+            "source": "sdf569afdc7f4",
+            "locator": "评测集比较表，SREGym 评价项"
           }
         ]
       },
@@ -412,6 +420,28 @@
             "locator": "第1节，相对表现拟合段"
           }
         ]
+      },
+      {
+        "id": "check-evaluation-30",
+        "kind": "fact",
+        "text": "阿里技术 2026 年 12 月的根因分析评测对照指出，SREGym 将诊断与实际缓解分开判定，并检查系统健康是否恢复。",
+        "evidence": [
+          {
+            "source": "sdf569afdc7f4",
+            "locator": "评测集比较表，SREGym 评价项"
+          }
+        ]
+      },
+      {
+        "id": "check-evaluation-31",
+        "kind": "fact",
+        "text": "该材料指出，Cloud-OpsBench 用保留的历史数据评估根因与取证是否充分，查询范围受已保存数据限制。",
+        "evidence": [
+          {
+            "source": "sdf569afdc7f4",
+            "locator": "评测集比较表，Cloud-OpsBench 评价项"
+          }
+        ]
       }
     ],
     "links": [
@@ -538,6 +568,13 @@
       "title": "从辅助编码到 Agent 主导交付：“懂淘宝技术”的 AI 原生研发系统实战",
       "publisher": "千问AI平台",
       "published": "2026-12-18"
+    },
+    {
+      "id": "sdf569afdc7f4",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247512998&idx=1&sn=cae5a3f85d54b8d7b6d8cbefa14e3eae",
+      "title": "如何为 RCA Agent 构建高质量评测集？——来自真实故障的实践与取舍",
+      "publisher": "阿里技术",
+      "published": "2026-12-03"
     },
     {
       "id": "seaa95a74db38",

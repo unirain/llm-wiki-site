@@ -1,10 +1,10 @@
 {
-  "version": "3.0.8",
+  "version": "3.0.9",
   "page": {
     "slug": "verify-outcome",
     "title": "修正了内部记录，怎样确认任务真的做得更好？",
     "summary": "先区分中间状态和任务终点。跨系统验收追踪最终记录及权限，交付验收还需覆盖用户实际使用条件。",
-    "scope": "覆盖记忆纠错、研发运维、训练泛化、模拟委托、夜间任务、无障碍，以及浏览器和移动端交互任务的终态验收。",
+    "scope": "覆盖记忆纠错、研发运维、训练泛化、模拟委托、夜间任务、无障碍，以及浏览器和移动端交互任务的终态验收。另含淘天营销质量团队 2026 年双11的优惠预演与覆盖判定。",
     "category": "topic",
     "tags": [
       "evaluation",
@@ -17,7 +17,7 @@
     "open_questions": [
       "在退款已发起但尚未入账的测试中，智能体有多少次提前报告到账？",
       "在得物门禁记录中，请求到达后有多少结果未落库或无法从原入口复跑？",
-      "对同一直播任务注入同名房间、加载延迟和弹窗，独立终态核验会拦下多少误报？"
+      "双11组合预演中，订单和页面证据分别拦下了多少次执行成功但优惠断言失败的用例？"
     ],
     "visibility": "public",
     "claims": [
@@ -247,7 +247,7 @@
       {
         "id": "verify-outcome-18",
         "kind": "synthesis",
-        "text": "把验收落在用户依赖的结果上。LifeWorld 的退款以银行入账为准，得物门禁以结果可回读和可复跑完成交接，淘宝直播演示由主智能体独立核对是否抵达直播间。编码工具若显示对话已结束，还可查看后台任务状态。",
+        "text": "按用户依赖的结果定义验收。LifeWorld 的退款看银行入账，得物门禁看结果能否回读与复跑，淘宝直播真机演示单独核对是否进入直播间。电商优惠预演应逐项核对页面及订单证据，再计入用例覆盖。界面显示对话完成后，还可检查后台任务状态。",
         "evidence": [
           {
             "source": "s90016726bed4",
@@ -264,6 +264,14 @@
           {
             "source": "s6f9d5ac947d2",
             "locator": "第 2 节，侧边栏任务树演示"
+          },
+          {
+            "source": "se63b4a3f9e68",
+            "locator": "用一条多商品用例，把模型输出串起来，执行与校验段"
+          },
+          {
+            "source": "se63b4a3f9e68",
+            "locator": "跑过一条用例，怎样才算覆盖，证据判据段"
           }
         ]
       },
@@ -321,6 +329,28 @@
             "locator": "真机方案，进房演示的终态核验"
           }
         ]
+      },
+      {
+        "id": "verify-outcome-24",
+        "kind": "fact",
+        "text": "淘天营销质量团队在 2026 年双11复盘的多商品示例中，购物车阶段核对合选商品的优惠展示，下单阶段核对订单金额与优惠分摊。",
+        "evidence": [
+          {
+            "source": "se63b4a3f9e68",
+            "locator": "用一条多商品用例，把模型输出串起来，执行与校验段"
+          }
+        ]
+      },
+      {
+        "id": "verify-outcome-25",
+        "kind": "fact",
+        "text": "该团队只有在优惠与资产等场景特征有订单或截图证据且校验通过时，才把相应用例标为已覆盖。",
+        "evidence": [
+          {
+            "source": "se63b4a3f9e68",
+            "locator": "跑过一条用例，怎样才算覆盖，证据判据段"
+          }
+        ]
       }
     ],
     "links": [
@@ -358,6 +388,11 @@
         "to": "typed-agent-decisions",
         "type": "used_by",
         "reason": "移动端案例将逐步决策与任务终态核验分开，终态验收沿用独立检查结果的做法。"
+      },
+      {
+        "to": "desktop-agent-feedback",
+        "type": "used_by",
+        "reason": "动作后的新界面提供核查依据，任务是否完成还取决于事先定义的终态。"
       }
     ],
     "related": [
@@ -367,7 +402,8 @@
       "tidal-scheduling",
       "agent-task-isolation",
       "agent-interruption-recovery",
-      "typed-agent-decisions"
+      "typed-agent-decisions",
+      "desktop-agent-feedback"
     ]
   },
   "sources": [
@@ -467,6 +503,13 @@
       "title": "AI时代的CI/CD：准入准出Agent的工程实现与演进｜得物技术",
       "publisher": "得物技术",
       "published": "2026-12-02"
+    },
+    {
+      "id": "se63b4a3f9e68",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzAxNDEwNjk5OQ==&mid=2650547318&idx=1&sn=33d28452bd4f830704411d2d8af6646d",
+      "title": "95.1%的预测准确率，2026年双11大促功能预演模型的设计与实践",
+      "publisher": "大淘宝技术",
+      "published": "2026-12-07"
     }
   ]
 }
