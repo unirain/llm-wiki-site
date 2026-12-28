@@ -1,10 +1,10 @@
 {
-  "version": "3.0.9",
+  "version": "3.0.10",
   "page": {
     "slug": "agent-task-isolation",
     "title": "何时拆分智能体任务，怎样限制子任务的上下文与权限？",
     "summary": "以实测串行耗时作为拆分依据之一。拆分后用独立上下文和受限的运行权限约束子任务。",
-    "scope": "覆盖通用智能体架构建议、最小脚手架演示、前端需求交付、个人审阅工作流和只读代码评审事故。",
+    "scope": "覆盖通用智能体架构建议、最小脚手架演示、前端需求交付、个人审阅工作流和只读代码评审事故。另含 2026 年 12 月 DeepSeek Harness 源码解析中的逐步工具约束。",
     "category": "topic",
     "tags": [
       "agent-harness",
@@ -67,8 +67,16 @@
       {
         "id": "agent-task-isolation-5",
         "kind": "synthesis",
-        "text": "父任务可为独立工作划分上下文。若希望审阅员独立检验交付，可只给原始需求和成品。权限隔离要另验，例如为只需读的任务限制写入，再核对真实操作记录和受保护目录的状态。",
+        "text": "父任务可为独立工作划分上下文，独立审阅可只给原始需求和成品。权限隔离还需检查执行边界。DeepSeek Harness 的解析给出一个做法，即从当步作用域筛出工具，并用同一集合生成模型可见定义和约束执行。只读任务还需检查实际操作记录和受保护目录的状态。",
         "evidence": [
+          {
+            "source": "s5d6e6610a730",
+            "locator": "第 3 节，定工具，只读工具集合与执行白名单段"
+          },
+          {
+            "source": "s5d6e6610a730",
+            "locator": "第 7 节，工具从哪来，四层架构补充说明"
+          },
           {
             "source": "sa67e47a07731",
             "locator": "第2.1节，人和 Agent 怎么分工，开工后段"
@@ -127,6 +135,28 @@
             "locator": "第7.3节，防护建议，受保护目录的权限边界段"
           }
         ]
+      },
+      {
+        "id": "agent-task-isolation-9",
+        "kind": "fact",
+        "text": "腾讯云开发者在 2026 年 12 月刊载的 DeepSeek Harness 源码解析指出，同一步的工具集合同时用于生成模型请求的工具定义和约束执行。",
+        "evidence": [
+          {
+            "source": "s5d6e6610a730",
+            "locator": "第 3 节，定工具，只读工具集合与执行白名单段"
+          }
+        ]
+      },
+      {
+        "id": "agent-task-isolation-10",
+        "kind": "fact",
+        "text": "按该解析，DeepSeek Harness 从同一注册入口汇总工具，每一步按当前作用域和动态启用条件筛出可用集合。",
+        "evidence": [
+          {
+            "source": "s5d6e6610a730",
+            "locator": "第 7 节，工具从哪来，四层架构补充说明"
+          }
+        ]
       }
     ],
     "links": [
@@ -147,6 +177,13 @@
       "title": "边界比能力更早决定 Agent 的成败",
       "publisher": "腾讯技术工程",
       "published": "2026-12-25"
+    },
+    {
+      "id": "s5d6e6610a730",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&mid=2247698579&idx=1&sn=262fac90d82a1bafac66d82ff7fcb2ec",
+      "title": "拆解DeepSeek Harness：给Agent发一条消息后，到底发生了什么？",
+      "publisher": "腾讯云开发者",
+      "published": "2026-12-09"
     },
     {
       "id": "s94d0fe775f6c",

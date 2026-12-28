@@ -1,5 +1,5 @@
 {
-  "version": "3.0.9",
+  "version": "3.0.10",
   "nodes": [
     {
       "id": "check-evaluation",
@@ -400,6 +400,30 @@
       "tags": [
         "systems",
         "migration"
+      ]
+    },
+    {
+      "id": "gcore-training-stack",
+      "title": "微信 GCore 怎样组织后训练流程和变长样本？",
+      "category": "reference",
+      "tier": "peripheral",
+      "lifecycle": "draft",
+      "tags": [
+        "training",
+        "architecture",
+        "systems"
+      ]
+    },
+    {
+      "id": "nebula-distributed-pic",
+      "title": "Nebula 怎样复用未命中前缀缓存的片段？",
+      "category": "reference",
+      "tier": "peripheral",
+      "lifecycle": "draft",
+      "tags": [
+        "inference",
+        "systems",
+        "architecture"
       ]
     }
   ],

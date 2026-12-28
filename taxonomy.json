@@ -1,5 +1,5 @@
 {
-  "version": "3.0.9",
+  "version": "3.0.10",
   "tags": {
     "agent-harness": {
       "label": "Agent 工程脚手架",
@@ -30,12 +30,14 @@
     "architecture": {
       "label": "系统架构",
       "description": "模型与 Agent 系统的分层设计、状态流与模块边界",
-      "count": 12,
+      "count": 14,
       "pages": [
         "agent-interruption-recovery",
         "agent-task-isolation",
         "community-topic-tracking",
+        "gcore-training-stack",
         "metric-source-routing",
+        "nebula-distributed-pic",
         "orca-local-assistant",
         "qwen-svg-multimodal-demo",
         "qwen4-35b-release-evidence",
@@ -89,11 +91,12 @@
     "inference": {
       "label": "推理与采样",
       "description": "解码、概率采样、生成路径与推理阶段行为",
-      "count": 10,
+      "count": 11,
       "pages": [
         "exfold-expert-budgets",
         "happyshrimp-local-editing",
         "happywan-reference-editing",
+        "nebula-distributed-pic",
         "persona-vector-bias",
         "qwen-svg-multimodal-demo",
         "qwen4-35b-release-evidence",
@@ -202,10 +205,12 @@
     "systems": {
       "label": "底层系统与性能",
       "description": "延迟、吞吐、内存与基础设施优化",
-      "count": 7,
+      "count": 9,
       "pages": [
         "exfold-expert-budgets",
+        "gcore-training-stack",
         "live-compact",
+        "nebula-distributed-pic",
         "protobuf-rpc-field-evolution",
         "redrsi-serve-validation",
         "simplehc-memory-access",
@@ -225,10 +230,11 @@
     "training": {
       "label": "模型训练",
       "description": "神经网络训练调试、初始化检查、过拟合与正则化",
-      "count": 6,
+      "count": 7,
       "pages": [
         "auditagent-process-credit",
         "check-evaluation",
+        "gcore-training-stack",
         "isolate-gain",
         "opensearcher-question-viability",
         "simplehc-memory-access",

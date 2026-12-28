@@ -1,5 +1,5 @@
 {
-  "version": "3.0.9",
+  "version": "3.0.10",
   "changes": [
     {
       "version": "1.0.0",
@@ -545,6 +545,53 @@
         "agent-interruption-recovery-5"
       ],
       "promoted": []
+    },
+    {
+      "version": "3.0.10",
+      "date": "2026-12-28",
+      "event": "daily",
+      "sources": [
+        "s581239fe494a",
+        "sef31a5b58150",
+        "se942c5448c78",
+        "s9028c94b3b9c",
+        "sc48125df9ebe",
+        "s5d6e6610a730"
+      ],
+      "pages": [
+        "agent-knowledge-maintenance",
+        "agent-task-isolation",
+        "gcore-training-stack",
+        "isolate-gain",
+        "metric-source-routing",
+        "nebula-distributed-pic"
+      ],
+      "created": [
+        "gcore-training-stack",
+        "nebula-distributed-pic"
+      ],
+      "claims": 11,
+      "claim_ids": [
+        "isolate-gain-14",
+        "gcore-training-stack-1",
+        "gcore-training-stack-2",
+        "agent-knowledge-maintenance-6",
+        "agent-knowledge-maintenance-7",
+        "nebula-distributed-pic-1",
+        "nebula-distributed-pic-2",
+        "metric-source-routing-7",
+        "metric-source-routing-8",
+        "agent-task-isolation-9",
+        "agent-task-isolation-10"
+      ],
+      "corrected": [],
+      "revised": [
+        "isolate-gain-5",
+        "agent-knowledge-maintenance-5",
+        "metric-source-routing-4",
+        "agent-task-isolation-5"
+      ],
+      "promoted": []
     }
   ],
   "corrections": [
@@ -825,6 +872,56 @@
     },
     {
       "id": "agent-interruption-recovery",
+      "date": "2026-12-28",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "isolate-gain-5",
+      "date": "2026-12-28",
+      "reason": "把同模型但运行条件不同的平台对照纳入归因边界。"
+    },
+    {
+      "id": "isolate-gain",
+      "date": "2026-12-28",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "agent-knowledge-maintenance-5",
+      "date": "2026-12-28",
+      "reason": "补足规则变更后的版本留存，与候选复核时固定证据互补。"
+    },
+    {
+      "id": "agent-knowledge-maintenance",
+      "date": "2026-12-28",
+      "reason": "随增量证据重新编译summary"
+    },
+    {
+      "id": "agent-knowledge-maintenance",
+      "date": "2026-12-28",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "metric-source-routing-4",
+      "date": "2026-12-28",
+      "reason": "补充语义校验之后的执行证据，区分参考查询与实际执行记录。"
+    },
+    {
+      "id": "metric-source-routing",
+      "date": "2026-12-28",
+      "reason": "随增量证据重新编译summary"
+    },
+    {
+      "id": "metric-source-routing",
+      "date": "2026-12-28",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "agent-task-isolation-5",
+      "date": "2026-12-28",
+      "reason": "将子任务的权限建议与运行时工具集合的执行约束对应起来。"
+    },
+    {
+      "id": "agent-task-isolation",
       "date": "2026-12-28",
       "reason": "随增量证据重新编译scope"
     }

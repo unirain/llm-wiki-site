@@ -18,10 +18,10 @@
 - [用代码生成动画时，怎样验收模拟和连续镜头？](https://unirain.github.io/llm-wiki-site/topics/scarf-simulation.json) (topic, supporting) [simulation, evaluation]: 围巾案例用布料模拟生成连续动作，山水短片案例用代码计算三维场景。两案提供了从动作过渡和逐帧检查入手的验收线索。
 - [用真实流量或真实变更做影子验证时，该和什么比较？](https://unirain.github.io/llm-wiki-site/topics/shadow-validation.json) (topic, core) [shadow-testing, evaluation, migration, sdlc]: 按验证问题选择对照。API 修复比较同类请求，代码审查试运行可对照团队决策，推荐调参在相同历史样本上比较候选与基线，再走线上对照。
 - [何时拆分智能体任务，怎样限制子任务的上下文与权限？](https://unirain.github.io/llm-wiki-site/topics/agent-task-isolation.json) (topic, core) [agent-harness, architecture, safety]: 以实测串行耗时作为拆分依据之一。拆分后用独立上下文和受限的运行权限约束子任务。
-- [同一指标何时可以走多条取数路径？](https://unirain.github.io/llm-wiki-site/topics/metric-source-routing.json) (topic, core) [architecture, retrieval]: 先确认指标口径，再选择能够按该口径取数的物理路径。多条实时路径并存时持续比较聚合结果。
+- [同一指标何时可以走多条取数路径？](https://unirain.github.io/llm-wiki-site/topics/metric-source-routing.json) (topic, core) [architecture, retrieval]: 先确认指标口径并筛选能满足口径的物理路径。多条实时路径并存时持续对账，查询完成后保留可回放的执行证据。
 - [智能体暂停或中断后，如何恢复执行并核对外部结果？](https://unirain.github.io/llm-wiki-site/topics/agent-interruption-recovery.json) (topic, core) [agent-harness, reliability, architecture]: 分别核对会话记录、等待回应的事项、执行进度和外部结果。具备检查点的流程可按记录续跑，工具结果未知时先查证再决定是否重试。
 - [类型化决策怎样控制智能体的下一步？](https://unirain.github.io/llm-wiki-site/topics/typed-agent-decisions.json) (topic, core) [agent-harness, architecture, reasoning]: TencentDB 用 Jev 筛选待深度诊断的告警，淘宝直播用调用方限定真机决策候选，规则引擎的形参绑定则可将未达阈值的选择留给人工。
-- [研发团队如何维护可跨会话与执行工具复用的知识？](https://unirain.github.io/llm-wiki-site/topics/agent-knowledge-maintenance.json) (topic, core) [agent-memory, retrieval, sdlc]: 得物将任务知识分层，并让候选提炼与复核使用同一套证据版本。淘天交易团队把业务知识放在可跨执行工具使用的团队工作台。
+- [研发团队如何维护可跨会话与执行工具复用的知识？](https://unirain.github.io/llm-wiki-site/topics/agent-knowledge-maintenance.json) (topic, core) [agent-memory, retrieval, sdlc]: 把可复用知识与临时会话分开维护。提炼和复核候选时固定证据版本，确认规则变更后保留旧记录的替换关系。
 - [桌面智能体如何取得动作后的界面反馈？](https://unirain.github.io/llm-wiki-site/topics/desktop-agent-feedback.json) (topic, core) [agent-harness, tooling, evaluation]: 截图循环可在执行后等待变化的新帧。采用连续桌面视频时，观察可与动作执行重叠。界面变化之后仍需核对预期结果。
 
 ## Single-Source References
@@ -48,3 +48,5 @@
 - [小红书创新业务如何把社区公开讨论整理为可追踪议题？](https://unirain.github.io/llm-wiki-site/topics/community-topic-tracking.json) (reference) [architecture, retrieval]: 一条链路用群体兴趣与端内留存做聚合对照，另一条将公开讨论按产品和功能归入可跨天追踪的标准议题。
 - [腾讯广告素材库如何给代码下线改动设评审门槛？](https://unirain.github.io/llm-wiki-site/topics/tencent-ad-code-retirement.json) (reference) [sdlc, architecture, evaluation]: 团队用工程健康度跟踪治理进度，按变更行核对证据，证据缺失则转人工确认。
 - [Protobuf RPC 的演示如何添加和移除可选字段？](https://unirain.github.io/llm-wiki-site/topics/protobuf-rpc-field-evolution.json) (reference) [systems, migration]: 在演示的二进制协议中，旧版可跳过未知字段。移除字段后可保留原编号和名称，由编译器阻止复用。
+- [微信 GCore 怎样组织后训练流程和变长样本？](https://unirain.github.io/llm-wiki-site/topics/gcore-training-stack.json) (reference) [training, architecture, systems]: GCore 将训练运行时、计算引擎和设备分层。变长训练片段按长度确定上下文并行分组，再在组内按词元预算打包。
+- [Nebula 怎样复用未命中前缀缓存的片段？](https://unirain.github.io/llm-wiki-site/topics/nebula-distributed-pic.json) (reference) [inference, systems, architecture]: Nebula 对前缀未覆盖的可复用片段做位置无关匹配。项目团队按原先未命中前缀缓存的词元计算回收率。

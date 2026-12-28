@@ -1,10 +1,10 @@
 {
-  "version": "3.0.9",
+  "version": "3.0.10",
   "page": {
     "slug": "metric-source-routing",
     "title": "同一指标何时可以走多条取数路径？",
-    "summary": "先确认指标口径，再选择能够按该口径取数的物理路径。多条实时路径并存时持续比较聚合结果。",
-    "scope": "限于 2026 年 12 月的小红书交易数仓 DWA、淘宝闪购语义平台和腾讯技术工程发布的罗盘 3.0 实践。小红书的 DGMV 查询为虚构示例。",
+    "summary": "先确认指标口径并筛选能满足口径的物理路径。多条实时路径并存时持续对账，查询完成后保留可回放的执行证据。",
+    "scope": "涵盖大淘宝技术 2026 年 11 月的 Agent-SuperData 取数设计，以及同年 12 月的小红书交易数仓 DWA、淘宝闪购语义平台和罗盘 3.0。小红书的 DGMV 查询为虚构示例。",
     "category": "topic",
     "tags": [
       "architecture",
@@ -14,7 +14,8 @@
     "tier": "core",
     "open_questions": [
       "将同一业务指标固定到相同时间窗和分组维度后，不同粒度来源会在哪些迟到数据或去重场景下产生差异？",
-      "口径变更上线后，参考 SQL 与多条物理路径的筛选或聚合逻辑如何做一致性验证？"
+      "口径变更上线后，参考 SQL 与多条物理路径的筛选或聚合逻辑如何做一致性验证？",
+      "保留数据源、SQL 和过滤条件后，多路径差异有多少能追溯到具体口径或执行偏差？"
     ],
     "visibility": "public",
     "claims": [
@@ -54,8 +55,12 @@
       {
         "id": "metric-source-routing-4",
         "kind": "synthesis",
-        "text": "先由业务负责人确认指标定义，参考 SQL 和参数说明可用于复核取数是否符合定义。淘宝闪购为离线指标指定单一物理来源。若保留多条路径，先检查分组维度再比较读取成本，多张实时表还需持续对账。",
+        "text": "先确认指标定义，再筛选能够按指定维度取数的物理路径。淘宝闪购为离线指标指定单一来源，实时指标走多表时持续对账。若同一口径存在多条可用路径，可再比较读取成本。罗盘 3.0 的参考 SQL 和参数说明用于核查定义，Agent-SuperData 保存实际执行的 SQL、数据源及筛选条件，可据此追查执行差异。",
         "evidence": [
+          {
+            "source": "sc48125df9ebe",
+            "locator": "架构总览，生成并执行 DSL2SQL 步骤"
+          },
           {
             "source": "sae7975624cde",
             "locator": "第3节，DWA 数仓语义层，虚构 DGMV 查询选路段"
@@ -99,6 +104,28 @@
             "locator": "第 3.3 节，指标原子与可执行定义"
           }
         ]
+      },
+      {
+        "id": "metric-source-routing-7",
+        "kind": "fact",
+        "text": "2026 年 11 月，大淘宝技术披露的 Agent-SuperData 设计在授权数据源执行查询，并记录数据源、SQL、筛选条件和执行状态供复核。",
+        "evidence": [
+          {
+            "source": "sc48125df9ebe",
+            "locator": "架构总览，生成并执行 DSL2SQL 步骤"
+          }
+        ]
+      },
+      {
+        "id": "metric-source-routing-8",
+        "kind": "fact",
+        "text": "该取数设计先校验指标和维度，再将 DSL2SQL 生成的查询交给只读执行器。",
+        "evidence": [
+          {
+            "source": "sc48125df9ebe",
+            "locator": "持续好用，取数管道核心约束段"
+          }
+        ]
       }
     ],
     "links": [
@@ -126,6 +153,13 @@
       "title": "小红书数据开发 AI 化实践：借助知识工程与本体语义层，让 AI 读懂数据开发",
       "publisher": "小红书技术REDtech",
       "published": "2026-12-17"
+    },
+    {
+      "id": "sc48125df9ebe",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzAxNDEwNjk5OQ==&mid=2650547202&idx=1&sn=a15a057e30aef2239bc9cb1c4341158f",
+      "title": "AI时代的数据研发-Semantic（语义层）带来的工业革命",
+      "publisher": "大淘宝技术",
+      "published": "2026-11-27"
     },
     {
       "id": "sd55e1d9041da",

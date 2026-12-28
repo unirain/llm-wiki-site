@@ -1,0 +1,56 @@
+{
+  "version": "3.0.10",
+  "page": {
+    "slug": "gcore-training-stack",
+    "title": "微信 GCore 怎样组织后训练流程和变长样本？",
+    "summary": "GCore 将训练运行时、计算引擎和设备分层。变长训练片段按长度确定上下文并行分组，再在组内按词元预算打包。",
+    "scope": "限于微信技术架构部基础架构 GCore 团队在 2026 年 12 月披露的训练架构和多片段训练实现。",
+    "category": "reference",
+    "tags": [
+      "training",
+      "architecture",
+      "systems"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "在相同变长样本和设备上，对照固定上下文并行配置，动态分组对短序列通信耗时和总体吞吐分别有何影响？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "gcore-training-stack-1",
+        "kind": "fact",
+        "text": "微信技术架构部基础架构 GCore 团队在 2026 年 12 月介绍，训练运行时负责编排算法和交换数据，下面分别是计算引擎与设备层。",
+        "evidence": [
+          {
+            "source": "sef31a5b58150",
+            "locator": "第 1 节，业务变化与训练难点，架构分层段"
+          }
+        ]
+      },
+      {
+        "id": "gcore-training-stack-2",
+        "kind": "fact",
+        "text": "处理变长训练片段时，GCore 依据样本长度划分上下文并行组，并在各组内依照词元预算打包。",
+        "evidence": [
+          {
+            "source": "sef31a5b58150",
+            "locator": "第 3.2 节，Dynamic CP 与多片段训练，分组与打包段"
+          }
+        ]
+      }
+    ],
+    "links": [],
+    "related": []
+  },
+  "sources": [
+    {
+      "id": "sef31a5b58150",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649810162&idx=1&sn=882d2ca1456890bf3ea4bb5b940a96f0",
+      "title": "微信业务是如何训练大模型的？一文读懂 GCore 训练框架",
+      "publisher": "腾讯技术工程",
+      "published": "2026-12-11"
+    }
+  ]
+}

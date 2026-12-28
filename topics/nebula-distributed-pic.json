@@ -1,0 +1,56 @@
+{
+  "version": "3.0.10",
+  "page": {
+    "slug": "nebula-distributed-pic",
+    "title": "Nebula 怎样复用未命中前缀缓存的片段？",
+    "summary": "Nebula 对前缀未覆盖的可复用片段做位置无关匹配。项目团队按原先未命中前缀缓存的词元计算回收率。",
+    "scope": "限于小红书大模型基建部与上海交通大学、北京大学合作的 Nebula 系统，采用 2026 年 12 月技术材料报告的四组工作负载结果。",
+    "category": "reference",
+    "tags": [
+      "inference",
+      "systems",
+      "architecture"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "在片段复用率相同的情况下，跨节点带宽降低到什么水平时，远端复用的首词元延迟收益消失？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "nebula-distributed-pic-1",
+        "kind": "fact",
+        "text": "在小红书联合上海交通大学、北京大学提出的 Nebula 中，前缀匹配完成后，可独立复用且尚未覆盖的片段再做位置无关匹配。",
+        "evidence": [
+          {
+            "source": "s9028c94b3b9c",
+            "locator": "第 2 节，围绕 PIC 片段统一管理集群资源，请求匹配段"
+          }
+        ]
+      },
+      {
+        "id": "nebula-distributed-pic-2",
+        "kind": "fact",
+        "text": "Nebula 团队以仅做前缀缓存的部署为比较基线，在报告的四组负载中，原本未命中的词元平均有 76.1％ 得以复用。",
+        "evidence": [
+          {
+            "source": "s9028c94b3b9c",
+            "locator": "第 3.2 节，前缀缓存基线，回收率定义及结果段"
+          }
+        ]
+      }
+    ],
+    "links": [],
+    "related": []
+  },
+  "sources": [
+    {
+      "id": "s9028c94b3b9c",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4OTc2MzczNg==&mid=2247497296&idx=1&sn=9eadfba445533f35e3156b215bbdc2f4",
+      "title": "回收76%前缀未命中Token！小红书开源分布式PIC，开启KV复用新范式",
+      "publisher": "小红书技术REDtech",
+      "published": "2026-12-03"
+    }
+  ]
+}

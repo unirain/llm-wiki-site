@@ -1,6 +1,6 @@
 {
   "schema": "wiki/index-v3",
-  "version": "3.0.9",
+  "version": "3.0.10",
   "pages": [
     {
       "slug": "check-evaluation",
@@ -19,9 +19,9 @@
       "sources_count": 14,
       "html": "index.html#check-evaluation",
       "json": "topics/check-evaluation.json",
-      "added": 2,
+      "added": 0,
       "corrected": 0,
-      "revised": 1
+      "revised": 0
     },
     {
       "slug": "isolate-gain",
@@ -37,12 +37,12 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 8,
+      "sources_count": 9,
       "html": "index.html#isolate-gain",
       "json": "topics/isolate-gain.json",
-      "added": 0,
+      "added": 1,
       "corrected": 0,
-      "revised": 0
+      "revised": 1
     },
     {
       "slug": "verify-outcome",
@@ -60,9 +60,9 @@
       "sources_count": 15,
       "html": "index.html#verify-outcome",
       "json": "topics/verify-outcome.json",
-      "added": 2,
+      "added": 0,
       "corrected": 0,
-      "revised": 1
+      "revised": 0
     },
     {
       "slug": "repeat-success",
@@ -208,12 +208,12 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 6,
+      "sources_count": 7,
       "html": "index.html#agent-task-isolation",
       "json": "topics/agent-task-isolation.json",
-      "added": 0,
+      "added": 2,
       "corrected": 0,
-      "revised": 0
+      "revised": 1
     },
     {
       "slug": "happyshrimp-local-editing",
@@ -272,7 +272,7 @@
     {
       "slug": "metric-source-routing",
       "title": "同一指标何时可以走多条取数路径？",
-      "summary": "先确认指标口径，再选择能够按该口径取数的物理路径。多条实时路径并存时持续比较聚合结果。",
+      "summary": "先确认指标口径并筛选能满足口径的物理路径。多条实时路径并存时持续对账，查询完成后保留可回放的执行证据。",
       "category": "topic",
       "tags": [
         "architecture",
@@ -280,12 +280,12 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 3,
+      "sources_count": 4,
       "html": "index.html#metric-source-routing",
       "json": "topics/metric-source-routing.json",
-      "added": 0,
+      "added": 2,
       "corrected": 0,
-      "revised": 0
+      "revised": 1
     },
     {
       "slug": "live-compact",
@@ -356,9 +356,9 @@
       "sources_count": 6,
       "html": "index.html#agent-interruption-recovery",
       "json": "topics/agent-interruption-recovery.json",
-      "added": 2,
+      "added": 0,
       "corrected": 0,
-      "revised": 1
+      "revised": 0
     },
     {
       "slug": "systop-recorded-performance",
@@ -469,9 +469,9 @@
       "sources_count": 3,
       "html": "index.html#typed-agent-decisions",
       "json": "topics/typed-agent-decisions.json",
-      "added": 2,
+      "added": 0,
       "corrected": 0,
-      "revised": 1
+      "revised": 0
     },
     {
       "slug": "persona-vector-bias",
@@ -562,14 +562,14 @@
       "sources_count": 1,
       "html": "index.html#community-topic-tracking",
       "json": "topics/community-topic-tracking.json",
-      "added": 2,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
     {
       "slug": "agent-knowledge-maintenance",
       "title": "研发团队如何维护可跨会话与执行工具复用的知识？",
-      "summary": "得物将任务知识分层，并让候选提炼与复核使用同一套证据版本。淘天交易团队把业务知识放在可跨执行工具使用的团队工作台。",
+      "summary": "把可复用知识与临时会话分开维护。提炼和复核候选时固定证据版本，确认规则变更后保留旧记录的替换关系。",
       "category": "topic",
       "tags": [
         "agent-memory",
@@ -578,12 +578,12 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 3,
+      "sources_count": 4,
       "html": "index.html#agent-knowledge-maintenance",
       "json": "topics/agent-knowledge-maintenance.json",
-      "added": 5,
+      "added": 2,
       "corrected": 0,
-      "revised": 0
+      "revised": 1
     },
     {
       "slug": "desktop-agent-feedback",
@@ -600,7 +600,7 @@
       "sources_count": 3,
       "html": "index.html#desktop-agent-feedback",
       "json": "topics/desktop-agent-feedback.json",
-      "added": 5,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -619,7 +619,7 @@
       "sources_count": 1,
       "html": "index.html#tencent-ad-code-retirement",
       "json": "topics/tencent-ad-code-retirement.json",
-      "added": 2,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -637,6 +637,44 @@
       "sources_count": 1,
       "html": "index.html#protobuf-rpc-field-evolution",
       "json": "topics/protobuf-rpc-field-evolution.json",
+      "added": 0,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "gcore-training-stack",
+      "title": "微信 GCore 怎样组织后训练流程和变长样本？",
+      "summary": "GCore 将训练运行时、计算引擎和设备分层。变长训练片段按长度确定上下文并行分组，再在组内按词元预算打包。",
+      "category": "reference",
+      "tags": [
+        "training",
+        "architecture",
+        "systems"
+      ],
+      "lifecycle": "draft",
+      "tier": "peripheral",
+      "sources_count": 1,
+      "html": "index.html#gcore-training-stack",
+      "json": "topics/gcore-training-stack.json",
+      "added": 2,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "nebula-distributed-pic",
+      "title": "Nebula 怎样复用未命中前缀缓存的片段？",
+      "summary": "Nebula 对前缀未覆盖的可复用片段做位置无关匹配。项目团队按原先未命中前缀缓存的词元计算回收率。",
+      "category": "reference",
+      "tags": [
+        "inference",
+        "systems",
+        "architecture"
+      ],
+      "lifecycle": "draft",
+      "tier": "peripheral",
+      "sources_count": 1,
+      "html": "index.html#nebula-distributed-pic",
+      "json": "topics/nebula-distributed-pic.json",
       "added": 2,
       "corrected": 0,
       "revised": 0
