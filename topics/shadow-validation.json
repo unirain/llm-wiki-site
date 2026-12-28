@@ -1,10 +1,10 @@
 {
-  "version": "3.0.12",
+  "version": "3.0.13",
   "page": {
     "slug": "shadow-validation",
     "title": "用真实流量或真实变更做影子验证时，该和什么比较？",
-    "summary": "按验证问题选择对照。API 修复比较同类请求，代码审查试运行可对照团队决策，推荐调参在相同历史样本上比较候选与基线，再走线上对照。",
-    "scope": "限于 Anthropic 的 Messages API 迁移、代码审查助手试运行指南及淘天集团天猫技术部算法团队的首页推荐策略案例。",
+    "summary": "按决策选对照。缺陷修复对齐请求特征，推荐策略先用历史样本筛选再上真实流量，权益策略分开估计绝对增量与相对现行策略的改善。",
+    "scope": "限于 Anthropic 的 Messages API 迁移、代码审查助手试运行指南及淘天集团天猫技术部算法团队的首页推荐策略案例。 另含淘特团队 2026 年 11 月披露的进端权益策略在线分桶实验。",
     "category": "topic",
     "tags": [
       "shadow-testing",
@@ -16,7 +16,8 @@
     "tier": "core",
     "open_questions": [
       "在影子审查模式下，如何低成本识别“审查助手与人工团队共同漏掉的缺陷”？",
-      "推荐影子回放筛出的候选，在真实流量对照中有多少保持了相同的变化方向？"
+      "推荐影子回放筛出的候选，在真实流量对照中有多少保持了相同的变化方向？",
+      "淘特的权益策略候选同时与空桶和现行最佳桶对照时，两种比较会让多少候选得到不同的上线判断？"
     ],
     "visibility": "public",
     "claims": [
@@ -45,8 +46,12 @@
       {
         "id": "shadow-validation-3",
         "kind": "synthesis",
-        "text": "复测 API 缺陷时，按请求特征对齐样本，再比较两个版本的缺陷指纹出现频率。试运行代码审查助手时，团队决策可作一致性参照，双方共同漏检仍需另查。筛选推荐参数时，在相同历史样本上做配对回放，候选的真实流量效果由线上对照评估。",
+        "text": "复测 API 缺陷时，按请求特征对齐样本，再比较缺陷指纹频次。影子代码审查可对照团队决策，双方共同漏检仍需另查。推荐参数可先在相同历史样本上配对筛选，再用线上流量评估。在线权益实验可保留自然成交组估计干预净增量，并用已验证较优策略组回答候选是否值得替换。",
         "evidence": [
+          {
+            "source": "s39988832c0fb",
+            "locator": "进端 TensorLiftAgent，线上实验分桶"
+          },
           {
             "source": "s69fbec9981f8",
             "locator": "Outer loop，图 13 前按请求特征比较两个版本的段落"
@@ -86,6 +91,28 @@
             "locator": "双循环，真实流量验证段"
           }
         ]
+      },
+      {
+        "id": "shadow-validation-6",
+        "kind": "fact",
+        "text": "淘特进端权益策略实验保留不干预组估计自然成交，另设既有运营策略、探索候选和已验证较优策略三类实验组。",
+        "evidence": [
+          {
+            "source": "s39988832c0fb",
+            "locator": "进端 TensorLiftAgent，线上实验分桶"
+          }
+        ]
+      },
+      {
+        "id": "shadow-validation-7",
+        "kind": "fact",
+        "text": "在淘特报告的指定人群和指标口径下，已验证策略桶与探索桶分别位于观测前沿的高增量 ROI 一侧和高访购率提升一侧。",
+        "evidence": [
+          {
+            "source": "s39988832c0fb",
+            "locator": "进端 TensorLiftAgent，寻优轨迹与帕累托前沿"
+          }
+        ]
       }
     ],
     "links": [
@@ -100,6 +127,13 @@
     ]
   },
   "sources": [
+    {
+      "id": "s39988832c0fb",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzAxNDEwNjk5OQ==&mid=2650547136&idx=1&sn=4f8cce99ec2730b9ecda294f3e2c604e",
+      "title": "动线Agent：AI驱动的全链路用户转化引导",
+      "publisher": "大淘宝技术",
+      "published": "2026-11-18"
+    },
     {
       "id": "s69fbec9981f8",
       "url": "https://www.anthropic.com/research/migrating-api-to-rust",

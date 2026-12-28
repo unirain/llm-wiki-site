@@ -16,7 +16,7 @@
 - [修正了内部记录，怎样确认任务真的做得更好？](https://unirain.github.io/llm-wiki-site/topics/verify-outcome.json) (topic, core) [evaluation, agent-memory, agent-harness, observability]: 先区分中间状态和任务终点。跨系统验收追踪最终记录及权限，交付验收还需覆盖用户实际使用条件。
 - [同一任务重跑 k 次，怎样判断一次好结果能否稳定重现？](https://unirain.github.io/llm-wiki-site/topics/repeat-success.json) (topic, core) [evaluation, reliability, inference, observability]: 先确认每轮可见的证据可比，再逐次判定成败。能从多次尝试中挑到好结果，仍可能达不到每次都成功的要求。
 - [用代码生成动画时，怎样验收模拟和连续镜头？](https://unirain.github.io/llm-wiki-site/topics/scarf-simulation.json) (topic, supporting) [simulation, evaluation]: 围巾案例用布料模拟生成连续动作，山水短片案例用代码计算三维场景。两案提供了从动作过渡和逐帧检查入手的验收线索。
-- [用真实流量或真实变更做影子验证时，该和什么比较？](https://unirain.github.io/llm-wiki-site/topics/shadow-validation.json) (topic, core) [shadow-testing, evaluation, migration, sdlc]: 按验证问题选择对照。API 修复比较同类请求，代码审查试运行可对照团队决策，推荐调参在相同历史样本上比较候选与基线，再走线上对照。
+- [用真实流量或真实变更做影子验证时，该和什么比较？](https://unirain.github.io/llm-wiki-site/topics/shadow-validation.json) (topic, core) [shadow-testing, evaluation, migration, sdlc]: 按决策选对照。缺陷修复对齐请求特征，推荐策略先用历史样本筛选再上真实流量，权益策略分开估计绝对增量与相对现行策略的改善。
 - [何时拆分智能体任务，怎样限制子任务的上下文与权限？](https://unirain.github.io/llm-wiki-site/topics/agent-task-isolation.json) (topic, core) [agent-harness, architecture, safety]: 以实测串行耗时作为拆分依据之一。拆分后用独立上下文和受限的运行权限约束子任务。
 - [同一指标何时可以走多条取数路径？](https://unirain.github.io/llm-wiki-site/topics/metric-source-routing.json) (topic, core) [architecture, retrieval]: 先确认指标口径并筛选能满足口径的物理路径。多条实时路径并存时持续对账，查询完成后保留可回放的执行证据。
 - [智能体暂停或中断后，如何恢复执行并核对外部结果？](https://unirain.github.io/llm-wiki-site/topics/agent-interruption-recovery.json) (topic, core) [agent-harness, reliability, architecture]: 分别核对会话记录、等待回应的事项、执行进度和外部结果。具备检查点的流程可按记录续跑，工具结果未知时先查证再决定是否重试。
@@ -54,3 +54,8 @@
 - [7B 模型服务冷启动的分段计时](https://unirain.github.io/llm-wiki-site/topics/model-cold-start-phase-timing.json) (reference) [systems, inference]: 阿里技术刊载的 7B 模型服务案例报告了从启动准备到首次回答的分段计时。该组组合优化将完整流程耗时从 43.12 秒降到 11.74 秒。
 - [腾讯混元 PolyGen 3.0 网格拓扑案例](https://unirain.github.io/llm-wiki-site/topics/polygen-mesh-topology-release.json) (reference) [evaluation, tooling]: 腾讯混元 3D 发布材料比较了五组样例中的四边面比例，并展示了由多个高面数网格组成的场景。
 - [3DCodeFactory 如何为合成三维任务设定和执行验收？](https://unirain.github.io/llm-wiki-site/topics/three-d-code-factory-validation.json) (reference) [simulation, training, evaluation]: 小红书 Dots 后训练团队以合成参考图为任务和评分准则的共同依据，再通过实际操作检验交互状态变化。
+- [得物昇腾 910C 推理解码延迟优化](https://unirain.github.io/llm-wiki-site/topics/ascend-decode-latency-tuning.json) (reference) [inference, systems, benchmarks]: 得物在单并发测试中逐项叠加优化，并在另一组非投机解码对照中比较优化前后的昇腾 910C 与 H20。
+- [RedSQL 的热点行更新与 DDL 锁等待](https://unirain.github.io/llm-wiki-site/topics/redsql-hot-row-and-ddl.json) (reference) [systems, architecture, reliability]: 小红书关系型数据库团队用事务合并处理热点行更新，并通过间歇性重试缓解表结构变更期间的请求堆积。
+- [中文技术文档的词性与句间前提审查](https://unirain.github.io/llm-wiki-site/topics/chinese-expression-audit.json) (reference) [prompting, tooling, sdlc]: Datawhale 的审稿案例先核对词语在单句中的作用，再检查句间前提和读者实际获得的信息。
+- [腾讯混元 DFly2 的长上下文草稿缓存复用](https://unirain.github.io/llm-wiki-site/topics/dfly-draft-cache-sharing.json) (reference) [inference, systems, benchmarks]: DFly2 在投机解码中复用目标模型的历史缓存和稀疏索引。腾讯混元对智能体任务报告了单项及多项平均加速。
+- [RedDB 宽表分片与多模底座](https://unirain.github.io/llm-wiki-site/topics/reddb-wide-table-sharding.json) (reference) [systems, architecture]: 小红书在搜索、推荐和广告场景先建设宽表能力。分片按主键范围组织，将逻辑分裂与物理迁移分开。

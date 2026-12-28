@@ -1,5 +1,5 @@
 {
-  "version": "3.0.12",
+  "version": "3.0.13",
   "page": {
     "slug": "agent-interruption-recovery",
     "title": "智能体暂停或中断后，如何恢复执行并核对外部结果？",

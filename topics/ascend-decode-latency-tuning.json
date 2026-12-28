@@ -1,0 +1,56 @@
+{
+  "version": "3.0.13",
+  "page": {
+    "slug": "ascend-decode-latency-tuning",
+    "title": "得物昇腾 910C 推理解码延迟优化",
+    "summary": "得物在单并发测试中逐项叠加优化，并在另一组非投机解码对照中比较优化前后的昇腾 910C 与 H20。",
+    "scope": "限于得物技术 2026 年 10 月报告的 Qwen3.5-35B-A3B 非投机解码实验。各单项降幅受叠加顺序和测试配置约束。",
+    "category": "reference",
+    "tags": [
+      "inference",
+      "systems",
+      "benchmarks"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "固定同一昇腾版本与请求分布后，改变三项主要优化的叠加顺序，各项降幅如何变化？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "ascend-decode-latency-tuning-1",
+        "kind": "fact",
+        "text": "得物团队在单并发、输入 1024 和输出 512 个词元且关闭投机解码的测试中，报告叠加过程的三个最大单项降幅来自静态内核预编译、版本升级和 HCCL AIV。",
+        "evidence": [
+          {
+            "source": "sa42ee329eccf",
+            "locator": "第三节第一部分，单并发优化瀑布，主要贡献项"
+          }
+        ]
+      },
+      {
+        "id": "ascend-decode-latency-tuning-2",
+        "kind": "fact",
+        "text": "得物另在昇腾 910C-560t 单卡双芯粒、张量并行度为 2 的配置中，将叠加非投机优化后的系统与基线及 H20 比较。",
+        "evidence": [
+          {
+            "source": "sa42ee329eccf",
+            "locator": "第三节第二部分，未开启投机解码的对比设置"
+          }
+        ]
+      }
+    ],
+    "links": [],
+    "related": []
+  },
+  "sources": [
+    {
+      "id": "sa42ee329eccf",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkxNTE3ODU0NA==&mid=2247547424&idx=1&sn=8672c138181f19d4881777051aa607f5",
+      "title": "国产算力·昇腾 910C 大模型推理优化（下）：源码修改与算子优化，提速30%｜得物技术",
+      "publisher": "得物技术",
+      "published": "2026-10-26"
+    }
+  ]
+}

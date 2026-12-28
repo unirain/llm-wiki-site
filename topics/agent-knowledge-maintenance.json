@@ -1,10 +1,10 @@
 {
-  "version": "3.0.12",
+  "version": "3.0.13",
   "page": {
     "slug": "agent-knowledge-maintenance",
     "title": "研发团队如何维护可跨会话与执行工具复用的知识？",
     "summary": "分开维护正式知识与临时会话。固定提炼和复核的证据版本，使用时回源判断当前任务是否仍适用，候选经审批后才成为正式知识。",
-    "scope": "涵盖 2026 年 11 月得物 Akashic、淘宝直播互动团队 LiveX Wiki，以及同年 12 月淘天交易研发跨工具协作、Octop Memory、个人记忆插件和持续任务反馈升级案例。",
+    "scope": "涵盖 2026 年 11 月得物 Akashic、淘宝直播互动团队 LiveX Wiki，以及同年 12 月淘天交易研发跨工具协作、Octop Memory、个人记忆插件和持续任务反馈升级案例。 另含大淘宝技术 2026 年 11 月刊载的直播数据团队知识编译案例。",
     "category": "topic",
     "tags": [
       "agent-memory",
@@ -14,9 +14,9 @@
     "lifecycle": "draft",
     "tier": "core",
     "open_questions": [
-      "为同一批跨仓研发任务启用团队知识前后，重复解释业务背景的轮次有何变化？",
       "对同一批候选做双人复核时，固定证据版本能减少多少由基线变动产生的分歧？",
-      "对近期没有代码提交的场景，定期回源能发现多少仅由配置或实验变化导致的知识失配？"
+      "对近期没有代码提交的场景，定期回源能发现多少仅由配置或实验变化导致的知识失配？",
+      "直播数仓变更后，对照全量重编译，按依赖局部重跑会漏掉多少受影响页面？"
     ],
     "visibility": "public",
     "claims": [
@@ -186,6 +186,43 @@
             "locator": "第 4 节，决策四，自动抽取候选与人工审批"
           }
         ]
+      },
+      {
+        "id": "agent-knowledge-maintenance-14",
+        "kind": "fact",
+        "text": "大淘宝技术刊载的直播数据团队案例用文件系统存放材料和页面，用结构规范约定页面格式，由智能体分阶段编排构建。",
+        "evidence": [
+          {
+            "source": "sdda82c9f7b7e",
+            "locator": "第四节架构设计总览，三层职责"
+          }
+        ]
+      },
+      {
+        "id": "agent-knowledge-maintenance-15",
+        "kind": "fact",
+        "text": "该直播数据团队在增量构建前对照原始材料、已有页面和页内记录的材料引用，据差异选择局部重跑的阶段。",
+        "evidence": [
+          {
+            "source": "sdda82c9f7b7e",
+            "locator": "增量编译与持续检查，三方对账"
+          }
+        ]
+      },
+      {
+        "id": "agent-knowledge-maintenance-16",
+        "kind": "synthesis",
+        "text": "结构化知识可记录源材料及其依赖，用于源材料变化后的局部重编译。若知识仍可能随配置或实验失配，则需像 LiveX Wiki 一样定期回源，覆盖近期没有代码提交的场景。",
+        "evidence": [
+          {
+            "source": "sdda82c9f7b7e",
+            "locator": "增量编译与持续检查，三方对账"
+          },
+          {
+            "source": "sd86b6becf6c5",
+            "locator": "第 5.3 节，知识自审查，检查范围与运行控制段"
+          }
+        ]
       }
     ],
     "links": [
@@ -248,6 +285,13 @@
       "title": "基于 LLM Wiki、OKF 与 Git 的Agent知识库：淘宝直播互动团队的AI Coding实践",
       "publisher": "大淘宝技术",
       "published": "2026-11-20"
+    },
+    {
+      "id": "sdda82c9f7b7e",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzAxNDEwNjk5OQ==&mid=2650547016&idx=1&sn=87008183732e768da164f04a4deabaa6",
+      "title": "构建 AI 时代的知识底座：直播数据 LLM Wiki 实践",
+      "publisher": "大淘宝技术",
+      "published": "2026-11-16"
     },
     {
       "id": "se942c5448c78",

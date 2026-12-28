@@ -1,0 +1,56 @@
+{
+  "version": "3.0.13",
+  "page": {
+    "slug": "dfly-draft-cache-sharing",
+    "title": "腾讯混元 DFly2 的长上下文草稿缓存复用",
+    "summary": "DFly2 在投机解码中复用目标模型的历史缓存和稀疏索引。腾讯混元对智能体任务报告了单项及多项平均加速。",
+    "scope": "限于腾讯混元团队 2026 年 12 月发布的 DFly2 和 Hy4 flash 实验。",
+    "category": "reference",
+    "tags": [
+      "inference",
+      "systems",
+      "benchmarks"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "固定目标模型和输出设置后，按不同上下文长度分别统计端到端延迟、草稿接受长度和显存占用，会得到怎样的分布？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "dfly-draft-cache-sharing-1",
+        "kind": "fact",
+        "text": "DFly2 起草时读取目标模型的 KV 缓存，使用其稀疏索引选出的至多 2048 个位置。",
+        "evidence": [
+          {
+            "source": "sdffecad9e67a",
+            "locator": "DFly2 架构，目标模型缓存和稀疏索引复用"
+          }
+        ]
+      },
+      {
+        "id": "dfly-draft-cache-sharing-2",
+        "kind": "fact",
+        "text": "腾讯混元团队报告，Hy4 flash 搭配 DFly2 在该组智能体任务中的单项加速达到 4.20 倍，四项平均约为 3.2 倍。",
+        "evidence": [
+          {
+            "source": "sdffecad9e67a",
+            "locator": "实测对比，同等训练条件下的智能体任务"
+          }
+        ]
+      }
+    ],
+    "links": [],
+    "related": []
+  },
+  "sources": [
+    {
+      "id": "sdffecad9e67a",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649810004&idx=1&sn=b35ba02a3ba02c7204c12a483b58e9a8",
+      "title": "最高提速4.2倍！腾讯混元开源新一代草稿模型DFly2",
+      "publisher": "腾讯技术工程",
+      "published": "2026-12-04"
+    }
+  ]
+}

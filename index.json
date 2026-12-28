@@ -1,6 +1,6 @@
 {
   "schema": "wiki/index-v3",
-  "version": "3.0.12",
+  "version": "3.0.13",
   "pages": [
     {
       "slug": "check-evaluation",
@@ -16,10 +16,10 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 17,
+      "sources_count": 18,
       "html": "index.html#check-evaluation",
       "json": "topics/check-evaluation.json",
-      "added": 4,
+      "added": 2,
       "corrected": 0,
       "revised": 1
     },
@@ -60,7 +60,7 @@
       "sources_count": 17,
       "html": "index.html#verify-outcome",
       "json": "topics/verify-outcome.json",
-      "added": 3,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -105,7 +105,7 @@
     {
       "slug": "shadow-validation",
       "title": "用真实流量或真实变更做影子验证时，该和什么比较？",
-      "summary": "按验证问题选择对照。API 修复比较同类请求，代码审查试运行可对照团队决策，推荐调参在相同历史样本上比较候选与基线，再走线上对照。",
+      "summary": "按决策选对照。缺陷修复对齐请求特征，推荐策略先用历史样本筛选再上真实流量，权益策略分开估计绝对增量与相对现行策略的改善。",
       "category": "topic",
       "tags": [
         "shadow-testing",
@@ -115,12 +115,12 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 3,
+      "sources_count": 4,
       "html": "index.html#shadow-validation",
       "json": "topics/shadow-validation.json",
-      "added": 0,
+      "added": 2,
       "corrected": 0,
-      "revised": 0
+      "revised": 1
     },
     {
       "slug": "exfold-expert-budgets",
@@ -208,12 +208,12 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 11,
+      "sources_count": 12,
       "html": "index.html#agent-task-isolation",
       "json": "topics/agent-task-isolation.json",
       "added": 2,
       "corrected": 0,
-      "revised": 0
+      "revised": 1
     },
     {
       "slug": "happyshrimp-local-editing",
@@ -469,9 +469,9 @@
       "sources_count": 4,
       "html": "index.html#typed-agent-decisions",
       "json": "topics/typed-agent-decisions.json",
-      "added": 2,
+      "added": 0,
       "corrected": 0,
-      "revised": 1
+      "revised": 0
     },
     {
       "slug": "persona-vector-bias",
@@ -578,12 +578,12 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 8,
+      "sources_count": 9,
       "html": "index.html#agent-knowledge-maintenance",
       "json": "topics/agent-knowledge-maintenance.json",
-      "added": 4,
+      "added": 3,
       "corrected": 0,
-      "revised": 1
+      "revised": 0
     },
     {
       "slug": "desktop-agent-feedback",
@@ -749,6 +749,100 @@
       "sources_count": 1,
       "html": "index.html#three-d-code-factory-validation",
       "json": "topics/three-d-code-factory-validation.json",
+      "added": 0,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "ascend-decode-latency-tuning",
+      "title": "得物昇腾 910C 推理解码延迟优化",
+      "summary": "得物在单并发测试中逐项叠加优化，并在另一组非投机解码对照中比较优化前后的昇腾 910C 与 H20。",
+      "category": "reference",
+      "tags": [
+        "inference",
+        "systems",
+        "benchmarks"
+      ],
+      "lifecycle": "draft",
+      "tier": "peripheral",
+      "sources_count": 1,
+      "html": "index.html#ascend-decode-latency-tuning",
+      "json": "topics/ascend-decode-latency-tuning.json",
+      "added": 2,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "redsql-hot-row-and-ddl",
+      "title": "RedSQL 的热点行更新与 DDL 锁等待",
+      "summary": "小红书关系型数据库团队用事务合并处理热点行更新，并通过间歇性重试缓解表结构变更期间的请求堆积。",
+      "category": "reference",
+      "tags": [
+        "systems",
+        "architecture",
+        "reliability"
+      ],
+      "lifecycle": "draft",
+      "tier": "peripheral",
+      "sources_count": 1,
+      "html": "index.html#redsql-hot-row-and-ddl",
+      "json": "topics/redsql-hot-row-and-ddl.json",
+      "added": 2,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "chinese-expression-audit",
+      "title": "中文技术文档的词性与句间前提审查",
+      "summary": "Datawhale 的审稿案例先核对词语在单句中的作用，再检查句间前提和读者实际获得的信息。",
+      "category": "reference",
+      "tags": [
+        "prompting",
+        "tooling",
+        "sdlc"
+      ],
+      "lifecycle": "draft",
+      "tier": "peripheral",
+      "sources_count": 1,
+      "html": "index.html#chinese-expression-audit",
+      "json": "topics/chinese-expression-audit.json",
+      "added": 2,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "dfly-draft-cache-sharing",
+      "title": "腾讯混元 DFly2 的长上下文草稿缓存复用",
+      "summary": "DFly2 在投机解码中复用目标模型的历史缓存和稀疏索引。腾讯混元对智能体任务报告了单项及多项平均加速。",
+      "category": "reference",
+      "tags": [
+        "inference",
+        "systems",
+        "benchmarks"
+      ],
+      "lifecycle": "draft",
+      "tier": "peripheral",
+      "sources_count": 1,
+      "html": "index.html#dfly-draft-cache-sharing",
+      "json": "topics/dfly-draft-cache-sharing.json",
+      "added": 2,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "reddb-wide-table-sharding",
+      "title": "RedDB 宽表分片与多模底座",
+      "summary": "小红书在搜索、推荐和广告场景先建设宽表能力。分片按主键范围组织，将逻辑分裂与物理迁移分开。",
+      "category": "reference",
+      "tags": [
+        "systems",
+        "architecture"
+      ],
+      "lifecycle": "draft",
+      "tier": "peripheral",
+      "sources_count": 1,
+      "html": "index.html#reddb-wide-table-sharding",
+      "json": "topics/reddb-wide-table-sharding.json",
       "added": 2,
       "corrected": 0,
       "revised": 0

@@ -1,5 +1,5 @@
 {
-  "version": "3.0.12",
+  "version": "3.0.13",
   "tags": {
     "agent-harness": {
       "label": "Agent 工程脚手架",
@@ -30,7 +30,7 @@
     "architecture": {
       "label": "系统架构",
       "description": "模型与 Agent 系统的分层设计、状态流与模块边界",
-      "count": 15,
+      "count": 17,
       "pages": [
         "agent-interruption-recovery",
         "agent-task-isolation",
@@ -41,6 +41,8 @@
         "orca-local-assistant",
         "qwen-svg-multimodal-demo",
         "qwen4-35b-release-evidence",
+        "reddb-wide-table-sharding",
+        "redsql-hot-row-and-ddl",
         "redtech-storage-gateway-routing",
         "simplehc-memory-access",
         "taomate-audio-face-restoration",
@@ -52,8 +54,10 @@
     "benchmarks": {
       "label": "基准测试",
       "description": "公开评测集设计、消融对照与统计波动解读",
-      "count": 3,
+      "count": 5,
       "pages": [
+        "ascend-decode-latency-tuning",
+        "dfly-draft-cache-sharing",
         "isolate-gain",
         "lifearena-preferences",
         "qwen4-35b-release-evidence"
@@ -94,8 +98,10 @@
     "inference": {
       "label": "推理与采样",
       "description": "解码、概率采样、生成路径与推理阶段行为",
-      "count": 12,
+      "count": 14,
       "pages": [
+        "ascend-decode-latency-tuning",
+        "dfly-draft-cache-sharing",
         "exfold-expert-budgets",
         "happyshrimp-local-editing",
         "happywan-reference-editing",
@@ -135,8 +141,10 @@
     "prompting": {
       "label": "提示词与规范",
       "description": "系统指令、技能说明、约束表达与结构化输出",
-      "count": 0,
-      "pages": []
+      "count": 1,
+      "pages": [
+        "chinese-expression-audit"
+      ]
     },
     "reasoning": {
       "label": "推理与规划",
@@ -150,9 +158,10 @@
     "reliability": {
       "label": "稳定性与复现",
       "description": "非确定性系统的多次重试、pass@k / pass^k 与一致性保障",
-      "count": 3,
+      "count": 4,
       "pages": [
         "agent-interruption-recovery",
+        "redsql-hot-row-and-ddl",
         "repeat-success",
         "tidal-scheduling"
       ]
@@ -183,9 +192,10 @@
     "sdlc": {
       "label": "AI 研发流程",
       "description": "AI 原生软件开发生命周期、代码审查与交付验收",
-      "count": 4,
+      "count": 5,
       "pages": [
         "agent-knowledge-maintenance",
+        "chinese-expression-audit",
         "isolate-gain",
         "shadow-validation",
         "tencent-ad-code-retirement"
@@ -211,15 +221,19 @@
     "systems": {
       "label": "底层系统与性能",
       "description": "延迟、吞吐、内存与基础设施优化",
-      "count": 11,
+      "count": 15,
       "pages": [
+        "ascend-decode-latency-tuning",
+        "dfly-draft-cache-sharing",
         "exfold-expert-budgets",
         "gcore-training-stack",
         "live-compact",
         "model-cold-start-phase-timing",
         "nebula-distributed-pic",
         "protobuf-rpc-field-evolution",
+        "reddb-wide-table-sharding",
         "redrsi-serve-validation",
+        "redsql-hot-row-and-ddl",
         "redtech-storage-gateway-routing",
         "simplehc-memory-access",
         "systop-recorded-performance",
@@ -229,8 +243,9 @@
     "tooling": {
       "label": "工具与协议",
       "description": "函数调用、外部接口、浏览器/终端工具集成",
-      "count": 3,
+      "count": 4,
       "pages": [
+        "chinese-expression-audit",
         "desktop-agent-feedback",
         "happywan-reference-editing",
         "polygen-mesh-topology-release"

@@ -1,5 +1,5 @@
 {
-  "version": "3.0.12",
+  "version": "3.0.13",
   "page": {
     "slug": "redtech-storage-gateway-routing",
     "title": "统一网关怎样处理存储位置与访问边界",
@@ -84,10 +84,16 @@
         "to": "agent-interruption-recovery",
         "type": "related_to",
         "reason": "工作流重试和迁移回源都以操作结果是否明确为前提。多云存储案例具体区分了对象不存在、超时和权限错误。"
+      },
+      {
+        "to": "reddb-wide-table-sharding",
+        "type": "related_to",
+        "reason": "RedBaaS 将 RedDB 用作后端存储之一。本页记录该底座的宽表分片机制，目标页记录应用层接入。"
       }
     ],
     "related": [
-      "agent-interruption-recovery"
+      "agent-interruption-recovery",
+      "reddb-wide-table-sharding"
     ]
   },
   "sources": [

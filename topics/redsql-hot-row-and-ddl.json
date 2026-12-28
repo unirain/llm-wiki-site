@@ -1,0 +1,57 @@
+{
+  "version": "3.0.13",
+  "page": {
+    "slug": "redsql-hot-row-and-ddl",
+    "title": "RedSQL 的热点行更新与 DDL 锁等待",
+    "summary": "小红书关系型数据库团队用事务合并处理热点行更新，并通过间歇性重试缓解表结构变更期间的请求堆积。",
+    "scope": "限于小红书关系型数据库团队 2026 年 11 月披露的 MySQL 内核改造。",
+    "category": "reference",
+    "tags": [
+      "systems",
+      "architecture",
+      "reliability"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "并发更新同一行时，合并策略对吞吐、尾延迟与恢复耗时有何影响？",
+      "不同长事务占比下，间歇重试对业务超时率和 DDL 完成时间各有何影响？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "redsql-hot-row-and-ddl-1",
+        "kind": "fact",
+        "text": "小红书 RedSQL 的热点更新方案将多个事务的 SQL 放到同一事务内提交，并相应调整事务、锁和二进制日志模块。",
+        "evidence": [
+          {
+            "source": "sf10d9d24e833",
+            "locator": "第 2.1 节，合并秒杀的事务改造"
+          }
+        ]
+      },
+      {
+        "id": "redsql-hot-row-and-ddl-2",
+        "kind": "fact",
+        "text": "RedSQL 将 DDL 的长锁等待切成多次短等待，间隙撤回排他元数据锁请求，使业务读写得以继续。原文指出，这可能延长 DDL 完成时间。",
+        "evidence": [
+          {
+            "source": "sf10d9d24e833",
+            "locator": "第 2.3 节，非阻塞 DDL 等待机制"
+          }
+        ]
+      }
+    ],
+    "links": [],
+    "related": []
+  },
+  "sources": [
+    {
+      "id": "sf10d9d24e833",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4OTc2MzczNg==&mid=2247497202&idx=1&sn=d31570ef4e2d1f732427a8e203a9f119",
+      "title": "拆解小红书存储底座 07｜MySQL性能优化设计与实践",
+      "publisher": "小红书技术REDtech",
+      "published": "2026-11-19"
+    }
+  ]
+}

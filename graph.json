@@ -1,5 +1,5 @@
 {
-  "version": "3.0.12",
+  "version": "3.0.13",
   "nodes": [
     {
       "id": "check-evaluation",
@@ -471,6 +471,65 @@
         "training",
         "evaluation"
       ]
+    },
+    {
+      "id": "ascend-decode-latency-tuning",
+      "title": "得物昇腾 910C 推理解码延迟优化",
+      "category": "reference",
+      "tier": "peripheral",
+      "lifecycle": "draft",
+      "tags": [
+        "inference",
+        "systems",
+        "benchmarks"
+      ]
+    },
+    {
+      "id": "redsql-hot-row-and-ddl",
+      "title": "RedSQL 的热点行更新与 DDL 锁等待",
+      "category": "reference",
+      "tier": "peripheral",
+      "lifecycle": "draft",
+      "tags": [
+        "systems",
+        "architecture",
+        "reliability"
+      ]
+    },
+    {
+      "id": "chinese-expression-audit",
+      "title": "中文技术文档的词性与句间前提审查",
+      "category": "reference",
+      "tier": "peripheral",
+      "lifecycle": "draft",
+      "tags": [
+        "prompting",
+        "tooling",
+        "sdlc"
+      ]
+    },
+    {
+      "id": "dfly-draft-cache-sharing",
+      "title": "腾讯混元 DFly2 的长上下文草稿缓存复用",
+      "category": "reference",
+      "tier": "peripheral",
+      "lifecycle": "draft",
+      "tags": [
+        "inference",
+        "systems",
+        "benchmarks"
+      ]
+    },
+    {
+      "id": "reddb-wide-table-sharding",
+      "title": "RedDB 宽表分片与多模底座",
+      "category": "reference",
+      "tier": "peripheral",
+      "lifecycle": "draft",
+      "tags": [
+        "systems",
+        "architecture"
+      ]
     }
   ],
   "edges": [
@@ -709,10 +768,22 @@
       "reason": "工作流重试和迁移回源都以操作结果是否明确为前提。多云存储案例具体区分了对象不存在、超时和权限错误。"
     },
     {
+      "from": "redtech-storage-gateway-routing",
+      "to": "reddb-wide-table-sharding",
+      "type": "related_to",
+      "reason": "RedBaaS 将 RedDB 用作后端存储之一。本页记录该底座的宽表分片机制，目标页记录应用层接入。"
+    },
+    {
       "from": "three-d-code-factory-validation",
       "to": "verify-outcome",
       "type": "related_to",
       "reason": "该管线通过实际操作前后的状态变化判定三维场景交互是否生效，对应任务终态验收。"
+    },
+    {
+      "from": "reddb-wide-table-sharding",
+      "to": "redtech-storage-gateway-routing",
+      "type": "related_to",
+      "reason": "RedBaaS 将 RedDB 用作后端存储之一。本页记录该底座的宽表分片机制，目标页记录应用层接入。"
     }
   ]
 }

@@ -1,0 +1,63 @@
+{
+  "version": "3.0.13",
+  "page": {
+    "slug": "reddb-wide-table-sharding",
+    "title": "RedDB 宽表分片与多模底座",
+    "summary": "小红书在搜索、推荐和广告场景先建设宽表能力。分片按主键范围组织，将逻辑分裂与物理迁移分开。",
+    "scope": "限于小红书存储与数据库团队 2026 年 11 月披露的 RedDB 宽表实践。向量与图属于文中后续扩展方向。",
+    "category": "reference",
+    "tags": [
+      "systems",
+      "architecture"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "父子分片共享底层引擎期间，混合读写负载下的尾延迟如何变化？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "reddb-wide-table-sharding-1",
+        "kind": "fact",
+        "text": "RedDB 宽表按主键范围划分分片，父子分片在分裂初期共享底层引擎，物理迁移可与逻辑分裂分开执行。",
+        "evidence": [
+          {
+            "source": "s3ed7e63fd9f2",
+            "locator": "第三节宽表业务实践，主键范围分片与逻辑分裂"
+          }
+        ]
+      },
+      {
+        "id": "reddb-wide-table-sharding-2",
+        "kind": "fact",
+        "text": "小红书团队披露，RedDB 共用分布式底座先以宽表验证读写、扩展与稳定性，后续计划逐步接入向量和图。",
+        "evidence": [
+          {
+            "source": "s3ed7e63fd9f2",
+            "locator": "第二节前的背景与目标，多模底座的实施顺序"
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "to": "redtech-storage-gateway-routing",
+        "type": "related_to",
+        "reason": "RedBaaS 将 RedDB 用作后端存储之一。本页记录该底座的宽表分片机制，目标页记录应用层接入。"
+      }
+    ],
+    "related": [
+      "redtech-storage-gateway-routing"
+    ]
+  },
+  "sources": [
+    {
+      "id": "s3ed7e63fd9f2",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4OTc2MzczNg==&mid=2247497170&idx=1&sn=0b57353788f1e32f852d516e58a7d6c6",
+      "title": "拆解小红书存储底座 06｜RedDB：小红书自研多模数据库的设计与实践",
+      "publisher": "小红书技术REDtech",
+      "published": "2026-11-17"
+    }
+  ]
+}

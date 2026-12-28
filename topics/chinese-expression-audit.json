@@ -1,0 +1,56 @@
+{
+  "version": "3.0.13",
+  "page": {
+    "slug": "chinese-expression-audit",
+    "title": "中文技术文档的词性与句间前提审查",
+    "summary": "Datawhale 的审稿案例先核对词语在单句中的作用，再检查句间前提和读者实际获得的信息。",
+    "scope": "限于 Datawhale 成员 2026 年 12 月记录的技能设计和单次技术沟通示例。",
+    "category": "reference",
+    "tags": [
+      "prompting",
+      "tooling",
+      "sdlc"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "对同一批技术文档盲评时，按步骤审查与直接润色在语义保留率和问题检出率上有何差异？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "chinese-expression-audit-1",
+        "kind": "fact",
+        "text": "Datawhale 作者描述的中文表达审查技能先检查句内搭配和修饰范围，再审查推论前提与读者能得到的具体信息。",
+        "evidence": [
+          {
+            "source": "sfd3c2e2f853c",
+            "locator": "开篇，中文表达审查技能的检查顺序"
+          }
+        ]
+      },
+      {
+        "id": "chinese-expression-audit-2",
+        "kind": "fact",
+        "text": "作者以解释代码合入与线上发布时间差异的一段技术沟通为例，报告 DeepSeek V4 加载该技能后指出四处表达问题。",
+        "evidence": [
+          {
+            "source": "sfd3c2e2f853c",
+            "locator": "第一节第三步，DeepSeek V4 技术沟通示例"
+          }
+        ]
+      }
+    ],
+    "links": [],
+    "related": []
+  },
+  "sources": [
+    {
+      "id": "sfd3c2e2f853c",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247731429&idx=1&sn=2dfa835c40d6c505008f5d89e6401001",
+      "title": "我们开源了一个去AI味的Skill，一行命令装进Agent！",
+      "publisher": "Datawhale",
+      "published": "2026-12-11"
+    }
+  ]
+}
