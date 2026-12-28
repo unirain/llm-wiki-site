@@ -12,7 +12,7 @@
 ## Compiled Topics, Concepts & Skills
 
 - [分数变好之前，怎样确认评估流程可信？](https://unirain.github.io/llm-wiki-site/topics/check-evaluation.json) (topic, core) [evaluation, debugging, observability, training, agent-harness]: 先用已知条件检验评估流程，再用独立证据或未见样本比较版本。用开发错例选优时，另查原先正确的任务是否退化。
-- [怎样判断增益来自输入或记忆？](https://unirain.github.io/llm-wiki-site/topics/isolate-gain.json) (topic, core) [evaluation, agent-memory, benchmarks, training, sdlc]: 固定任务和评分方式，逐项改变模型可用的信息。淘宝团队更换技术方案时比较代码得分，注入企业知识时比较交付达标率。
+- [怎样判断增益来自输入或记忆？](https://unirain.github.io/llm-wiki-site/topics/isolate-gain.json) (topic, core) [evaluation, agent-memory, benchmarks, training, sdlc]: 比较信息渠道时固定任务与评分规则，先看检索证据交给谁。评估器的分类准确率和答题模型的最终正确率衡量不同环节。
 - [修正了内部记录，怎样确认任务真的做得更好？](https://unirain.github.io/llm-wiki-site/topics/verify-outcome.json) (topic, core) [evaluation, agent-memory, agent-harness, observability]: 先区分中间状态和任务终点。跨系统验收追踪最终记录及权限，交付验收还需覆盖用户实际使用条件。
 - [同一任务重跑 k 次，怎样判断一次好结果能否稳定重现？](https://unirain.github.io/llm-wiki-site/topics/repeat-success.json) (topic, core) [evaluation, reliability, inference, observability]: 先确认每轮可见的证据可比，再逐次判定成败。能从多次尝试中挑到好结果，仍可能达不到每次都成功的要求。
 - [用代码生成动画时，怎样验收模拟和连续镜头？](https://unirain.github.io/llm-wiki-site/topics/scarf-simulation.json) (topic, supporting) [simulation, evaluation]: 围巾案例用布料模拟生成连续动作，山水短片案例用代码计算三维场景。两案提供了从动作过渡和逐帧检查入手的验收线索。
@@ -21,7 +21,7 @@
 - [同一指标何时可以走多条取数路径？](https://unirain.github.io/llm-wiki-site/topics/metric-source-routing.json) (topic, core) [architecture, retrieval]: 先确认指标口径并筛选能满足口径的物理路径。多条实时路径并存时持续对账，查询完成后保留可回放的执行证据。
 - [智能体暂停或中断后，如何恢复执行并核对外部结果？](https://unirain.github.io/llm-wiki-site/topics/agent-interruption-recovery.json) (topic, core) [agent-harness, reliability, architecture]: 分别核对会话记录、等待回应的事项、执行进度和外部结果。具备检查点的流程可按记录续跑，工具结果未知时先查证再决定是否重试。
 - [类型化决策怎样控制智能体的下一步？](https://unirain.github.io/llm-wiki-site/topics/typed-agent-decisions.json) (topic, core) [agent-harness, architecture, reasoning]: TencentDB 用 Jev 筛选待深度诊断的告警，淘宝直播用调用方限定真机决策候选，规则引擎的形参绑定则可将未达阈值的选择留给人工。
-- [研发团队如何维护可跨会话与执行工具复用的知识？](https://unirain.github.io/llm-wiki-site/topics/agent-knowledge-maintenance.json) (topic, core) [agent-memory, retrieval, sdlc]: 分开维护正式知识与临时会话。固定提炼和复核的证据版本，使用时回源判断当前任务是否仍适用，候选经审批后才成为正式知识。
+- [研发团队如何维护可跨会话与执行工具复用的知识？](https://unirain.github.io/llm-wiki-site/topics/agent-knowledge-maintenance.json) (topic, core) [agent-memory, retrieval, sdlc]: 正式知识与临时会话分开维护。复核时固定证据版本，区分当前实现与已批准的目标设计。对现状知识还要定期回源检查。
 - [桌面智能体如何取得动作后的界面反馈？](https://unirain.github.io/llm-wiki-site/topics/desktop-agent-feedback.json) (topic, core) [agent-harness, tooling, evaluation]: 截图循环可在执行后等待变化的新帧。采用连续桌面视频时，观察可与动作执行重叠。界面变化之后仍需核对预期结果。
 - [统一网关怎样处理存储位置与访问边界](https://unirain.github.io/llm-wiki-site/topics/redtech-storage-gateway-routing.json) (topic, supporting) [architecture, systems, migration]: 小红书存储与数据库团队在 RedBaaS 中用统一后端入口连接底座，在多云存储网关中用融合访问衔接新旧存储。访问范围和回源条件随服务而定。
 
@@ -59,3 +59,4 @@
 - [中文技术文档的词性与句间前提审查](https://unirain.github.io/llm-wiki-site/topics/chinese-expression-audit.json) (reference) [prompting, tooling, sdlc]: Datawhale 的审稿案例先核对词语在单句中的作用，再检查句间前提和读者实际获得的信息。
 - [腾讯混元 DFly2 的长上下文草稿缓存复用](https://unirain.github.io/llm-wiki-site/topics/dfly-draft-cache-sharing.json) (reference) [inference, systems, benchmarks]: DFly2 在投机解码中复用目标模型的历史缓存和稀疏索引。腾讯混元对智能体任务报告了单项及多项平均加速。
 - [RedDB 宽表分片与多模底座](https://unirain.github.io/llm-wiki-site/topics/reddb-wide-table-sharding.json) (reference) [systems, architecture]: 小红书在搜索、推荐和广告场景先建设宽表能力。分片按主键范围组织，将逻辑分裂与物理迁移分开。
+- [淘宝主搜 TSGR 如何在有限名额下兼顾商品覆盖与规格优选？](https://unirain.github.io/llm-wiki-site/topics/tsgr-sku-allocation.json) (reference) [retrieval, architecture, evaluation]: 先给排名靠前的商品各留一个代表规格，再让剩余规格按综合分竞争。这样既给商品覆盖留出名额，也让同一商品的其他规格有机会入选。

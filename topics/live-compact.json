@@ -1,5 +1,5 @@
 {
-  "version": "3.0.13",
+  "version": "3.0.14",
   "page": {
     "slug": "live-compact",
     "title": "Live Compact 怎样在压缩对话时复用缓存？",

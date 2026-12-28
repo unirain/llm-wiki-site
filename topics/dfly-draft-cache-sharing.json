@@ -1,5 +1,5 @@
 {
-  "version": "3.0.13",
+  "version": "3.0.14",
   "page": {
     "slug": "dfly-draft-cache-sharing",
     "title": "腾讯混元 DFly2 的长上下文草稿缓存复用",

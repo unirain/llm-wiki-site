@@ -1,5 +1,5 @@
 {
-  "version": "3.0.13",
+  "version": "3.0.14",
   "page": {
     "slug": "simplehc-memory-access",
     "title": "SimpleHC 如何减少宽残差流读写并保留层间依赖？",

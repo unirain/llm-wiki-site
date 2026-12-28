@@ -1,5 +1,5 @@
 {
-  "version": "3.0.13",
+  "version": "3.0.14",
   "nodes": [
     {
       "id": "check-evaluation",
@@ -529,6 +529,18 @@
       "tags": [
         "systems",
         "architecture"
+      ]
+    },
+    {
+      "id": "tsgr-sku-allocation",
+      "title": "淘宝主搜 TSGR 如何在有限名额下兼顾商品覆盖与规格优选？",
+      "category": "reference",
+      "tier": "peripheral",
+      "lifecycle": "draft",
+      "tags": [
+        "retrieval",
+        "architecture",
+        "evaluation"
       ]
     }
   ],

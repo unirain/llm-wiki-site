@@ -1,10 +1,10 @@
 {
-  "version": "3.0.13",
+  "version": "3.0.14",
   "page": {
     "slug": "agent-knowledge-maintenance",
     "title": "研发团队如何维护可跨会话与执行工具复用的知识？",
-    "summary": "分开维护正式知识与临时会话。固定提炼和复核的证据版本，使用时回源判断当前任务是否仍适用，候选经审批后才成为正式知识。",
-    "scope": "涵盖 2026 年 11 月得物 Akashic、淘宝直播互动团队 LiveX Wiki，以及同年 12 月淘天交易研发跨工具协作、Octop Memory、个人记忆插件和持续任务反馈升级案例。 另含大淘宝技术 2026 年 11 月刊载的直播数据团队知识编译案例。",
+    "summary": "正式知识与临时会话分开维护。复核时固定证据版本，区分当前实现与已批准的目标设计。对现状知识还要定期回源检查。",
+    "scope": "涵盖 2026 年 11 月得物 Akashic、淘宝直播互动团队 LiveX Wiki，以及同年 12 月淘天交易研发跨工具协作、Octop Memory、个人记忆插件和持续任务反馈升级案例。 另含大淘宝技术 2026 年 11 月刊载的直播数据团队知识编译案例。另含 2026 年 12 月刘振华介绍的架构图维护方法与跨项目记忆模块重构。",
     "category": "topic",
     "tags": [
       "agent-memory",
@@ -14,9 +14,9 @@
     "lifecycle": "draft",
     "tier": "core",
     "open_questions": [
+      "将目标设计中尚未实现的部分显式标出后，智能体把计划功能当作现有能力的次数如何变化？",
       "对同一批候选做双人复核时，固定证据版本能减少多少由基线变动产生的分歧？",
-      "对近期没有代码提交的场景，定期回源能发现多少仅由配置或实验变化导致的知识失配？",
-      "直播数仓变更后，对照全量重编译，按依赖局部重跑会漏掉多少受影响页面？"
+      "对近期没有代码提交的场景，定期回源能发现多少仅由配置或实验变化导致的知识失配？"
     ],
     "visibility": "public",
     "claims": [
@@ -212,8 +212,16 @@
       {
         "id": "agent-knowledge-maintenance-16",
         "kind": "synthesis",
-        "text": "结构化知识可记录源材料及其依赖，用于源材料变化后的局部重编译。若知识仍可能随配置或实验失配，则需像 LiveX Wiki 一样定期回源，覆盖近期没有代码提交的场景。",
+        "text": "维护研发知识时先标明它描述现状还是目标。现状页可按源材料依赖局部重编译，配置或实验能改变行为时，即使近期没有代码提交也要定期回源。目标架构图可先于实现，但应标出待实现范围，交付时既查设计中哪些要求尚未落实，也反查代码中未声明的行为。",
         "evidence": [
+          {
+            "source": "sce3cd2f91dcb",
+            "locator": "第 4.2 节，原则四，设计准入"
+          },
+          {
+            "source": "sce3cd2f91dcb",
+            "locator": "第 4.2 节，原则四，落码终审"
+          },
           {
             "source": "sdda82c9f7b7e",
             "locator": "增量编译与持续检查，三方对账"
@@ -221,6 +229,61 @@
           {
             "source": "sd86b6becf6c5",
             "locator": "第 5.3 节，知识自审查，检查范围与运行控制段"
+          }
+        ]
+      },
+      {
+        "id": "agent-knowledge-maintenance-17",
+        "kind": "fact",
+        "text": "腾讯技术工程刊载的刘振华方案建议在原图上更新架构，由 Git 保存历史并支持变更审阅。",
+        "evidence": [
+          {
+            "source": "sce3cd2f91dcb",
+            "locator": "第 4.2 节，原则一，版本管理"
+          }
+        ]
+      },
+      {
+        "id": "agent-knowledge-maintenance-18",
+        "kind": "fact",
+        "text": "作者把架构层的内容限定为模块边界、依赖方向、领域概念和主要业务流程。",
+        "evidence": [
+          {
+            "source": "sce3cd2f91dcb",
+            "locator": "第 4.2 节，原则二，架构层"
+          }
+        ]
+      },
+      {
+        "id": "agent-knowledge-maintenance-19",
+        "kind": "fact",
+        "text": "作者建议先独立评审目标图，标明哪些设计尚待实现，再放行代码改动。",
+        "evidence": [
+          {
+            "source": "sce3cd2f91dcb",
+            "locator": "第 4.2 节，原则四，设计准入"
+          }
+        ]
+      },
+      {
+        "id": "agent-knowledge-maintenance-20",
+        "kind": "fact",
+        "text": "终审时复核者逐项检查设计是否落实，同时从源码反查图中未声明的持久化行为。",
+        "evidence": [
+          {
+            "source": "sce3cd2f91dcb",
+            "locator": "第 4.2 节，原则四，落码终审"
+          }
+        ]
+      },
+      {
+        "id": "agent-knowledge-maintenance-21",
+        "kind": "fact",
+        "text": "作者报告，跨项目记忆模块重构后，团队规范和角色经验共用一个内核，通过作用域配置区分。",
+        "evidence": [
+          {
+            "source": "sce3cd2f91dcb",
+            "locator": "第 6.6 节，跨项目记忆域重构"
           }
         ]
       }
@@ -264,6 +327,13 @@
       "title": "从研发经验到团队知识：Akashic知识工程实践｜得物技术",
       "publisher": "得物技术",
       "published": "2026-11-18"
+    },
+    {
+      "id": "sce3cd2f91dcb",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649812419&idx=1&sn=98c5e4ca3748fac76b2bad74f06afc11",
+      "title": "AI 编程时代的降熵方法与工程实践",
+      "publisher": "腾讯技术工程",
+      "published": "2026-12-28"
     },
     {
       "id": "sd1f35347d7fb",

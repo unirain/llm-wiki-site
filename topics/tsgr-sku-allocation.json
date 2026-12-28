@@ -1,0 +1,100 @@
+{
+  "version": "3.0.14",
+  "page": {
+    "slug": "tsgr-sku-allocation",
+    "title": "淘宝主搜 TSGR 如何在有限名额下兼顾商品覆盖与规格优选？",
+    "summary": "先给排名靠前的商品各留一个代表规格，再让剩余规格按综合分竞争。这样既给商品覆盖留出名额，也让同一商品的其他规格有机会入选。",
+    "scope": "限于淘宝主搜团队 2026 年 12 月披露的 TSGR 分发设计及 TSGR-M3 排序消融。",
+    "category": "reference",
+    "tags": [
+      "retrieval",
+      "architecture",
+      "evaluation"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "固定候选池和总名额，改变保底比例后，独立商品覆盖数和前千名 SKU 的成交召回率如何变化？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "tsgr-sku-allocation-1",
+        "kind": "fact",
+        "text": "淘宝主搜 TSGR 此次上线包括生成骨干和价值重排。业务奖励强化学习仍处于探索阶段。",
+        "evidence": [
+          {
+            "source": "s1cd1bd9f0e59",
+            "locator": "第 2 节，整体框架与上线范围"
+          }
+        ]
+      },
+      {
+        "id": "tsgr-sku-allocation-2",
+        "kind": "fact",
+        "text": "重排模块在商品和 SKU 两个层级分别预测曝光与点击。",
+        "evidence": [
+          {
+            "source": "s1cd1bd9f0e59",
+            "locator": "第 5.1.3 节，任务设计"
+          }
+        ]
+      },
+      {
+        "id": "tsgr-sku-allocation-3",
+        "kind": "fact",
+        "text": "团队指出，直接选全局得分最高的 SKU 可能把名额集中到少数商品上。",
+        "evidence": [
+          {
+            "source": "s1cd1bd9f0e59",
+            "locator": "第 5.2 节，全局按 SKU 排序的风险"
+          }
+        ]
+      },
+      {
+        "id": "tsgr-sku-allocation-4",
+        "kind": "fact",
+        "text": "保底阶段按商品曝光分选出前 1000 个商品，每个商品保留一个代表 SKU。",
+        "evidence": [
+          {
+            "source": "s1cd1bd9f0e59",
+            "locator": "第 5.2 节，第一步，代表规格与商品排序"
+          }
+        ]
+      },
+      {
+        "id": "tsgr-sku-allocation-5",
+        "kind": "fact",
+        "text": "其余 SKU 跨商品按综合分竞争另外 2000 个名额。",
+        "evidence": [
+          {
+            "source": "s1cd1bd9f0e59",
+            "locator": "第 5.2 节，第二步，剔除已选组合后竞争"
+          }
+        ]
+      },
+      {
+        "id": "tsgr-sku-allocation-6",
+        "kind": "fact",
+        "text": "在 TSGR-M3 的排序消融中，团队报告点击率分重排弱于曝光分重排，相对束搜索原序也没有改善。",
+        "evidence": [
+          {
+            "source": "s1cd1bd9f0e59",
+            "locator": "第 7.2.2 节，TSGR-M3 同模型排序消融第一项"
+          }
+        ]
+      }
+    ],
+    "links": [],
+    "related": []
+  },
+  "sources": [
+    {
+      "id": "s1cd1bd9f0e59",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247513195&idx=1&sn=7f9722418d9337f9cd02325f9b6e0c27",
+      "title": "TSGR 淘宝主搜 ITEM&SKU 混合粒度生成式检索：不只生成，更要价值选优",
+      "publisher": "阿里技术",
+      "published": "2026-12-28"
+    }
+  ]
+}

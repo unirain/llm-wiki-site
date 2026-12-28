@@ -1,6 +1,6 @@
 {
   "schema": "wiki/index-v3",
-  "version": "3.0.13",
+  "version": "3.0.14",
   "pages": [
     {
       "slug": "check-evaluation",
@@ -19,14 +19,14 @@
       "sources_count": 18,
       "html": "index.html#check-evaluation",
       "json": "topics/check-evaluation.json",
-      "added": 2,
+      "added": 0,
       "corrected": 0,
-      "revised": 1
+      "revised": 0
     },
     {
       "slug": "isolate-gain",
       "title": "怎样判断增益来自输入或记忆？",
-      "summary": "固定任务和评分方式，逐项改变模型可用的信息。淘宝团队更换技术方案时比较代码得分，注入企业知识时比较交付达标率。",
+      "summary": "比较信息渠道时固定任务与评分规则，先看检索证据交给谁。评估器的分类准确率和答题模型的最终正确率衡量不同环节。",
       "category": "topic",
       "tags": [
         "evaluation",
@@ -37,12 +37,12 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 9,
+      "sources_count": 10,
       "html": "index.html#isolate-gain",
       "json": "topics/isolate-gain.json",
-      "added": 0,
+      "added": 4,
       "corrected": 0,
-      "revised": 0
+      "revised": 1
     },
     {
       "slug": "verify-outcome",
@@ -118,9 +118,9 @@
       "sources_count": 4,
       "html": "index.html#shadow-validation",
       "json": "topics/shadow-validation.json",
-      "added": 2,
+      "added": 0,
       "corrected": 0,
-      "revised": 1
+      "revised": 0
     },
     {
       "slug": "exfold-expert-budgets",
@@ -211,9 +211,9 @@
       "sources_count": 12,
       "html": "index.html#agent-task-isolation",
       "json": "topics/agent-task-isolation.json",
-      "added": 2,
+      "added": 0,
       "corrected": 0,
-      "revised": 1
+      "revised": 0
     },
     {
       "slug": "happyshrimp-local-editing",
@@ -569,7 +569,7 @@
     {
       "slug": "agent-knowledge-maintenance",
       "title": "研发团队如何维护可跨会话与执行工具复用的知识？",
-      "summary": "分开维护正式知识与临时会话。固定提炼和复核的证据版本，使用时回源判断当前任务是否仍适用，候选经审批后才成为正式知识。",
+      "summary": "正式知识与临时会话分开维护。复核时固定证据版本，区分当前实现与已批准的目标设计。对现状知识还要定期回源检查。",
       "category": "topic",
       "tags": [
         "agent-memory",
@@ -578,12 +578,12 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 9,
+      "sources_count": 10,
       "html": "index.html#agent-knowledge-maintenance",
       "json": "topics/agent-knowledge-maintenance.json",
-      "added": 3,
+      "added": 5,
       "corrected": 0,
-      "revised": 0
+      "revised": 1
     },
     {
       "slug": "desktop-agent-feedback",
@@ -768,7 +768,7 @@
       "sources_count": 1,
       "html": "index.html#ascend-decode-latency-tuning",
       "json": "topics/ascend-decode-latency-tuning.json",
-      "added": 2,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -787,7 +787,7 @@
       "sources_count": 1,
       "html": "index.html#redsql-hot-row-and-ddl",
       "json": "topics/redsql-hot-row-and-ddl.json",
-      "added": 2,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -806,7 +806,7 @@
       "sources_count": 1,
       "html": "index.html#chinese-expression-audit",
       "json": "topics/chinese-expression-audit.json",
-      "added": 2,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -825,7 +825,7 @@
       "sources_count": 1,
       "html": "index.html#dfly-draft-cache-sharing",
       "json": "topics/dfly-draft-cache-sharing.json",
-      "added": 2,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -843,13 +843,32 @@
       "sources_count": 1,
       "html": "index.html#reddb-wide-table-sharding",
       "json": "topics/reddb-wide-table-sharding.json",
-      "added": 2,
+      "added": 0,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "tsgr-sku-allocation",
+      "title": "淘宝主搜 TSGR 如何在有限名额下兼顾商品覆盖与规格优选？",
+      "summary": "先给排名靠前的商品各留一个代表规格，再让剩余规格按综合分竞争。这样既给商品覆盖留出名额，也让同一商品的其他规格有机会入选。",
+      "category": "reference",
+      "tags": [
+        "retrieval",
+        "architecture",
+        "evaluation"
+      ],
+      "lifecycle": "draft",
+      "tier": "peripheral",
+      "sources_count": 1,
+      "html": "index.html#tsgr-sku-allocation",
+      "json": "topics/tsgr-sku-allocation.json",
+      "added": 6,
       "corrected": 0,
       "revised": 0
     }
   ],
   "base_url": "https://unirain.github.io/llm-wiki-site/",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "graph": "graph.json",
   "changes": "changes.json",
   "taxonomy": "taxonomy.json"

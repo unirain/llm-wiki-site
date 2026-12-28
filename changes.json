@@ -1,5 +1,5 @@
 {
-  "version": "3.0.13",
+  "version": "3.0.14",
   "changes": [
     {
       "version": "1.0.0",
@@ -775,39 +775,51 @@
         "check-evaluation-1"
       ],
       "promoted": []
+    },
+    {
+      "version": "3.0.14",
+      "date": "2026-12-29",
+      "event": "daily",
+      "sources": [
+        "sb330410c8a5f",
+        "s1cd1bd9f0e59",
+        "sce3cd2f91dcb"
+      ],
+      "pages": [
+        "agent-knowledge-maintenance",
+        "isolate-gain",
+        "tsgr-sku-allocation"
+      ],
+      "created": [
+        "tsgr-sku-allocation"
+      ],
+      "claims": 15,
+      "claim_ids": [
+        "isolate-gain-15",
+        "isolate-gain-16",
+        "isolate-gain-17",
+        "isolate-gain-18",
+        "tsgr-sku-allocation-1",
+        "tsgr-sku-allocation-2",
+        "tsgr-sku-allocation-3",
+        "tsgr-sku-allocation-4",
+        "tsgr-sku-allocation-5",
+        "tsgr-sku-allocation-6",
+        "agent-knowledge-maintenance-17",
+        "agent-knowledge-maintenance-18",
+        "agent-knowledge-maintenance-19",
+        "agent-knowledge-maintenance-20",
+        "agent-knowledge-maintenance-21"
+      ],
+      "corrected": [],
+      "revised": [
+        "isolate-gain-1",
+        "agent-knowledge-maintenance-16"
+      ],
+      "promoted": []
     }
   ],
   "corrections": [
-    {
-      "id": "scarf-simulation",
-      "date": "2026-12-27",
-      "reason": "随增量证据重新编译summary"
-    },
-    {
-      "id": "scarf-simulation",
-      "date": "2026-12-27",
-      "reason": "随增量证据重新编译scope"
-    },
-    {
-      "id": "isolate-gain-5",
-      "date": "2026-12-27",
-      "reason": "访谈增加了知识使用方式的成本证据，小红书案例补充了固定模型和任务条件的知识配置对照。"
-    },
-    {
-      "id": "verify-outcome-1",
-      "date": "2026-12-27",
-      "reason": "淘天应急处置和目录误删复盘补充了业务恢复与副作用的独立核验边界。"
-    },
-    {
-      "id": "verify-outcome",
-      "date": "2026-12-27",
-      "reason": "随增量证据重新编译scope"
-    },
-    {
-      "id": "agent-task-isolation-5",
-      "date": "2026-12-27",
-      "reason": "两个分工案例补充独立审阅的材料边界，误删复盘补充受保护目录的权限验收。"
-    },
     {
       "id": "agent-task-isolation",
       "date": "2026-12-27",
@@ -1176,6 +1188,36 @@
     {
       "id": "check-evaluation",
       "date": "2026-12-28",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "isolate-gain-1",
+      "date": "2026-12-29",
+      "reason": "补充检索作用于答题端的对照，区分评估器分类和最终答题两个指标。"
+    },
+    {
+      "id": "isolate-gain",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译summary"
+    },
+    {
+      "id": "isolate-gain",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "agent-knowledge-maintenance-16",
+      "date": "2026-12-29",
+      "reason": "目标图在设计获批后可能暂时领先源码，需将这段已知差异与现状知识过期分开处理。"
+    },
+    {
+      "id": "agent-knowledge-maintenance",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译summary"
+    },
+    {
+      "id": "agent-knowledge-maintenance",
+      "date": "2026-12-29",
       "reason": "随增量证据重新编译scope"
     }
   ]
