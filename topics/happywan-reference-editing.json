@@ -1,0 +1,55 @@
+{
+  "version": "3.0.8",
+  "page": {
+    "slug": "happywan-reference-editing",
+    "title": "HappyWan 发布说明怎样描述参考输入和局部编辑？",
+    "summary": "阿里发布说明列出了图像、视频及音频参考输入的数量，并描述按时间戳编辑镜头或动作。",
+    "scope": "限于阿里 2026 年 12 月的 HappyWan 发布说明。局部编辑效果属于团队披露的功能描述。",
+    "category": "reference",
+    "tags": [
+      "inference",
+      "tooling"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "在多镜头视频中按时间戳编辑后，区间外画面和音轨的保留程度怎样测量？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "happywan-reference-editing-1",
+        "kind": "fact",
+        "text": "阿里在 2026 年 12 月的发布说明中称，HappyWan 的参考输入上限为七十个，含五十张图片、十段视频和十段音频。",
+        "evidence": [
+          {
+            "source": "s5fe4bb64be22",
+            "locator": "全能参考能力段，输入数量与类型"
+          }
+        ]
+      },
+      {
+        "id": "happywan-reference-editing-2",
+        "kind": "fact",
+        "text": "发布说明称，HappyWan 支持通过时间戳指定要编辑的镜头或动作，其余内容保持原样。",
+        "evidence": [
+          {
+            "source": "s5fe4bb64be22",
+            "locator": "精准编辑段，时间戳编辑"
+          }
+        ]
+      }
+    ],
+    "links": [],
+    "related": []
+  },
+  "sources": [
+    {
+      "id": "s5fe4bb64be22",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247513020&idx=1&sn=8da448fe8c5b13c2a6082ab76319b7f9",
+      "title": "阿里发布新一代视频生成大模型 HappyWan",
+      "publisher": "阿里技术",
+      "published": "2026-12-08"
+    }
+  ]
+}

@@ -1,10 +1,10 @@
 {
-  "version": "3.0.7",
+  "version": "3.0.8",
   "page": {
     "slug": "check-evaluation",
     "title": "分数变好之前，怎样确认评估流程可信？",
     "summary": "先用已知条件检验评估流程，再用独立证据或未见样本比较版本。用开发错例选优时，另查原先正确的任务是否退化。",
-    "scope": "涵盖训练调试、故障回放、代码评审、渲染验收、图像质检、技能首路由与智能体独立评测的已记录案例，以及网页改版中的加载失败、操作入口和滚动检查。",
+    "scope": "涵盖训练调试、故障回放、代码评审、渲染验收、图像质检、技能路由、智能体评测和界面验证。社区安全基准案例讨论评判方式和缩减题量的适用范围。",
     "category": "topic",
     "tags": [
       "evaluation",
@@ -17,8 +17,8 @@
     "tier": "core",
     "open_questions": [
       "历史回放中，新模型的合理查询因记录覆盖不足而未命中的比例是多少？",
-      "对同一批已知违规代码，多路聚合与单次评测各漏判多少例？",
-      "技能路由候选在未见请求上复测时，各入口的命中率和关键保护例的退化率是多少？"
+      "技能路由候选在未见请求上复测时，各入口的命中率和关键保护例的退化率是多少？",
+      "按原有四个模型选出的 AgoraEthos 子集，对未参与选题的新模型能否复现全量排名？"
     ],
     "visibility": "public",
     "claims": [
@@ -371,6 +371,47 @@
             "locator": "生成模型与代码渲染对照表，结果稳定性行"
           }
         ]
+      },
+      {
+        "id": "check-evaluation-27",
+        "kind": "fact",
+        "text": "小红书社区安全团队发布的 AgoraEthos 在良性灰样本上得到相同的规则评分和相对偏好排名，在恶性灰样本上得到不同排名。",
+        "evidence": [
+          {
+            "source": "s5486b1b43aaf",
+            "locator": "第 4.2 节，主榜与校验榜对照"
+          }
+        ]
+      },
+      {
+        "id": "check-evaluation-28",
+        "kind": "fact",
+        "text": "AgoraEthos 使用四个已评模型筛题。良性灰和恶性灰题量分别缩减约 98％ 和 89％ 后，仍复现旧版全量排名。",
+        "evidence": [
+          {
+            "source": "s5486b1b43aaf",
+            "locator": "第 4.4 节，在既有模型上缩减题量"
+          }
+        ]
+      },
+      {
+        "id": "check-evaluation-29",
+        "kind": "synthesis",
+        "text": "使用排名前先标明裁判和比较目标。AgoraEthos 在恶性灰样本上对照规则得分与模型裁判的成对偏好，得到不同名次。LifeArena 的赛道名次来自人类对匿名作品的成对比较。若改换裁判或目标，应重新核对排名。",
+        "evidence": [
+          {
+            "source": "s5486b1b43aaf",
+            "locator": "第 4.2 节，主榜与校验榜对照"
+          },
+          {
+            "source": "s90016726bed4",
+            "locator": "第1节，匿名盲评流程"
+          },
+          {
+            "source": "s90016726bed4",
+            "locator": "第1节，相对表现拟合段"
+          }
+        ]
       }
     ],
     "links": [
@@ -398,6 +439,11 @@
         "to": "redrsi-serve-validation",
         "type": "extended_by",
         "reason": "将评测独立性的要求落实为推理引擎调优时的只读评测框架和冻结参考。"
+      },
+      {
+        "to": "persona-vector-bias",
+        "type": "related_to",
+        "reason": "该实验分别测量内部向量相似度和完整回答的行为变化，体现代理指标需要结合任务结果核查。"
       }
     ],
     "related": [
@@ -405,7 +451,8 @@
       "verify-outcome",
       "repeat-success",
       "shadow-validation",
-      "redrsi-serve-validation"
+      "redrsi-serve-validation",
+      "persona-vector-bias"
     ]
   },
   "sources": [
@@ -444,11 +491,25 @@
       "published": "2026-12-24"
     },
     {
+      "id": "s5486b1b43aaf",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4OTc2MzczNg==&mid=2247497346&idx=1&sn=f9b783382e6fe8f5b02f2b9d076b7656",
+      "title": "AgoraEthos：社区AI基模价值观基准",
+      "publisher": "小红书技术REDtech",
+      "published": "2026-12-09"
+    },
+    {
       "id": "s5f845bf45e76",
       "url": "https://mp.weixin.qq.com/s?__biz=MzAxNDEwNjk5OQ==&mid=2650547420&idx=1&sn=10bd1fc1dd839915d3a6d0bdbef5768c",
       "title": "Skill 路由优化实战：基于真实业务请求的 description 自进化",
       "publisher": "大淘宝技术",
       "published": "2026-12-11"
+    },
+    {
+      "id": "s90016726bed4",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4OTc2MzczNg==&mid=2247497589&idx=1&sn=6c275ccde0efcdcf3979f09855e7faf1",
+      "title": "从创造力评测到生活世界引擎：Dots 发布 LifeArena 与 LifeWorld",
+      "publisher": "小红书技术REDtech",
+      "published": "2026-12-24"
     },
     {
       "id": "s917e50f52d5a",

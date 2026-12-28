@@ -1,10 +1,10 @@
 {
-  "version": "3.0.7",
+  "version": "3.0.8",
   "tags": {
     "agent-harness": {
       "label": "Agent 工程脚手架",
       "description": "围绕编程与执行型 Agent 的隔离环境、可观测性与工具封装",
-      "count": 7,
+      "count": 8,
       "pages": [
         "agent-interruption-recovery",
         "agent-task-isolation",
@@ -12,6 +12,7 @@
         "live-compact",
         "orca-local-assistant",
         "tidal-scheduling",
+        "typed-agent-decisions",
         "verify-outcome"
       ]
     },
@@ -27,24 +28,28 @@
     "architecture": {
       "label": "系统架构",
       "description": "模型与 Agent 系统的分层设计、状态流与模块边界",
-      "count": 7,
+      "count": 10,
       "pages": [
         "agent-interruption-recovery",
         "agent-task-isolation",
         "metric-source-routing",
         "orca-local-assistant",
         "qwen-svg-multimodal-demo",
+        "qwen4-35b-release-evidence",
         "simplehc-memory-access",
-        "taomate-audio-face-restoration"
+        "taomate-audio-face-restoration",
+        "typed-agent-decisions",
+        "workbuddy-confidential-inference"
       ]
     },
     "benchmarks": {
       "label": "基准测试",
       "description": "公开评测集设计、消融对照与统计波动解读",
-      "count": 2,
+      "count": 3,
       "pages": [
         "isolate-gain",
-        "lifearena-preferences"
+        "lifearena-preferences",
+        "qwen4-35b-release-evidence"
       ]
     },
     "debugging": {
@@ -60,12 +65,13 @@
     "evaluation": {
       "label": "评估与验证",
       "description": "模型、Agent 或系统的评估流程、指标设计与可信度检验",
-      "count": 10,
+      "count": 11,
       "pages": [
         "auditagent-process-credit",
         "check-evaluation",
         "isolate-gain",
         "lifearena-preferences",
+        "persona-vector-bias",
         "redrsi-serve-validation",
         "repeat-success",
         "scarf-simulation",
@@ -77,14 +83,18 @@
     "inference": {
       "label": "推理与采样",
       "description": "解码、概率采样、生成路径与推理阶段行为",
-      "count": 6,
+      "count": 10,
       "pages": [
         "exfold-expert-budgets",
         "happyshrimp-local-editing",
+        "happywan-reference-editing",
+        "persona-vector-bias",
         "qwen-svg-multimodal-demo",
+        "qwen4-35b-release-evidence",
         "redrsi-serve-validation",
         "repeat-success",
-        "taomate-audio-face-restoration"
+        "taomate-audio-face-restoration",
+        "workbuddy-confidential-inference"
       ]
     },
     "migration": {
@@ -116,9 +126,10 @@
     "reasoning": {
       "label": "推理与规划",
       "description": "多步推理、计划验证、工具链编排与错误恢复",
-      "count": 1,
+      "count": 2,
       "pages": [
-        "auditagent-process-credit"
+        "auditagent-process-credit",
+        "typed-agent-decisions"
       ]
     },
     "reliability": {
@@ -145,9 +156,11 @@
     "safety": {
       "label": "安全与边界",
       "description": "沙箱隔离、权限最小化、防注入与输出审计",
-      "count": 1,
+      "count": 3,
       "pages": [
-        "agent-task-isolation"
+        "agent-task-isolation",
+        "persona-vector-bias",
+        "workbuddy-confidential-inference"
       ]
     },
     "sdlc": {
@@ -191,8 +204,10 @@
     "tooling": {
       "label": "工具与协议",
       "description": "函数调用、外部接口、浏览器/终端工具集成",
-      "count": 0,
-      "pages": []
+      "count": 1,
+      "pages": [
+        "happywan-reference-editing"
+      ]
     },
     "training": {
       "label": "模型训练",

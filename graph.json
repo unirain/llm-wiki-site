@@ -1,5 +1,5 @@
 {
-  "version": "3.0.7",
+  "version": "3.0.8",
   "nodes": [
     {
       "id": "check-evaluation",
@@ -174,7 +174,7 @@
       "id": "metric-source-routing",
       "title": "同一指标何时可以走多条取数路径？",
       "category": "topic",
-      "tier": "supporting",
+      "tier": "core",
       "lifecycle": "draft",
       "tags": [
         "architecture",
@@ -284,6 +284,65 @@
         "inference",
         "evaluation"
       ]
+    },
+    {
+      "id": "typed-agent-decisions",
+      "title": "类型化决策怎样控制智能体的下一步？",
+      "category": "topic",
+      "tier": "supporting",
+      "lifecycle": "draft",
+      "tags": [
+        "agent-harness",
+        "architecture",
+        "reasoning"
+      ]
+    },
+    {
+      "id": "persona-vector-bias",
+      "title": "小红书如何检验人格向量与群体偏见的关系？",
+      "category": "reference",
+      "tier": "peripheral",
+      "lifecycle": "draft",
+      "tags": [
+        "evaluation",
+        "safety",
+        "inference"
+      ]
+    },
+    {
+      "id": "happywan-reference-editing",
+      "title": "HappyWan 发布说明怎样描述参考输入和局部编辑？",
+      "category": "reference",
+      "tier": "peripheral",
+      "lifecycle": "draft",
+      "tags": [
+        "inference",
+        "tooling"
+      ]
+    },
+    {
+      "id": "workbuddy-confidential-inference",
+      "title": "WorkBuddy 将机密推理和自有模型访问放在哪些边界？",
+      "category": "reference",
+      "tier": "peripheral",
+      "lifecycle": "draft",
+      "tags": [
+        "safety",
+        "architecture",
+        "inference"
+      ]
+    },
+    {
+      "id": "qwen4-35b-release-evidence",
+      "title": "Qwen4-35B-A3B 发布说明披露了哪些架构与基准结果？",
+      "category": "reference",
+      "tier": "peripheral",
+      "lifecycle": "draft",
+      "tags": [
+        "architecture",
+        "benchmarks",
+        "inference"
+      ]
     }
   ],
   "edges": [
@@ -316,6 +375,12 @@
       "to": "redrsi-serve-validation",
       "type": "extended_by",
       "reason": "将评测独立性的要求落实为推理引擎调优时的只读评测框架和冻结参考。"
+    },
+    {
+      "from": "check-evaluation",
+      "to": "persona-vector-bias",
+      "type": "related_to",
+      "reason": "该实验分别测量内部向量相似度和完整回答的行为变化，体现代理指标需要结合任务结果核查。"
     },
     {
       "from": "isolate-gain",
@@ -376,6 +441,12 @@
       "to": "agent-interruption-recovery",
       "type": "extended_by",
       "reason": "恢复工作流把任务终点的独立核查用在重试决策上，先查外部操作结果，再决定是否重新提交。"
+    },
+    {
+      "from": "verify-outcome",
+      "to": "typed-agent-decisions",
+      "type": "used_by",
+      "reason": "移动端案例将逐步决策与任务终态核验分开，终态验收沿用独立检查结果的做法。"
     },
     {
       "from": "repeat-success",
@@ -454,6 +525,18 @@
       "to": "check-evaluation",
       "type": "extends",
       "reason": "将评测独立性的要求落实为推理引擎调优时的只读评测框架和冻结参考。"
+    },
+    {
+      "from": "typed-agent-decisions",
+      "to": "verify-outcome",
+      "type": "uses",
+      "reason": "移动端案例将逐步决策与任务终态核验分开，终态验收沿用独立检查结果的做法。"
+    },
+    {
+      "from": "persona-vector-bias",
+      "to": "check-evaluation",
+      "type": "related_to",
+      "reason": "该实验分别测量内部向量相似度和完整回答的行为变化，体现代理指标需要结合任务结果核查。"
     }
   ]
 }

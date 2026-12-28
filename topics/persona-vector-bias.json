@@ -1,0 +1,64 @@
+{
+  "version": "3.0.8",
+  "page": {
+    "slug": "persona-vector-bias",
+    "title": "小红书如何检验人格向量与群体偏见的关系？",
+    "summary": "研究分别比较四类偏见方向的相似度，并在生成实验中观察减去共享向量后的回答变化。",
+    "scope": "限于小红书社区内容安全团队在 2026 年 12 月发布的中文样本和三个受测模型。方向相似度与实际回答中的偏见比例分别报告。",
+    "category": "reference",
+    "tags": [
+      "evaluation",
+      "safety",
+      "inference"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "在新社区语境和人工复评下，偏见降低与回答帮助性是否同时改善？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "persona-vector-bias-1",
+        "kind": "fact",
+        "text": "小红书团队报告，在三个受测模型中，同一模型的四类原始偏见向量，两两余弦相似度约为 0.85 至 0.97。",
+        "evidence": [
+          {
+            "source": "s29fe62b51b27",
+            "locator": "第 2 节，三个模型的原始方向比较段"
+          }
+        ]
+      },
+      {
+        "id": "persona-vector-bias-2",
+        "kind": "fact",
+        "text": "该团队报告，在其生成实验中，减去共享向量后三个模型的偏见回答都减少。",
+        "evidence": [
+          {
+            "source": "s29fe62b51b27",
+            "locator": "第 3.2 节，两种提问设置的干预总结"
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "to": "check-evaluation",
+        "type": "related_to",
+        "reason": "该实验分别测量内部向量相似度和完整回答的行为变化，体现代理指标需要结合任务结果核查。"
+      }
+    ],
+    "related": [
+      "check-evaluation"
+    ]
+  },
+  "sources": [
+    {
+      "id": "s29fe62b51b27",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4OTc2MzczNg==&mid=2247497362&idx=1&sn=ede8e07284fcbac99767c076664ddcc2",
+      "title": "Persona Vector 如何解释并缓解模型偏见",
+      "publisher": "小红书技术REDtech",
+      "published": "2026-12-10"
+    }
+  ]
+}

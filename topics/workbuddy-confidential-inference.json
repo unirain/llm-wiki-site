@@ -1,0 +1,57 @@
+{
+  "version": "3.0.8",
+  "page": {
+    "slug": "workbuddy-confidential-inference",
+    "title": "WorkBuddy 将机密推理和自有模型访问放在哪些边界？",
+    "summary": "腾讯的案例分别描述推理内容的解密边界和企业自有模型按组织开放的配置。",
+    "scope": "限于腾讯技术工程 2026 年 12 月 15 日发布的 WorkBuddy 企业版及 TC-AICC 实践说明。保护边界以该材料所描述的配置为限。",
+    "category": "reference",
+    "tags": [
+      "safety",
+      "architecture",
+      "inference"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "组织权限变更后，已有会话和在途请求的模型访问权限何时更新？",
+      "如何核对推理节点的远程证明与本次选定的模型配置相对应？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "workbuddy-confidential-inference-1",
+        "kind": "fact",
+        "text": "腾讯在 WorkBuddy 企业版实践说明中称，AICC 推理节点在经过远程证明的可信执行环境内解密请求。",
+        "evidence": [
+          {
+            "source": "s6e185e7ffd41",
+            "locator": "第 1.2 节，推理节点对照表"
+          }
+        ]
+      },
+      {
+        "id": "workbuddy-confidential-inference-2",
+        "kind": "fact",
+        "text": "该说明称，管理员可按企业组织为指定团队配置自定义模型的可见和使用范围。",
+        "evidence": [
+          {
+            "source": "s6e185e7ffd41",
+            "locator": "第 4.2 节，业务团队自定义模型可见性"
+          }
+        ]
+      }
+    ],
+    "links": [],
+    "related": []
+  },
+  "sources": [
+    {
+      "id": "s6e185e7ffd41",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649812201&idx=1&sn=226122852dd68a08a44d2f2d4f7a39ce",
+      "title": "拆解腾讯WorkBuddy：AI Agent 背后的企业级AICC可信机密计算推理实践",
+      "publisher": "腾讯技术工程",
+      "published": "2026-12-15"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "version": "3.0.8",
+  "page": {
+    "slug": "qwen4-35b-release-evidence",
+    "title": "Qwen4-35B-A3B 发布说明披露了哪些架构与基准结果？",
+    "summary": "阿里披露模型总参数和激活参数规模，并报告相对 Qwen3.8-27B 的逐项基准比较。",
+    "scope": "限于阿里 2026 年 12 月发布材料披露的模型规格和核心基准。排名比较限于该批测试。",
+    "category": "reference",
+    "tags": [
+      "architecture",
+      "benchmarks",
+      "inference"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "使用相同工具、采样参数和预算复跑时，这十二项基准的领先、持平和落后分布是否稳定？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "qwen4-35b-release-evidence-1",
+        "kind": "fact",
+        "text": "阿里在 2026 年 12 月披露，Qwen4-35B-A3B 总参数为 350 亿、激活参数为 30 亿。",
+        "evidence": [
+          {
+            "source": "s39a9dc55f891",
+            "locator": "模型架构段，参数规模"
+          }
+        ]
+      },
+      {
+        "id": "qwen4-35b-release-evidence-2",
+        "kind": "fact",
+        "text": "发布说明报告，在十二项核心基准中，该模型有十项得分高于 Qwen3.8-27B。",
+        "evidence": [
+          {
+            "source": "s39a9dc55f891",
+            "locator": "核心基准段，与稠密模型的比较"
+          }
+        ]
+      }
+    ],
+    "links": [],
+    "related": []
+  },
+  "sources": [
+    {
+      "id": "s39a9dc55f891",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247513003&idx=1&sn=5646713f6266e8c7ab0f45302c80c17e",
+      "title": "阿里开源 Qwen4-35B-A3B",
+      "publisher": "阿里技术",
+      "published": "2026-12-04"
+    }
+  ]
+}

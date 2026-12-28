@@ -1,5 +1,5 @@
 {
-  "version": "3.0.7",
+  "version": "3.0.8",
   "changes": [
     {
       "version": "1.0.0",
@@ -409,6 +409,71 @@
         "check-evaluation-5"
       ],
       "promoted": []
+    },
+    {
+      "version": "3.0.8",
+      "date": "2026-12-28",
+      "event": "daily",
+      "sources": [
+        "s297093c11911",
+        "s29fe62b51b27",
+        "s6f9d5ac947d2",
+        "s5fe4bb64be22",
+        "sd55e1d9041da",
+        "s143ce98b5aaf",
+        "s0f69a7a360c7",
+        "s5486b1b43aaf",
+        "s39a9dc55f891",
+        "s6e185e7ffd41"
+      ],
+      "pages": [
+        "check-evaluation",
+        "happywan-reference-editing",
+        "metric-source-routing",
+        "persona-vector-bias",
+        "qwen4-35b-release-evidence",
+        "typed-agent-decisions",
+        "verify-outcome",
+        "workbuddy-confidential-inference"
+      ],
+      "created": [
+        "typed-agent-decisions",
+        "persona-vector-bias",
+        "happywan-reference-editing",
+        "workbuddy-confidential-inference",
+        "qwen4-35b-release-evidence"
+      ],
+      "claims": 22,
+      "claim_ids": [
+        "verify-outcome-19",
+        "verify-outcome-20",
+        "verify-outcome-21",
+        "verify-outcome-22",
+        "verify-outcome-23",
+        "metric-source-routing-5",
+        "metric-source-routing-6",
+        "check-evaluation-27",
+        "check-evaluation-28",
+        "check-evaluation-29",
+        "typed-agent-decisions-1",
+        "typed-agent-decisions-2",
+        "typed-agent-decisions-3",
+        "typed-agent-decisions-4",
+        "persona-vector-bias-1",
+        "persona-vector-bias-2",
+        "happywan-reference-editing-1",
+        "happywan-reference-editing-2",
+        "workbuddy-confidential-inference-1",
+        "workbuddy-confidential-inference-2",
+        "qwen4-35b-release-evidence-1",
+        "qwen4-35b-release-evidence-2"
+      ],
+      "corrected": [],
+      "revised": [
+        "verify-outcome-18",
+        "metric-source-routing-4"
+      ],
+      "promoted": []
     }
   ],
   "corrections": [
@@ -606,6 +671,36 @@
       "id": "check-evaluation-5",
       "date": "2026-12-28",
       "reason": "模拟响应曾漏掉接口问题，QuizHub 的正常页面截图也无法验证失败处理。将入口可见和恢复可用分开验收。"
+    },
+    {
+      "id": "check-evaluation",
+      "date": "2026-12-28",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "verify-outcome-18",
+      "date": "2026-12-28",
+      "reason": "补入交互任务的终态核验，并用侧边栏案例区分对话状态与后台执行状态。"
+    },
+    {
+      "id": "verify-outcome",
+      "date": "2026-12-28",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "metric-source-routing-4",
+      "date": "2026-12-28",
+      "reason": "区分业务口径的治理决定、离线物理表绑定和多路径取数。"
+    },
+    {
+      "id": "metric-source-routing",
+      "date": "2026-12-28",
+      "reason": "随增量证据重新编译summary"
+    },
+    {
+      "id": "metric-source-routing",
+      "date": "2026-12-28",
+      "reason": "随增量证据重新编译scope"
     },
     {
       "id": "check-evaluation",

@@ -1,10 +1,10 @@
 {
-  "version": "3.0.7",
+  "version": "3.0.8",
   "page": {
     "slug": "verify-outcome",
     "title": "修正了内部记录，怎样确认任务真的做得更好？",
     "summary": "先区分中间状态和任务终点。跨系统验收追踪最终记录及权限，交付验收还需覆盖用户实际使用条件。",
-    "scope": "覆盖记忆纠错、研发与运维验收、训练泛化、LifeWorld 模拟委托、推荐夜间任务和 VS Code 无障碍案例。",
+    "scope": "覆盖记忆纠错、研发运维、训练泛化、模拟委托、夜间任务、无障碍，以及浏览器和移动端交互任务的终态验收。",
     "category": "topic",
     "tags": [
       "evaluation",
@@ -15,9 +15,9 @@
     "lifecycle": "draft",
     "tier": "core",
     "open_questions": [
-      "离线记忆整理引入新错误时，如何在不重跑全部历史任务的前提下及早发现退化？",
       "在退款已发起但尚未入账的测试中，智能体有多少次提前报告到账？",
-      "在得物门禁记录中，请求到达后有多少结果未落库或无法从原入口复跑？"
+      "在得物门禁记录中，请求到达后有多少结果未落库或无法从原入口复跑？",
+      "对同一直播任务注入同名房间、加载延迟和弹窗，独立终态核验会拦下多少误报？"
     ],
     "visibility": "public",
     "claims": [
@@ -247,7 +247,7 @@
       {
         "id": "verify-outcome-18",
         "kind": "synthesis",
-        "text": "跨系统交付可逐站核对用户依赖的终点。LifeWorld 的退款案例以银行入账为终点，得物门禁以结果可回读和可复跑完成交接。",
+        "text": "把验收落在用户依赖的结果上。LifeWorld 的退款以银行入账为准，得物门禁以结果可回读和可复跑完成交接，淘宝直播演示由主智能体独立核对是否抵达直播间。编码工具若显示对话已结束，还可查看后台任务状态。",
         "evidence": [
           {
             "source": "s90016726bed4",
@@ -256,6 +256,69 @@
           {
             "source": "sdb66df6912cb",
             "locator": "第5节，结果闭环，回读核验段"
+          },
+          {
+            "source": "s0f69a7a360c7",
+            "locator": "真机方案，进房演示的终态核验"
+          },
+          {
+            "source": "s6f9d5ac947d2",
+            "locator": "第 2 节，侧边栏任务树演示"
+          }
+        ]
+      },
+      {
+        "id": "verify-outcome-19",
+        "kind": "fact",
+        "text": "Datawhale 在 2026 年 12 月展示的侧边栏案例中，对话显示已完成时，后台仍有两条命令在运行。",
+        "evidence": [
+          {
+            "source": "s6f9d5ac947d2",
+            "locator": "第 2 节，侧边栏任务树演示"
+          }
+        ]
+      },
+      {
+        "id": "verify-outcome-20",
+        "kind": "fact",
+        "text": "同文报告了一次手机远程发起的代码修改演示，电脑端修改两个文件，十二项测试通过。",
+        "evidence": [
+          {
+            "source": "s6f9d5ac947d2",
+            "locator": "第 3 节，手机客户端远程操作演示"
+          }
+        ]
+      },
+      {
+        "id": "verify-outcome-21",
+        "kind": "fact",
+        "text": "得物技术 2026 年 11 月的网盘示例让模型在同名搜索结果中按任务要求核对文件的日期、名称和内容。",
+        "evidence": [
+          {
+            "source": "s143ce98b5aaf",
+            "locator": "第四部分，网盘示例的执行分工"
+          }
+        ]
+      },
+      {
+        "id": "verify-outcome-22",
+        "kind": "fact",
+        "text": "得物技术在这篇桌面与浏览器自动化说明中，将执行后检查结果列为任务的一环。",
+        "evidence": [
+          {
+            "source": "s143ce98b5aaf",
+            "locator": "第五部分，总结中的结果核验"
+          }
+        ]
+      },
+      {
+        "id": "verify-outcome-23",
+        "kind": "fact",
+        "text": "大淘宝技术 2026 年 12 月记录的淘宝直播 Android 演示中，主智能体在进入直播间后单独核验了终态。",
+        "evidence": [
+          {
+            "source": "s0f69a7a360c7",
+            "locator": "真机方案，进房演示的终态核验"
           }
         ]
       }
@@ -290,6 +353,11 @@
         "to": "agent-interruption-recovery",
         "type": "extended_by",
         "reason": "恢复工作流把任务终点的独立核查用在重试决策上，先查外部操作结果，再决定是否重新提交。"
+      },
+      {
+        "to": "typed-agent-decisions",
+        "type": "used_by",
+        "reason": "移动端案例将逐步决策与任务终态核验分开，终态验收沿用独立检查结果的做法。"
       }
     ],
     "related": [
@@ -298,7 +366,8 @@
       "repeat-success",
       "tidal-scheduling",
       "agent-task-isolation",
-      "agent-interruption-recovery"
+      "agent-interruption-recovery",
+      "typed-agent-decisions"
     ]
   },
   "sources": [
@@ -337,11 +406,32 @@
       "published": "2026-12-20"
     },
     {
+      "id": "s0f69a7a360c7",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzAxNDEwNjk5OQ==&mid=2650547388&idx=1&sn=3b134f7d6142ac397147e8526953ae0a",
+      "title": "基于 Jev 的高性能自动化 Agent Harness：15秒操控真机从桌面进入淘宝直播",
+      "publisher": "大淘宝技术",
+      "published": "2026-12-09"
+    },
+    {
       "id": "s11b12424c4ca",
       "url": "https://mp.weixin.qq.com/s?__biz=MzAxNDEwNjk5OQ==&mid=2650547606&idx=1&sn=1dac48ff7e2809c7e38d68bdd9159235",
       "title": "【InfoQ 专访】当 Agent 成为研发主体，淘宝如何重构企业级研发体系？",
       "publisher": "大淘宝技术",
       "published": "2026-12-24"
+    },
+    {
+      "id": "s143ce98b5aaf",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkxNTE3ODU0NA==&mid=2247547849&idx=1&sn=a2855c50171a3910dc0bf1fe2b3e70ac",
+      "title": "Computer Use与Browser Use：揭秘Agent如何操作电脑和浏览器｜得物技术",
+      "publisher": "得物技术",
+      "published": "2026-11-25"
+    },
+    {
+      "id": "s6f9d5ac947d2",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247731772&idx=1&sn=1fe7f223fffd4dad1561467d49e4aabe",
+      "title": "DeepSeek Harness 最实用的 8个神级插件来了！",
+      "publisher": "Datawhale",
+      "published": "2026-12-18"
     },
     {
       "id": "s90016726bed4",
