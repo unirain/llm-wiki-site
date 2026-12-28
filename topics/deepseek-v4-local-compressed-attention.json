@@ -1,0 +1,56 @@
+{
+  "version": "3.0.15",
+  "page": {
+    "slug": "deepseek-v4-local-compressed-attention",
+    "title": "DeepSeek-V4-Pro 如何并用滑动窗口和压缩注意力？",
+    "summary": "腾讯技术工程刊载的技术解读将每层的近端滑动窗口和历史压缩表示分开说明。",
+    "scope": "限于腾讯技术工程 2026 年 12 月刊载的 DeepSeek-V4-Pro 注意力架构解读。结论仅涉及引用段落所覆盖的结构。",
+    "category": "reference",
+    "tags": [
+      "architecture",
+      "inference",
+      "systems"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "在同一模型和长文检索任务上，分别禁用两类历史压缩路径会如何改变命中率及显存读取量？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "deepseek-v4-local-compressed-attention-1",
+        "kind": "fact",
+        "text": "该技术解读称，DeepSeek-V4-Pro 的注意力层均有滑动窗口，并在层内配合 HCA 或 CSA 处理压缩后的历史信息。",
+        "evidence": [
+          {
+            "source": "s0bf9353b2262",
+            "locator": "DeepSeek-V4 attention，Pro 版层级布局段"
+          }
+        ]
+      },
+      {
+        "id": "deepseek-v4-local-compressed-attention-2",
+        "kind": "fact",
+        "text": "解读的 CSA 小节指出，滑动窗口维护最近 128 个词元的表示，压缩 KV 缓存保存已闭合的历史压缩状态。",
+        "evidence": [
+          {
+            "source": "s0bf9353b2262",
+            "locator": "CSA 小节，滑动窗口与压缩缓存的边界段"
+          }
+        ]
+      }
+    ],
+    "links": [],
+    "related": []
+  },
+  "sources": [
+    {
+      "id": "s0bf9353b2262",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649809928&idx=1&sn=d82cd9ff4350055ddd7e672b5382e876",
+      "title": "三万字长文：大模型百万上下文难在哪里？",
+      "publisher": "腾讯技术工程",
+      "published": "2026-12-02"
+    }
+  ]
+}

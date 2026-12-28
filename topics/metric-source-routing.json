@@ -1,10 +1,10 @@
 {
-  "version": "3.0.14",
+  "version": "3.0.15",
   "page": {
     "slug": "metric-source-routing",
     "title": "同一指标何时可以走多条取数路径？",
     "summary": "先确认指标口径并筛选能满足口径的物理路径。多条实时路径并存时持续对账，查询完成后保留可回放的执行证据。",
-    "scope": "涵盖大淘宝技术 2026 年 11 月的 Agent-SuperData 取数设计，以及同年 12 月的小红书交易数仓 DWA、淘宝闪购语义平台和罗盘 3.0。小红书的 DGMV 查询为虚构示例。",
+    "scope": "涵盖大淘宝技术 2026 年 11 月的 Agent-SuperData 取数设计，以及同年 12 月的小红书交易数仓 DWA、淘宝闪购语义平台和罗盘 3.0。小红书的 DGMV 查询为虚构示例。 补充淘宝闪购 2026 年 11 月披露的本体检索架构和图遍历边界。",
     "category": "topic",
     "tags": [
       "architecture",
@@ -15,7 +15,7 @@
     "open_questions": [
       "将同一业务指标固定到相同时间窗和分组维度后，不同粒度来源会在哪些迟到数据或去重场景下产生差异？",
       "口径变更上线后，参考 SQL 与多条物理路径的筛选或聚合逻辑如何做一致性验证？",
-      "保留数据源、SQL 和过滤条件后，多路径差异有多少能追溯到具体口径或执行偏差？"
+      "两代本体检索并行时，同一指标的关系查询在哪些更新延迟条件下会返回不同的邻接结果？"
     ],
     "visibility": "public",
     "claims": [
@@ -126,6 +126,28 @@
             "locator": "持续好用，取数管道核心约束段"
           }
         ]
+      },
+      {
+        "id": "metric-source-routing-9",
+        "kind": "fact",
+        "text": "淘宝闪购本体平台 2026 年 11 月的代际对照表将第二代列为在用，第三代仅接替部分场景，两代仍按场景并行。",
+        "evidence": [
+          {
+            "source": "s2a3d1cb47f2e",
+            "locator": "第二张表，三代架构对照，现状行"
+          }
+        ]
+      },
+      {
+        "id": "metric-source-routing-10",
+        "kind": "fact",
+        "text": "该平台将图遍历用于沿既有关系查找相邻对象，并明确路径的存在不足以证明因果或完成逻辑推理。",
+        "evidence": [
+          {
+            "source": "s2a3d1cb47f2e",
+            "locator": "第三张表，读者问题与能力边界，图遍历行"
+          }
+        ]
       }
     ],
     "links": [
@@ -140,6 +162,13 @@
     ]
   },
   "sources": [
+    {
+      "id": "s2a3d1cb47f2e",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247512538&idx=1&sn=e647beb5607a2116473bddad4cb04719",
+      "title": "淘宝闪购本体平台：让人与 AI Agent 共用一份实时可信的业务知识",
+      "publisher": "阿里技术",
+      "published": "2026-11-18"
+    },
     {
       "id": "s8228cbbb0182",
       "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247513155&idx=1&sn=b9a792b64a6be7b050ba9a27ddd2b518",

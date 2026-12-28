@@ -60,3 +60,5 @@
 - [腾讯混元 DFly2 的长上下文草稿缓存复用](https://unirain.github.io/llm-wiki-site/topics/dfly-draft-cache-sharing.json) (reference) [inference, systems, benchmarks]: DFly2 在投机解码中复用目标模型的历史缓存和稀疏索引。腾讯混元对智能体任务报告了单项及多项平均加速。
 - [RedDB 宽表分片与多模底座](https://unirain.github.io/llm-wiki-site/topics/reddb-wide-table-sharding.json) (reference) [systems, architecture]: 小红书在搜索、推荐和广告场景先建设宽表能力。分片按主键范围组织，将逻辑分裂与物理迁移分开。
 - [淘宝主搜 TSGR 如何在有限名额下兼顾商品覆盖与规格优选？](https://unirain.github.io/llm-wiki-site/topics/tsgr-sku-allocation.json) (reference) [retrieval, architecture, evaluation]: 先给排名靠前的商品各留一个代表规格，再让剩余规格按综合分竞争。这样既给商品覆盖留出名额，也让同一商品的其他规格有机会入选。
+- [RedTAO 如何分配多跳查询的执行状态与存储职责？](https://unirain.github.io/llm-wiki-site/topics/redtao-graph-query-storage.json) (reference) [architecture, systems]: 小红书的图数据库按遍历需求保留执行状态。团队在 2026 年 11 月披露，生产存储使用 MySQL，RedDB 是计划探索的方向。
+- [DeepSeek-V4-Pro 如何并用滑动窗口和压缩注意力？](https://unirain.github.io/llm-wiki-site/topics/deepseek-v4-local-compressed-attention.json) (reference) [architecture, inference, systems]: 腾讯技术工程刊载的技术解读将每层的近端滑动窗口和历史压缩表示分开说明。

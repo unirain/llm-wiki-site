@@ -1,10 +1,10 @@
 {
-  "version": "3.0.14",
+  "version": "3.0.15",
   "page": {
     "slug": "ascend-decode-latency-tuning",
     "title": "得物昇腾 910C 推理解码延迟优化",
     "summary": "得物在单并发测试中逐项叠加优化，并在另一组非投机解码对照中比较优化前后的昇腾 910C 与 H20。",
-    "scope": "限于得物技术 2026 年 10 月报告的 Qwen3.5-35B-A3B 非投机解码实验。各单项降幅受叠加顺序和测试配置约束。",
+    "scope": "限于得物技术 2026 年 10 月报告的 Qwen3.5-35B-A3B 非投机解码实验。各单项降幅受叠加顺序和测试配置约束。 补充同一得物项目上篇报告的低并发剖析和固定参数版本对照。",
     "category": "reference",
     "tags": [
       "inference",
@@ -12,9 +12,10 @@
       "benchmarks"
     ],
     "lifecycle": "draft",
-    "tier": "peripheral",
+    "tier": "supporting",
     "open_questions": [
-      "固定同一昇腾版本与请求分布后，改变三项主要优化的叠加顺序，各项降幅如何变化？"
+      "固定芯粒配置、输入输出长度及预热条件后，镜像升级对更高并发下每输出词元延迟和吞吐量的影响如何？",
+      "关闭投机解码后，在真实业务请求中主机侧调度开销占比是否与基线压测一致？"
     ],
     "visibility": "public",
     "claims": [
@@ -39,6 +40,28 @@
             "locator": "第三节第二部分，未开启投机解码的对比设置"
           }
         ]
+      },
+      {
+        "id": "ascend-decode-latency-tuning-3",
+        "kind": "fact",
+        "text": "得物在 2026 年 10 月的推理优化上篇中，将低并发解码的内核下发、算子执行调用及事件记录和等待归入主机侧主要开销。",
+        "evidence": [
+          {
+            "source": "sa465aee56793",
+            "locator": "第三节，性能剖析，主机侧调度开销段"
+          }
+        ]
+      },
+      {
+        "id": "ascend-decode-latency-tuning-4",
+        "kind": "fact",
+        "text": "得物报告，保持其余参数固定，仅更换推理框架镜像后，单并发的每输出词元延迟由 14.2 毫秒降至 12.0 毫秒。",
+        "evidence": [
+          {
+            "source": "sa465aee56793",
+            "locator": "第四节第一部分，推理框架版本升级，固定参数比较段"
+          }
+        ]
       }
     ],
     "links": [],
@@ -51,6 +74,13 @@
       "title": "国产算力·昇腾 910C 大模型推理优化（下）：源码修改与算子优化，提速30%｜得物技术",
       "publisher": "得物技术",
       "published": "2026-10-26"
+    },
+    {
+      "id": "sa465aee56793",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkxNTE3ODU0NA==&mid=2247547397&idx=1&sn=07d58827badbc78b58ea3e9e247e21b6",
+      "title": "国产算力·昇腾 910C 大模型推理优化（上）：镜像更新与参数调优，提速 40%｜得物技术",
+      "publisher": "得物技术",
+      "published": "2026-10-21"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "version": "3.0.14",
+  "version": "3.0.15",
   "page": {
     "slug": "reddb-wide-table-sharding",
     "title": "RedDB 宽表分片与多模底座",
@@ -11,7 +11,7 @@
       "architecture"
     ],
     "lifecycle": "draft",
-    "tier": "peripheral",
+    "tier": "supporting",
     "open_questions": [
       "父子分片共享底层引擎期间，混合读写负载下的尾延迟如何变化？"
     ],
@@ -45,10 +45,16 @@
         "to": "redtech-storage-gateway-routing",
         "type": "related_to",
         "reason": "RedBaaS 将 RedDB 用作后端存储之一。本页记录该底座的宽表分片机制，目标页记录应用层接入。"
+      },
+      {
+        "to": "redtao-graph-query-storage",
+        "type": "related_to",
+        "reason": "RedDB 案例说明该底座先建设宽表再规划图能力，RedTAO 案例明确生产图存储仍用 MySQL，并将迁移到 RedDB 列为后续方向。"
       }
     ],
     "related": [
-      "redtech-storage-gateway-routing"
+      "redtech-storage-gateway-routing",
+      "redtao-graph-query-storage"
     ]
   },
   "sources": [

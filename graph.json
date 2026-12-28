@@ -1,5 +1,5 @@
 {
-  "version": "3.0.14",
+  "version": "3.0.15",
   "nodes": [
     {
       "id": "check-evaluation",
@@ -476,7 +476,7 @@
       "id": "ascend-decode-latency-tuning",
       "title": "得物昇腾 910C 推理解码延迟优化",
       "category": "reference",
-      "tier": "peripheral",
+      "tier": "supporting",
       "lifecycle": "draft",
       "tags": [
         "inference",
@@ -524,7 +524,7 @@
       "id": "reddb-wide-table-sharding",
       "title": "RedDB 宽表分片与多模底座",
       "category": "reference",
-      "tier": "peripheral",
+      "tier": "supporting",
       "lifecycle": "draft",
       "tags": [
         "systems",
@@ -541,6 +541,29 @@
         "retrieval",
         "architecture",
         "evaluation"
+      ]
+    },
+    {
+      "id": "redtao-graph-query-storage",
+      "title": "RedTAO 如何分配多跳查询的执行状态与存储职责？",
+      "category": "reference",
+      "tier": "peripheral",
+      "lifecycle": "draft",
+      "tags": [
+        "architecture",
+        "systems"
+      ]
+    },
+    {
+      "id": "deepseek-v4-local-compressed-attention",
+      "title": "DeepSeek-V4-Pro 如何并用滑动窗口和压缩注意力？",
+      "category": "reference",
+      "tier": "peripheral",
+      "lifecycle": "draft",
+      "tags": [
+        "architecture",
+        "inference",
+        "systems"
       ]
     }
   ],
@@ -796,6 +819,18 @@
       "to": "redtech-storage-gateway-routing",
       "type": "related_to",
       "reason": "RedBaaS 将 RedDB 用作后端存储之一。本页记录该底座的宽表分片机制，目标页记录应用层接入。"
+    },
+    {
+      "from": "reddb-wide-table-sharding",
+      "to": "redtao-graph-query-storage",
+      "type": "related_to",
+      "reason": "RedDB 案例说明该底座先建设宽表再规划图能力，RedTAO 案例明确生产图存储仍用 MySQL，并将迁移到 RedDB 列为后续方向。"
+    },
+    {
+      "from": "redtao-graph-query-storage",
+      "to": "reddb-wide-table-sharding",
+      "type": "related_to",
+      "reason": "RedDB 案例说明该底座先建设宽表再规划图能力，RedTAO 案例明确生产图存储仍用 MySQL，并将迁移到 RedDB 列为后续方向。"
     }
   ]
 }

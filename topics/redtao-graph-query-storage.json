@@ -1,0 +1,64 @@
+{
+  "version": "3.0.15",
+  "page": {
+    "slug": "redtao-graph-query-storage",
+    "title": "RedTAO 如何分配多跳查询的执行状态与存储职责？",
+    "summary": "小红书的图数据库按遍历需求保留执行状态。团队在 2026 年 11 月披露，生产存储使用 MySQL，RedDB 是计划探索的方向。",
+    "scope": "限于小红书存储与数据库团队于 2026 年 11 月披露的 RedTAO 2.0 在线图查询案例。",
+    "category": "reference",
+    "tags": [
+      "architecture",
+      "systems"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "生产查询涉及路径历史时，额外状态会随遍历深度增加多少内存开销？",
+      "是否有后续同负载对照，量化 RedDB 与 MySQL 在图查询上的尾延迟和存储成本？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "redtao-graph-query-storage-1",
+        "kind": "fact",
+        "text": "RedTAO 2.0 的普通遍历只保存必要的中间结果，涉及路径历史或循环的遍历则保留相应状态。",
+        "evidence": [
+          {
+            "source": "s7ec767874f94",
+            "locator": "第三节，计算层，双执行器段"
+          }
+        ]
+      },
+      {
+        "id": "redtao-graph-query-storage-2",
+        "kind": "fact",
+        "text": "小红书团队在 2026 年 11 月将 MySQL 列为 RedTAO 的生产存储，转向 RedDB 当时仍处于规划阶段。",
+        "evidence": [
+          {
+            "source": "s7ec767874f94",
+            "locator": "第六节，展望未来，存储层演进段"
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "to": "reddb-wide-table-sharding",
+        "type": "related_to",
+        "reason": "RedDB 案例说明该底座先建设宽表再规划图能力，RedTAO 案例明确生产图存储仍用 MySQL，并将迁移到 RedDB 列为后续方向。"
+      }
+    ],
+    "related": [
+      "reddb-wide-table-sharding"
+    ]
+  },
+  "sources": [
+    {
+      "id": "s7ec767874f94",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4OTc2MzczNg==&mid=2247497156&idx=1&sn=a65da187452ec808edf599fd8589362b",
+      "title": "拆解小红书存储底座 05｜RedTAO 2.0：万亿级图数据库的设计与实践",
+      "publisher": "小红书技术REDtech",
+      "published": "2026-11-12"
+    }
+  ]
+}

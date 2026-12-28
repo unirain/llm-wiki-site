@@ -1,5 +1,5 @@
 {
-  "version": "3.0.14",
+  "version": "3.0.15",
   "changes": [
     {
       "version": "1.0.0",
@@ -817,49 +817,59 @@
         "agent-knowledge-maintenance-16"
       ],
       "promoted": []
+    },
+    {
+      "version": "3.0.15",
+      "date": "2026-12-29",
+      "event": "daily",
+      "sources": [
+        "s2a3d1cb47f2e",
+        "sa465aee56793",
+        "s95448a1b76b6",
+        "s7ec767874f94",
+        "s0bf9353b2262",
+        "s08424093a241",
+        "se016e430fdf7"
+      ],
+      "pages": [
+        "agent-knowledge-maintenance",
+        "ascend-decode-latency-tuning",
+        "check-evaluation",
+        "deepseek-v4-local-compressed-attention",
+        "metric-source-routing",
+        "redtao-graph-query-storage",
+        "shadow-validation",
+        "typed-agent-decisions"
+      ],
+      "created": [
+        "redtao-graph-query-storage",
+        "deepseek-v4-local-compressed-attention"
+      ],
+      "claims": 12,
+      "claim_ids": [
+        "ascend-decode-latency-tuning-3",
+        "ascend-decode-latency-tuning-4",
+        "check-evaluation-40",
+        "redtao-graph-query-storage-1",
+        "redtao-graph-query-storage-2",
+        "deepseek-v4-local-compressed-attention-1",
+        "deepseek-v4-local-compressed-attention-2",
+        "typed-agent-decisions-9",
+        "shadow-validation-8",
+        "agent-knowledge-maintenance-22",
+        "metric-source-routing-9",
+        "metric-source-routing-10"
+      ],
+      "corrected": [],
+      "revised": [
+        "check-evaluation-21",
+        "shadow-validation-3",
+        "agent-knowledge-maintenance-16"
+      ],
+      "promoted": []
     }
   ],
   "corrections": [
-    {
-      "id": "agent-task-isolation",
-      "date": "2026-12-27",
-      "reason": "随增量证据重新编译scope"
-    },
-    {
-      "id": "check-evaluation",
-      "date": "2026-12-27",
-      "reason": "随增量证据重新编译scope"
-    },
-    {
-      "id": "repeat-success-4",
-      "date": "2026-12-27",
-      "reason": "拼图演示说明即使重复试验，难度选择仍会限定结果适用范围。"
-    },
-    {
-      "id": "check-evaluation-1",
-      "date": "2026-12-27",
-      "reason": "微信图像质检实验把寻找改动的错例与决定是否合入的盲测样本分开，补上评估器通过已知样本校验之后的版本比较条件。"
-    },
-    {
-      "id": "check-evaluation",
-      "date": "2026-12-27",
-      "reason": "随增量证据重新编译summary"
-    },
-    {
-      "id": "check-evaluation",
-      "date": "2026-12-27",
-      "reason": "随增量证据重新编译scope"
-    },
-    {
-      "id": "check-evaluation",
-      "date": "2026-12-27",
-      "reason": "随增量证据重新编译summary"
-    },
-    {
-      "id": "check-evaluation",
-      "date": "2026-12-27",
-      "reason": "随增量证据重新编译scope"
-    },
     {
       "id": "shadow-validation-3",
       "date": "2026-12-27",
@@ -1217,6 +1227,46 @@
     },
     {
       "id": "agent-knowledge-maintenance",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "ascend-decode-latency-tuning",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "check-evaluation-21",
+      "date": "2026-12-29",
+      "reason": "新增来源明确区分搜索入池与最终交付，用局部回退边界细化原判断。"
+    },
+    {
+      "id": "typed-agent-decisions",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "shadow-validation-3",
+      "date": "2026-12-29",
+      "reason": "增加审批型试跑对写入状态和触发审批的隔离条件，保留原有对照选择。"
+    },
+    {
+      "id": "shadow-validation",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "agent-knowledge-maintenance-16",
+      "date": "2026-12-29",
+      "reason": "将定期回源的原则细化到可逐项核验的生产 SQL 规则，并保留现状与目标设计的适用边界。"
+    },
+    {
+      "id": "agent-knowledge-maintenance",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "metric-source-routing",
       "date": "2026-12-29",
       "reason": "随增量证据重新编译scope"
     }

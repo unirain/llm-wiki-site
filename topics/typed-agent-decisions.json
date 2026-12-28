@@ -1,10 +1,10 @@
 {
-  "version": "3.0.14",
+  "version": "3.0.15",
   "page": {
     "slug": "typed-agent-decisions",
     "title": "类型化决策怎样控制智能体的下一步？",
     "summary": "TencentDB 用 Jev 筛选待深度诊断的告警，淘宝直播用调用方限定真机决策候选，规则引擎的形参绑定则可将未达阈值的选择留给人工。",
-    "scope": "涵盖 2026 年 10 月得物测试工作流的 Jev 脚本对照和 12 月 TencentDB 告警处理、淘宝直播 Android 真机演示、规则引擎形参绑定。耗时限于得物作者报告的两套脚本运行。",
+    "scope": "涵盖 2026 年 10 月得物测试工作流的 Jev 脚本对照和 12 月 TencentDB 告警处理、淘宝直播 Android 真机演示、规则引擎形参绑定。耗时限于得物作者报告的两套脚本运行。 另含得物资产验收工作流中的模型职责划分。",
     "category": "topic",
     "tags": [
       "agent-harness",
@@ -16,7 +16,7 @@
     "open_questions": [
       "以相同告警回放集比较前置筛选和直接诊断，漏诊率及处理延迟分别如何变化？",
       "在同一组移动端目标中，可见控件缺失时有多少任务无法将正确动作纳入候选？",
-      "固定测试用例、请求批量、并发和缓存条件后，打标方案的耗时及与人工标注的一致率分别是多少？"
+      "资产验收分阶段记录错误后，有多少误判可追溯到上游事实提取而非规则比对？"
     ],
     "visibility": "public",
     "claims": [
@@ -123,6 +123,17 @@
             "locator": "场景二，UI 自动化，逐步选择操作目标段"
           }
         ]
+      },
+      {
+        "id": "typed-agent-decisions-9",
+        "kind": "fact",
+        "text": "得物在 2026 年 10 月介绍的资产验收工作流中，将模型调用限定在材料事实提取和按规则比对判定两个阶段。",
+        "evidence": [
+          {
+            "source": "s08424093a241",
+            "locator": "第四节第一部分，确定性工作流的模型职责"
+          }
+        ]
       }
     ],
     "links": [
@@ -137,6 +148,13 @@
     ]
   },
   "sources": [
+    {
+      "id": "s08424093a241",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkxNTE3ODU0NA==&mid=2247547373&idx=1&sn=55dad3441454852aa5c3f57d97874d62",
+      "title": "动态规则的 Agent 实践：用确定性工程驾驭 LLM 的资产智能验收",
+      "publisher": "得物技术",
+      "published": "2026-10-14"
+    },
     {
       "id": "s0f69a7a360c7",
       "url": "https://mp.weixin.qq.com/s?__biz=MzAxNDEwNjk5OQ==&mid=2650547388&idx=1&sn=3b134f7d6142ac397147e8526953ae0a",

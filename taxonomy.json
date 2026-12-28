@@ -1,5 +1,5 @@
 {
-  "version": "3.0.14",
+  "version": "3.0.15",
   "tags": {
     "agent-harness": {
       "label": "Agent 工程脚手架",
@@ -30,11 +30,12 @@
     "architecture": {
       "label": "系统架构",
       "description": "模型与 Agent 系统的分层设计、状态流与模块边界",
-      "count": 18,
+      "count": 20,
       "pages": [
         "agent-interruption-recovery",
         "agent-task-isolation",
         "community-topic-tracking",
+        "deepseek-v4-local-compressed-attention",
         "gcore-training-stack",
         "metric-source-routing",
         "nebula-distributed-pic",
@@ -43,6 +44,7 @@
         "qwen4-35b-release-evidence",
         "reddb-wide-table-sharding",
         "redsql-hot-row-and-ddl",
+        "redtao-graph-query-storage",
         "redtech-storage-gateway-routing",
         "simplehc-memory-access",
         "taomate-audio-face-restoration",
@@ -100,9 +102,10 @@
     "inference": {
       "label": "推理与采样",
       "description": "解码、概率采样、生成路径与推理阶段行为",
-      "count": 14,
+      "count": 15,
       "pages": [
         "ascend-decode-latency-tuning",
+        "deepseek-v4-local-compressed-attention",
         "dfly-draft-cache-sharing",
         "exfold-expert-budgets",
         "happyshrimp-local-editing",
@@ -224,9 +227,10 @@
     "systems": {
       "label": "底层系统与性能",
       "description": "延迟、吞吐、内存与基础设施优化",
-      "count": 15,
+      "count": 17,
       "pages": [
         "ascend-decode-latency-tuning",
+        "deepseek-v4-local-compressed-attention",
         "dfly-draft-cache-sharing",
         "exfold-expert-budgets",
         "gcore-training-stack",
@@ -237,6 +241,7 @@
         "reddb-wide-table-sharding",
         "redrsi-serve-validation",
         "redsql-hot-row-and-ddl",
+        "redtao-graph-query-storage",
         "redtech-storage-gateway-routing",
         "simplehc-memory-access",
         "systop-recorded-performance",

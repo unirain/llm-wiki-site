@@ -1,6 +1,6 @@
 {
   "schema": "wiki/index-v3",
-  "version": "3.0.14",
+  "version": "3.0.15",
   "pages": [
     {
       "slug": "check-evaluation",
@@ -16,12 +16,12 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 18,
+      "sources_count": 19,
       "html": "index.html#check-evaluation",
       "json": "topics/check-evaluation.json",
-      "added": 0,
+      "added": 1,
       "corrected": 0,
-      "revised": 0
+      "revised": 1
     },
     {
       "slug": "isolate-gain",
@@ -40,9 +40,9 @@
       "sources_count": 10,
       "html": "index.html#isolate-gain",
       "json": "topics/isolate-gain.json",
-      "added": 4,
+      "added": 0,
       "corrected": 0,
-      "revised": 1
+      "revised": 0
     },
     {
       "slug": "verify-outcome",
@@ -115,12 +115,12 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 4,
+      "sources_count": 5,
       "html": "index.html#shadow-validation",
       "json": "topics/shadow-validation.json",
-      "added": 0,
+      "added": 1,
       "corrected": 0,
-      "revised": 0
+      "revised": 1
     },
     {
       "slug": "exfold-expert-budgets",
@@ -280,10 +280,10 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 4,
+      "sources_count": 5,
       "html": "index.html#metric-source-routing",
       "json": "topics/metric-source-routing.json",
-      "added": 0,
+      "added": 2,
       "corrected": 0,
       "revised": 0
     },
@@ -466,10 +466,10 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 4,
+      "sources_count": 5,
       "html": "index.html#typed-agent-decisions",
       "json": "topics/typed-agent-decisions.json",
-      "added": 0,
+      "added": 1,
       "corrected": 0,
       "revised": 0
     },
@@ -578,10 +578,10 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 10,
+      "sources_count": 11,
       "html": "index.html#agent-knowledge-maintenance",
       "json": "topics/agent-knowledge-maintenance.json",
-      "added": 5,
+      "added": 1,
       "corrected": 0,
       "revised": 1
     },
@@ -764,11 +764,11 @@
         "benchmarks"
       ],
       "lifecycle": "draft",
-      "tier": "peripheral",
-      "sources_count": 1,
+      "tier": "supporting",
+      "sources_count": 2,
       "html": "index.html#ascend-decode-latency-tuning",
       "json": "topics/ascend-decode-latency-tuning.json",
-      "added": 0,
+      "added": 2,
       "corrected": 0,
       "revised": 0
     },
@@ -839,7 +839,7 @@
         "architecture"
       ],
       "lifecycle": "draft",
-      "tier": "peripheral",
+      "tier": "supporting",
       "sources_count": 1,
       "html": "index.html#reddb-wide-table-sharding",
       "json": "topics/reddb-wide-table-sharding.json",
@@ -862,7 +862,44 @@
       "sources_count": 1,
       "html": "index.html#tsgr-sku-allocation",
       "json": "topics/tsgr-sku-allocation.json",
-      "added": 6,
+      "added": 0,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "redtao-graph-query-storage",
+      "title": "RedTAO 如何分配多跳查询的执行状态与存储职责？",
+      "summary": "小红书的图数据库按遍历需求保留执行状态。团队在 2026 年 11 月披露，生产存储使用 MySQL，RedDB 是计划探索的方向。",
+      "category": "reference",
+      "tags": [
+        "architecture",
+        "systems"
+      ],
+      "lifecycle": "draft",
+      "tier": "peripheral",
+      "sources_count": 1,
+      "html": "index.html#redtao-graph-query-storage",
+      "json": "topics/redtao-graph-query-storage.json",
+      "added": 2,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "deepseek-v4-local-compressed-attention",
+      "title": "DeepSeek-V4-Pro 如何并用滑动窗口和压缩注意力？",
+      "summary": "腾讯技术工程刊载的技术解读将每层的近端滑动窗口和历史压缩表示分开说明。",
+      "category": "reference",
+      "tags": [
+        "architecture",
+        "inference",
+        "systems"
+      ],
+      "lifecycle": "draft",
+      "tier": "peripheral",
+      "sources_count": 1,
+      "html": "index.html#deepseek-v4-local-compressed-attention",
+      "json": "topics/deepseek-v4-local-compressed-attention.json",
+      "added": 2,
       "corrected": 0,
       "revised": 0
     }
