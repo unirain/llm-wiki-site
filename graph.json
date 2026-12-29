@@ -1,5 +1,5 @@
 {
-  "version": "3.0.30",
+  "version": "3.0.31",
   "nodes": [
     {
       "id": "check-evaluation",
@@ -279,7 +279,7 @@
       "id": "redrsi-serve-validation",
       "title": "RedRSI-Serve 如何在推理调优中保护评测并缩短验证？",
       "category": "reference",
-      "tier": "peripheral",
+      "tier": "supporting",
       "lifecycle": "draft",
       "tags": [
         "systems",
@@ -999,6 +999,52 @@
         "evaluation",
         "simulation"
       ]
+    },
+    {
+      "id": "voice-turn-timing",
+      "title": "实时语音助手如何决定何时接话与停声？",
+      "category": "topic",
+      "tier": "supporting",
+      "lifecycle": "draft",
+      "tags": [
+        "architecture",
+        "inference",
+        "evaluation"
+      ]
+    },
+    {
+      "id": "image-animation-handoff",
+      "title": "怎样从静态参考图制作动图并验收动作素材？",
+      "category": "topic",
+      "tier": "supporting",
+      "lifecycle": "draft",
+      "tags": [
+        "tooling",
+        "prompting",
+        "evaluation"
+      ]
+    },
+    {
+      "id": "research-system-improvement",
+      "title": "怎样区分实验提速与研究系统的递归自我改进？",
+      "category": "topic",
+      "tier": "supporting",
+      "lifecycle": "draft",
+      "tags": [
+        "evaluation",
+        "agent-harness"
+      ]
+    },
+    {
+      "id": "siri-qwen-consent",
+      "title": "国行 Siri 调用千问前有哪些授权步骤？",
+      "category": "reference",
+      "tier": "peripheral",
+      "lifecycle": "draft",
+      "tags": [
+        "safety",
+        "tooling"
+      ]
     }
   ],
   "edges": [
@@ -1165,6 +1211,12 @@
       "reason": "验收局部音频编辑时，可分别核对指定片段的修改结果和受保护片段的保持情况。"
     },
     {
+      "from": "verify-outcome",
+      "to": "voice-turn-timing",
+      "type": "related_to",
+      "reason": "语音助手的首轮验收需要从真实输入追踪到可听回复，单独播放开场白无法覆盖这条路径。"
+    },
+    {
       "from": "repeat-success",
       "to": "check-evaluation",
       "type": "uses",
@@ -1199,6 +1251,12 @@
       "to": "repeat-success",
       "type": "related_to",
       "reason": "本页给出单次生成的通过条件，即围巾在连续运动中挂上羊角。若要检验这个动作能否稳定重现，可按重复测试页的方法逐次判定。"
+    },
+    {
+      "from": "scarf-simulation",
+      "to": "image-animation-handoff",
+      "type": "related_to",
+      "reason": "游戏动作逐帧对齐与连续镜头接触检查都需要检查帧序列，验收目标分别是素材装配和运动连续性。"
     },
     {
       "from": "shadow-validation",
@@ -1289,6 +1347,12 @@
       "to": "check-evaluation",
       "type": "extends",
       "reason": "将评测独立性的要求落实为推理引擎调优时的只读评测框架和冻结参考。"
+    },
+    {
+      "from": "redrsi-serve-validation",
+      "to": "research-system-improvement",
+      "type": "related_to",
+      "reason": "借助 RedRSI-Serve 的单轮测试计时，说明评估实验效率与评估提出方案的能力需要哪些不同证据。"
     },
     {
       "from": "typed-agent-decisions",
@@ -1469,6 +1533,24 @@
       "to": "check-evaluation",
       "type": "extends",
       "reason": "把评估中的样本保留问题具体化到建图任务，分别计算漏报记零和只看已提交目标的均值。"
+    },
+    {
+      "from": "voice-turn-timing",
+      "to": "verify-outcome",
+      "type": "related_to",
+      "reason": "语音助手的首轮验收需要从真实输入追踪到可听回复，单独播放开场白无法覆盖这条路径。"
+    },
+    {
+      "from": "image-animation-handoff",
+      "to": "scarf-simulation",
+      "type": "related_to",
+      "reason": "游戏动作逐帧对齐与连续镜头接触检查都需要检查帧序列，验收目标分别是素材装配和运动连续性。"
+    },
+    {
+      "from": "research-system-improvement",
+      "to": "redrsi-serve-validation",
+      "type": "related_to",
+      "reason": "借助 RedRSI-Serve 的单轮测试计时，说明评估实验效率与评估提出方案的能力需要哪些不同证据。"
     }
   ]
 }

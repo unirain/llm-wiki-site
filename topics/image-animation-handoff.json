@@ -1,0 +1,123 @@
+{
+  "version": "3.0.31",
+  "page": {
+    "slug": "image-animation-handoff",
+    "title": "怎样从静态参考图制作动图并验收动作素材？",
+    "summary": "可以直接请求 GIF，也可以先生成多帧再拼接。商品动效先核对静态标识，游戏动作还需检查逐帧对齐。",
+    "scope": "限于 Datawhale 2026 年 11 月两篇 GPT Image 2.6 介绍中的示例和建议，未独立测试生成速度或交付质量。",
+    "category": "topic",
+    "tags": [
+      "tooling",
+      "prompting",
+      "evaluation"
+    ],
+    "lifecycle": "draft",
+    "tier": "supporting",
+    "open_questions": [
+      "在相同参考图下，直接输出与逐帧拼接的循环衔接和角色位置稳定性有何差别？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "image-animation-handoff-1",
+        "kind": "fact",
+        "text": "Datawhale 11 月 5 日的介绍以角色图配合挥手、眨眼等文字动作要求为例，说明 GPT Image 2.6 的循环动图用法。",
+        "evidence": [
+          {
+            "source": "s3b7ec0b6a5db",
+            "locator": "开篇，角色动图示例"
+          }
+        ]
+      },
+      {
+        "id": "image-animation-handoff-2",
+        "kind": "fact",
+        "text": "11 月 7 日的用法汇总称，OpenAI 的图像接口可直接请求 GIF 输出。",
+        "evidence": [
+          {
+            "source": "s17879610a4ed",
+            "locator": "玩法一，动图技术路径"
+          }
+        ]
+      },
+      {
+        "id": "image-animation-handoff-3",
+        "kind": "fact",
+        "text": "该文另列出社区做法，先生成一组关键帧，再用外部工具合成为动图。",
+        "evidence": [
+          {
+            "source": "s17879610a4ed",
+            "locator": "玩法一，社区帧率控制"
+          }
+        ]
+      },
+      {
+        "id": "image-animation-handoff-4",
+        "kind": "fact",
+        "text": "作者建议在游戏引擎装配前逐帧检查中心位置、透明通道与网格尺寸。",
+        "evidence": [
+          {
+            "source": "s17879610a4ed",
+            "locator": "玩法二，游戏引擎装配注意事项"
+          }
+        ]
+      },
+      {
+        "id": "image-animation-handoff-5",
+        "kind": "fact",
+        "text": "商品动效示例建议先验收静态图中的包装、标志和文字，再选图尝试旋转或开盒。",
+        "evidence": [
+          {
+            "source": "s17879610a4ed",
+            "locator": "玩法四，商品图准备与动效"
+          }
+        ]
+      },
+      {
+        "id": "image-animation-handoff-6",
+        "kind": "synthesis",
+        "text": "交付前按用途选择检查项。循环表情要回看动作如何接回开头，游戏素材还要核查帧的位置与透明通道，商品动效则先确认包装文字。",
+        "evidence": [
+          {
+            "source": "s3b7ec0b6a5db",
+            "locator": "开篇，角色动图示例"
+          },
+          {
+            "source": "s17879610a4ed",
+            "locator": "玩法二，游戏引擎装配注意事项"
+          },
+          {
+            "source": "s17879610a4ed",
+            "locator": "玩法四，商品图准备与动效"
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "to": "scarf-simulation",
+        "type": "related_to",
+        "reason": "游戏动作逐帧对齐与连续镜头接触检查都需要检查帧序列，验收目标分别是素材装配和运动连续性。"
+      }
+    ],
+    "related": [
+      "scarf-simulation"
+    ]
+  },
+  "sources": [
+    {
+      "id": "s17879610a4ed",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247729778&idx=1&sn=025d6c90bc5a6112bc5f2f44071a5180",
+      "title": "整理了最新GPT-Images-2.6的全网10个爆火用法！",
+      "publisher": "Datawhale",
+      "published": "2026-11-07"
+    },
+    {
+      "id": "s3b7ec0b6a5db",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247729628&idx=1&sn=9a334e9673d8c70ece9032086b134714",
+      "title": "GPT-Image 2.6来了！可以生成GIF了！",
+      "publisher": "Datawhale",
+      "published": "2026-11-05"
+    }
+  ]
+}

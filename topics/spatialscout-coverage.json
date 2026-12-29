@@ -1,5 +1,5 @@
 {
-  "version": "3.0.30",
+  "version": "3.0.31",
   "page": {
     "slug": "spatialscout-coverage",
     "title": "SpatialScout 怎样区分目标遗漏和三维定位误差？",

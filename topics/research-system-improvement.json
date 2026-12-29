@@ -1,0 +1,85 @@
+{
+  "version": "3.0.31",
+  "page": {
+    "slug": "research-system-improvement",
+    "title": "怎样区分实验提速与研究系统的递归自我改进？",
+    "summary": "按 Jeff Dean 在对谈中的定义，需追踪提出改进方案的系统本身是否受益。单轮测试耗时只衡量流程效率。",
+    "scope": "采用 Datawhale 2026 年 11 月转述的对谈定义，以当年 12 月小红书推理调优计时为例说明指标边界。",
+    "category": "topic",
+    "tags": [
+      "evaluation",
+      "agent-harness"
+    ],
+    "lifecycle": "draft",
+    "tier": "supporting",
+    "open_questions": [
+      "固定任务预算后，更新过的研究系统在未见课题上提出的实验方案能否提高有效假设的命中率？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "research-system-improvement-1",
+        "kind": "fact",
+        "text": "据 Datawhale 对李飞飞与 Jeff Dean 对谈的转述，Dean 将提出方案的基础系统自身从改进中获益视为递归自我改进的必要条件。",
+        "evidence": [
+          {
+            "source": "s18c120839221",
+            "locator": "第一节，Jeff Dean 对递归改进的定义"
+          }
+        ]
+      },
+      {
+        "id": "research-system-improvement-2",
+        "kind": "fact",
+        "text": "对谈以依赖上一轮结果的实验为例，指出自动调度仍需等到前一轮产出结果才能决定后续方案。",
+        "evidence": [
+          {
+            "source": "s18c120839221",
+            "locator": "第三节，物理计算耗时与实验依赖"
+          }
+        ]
+      },
+      {
+        "id": "research-system-improvement-3",
+        "kind": "synthesis",
+        "text": "小红书 RedRSI-Serve 报告的单轮完整测试从约 188 秒降至约 24 秒，可用于衡量验证耗时。若按 Dean 的定义判断递归改进，还需另外比较反馈前后系统设计实验的能力。",
+        "evidence": [
+          {
+            "source": "s18c120839221",
+            "locator": "第一节，Jeff Dean 对递归改进的定义"
+          },
+          {
+            "source": "s15fc0689fcbf",
+            "locator": "第5.2节，受控调优耗时对照"
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "to": "redrsi-serve-validation",
+        "type": "related_to",
+        "reason": "借助 RedRSI-Serve 的单轮测试计时，说明评估实验效率与评估提出方案的能力需要哪些不同证据。"
+      }
+    ],
+    "related": [
+      "redrsi-serve-validation"
+    ]
+  },
+  "sources": [
+    {
+      "id": "s15fc0689fcbf",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4OTc2MzczNg==&mid=2247497384&idx=1&sn=905126ea8630bb8207c6f738f6398629",
+      "title": "昇腾 950DT 吞吐翻 3 倍、在线加速最高 4.73×！小红书正式开源自进化推理加速系统 RedRSI-Serve",
+      "publisher": "小红书技术REDtech",
+      "published": "2026-12-11"
+    },
+    {
+      "id": "s18c120839221",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247729736&idx=1&sn=02202edcc886e53320dd63f2f12dafb6",
+      "title": "给硅谷泼冷水！李飞飞与Jeff Dean关于 RSI 的讨论会实录",
+      "publisher": "Datawhale",
+      "published": "2026-11-06"
+    }
+  ]
+}

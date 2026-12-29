@@ -1,5 +1,5 @@
 {
-  "version": "3.0.30",
+  "version": "3.0.31",
   "page": {
     "slug": "agent-knowledge-maintenance",
     "title": "研发团队如何维护可跨会话与执行工具复用的知识？",

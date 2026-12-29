@@ -1,0 +1,134 @@
+{
+  "version": "3.0.31",
+  "page": {
+    "slug": "voice-turn-timing",
+    "title": "实时语音助手如何决定何时接话与停声？",
+    "summary": "分段式系统可调整判定句末的静音时长，全双工模型则逐窗决定接下来发声还是静音。",
+    "scope": "限于 Datawhale 2026 年 11 月介绍的声网浏览器示例与 BosonAI 的 Higgs Realtime Duplex 演示，未做同条件性能对比。",
+    "category": "topic",
+    "tags": [
+      "architecture",
+      "inference",
+      "evaluation"
+    ],
+    "lifecycle": "draft",
+    "tier": "supporting",
+    "open_questions": [
+      "同一批含换气和插话的录音中，两种调度方式的误抢答率和插话后停声延迟分别是多少？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "voice-turn-timing-1",
+        "kind": "fact",
+        "text": "李沐展示的车内对话中，用户一次提出了查询行情和查看训练任务两项请求。",
+        "evidence": [
+          {
+            "source": "se5ac3fb9a86e",
+            "locator": "第一节，车内交互演示"
+          }
+        ]
+      },
+      {
+        "id": "voice-turn-timing-2",
+        "kind": "fact",
+        "text": "李沐介绍的分段式流程先识别语音，再由语言模型生成文本回复，最后合成语音。",
+        "evidence": [
+          {
+            "source": "se5ac3fb9a86e",
+            "locator": "第二节，传统语音助手处理流程"
+          }
+        ]
+      },
+      {
+        "id": "voice-turn-timing-3",
+        "kind": "fact",
+        "text": "BosonAI 的 Higgs Realtime Duplex 将连续交互划成每段 160 毫秒的时间窗口。",
+        "evidence": [
+          {
+            "source": "se5ac3fb9a86e",
+            "locator": "第二节，Higgs Realtime Duplex 窗口划分"
+          }
+        ]
+      },
+      {
+        "id": "voice-turn-timing-4",
+        "kind": "fact",
+        "text": "据演示讲解，模型可根据新窗口收到的插话调整后续输出，让接下来的窗口静音。",
+        "evidence": [
+          {
+            "source": "se5ac3fb9a86e",
+            "locator": "第二节，窗口输出与打断"
+          }
+        ]
+      },
+      {
+        "id": "voice-turn-timing-5",
+        "kind": "fact",
+        "text": "Datawhale 的声网浏览器教程用天气提问验收首轮通话，依次核对转写、相关回复、说话状态和耳机里实际听到的回答。",
+        "evidence": [
+          {
+            "source": "s00510a6a93f5",
+            "locator": "第二步，首轮通话验收"
+          }
+        ]
+      },
+      {
+        "id": "voice-turn-timing-6",
+        "kind": "fact",
+        "text": "为减少把换气误判为句末的情况，教程建议在这个示例中把静音判定时间由 480 毫秒调至 900 毫秒。",
+        "evidence": [
+          {
+            "source": "s00510a6a93f5",
+            "locator": "第三步，轮次检测参数，静音窗口"
+          }
+        ]
+      },
+      {
+        "id": "voice-turn-timing-7",
+        "kind": "synthesis",
+        "text": "比较两种调度方式时，应分别测试句中停顿会不会引发抢答、用户插话后多久停声。声网示例的 900 毫秒是静音判定阈值，Duplex 的 160 毫秒是处理窗口，两者不能直接相减来估算响应提速。",
+        "evidence": [
+          {
+            "source": "s00510a6a93f5",
+            "locator": "第三步，轮次检测参数，静音窗口"
+          },
+          {
+            "source": "se5ac3fb9a86e",
+            "locator": "第二节，Higgs Realtime Duplex 窗口划分"
+          },
+          {
+            "source": "se5ac3fb9a86e",
+            "locator": "第二节，窗口输出与打断"
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "to": "verify-outcome",
+        "type": "related_to",
+        "reason": "语音助手的首轮验收需要从真实输入追踪到可听回复，单独播放开场白无法覆盖这条路径。"
+      }
+    ],
+    "related": [
+      "verify-outcome"
+    ]
+  },
+  "sources": [
+    {
+      "id": "s00510a6a93f5",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247729612&idx=1&sn=d803aaa8822b68be423132ecbf39ebc4",
+      "title": "DeepSeek大肥鱼教程来了！养成你的第一只鲸鱼娘",
+      "publisher": "Datawhale",
+      "published": "2026-11-04"
+    },
+    {
+      "id": "se5ac3fb9a86e",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247729818&idx=1&sn=7ffee68e5b08c11ec6b11ec1b80c4a2e",
+      "title": "李沐：我带着新模型回来了！",
+      "publisher": "Datawhale",
+      "published": "2026-11-08"
+    }
+  ]
+}

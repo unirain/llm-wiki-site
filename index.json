@@ -1,6 +1,6 @@
 {
   "schema": "wiki/index-v3",
-  "version": "3.0.30",
+  "version": "3.0.31",
   "pages": [
     {
       "slug": "check-evaluation",
@@ -16,10 +16,10 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 34,
+      "sources_count": 35,
       "html": "index.html#check-evaluation",
       "json": "topics/check-evaluation.json",
-      "added": 0,
+      "added": 4,
       "corrected": 0,
       "revised": 0
     },
@@ -57,12 +57,12 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 25,
+      "sources_count": 26,
       "html": "index.html#verify-outcome",
       "json": "topics/verify-outcome.json",
-      "added": 0,
+      "added": 2,
       "corrected": 0,
-      "revised": 0
+      "revised": 1
     },
     {
       "slug": "repeat-success",
@@ -448,7 +448,7 @@
         "evaluation"
       ],
       "lifecycle": "draft",
-      "tier": "peripheral",
+      "tier": "supporting",
       "sources_count": 1,
       "html": "index.html#redrsi-serve-validation",
       "json": "topics/redrsi-serve-validation.json",
@@ -1182,9 +1182,9 @@
       "sources_count": 5,
       "html": "index.html#prompt-example-regression",
       "json": "topics/prompt-example-regression.json",
-      "added": 2,
+      "added": 0,
       "corrected": 0,
-      "revised": 1
+      "revised": 0
     },
     {
       "slug": "livestream-hat",
@@ -1400,7 +1400,7 @@
       "sources_count": 3,
       "html": "index.html#gezao-project-learning",
       "json": "topics/gezao-project-learning.json",
-      "added": 2,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -1561,7 +1561,7 @@
       "sources_count": 2,
       "html": "index.html#sglang-learning-path",
       "json": "topics/sglang-learning-path.json",
-      "added": 4,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -1600,6 +1600,80 @@
       "html": "index.html#spatialscout-coverage",
       "json": "topics/spatialscout-coverage.json",
       "added": 0,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "voice-turn-timing",
+      "title": "实时语音助手如何决定何时接话与停声？",
+      "summary": "分段式系统可调整判定句末的静音时长，全双工模型则逐窗决定接下来发声还是静音。",
+      "category": "topic",
+      "tags": [
+        "architecture",
+        "inference",
+        "evaluation"
+      ],
+      "lifecycle": "draft",
+      "tier": "supporting",
+      "sources_count": 2,
+      "html": "index.html#voice-turn-timing",
+      "json": "topics/voice-turn-timing.json",
+      "added": 7,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "image-animation-handoff",
+      "title": "怎样从静态参考图制作动图并验收动作素材？",
+      "summary": "可以直接请求 GIF，也可以先生成多帧再拼接。商品动效先核对静态标识，游戏动作还需检查逐帧对齐。",
+      "category": "topic",
+      "tags": [
+        "tooling",
+        "prompting",
+        "evaluation"
+      ],
+      "lifecycle": "draft",
+      "tier": "supporting",
+      "sources_count": 2,
+      "html": "index.html#image-animation-handoff",
+      "json": "topics/image-animation-handoff.json",
+      "added": 6,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "research-system-improvement",
+      "title": "怎样区分实验提速与研究系统的递归自我改进？",
+      "summary": "按 Jeff Dean 在对谈中的定义，需追踪提出改进方案的系统本身是否受益。单轮测试耗时只衡量流程效率。",
+      "category": "topic",
+      "tags": [
+        "evaluation",
+        "agent-harness"
+      ],
+      "lifecycle": "draft",
+      "tier": "supporting",
+      "sources_count": 2,
+      "html": "index.html#research-system-improvement",
+      "json": "topics/research-system-improvement.json",
+      "added": 3,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "siri-qwen-consent",
+      "title": "国行 Siri 调用千问前有哪些授权步骤？",
+      "summary": "发布前报道区分了开启集成与每次外发内容前的授权。",
+      "category": "reference",
+      "tags": [
+        "safety",
+        "tooling"
+      ],
+      "lifecycle": "draft",
+      "tier": "peripheral",
+      "sources_count": 1,
+      "html": "index.html#siri-qwen-consent",
+      "json": "topics/siri-qwen-consent.json",
+      "added": 3,
       "corrected": 0,
       "revised": 0
     }

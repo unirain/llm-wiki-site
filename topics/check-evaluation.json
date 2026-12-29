@@ -1,10 +1,10 @@
 {
-  "version": "3.0.30",
+  "version": "3.0.31",
   "page": {
     "slug": "check-evaluation",
     "title": "分数变好之前，怎样确认评估流程可信？",
     "summary": "先用已知条件检验评估流程，再用独立证据或未见样本比较版本。用开发错例选优时，另查原先正确的任务是否退化。",
-    "scope": "涵盖训练调试、事故回放、代码与界面验收、技能路由、图像质检、智能体评测、代理性能及 RedKV 历史实验。2026 年秋冬案例还涉及经营取数、图片轻量化、候选筛查、满意度消融、代码审查、插件回归、Harbor 判分与输入法打标。补充小红书推荐回放和淘宝购物助手购后评测。另含快速需求验收、操作顺序和形式化命题核对。另含2026年11月 Datawhale 对基座模型跨代评估的转述。",
+    "scope": "涵盖训练调试、事故回放、代码与界面验收、技能路由、图像质检、智能体评测、代理性能及 RedKV 历史实验。另含经营取数、图片轻量化、候选筛查、满意度消融、代码审查、插件回归、Harbor 判分与输入法打标。补充小红书推荐回放和淘宝购物助手购后评测。另含快速需求验收、操作顺序和形式化命题核对。含基座模型跨代评估和 Hydrogen 训推转换校验。",
     "category": "topic",
     "tags": [
       "evaluation",
@@ -16,9 +16,9 @@
     "lifecycle": "draft",
     "tier": "core",
     "open_questions": [
+      "在同一批样本上，零梯度导出后的偏差与实际更新后的分数变化各有多大？",
       "更换保留代码样本后，各代基座模型的对数困惑度排序是否稳定？",
-      "在单测通过的改动中，执行记录能检出多少先改动后备份的违规操作？",
-      "同一批购后请求固定输入重评后，哪些人机分歧来自解析错误，哪些来自评分规则？"
+      "在单测通过的改动中，执行记录能检出多少先改动后备份的违规操作？"
     ],
     "visibility": "public",
     "claims": [
@@ -956,6 +956,62 @@
             "locator": "第二节，跨代比较的动机，正文非空段第18段"
           }
         ]
+      },
+      {
+        "id": "check-evaluation-74",
+        "kind": "fact",
+        "text": "Datawhale 在 2026 年 11 月报道深度原理的 Hydrogen-1.0 时列出 FrontierScience-Research 解题通过率，底座 GLM-5.3 为 24.4%，Hydrogen-1.0 为 38.3%。",
+        "evidence": [
+          {
+            "source": "s99159afd0a23",
+            "locator": "第一节，FrontierScience-Research 通过率段"
+          }
+        ]
+      },
+      {
+        "id": "check-evaluation-75",
+        "kind": "fact",
+        "text": "据该文，团队在评价训练效果前先让梯度更新为零，测量权重导出与量化造成的偏移。",
+        "evidence": [
+          {
+            "source": "s99159afd0a23",
+            "locator": "第三节，训推边界零梯度漂移校验"
+          }
+        ]
+      },
+      {
+        "id": "check-evaluation-76",
+        "kind": "fact",
+        "text": "针对高精度计算和复杂谱图解析，作者建议在采用量化版本前先用答案已知的样本复测。",
+        "evidence": [
+          {
+            "source": "s99159afd0a23",
+            "locator": "部署建议第二点，量化版精度核对"
+          }
+        ]
+      },
+      {
+        "id": "check-evaluation-77",
+        "kind": "synthesis",
+        "text": "评估训练收益与验收量化部署需分别设对照。前者先测零梯度下转换流程引入的偏移，后者在已知答案的样本上分别对照 BF16 检查 NVFP4 和 MXFP4。基准通过率之差本身不能分离这两种影响。",
+        "evidence": [
+          {
+            "source": "s99159afd0a23",
+            "locator": "第一节，FrontierScience-Research 通过率段"
+          },
+          {
+            "source": "s99159afd0a23",
+            "locator": "第三节，训推边界零梯度漂移校验"
+          },
+          {
+            "source": "s99159afd0a23",
+            "locator": "部署建议第二点，量化版精度核对"
+          },
+          {
+            "source": "s99159afd0a23",
+            "locator": "本地部署，量化版本上线前精度建议"
+          }
+        ]
       }
     ],
     "links": [
@@ -1189,6 +1245,13 @@
       "title": "Skill 自进化：基于执行轨迹与评测反馈的多代优化实践",
       "publisher": "大淘宝技术",
       "published": "2026-11-13"
+    },
+    {
+      "id": "s99159afd0a23",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247729861&idx=1&sn=067e77a40af4b406049f6a317551e7ec",
+      "title": "全网390万围观！中国团队开源753B科研神器",
+      "publisher": "Datawhale",
+      "published": "2026-11-09"
     },
     {
       "id": "sa194c525c130",

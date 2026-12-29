@@ -1,5 +1,5 @@
 {
-  "version": "3.0.30",
+  "version": "3.0.31",
   "page": {
     "slug": "verify-outcome",
     "title": "修正了内部记录，怎样确认任务真的做得更好？",
@@ -15,9 +15,9 @@
     "lifecycle": "draft",
     "tier": "core",
     "open_questions": [
+      "固定模型和起点重跑月见山任务，纠正笔记前后分别有多少次返回洞口并抵达华蓝市？",
       "在接口已返回成功的异步用例中，有多少因下游未消费消息而未通过业务验收？",
-      "在退款已发起但尚未入账的测试中，智能体有多少次提前报告到账？",
-      "同批界面用例中，待补证后有多少转为失败，静态截图漏掉了哪些问题？"
+      "在退款已发起但尚未入账的测试中，智能体有多少次提前报告到账？"
     ],
     "visibility": "public",
     "claims": [
@@ -99,8 +99,12 @@
       },
       {
         "kind": "synthesis",
-        "text": "验收示例：在相同条件下重复测量新旧版启动时间。假设耗时从 950 降至 840 毫秒，应同时写下“更快”和“未达标”。同理，记忆纠错要另记是否抵达终点，训练要另报验证损失。单次通关只支持该次观察。",
+        "text": "验收时同时记录变化量与达标条件。假设启动时间从 950 降至 840 毫秒，仍超过 800 毫秒目标。训练改动要另查验证损失。月见山案例要分别核对纠错后是否折返洞口、是否抵达华蓝市和抵达所用步数。对同一次通关的转述不能增加独立成功次数。",
         "evidence": [
+          {
+            "source": "sddb2b090f952",
+            "locator": "第四节，离线纠错，华蓝市实测段"
+          },
           {
             "source": "O",
             "locator": "Increasing application legibility · observability 与 800ms 示例"
@@ -112,6 +116,10 @@
           {
             "source": "K",
             "locator": "§3 Overfit · two stages 段"
+          },
+          {
+            "source": "sddb2b090f952",
+            "locator": "第一节，月见山单向台阶图注"
           }
         ],
         "id": "verify-outcome-5"
@@ -611,6 +619,28 @@
             "locator": "第 4.3 节，验收证据段"
           }
         ]
+      },
+      {
+        "id": "verify-outcome-46",
+        "kind": "fact",
+        "text": "据 Datawhale 2026 年 11 月转述，Anthropic 的宝可梦红版案例中，Sonnet 3.7 在约一万步时已写下 413 个文件，合计 977930 个字符。",
+        "evidence": [
+          {
+            "source": "sddb2b090f952",
+            "locator": "第一节，宝可梦红版，约一万步时的文件统计"
+          }
+        ]
+      },
+      {
+        "id": "verify-outcome-47",
+        "kind": "fact",
+        "text": "同一报道把离线纠错后抵达华蓝市的时点记为第 1935 步。",
+        "evidence": [
+          {
+            "source": "sddb2b090f952",
+            "locator": "第四节，离线纠错，华蓝市实测段"
+          }
+        ]
       }
     ],
     "links": [
@@ -663,6 +693,11 @@
         "to": "happyshrimp-local-editing",
         "type": "used_by",
         "reason": "验收局部音频编辑时，可分别核对指定片段的修改结果和受保护片段的保持情况。"
+      },
+      {
+        "to": "voice-turn-timing",
+        "type": "related_to",
+        "reason": "语音助手的首轮验收需要从真实输入追踪到可听回复，单独播放开场白无法覆盖这条路径。"
       }
     ],
     "related": [
@@ -675,7 +710,8 @@
       "typed-agent-decisions",
       "desktop-agent-feedback",
       "three-d-code-factory-validation",
-      "happyshrimp-local-editing"
+      "happyshrimp-local-editing",
+      "voice-turn-timing"
     ]
   },
   "sources": [
@@ -845,6 +881,13 @@
       "title": "AI时代的CI/CD：准入准出Agent的工程实现与演进｜得物技术",
       "publisher": "得物技术",
       "published": "2026-12-02"
+    },
+    {
+      "id": "sddb2b090f952",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247729895&idx=1&sn=6e486687100696a37703dcb9effd5115",
+      "title": "刚刚！Anthropic首次公开Claude记忆架构！",
+      "publisher": "Datawhale",
+      "published": "2026-11-10"
     },
     {
       "id": "se63b4a3f9e68",

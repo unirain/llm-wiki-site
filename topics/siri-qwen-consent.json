@@ -1,0 +1,66 @@
+{
+  "version": "3.0.31",
+  "page": {
+    "slug": "siri-qwen-consent",
+    "title": "国行 Siri 调用千问前有哪些授权步骤？",
+    "summary": "发布前报道区分了开启集成与每次外发内容前的授权。",
+    "scope": "仅记录 Datawhale 2026 年 11 月 3 日对国行 iPhone 功能的预告，实际推送及设备行为未经验证。",
+    "category": "reference",
+    "tags": [
+      "safety",
+      "tooling"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "在同一会话连续发送文本和图片时，拒绝一次授权后下一次调用是否重新弹窗？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "siri-qwen-consent-1",
+        "kind": "fact",
+        "text": "报道当时预计首批功能随 iOS 开发者测试版开放测试。",
+        "evidence": [
+          {
+            "source": "s11d9a6f7318f",
+            "locator": "导语，首批测试计划"
+          }
+        ]
+      },
+      {
+        "id": "siri-qwen-consent-2",
+        "kind": "fact",
+        "text": "按预告描述，用户可以自行选择是否启用千问集成。",
+        "evidence": [
+          {
+            "source": "s11d9a6f7318f",
+            "locator": "第二节，强授权与逐次确认，开关段"
+          }
+        ]
+      },
+      {
+        "id": "siri-qwen-consent-3",
+        "kind": "fact",
+        "text": "预告称，启用后 Siri 每次向千问发送问题、文档或图片前仍要弹窗征得同意。",
+        "evidence": [
+          {
+            "source": "s11d9a6f7318f",
+            "locator": "第二节，强授权与逐次确认，外发段"
+          }
+        ]
+      }
+    ],
+    "links": [],
+    "related": []
+  },
+  "sources": [
+    {
+      "id": "s11d9a6f7318f",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247729572&idx=1&sn=e0dc8d448e3833eb3b15db1f3a42fc4b",
+      "title": "预告！苹果今晚发布国行 Apple 智能",
+      "publisher": "Datawhale",
+      "published": "2026-11-03"
+    }
+  ]
+}

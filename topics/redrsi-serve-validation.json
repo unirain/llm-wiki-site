@@ -1,5 +1,5 @@
 {
-  "version": "3.0.30",
+  "version": "3.0.31",
   "page": {
     "slug": "redrsi-serve-validation",
     "title": "RedRSI-Serve 如何在推理调优中保护评测并缩短验证？",
@@ -12,7 +12,7 @@
       "evaluation"
     ],
     "lifecycle": "draft",
-    "tier": "peripheral",
+    "tier": "supporting",
     "open_questions": [
       "固定模型、硬件和请求后，策略热更新、局部代码替换和拓扑重启的单轮测试耗时分别如何分布？"
     ],
@@ -46,10 +46,16 @@
         "to": "check-evaluation",
         "type": "extends",
         "reason": "将评测独立性的要求落实为推理引擎调优时的只读评测框架和冻结参考。"
+      },
+      {
+        "to": "research-system-improvement",
+        "type": "related_to",
+        "reason": "借助 RedRSI-Serve 的单轮测试计时，说明评估实验效率与评估提出方案的能力需要哪些不同证据。"
       }
     ],
     "related": [
-      "check-evaluation"
+      "check-evaluation",
+      "research-system-improvement"
     ]
   },
   "sources": [

@@ -1,5 +1,5 @@
 {
-  "version": "3.0.30",
+  "version": "3.0.31",
   "changes": [
     {
       "version": "1.0.0",
@@ -1803,19 +1803,71 @@
         "sglang-learning-path",
         "gezao-project-learning"
       ]
+    },
+    {
+      "version": "3.0.31",
+      "date": "2026-12-29",
+      "event": "daily",
+      "sources": [
+        "sddb2b090f952",
+        "s99159afd0a23",
+        "se5ac3fb9a86e",
+        "s00510a6a93f5",
+        "s3b7ec0b6a5db",
+        "s17879610a4ed",
+        "s18c120839221",
+        "s11d9a6f7318f"
+      ],
+      "pages": [
+        "check-evaluation",
+        "image-animation-handoff",
+        "research-system-improvement",
+        "siri-qwen-consent",
+        "verify-outcome",
+        "voice-turn-timing"
+      ],
+      "created": [
+        "voice-turn-timing",
+        "image-animation-handoff",
+        "research-system-improvement",
+        "siri-qwen-consent"
+      ],
+      "claims": 25,
+      "claim_ids": [
+        "verify-outcome-46",
+        "verify-outcome-47",
+        "check-evaluation-74",
+        "check-evaluation-75",
+        "check-evaluation-76",
+        "check-evaluation-77",
+        "voice-turn-timing-1",
+        "voice-turn-timing-2",
+        "voice-turn-timing-3",
+        "voice-turn-timing-4",
+        "voice-turn-timing-5",
+        "voice-turn-timing-6",
+        "voice-turn-timing-7",
+        "image-animation-handoff-1",
+        "image-animation-handoff-2",
+        "image-animation-handoff-3",
+        "image-animation-handoff-4",
+        "image-animation-handoff-5",
+        "image-animation-handoff-6",
+        "research-system-improvement-1",
+        "research-system-improvement-2",
+        "research-system-improvement-3",
+        "siri-qwen-consent-1",
+        "siri-qwen-consent-2",
+        "siri-qwen-consent-3"
+      ],
+      "corrected": [],
+      "revised": [
+        "verify-outcome-5"
+      ],
+      "promoted": []
     }
   ],
   "corrections": [
-    {
-      "id": "auditagent-process-credit",
-      "date": "2026-12-29",
-      "reason": "随增量证据重新编译summary"
-    },
-    {
-      "id": "auditagent-process-credit",
-      "date": "2026-12-29",
-      "reason": "随增量证据重新编译scope"
-    },
     {
       "id": "live-compact-5",
       "date": "2026-12-29",
@@ -2203,6 +2255,16 @@
     },
     {
       "id": "prompt-example-regression",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "verify-outcome-5",
+      "date": "2026-12-29",
+      "reason": "二次报道补充了到达步数，需区分终点、耗时步数与独立运行次数。"
+    },
+    {
+      "id": "check-evaluation",
       "date": "2026-12-29",
       "reason": "随增量证据重新编译scope"
     }

@@ -1,5 +1,5 @@
 {
-  "version": "3.0.30",
+  "version": "3.0.31",
   "page": {
     "slug": "video-editor-rewrite",
     "title": "内部视频剪辑工具重写时，如何保留旧功能并验收新实现？",

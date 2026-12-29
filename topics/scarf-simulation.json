@@ -1,5 +1,5 @@
 {
-  "version": "3.0.30",
+  "version": "3.0.31",
   "page": {
     "slug": "scarf-simulation",
     "title": "用代码生成动画时，怎样验收模拟和连续镜头？",
@@ -83,10 +83,16 @@
         "to": "repeat-success",
         "type": "related_to",
         "reason": "本页给出单次生成的通过条件，即围巾在连续运动中挂上羊角。若要检验这个动作能否稳定重现，可按重复测试页的方法逐次判定。"
+      },
+      {
+        "to": "image-animation-handoff",
+        "type": "related_to",
+        "reason": "游戏动作逐帧对齐与连续镜头接触检查都需要检查帧序列，验收目标分别是素材装配和运动连续性。"
       }
     ],
     "related": [
-      "repeat-success"
+      "repeat-success",
+      "image-animation-handoff"
     ]
   },
   "sources": [
