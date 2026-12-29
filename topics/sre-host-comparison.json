@@ -1,5 +1,5 @@
 {
-  "version": "3.0.35",
+  "version": "3.0.36",
   "page": {
     "slug": "sre-host-comparison",
     "title": "淘天压测如何选择 CPU 告警的排查对照？",

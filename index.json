@@ -1,6 +1,6 @@
 {
   "schema": "wiki/index-v3",
-  "version": "3.0.35",
+  "version": "3.0.36",
   "pages": [
     {
       "slug": "check-evaluation",
@@ -19,7 +19,7 @@
       "sources_count": 38,
       "html": "index.html#check-evaluation",
       "json": "topics/check-evaluation.json",
-      "added": 3,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -415,7 +415,7 @@
       "sources_count": 7,
       "html": "index.html#orca-local-assistant",
       "json": "topics/orca-local-assistant.json",
-      "added": 3,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -472,9 +472,9 @@
       "sources_count": 14,
       "html": "index.html#typed-agent-decisions",
       "json": "topics/typed-agent-decisions.json",
-      "added": 4,
+      "added": 0,
       "corrected": 0,
-      "revised": 1
+      "revised": 0
     },
     {
       "slug": "persona-vector-bias",
@@ -584,7 +584,7 @@
       "sources_count": 19,
       "html": "index.html#agent-knowledge-maintenance",
       "json": "topics/agent-knowledge-maintenance.json",
-      "added": 3,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -1400,7 +1400,7 @@
       "sources_count": 7,
       "html": "index.html#gezao-project-learning",
       "json": "topics/gezao-project-learning.json",
-      "added": 3,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -1606,7 +1606,7 @@
     {
       "slug": "voice-turn-timing",
       "title": "实时语音助手如何决定何时接话与停声？",
-      "summary": "分段式系统可调整判定句末的静音时长，全双工模型则逐窗决定接下来发声还是静音。",
+      "summary": "判断语音助手能否及时让出话头，要分开看句末静音阈值、模型决策间隔和实际停声时间。插话改变要求时，还要检查下一句是否采纳更正。",
       "category": "topic",
       "tags": [
         "architecture",
@@ -1614,13 +1614,13 @@
         "evaluation"
       ],
       "lifecycle": "draft",
-      "tier": "supporting",
-      "sources_count": 2,
+      "tier": "core",
+      "sources_count": 3,
       "html": "index.html#voice-turn-timing",
       "json": "topics/voice-turn-timing.json",
-      "added": 0,
+      "added": 3,
       "corrected": 0,
-      "revised": 0
+      "revised": 1
     },
     {
       "slug": "image-animation-handoff",
@@ -1815,7 +1815,7 @@
       "sources_count": 1,
       "html": "index.html#icecube-neutrino-direction",
       "json": "topics/icecube-neutrino-direction.json",
-      "added": 2,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -1833,7 +1833,7 @@
       "sources_count": 1,
       "html": "index.html#muse-device-interfaces",
       "json": "topics/muse-device-interfaces.json",
-      "added": 2,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -1850,7 +1850,7 @@
       "sources_count": 1,
       "html": "index.html#voluntary-ai-audit",
       "json": "topics/voluntary-ai-audit.json",
-      "added": 2,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -1867,13 +1867,13 @@
       "sources_count": 1,
       "html": "index.html#world-labs-scene-views",
       "json": "topics/world-labs-scene-views.json",
-      "added": 2,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     }
   ],
   "base_url": "https://unirain.github.io/llm-wiki-site/",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "graph": "graph.json",
   "changes": "changes.json",
   "taxonomy": "taxonomy.json"

@@ -1,5 +1,5 @@
 {
-  "version": "3.0.35",
+  "version": "3.0.36",
   "nodes": [
     {
       "id": "check-evaluation",
@@ -1004,7 +1004,7 @@
       "id": "voice-turn-timing",
       "title": "实时语音助手如何决定何时接话与停声？",
       "category": "topic",
-      "tier": "supporting",
+      "tier": "core",
       "lifecycle": "draft",
       "tags": [
         "architecture",

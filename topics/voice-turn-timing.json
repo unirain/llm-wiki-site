@@ -1,10 +1,10 @@
 {
-  "version": "3.0.35",
+  "version": "3.0.36",
   "page": {
     "slug": "voice-turn-timing",
     "title": "实时语音助手如何决定何时接话与停声？",
-    "summary": "分段式系统可调整判定句末的静音时长，全双工模型则逐窗决定接下来发声还是静音。",
-    "scope": "限于 Datawhale 2026 年 11 月介绍的声网浏览器示例与 BosonAI 的 Higgs Realtime Duplex 演示，未做同条件性能对比。",
+    "summary": "判断语音助手能否及时让出话头，要分开看句末静音阈值、模型决策间隔和实际停声时间。插话改变要求时，还要检查下一句是否采纳更正。",
+    "scope": "限于 Datawhale 在 2026 年 11 月介绍的声网浏览器示例、BosonAI 的 Higgs Realtime Duplex 演示和 12 月介绍的 MiniCPM-o 4.5 与 5.5。绘本测试只展示一次插话后的内容变化，未提供同条件延迟对比。",
     "category": "topic",
     "tags": [
       "architecture",
@@ -12,9 +12,10 @@
       "evaluation"
     ],
     "lifecycle": "draft",
-    "tier": "supporting",
+    "tier": "core",
     "open_questions": [
-      "同一批含换气和插话的录音中，两种调度方式的误抢答率和插话后停声延迟分别是多少？"
+      "同一批含换气和插话的录音中，两种调度方式的误抢答率和插话后停声延迟分别是多少？",
+      "在同一段绘本讲述中分别插入附和与纠正，模型误停的比例和下一句采纳纠正的比例各是多少？"
     ],
     "visibility": "public",
     "claims": [
@@ -87,7 +88,7 @@
       {
         "id": "voice-turn-timing-7",
         "kind": "synthesis",
-        "text": "比较两种调度方式时，应分别测试句中停顿会不会引发抢答、用户插话后多久停声。声网示例的 900 毫秒是静音判定阈值，Duplex 的 160 毫秒是处理窗口，两者不能直接相减来估算响应提速。",
+        "text": "声网示例的 900 毫秒用于判定句末静音，Higgs Realtime Duplex 的 160 毫秒是处理窗口，MiniCPM-o 4.5 的一秒是发声决策间隔。不能据此给响应速度排名。可用相同录音分别测量换气时的误抢答率和插话到实际停声的时长，再像 5.5 绘本测试那样检查后续回答是否采用了更正。",
         "evidence": [
           {
             "source": "s00510a6a93f5",
@@ -100,6 +101,47 @@
           {
             "source": "se5ac3fb9a86e",
             "locator": "第二节，窗口输出与打断"
+          },
+          {
+            "source": "s0924b5946eff",
+            "locator": "第二节第 2 小节，Omni-Flow 决策间隔"
+          },
+          {
+            "source": "s0924b5946eff",
+            "locator": "第三节，绘本搭档插话测试"
+          }
+        ]
+      },
+      {
+        "id": "voice-turn-timing-8",
+        "kind": "fact",
+        "text": "据 Datawhale 介绍，面壁智能与 OpenBMB 的 MiniCPM-o 4.5 每秒决定一次是否发声。推理和语音播放还会影响用户听到回复的时间。",
+        "evidence": [
+          {
+            "source": "s0924b5946eff",
+            "locator": "第二节第 2 小节，Omni-Flow 决策间隔"
+          }
+        ]
+      },
+      {
+        "id": "voice-turn-timing-9",
+        "kind": "fact",
+        "text": "据文中对面壁智能 MiniCPM-o 5.5 的介绍，模型在每个时间片先输出语音，再用剩余时间推理和生成工具请求。",
+        "evidence": [
+          {
+            "source": "s0924b5946eff",
+            "locator": "第二节第 3 小节，OmniAgent-Flow 推理调度"
+          }
+        ]
+      },
+      {
+        "id": "voice-turn-timing-10",
+        "kind": "fact",
+        "text": "Datawhale 在 2026 年 12 月的绘本测试中途将小屋改称校车，MiniCPM-o 5.5 接着讲述校车接小兔子的情节。",
+        "evidence": [
+          {
+            "source": "s0924b5946eff",
+            "locator": "第三节，绘本搭档插话测试"
           }
         ]
       }
@@ -122,6 +164,13 @@
       "title": "DeepSeek大肥鱼教程来了！养成你的第一只鲸鱼娘",
       "publisher": "Datawhale",
       "published": "2026-11-04"
+    },
+    {
+      "id": "s0924b5946eff",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247732077&idx=1&sn=a344eef18e28b7db26b82b1a8c767e3d",
+      "title": "从面壁智能的三代模型，看懂 Skydive 背后的技术演进！",
+      "publisher": "Datawhale",
+      "published": "2026-12-28"
     },
     {
       "id": "se5ac3fb9a86e",

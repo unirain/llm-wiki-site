@@ -1,5 +1,5 @@
 {
-  "version": "3.0.35",
+  "version": "3.0.36",
   "changes": [
     {
       "version": "1.0.0",
@@ -2121,24 +2121,32 @@
         "typed-agent-decisions-24"
       ],
       "promoted": []
+    },
+    {
+      "version": "3.0.36",
+      "date": "2026-12-30",
+      "event": "daily",
+      "sources": [
+        "s0924b5946eff"
+      ],
+      "pages": [
+        "voice-turn-timing"
+      ],
+      "created": [],
+      "claims": 3,
+      "claim_ids": [
+        "voice-turn-timing-8",
+        "voice-turn-timing-9",
+        "voice-turn-timing-10"
+      ],
+      "corrected": [],
+      "revised": [
+        "voice-turn-timing-7"
+      ],
+      "promoted": []
     }
   ],
   "corrections": [
-    {
-      "id": "transformer-causal-mask",
-      "date": "2026-12-29",
-      "reason": "随增量证据重新编译scope"
-    },
-    {
-      "id": "agent-knowledge-maintenance",
-      "date": "2026-12-29",
-      "reason": "随增量证据重新编译scope"
-    },
-    {
-      "id": "mcp-host-tool-selection",
-      "date": "2026-12-29",
-      "reason": "获得多来源佐证，由单篇参考提升为综合页"
-    },
     {
       "id": "mcp-host-tool-selection",
       "date": "2026-12-29",
@@ -2522,6 +2530,21 @@
     {
       "id": "agent-knowledge-maintenance",
       "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "voice-turn-timing-7",
+      "date": "2026-12-30",
+      "reason": "补充另一种全双工决策间隔，并区分插话后的停声速度与回答内容是否更新。"
+    },
+    {
+      "id": "voice-turn-timing",
+      "date": "2026-12-30",
+      "reason": "随增量证据重新编译summary"
+    },
+    {
+      "id": "voice-turn-timing",
+      "date": "2026-12-30",
       "reason": "随增量证据重新编译scope"
     }
   ]

@@ -40,7 +40,7 @@
 - [怎样核算 AI 编程节省的交付时间？](https://unirain.github.io/llm-wiki-site/topics/coding-delivery-time.json) (topic, core) [sdlc, evaluation]: 按需求追踪澄清、编码、验证和返工，用独立用例守住验收标准，再比较总耗时与上线缺陷。
 - [学生 AI 项目由谁指导，阶段成果怎样验收？](https://unirain.github.io/llm-wiki-site/topics/gezao-project-learning.json) (topic, core) [sdlc, evaluation]: 导师来源、交付物和验收指标要分别记录。格造社以可运行演示为阶段目标，哈佛 CS2680 的优化作业还要求保持任务成功率。
 - [如何通过引擎实现和智能体任务学习推理服务？](https://unirain.github.io/llm-wiki-site/topics/sglang-learning-path.json) (topic, supporting) [inference, systems, agent-harness]: 从前向计算逐步加入缓存与批处理，可以观察引擎如何处理并发。把已有智能体接入自托管服务后，还要检查任务排队和显存占用。
-- [实时语音助手如何决定何时接话与停声？](https://unirain.github.io/llm-wiki-site/topics/voice-turn-timing.json) (topic, supporting) [architecture, inference, evaluation]: 分段式系统可调整判定句末的静音时长，全双工模型则逐窗决定接下来发声还是静音。
+- [实时语音助手如何决定何时接话与停声？](https://unirain.github.io/llm-wiki-site/topics/voice-turn-timing.json) (topic, core) [architecture, inference, evaluation]: 判断语音助手能否及时让出话头，要分开看句末静音阈值、模型决策间隔和实际停声时间。插话改变要求时，还要检查下一句是否采纳更正。
 - [怎样从静态参考图制作动图并验收动作素材？](https://unirain.github.io/llm-wiki-site/topics/image-animation-handoff.json) (topic, supporting) [tooling, prompting, evaluation]: 可以直接请求 GIF，也可以先生成多帧再拼接。商品动效先核对静态标识，游戏动作还需检查逐帧对齐。
 - [怎样区分实验提速与研究系统的递归自我改进？](https://unirain.github.io/llm-wiki-site/topics/research-system-improvement.json) (topic, supporting) [evaluation, agent-harness]: 按 Jeff Dean 在对谈中的定义，需追踪提出改进方案的系统本身是否受益。单轮测试耗时只衡量流程效率。
 - [中文大模型训练教程怎样衔接原理、实现和对照实验？](https://unirain.github.io/llm-wiki-site/topics/training-tutorial-practice.json) (topic, core) [training, tooling]: CS336 中文教程补充原理与作业指导，Agentic RL Lab 给出了从一次策略更新到修改奖励做对照的练习顺序。
