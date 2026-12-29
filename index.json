@@ -1,6 +1,6 @@
 {
   "schema": "wiki/index-v3",
-  "version": "3.0.20",
+  "version": "3.0.21",
   "pages": [
     {
       "slug": "check-evaluation",
@@ -16,10 +16,10 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 26,
+      "sources_count": 28,
       "html": "index.html#check-evaluation",
       "json": "topics/check-evaluation.json",
-      "added": 2,
+      "added": 5,
       "corrected": 0,
       "revised": 0
     },
@@ -37,10 +37,10 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 10,
+      "sources_count": 12,
       "html": "index.html#isolate-gain",
       "json": "topics/isolate-gain.json",
-      "added": 0,
+      "added": 5,
       "corrected": 0,
       "revised": 0
     },
@@ -60,7 +60,7 @@
       "sources_count": 23,
       "html": "index.html#verify-outcome",
       "json": "topics/verify-outcome.json",
-      "added": 4,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -208,12 +208,12 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 25,
+      "sources_count": 27,
       "html": "index.html#agent-task-isolation",
       "json": "topics/agent-task-isolation.json",
-      "added": 9,
+      "added": 5,
       "corrected": 0,
-      "revised": 1
+      "revised": 0
     },
     {
       "slug": "happyshrimp-local-editing",
@@ -282,7 +282,7 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 6,
+      "sources_count": 7,
       "html": "index.html#metric-source-routing",
       "json": "topics/metric-source-routing.json",
       "added": 3,
@@ -292,18 +292,18 @@
     {
       "slug": "live-compact",
       "title": "长任务怎样压缩上下文并核对前缀缓存开销？",
-      "summary": "按原位置保留可回查的关键片段，并单独测量改写前缀后的累计缓存未命中输入。Live Compact 提供了一次六轮对照。",
+      "summary": "压缩历史时，区分需要恢复的规则与可按位置回查的细节。评估成本时另计前缀改写带来的累计缓存未命中输入。",
       "category": "topic",
       "tags": [
         "agent-harness",
         "systems"
       ],
       "lifecycle": "draft",
-      "tier": "supporting",
-      "sources_count": 2,
+      "tier": "core",
+      "sources_count": 3,
       "html": "index.html#live-compact",
       "json": "topics/live-compact.json",
-      "added": 0,
+      "added": 3,
       "corrected": 0,
       "revised": 0
     },
@@ -355,10 +355,10 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 7,
+      "sources_count": 8,
       "html": "index.html#agent-interruption-recovery",
       "json": "topics/agent-interruption-recovery.json",
-      "added": 0,
+      "added": 2,
       "corrected": 0,
       "revised": 0
     },
@@ -581,10 +581,10 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 12,
+      "sources_count": 13,
       "html": "index.html#agent-knowledge-maintenance",
       "json": "topics/agent-knowledge-maintenance.json",
-      "added": 0,
+      "added": 3,
       "corrected": 0,
       "revised": 0
     },
@@ -693,13 +693,13 @@
         "migration"
       ],
       "lifecycle": "draft",
-      "tier": "supporting",
-      "sources_count": 2,
+      "tier": "core",
+      "sources_count": 3,
       "html": "index.html#redtech-storage-gateway-routing",
       "json": "topics/redtech-storage-gateway-routing.json",
-      "added": 0,
+      "added": 2,
       "corrected": 0,
-      "revised": 0
+      "revised": 1
     },
     {
       "slug": "model-cold-start-phase-timing",
@@ -1014,9 +1014,9 @@
       "sources_count": 3,
       "html": "index.html#cubesandbox-snapshot-storage",
       "json": "topics/cubesandbox-snapshot-storage.json",
-      "added": 2,
+      "added": 0,
       "corrected": 0,
-      "revised": 1
+      "revised": 0
     },
     {
       "slug": "sparsegear-pooling",
@@ -1052,7 +1052,7 @@
       "sources_count": 1,
       "html": "index.html#reddts-loop-prevention",
       "json": "topics/reddts-loop-prevention.json",
-      "added": 2,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     }

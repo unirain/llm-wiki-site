@@ -1,5 +1,5 @@
 {
-  "version": "3.0.20",
+  "version": "3.0.21",
   "changes": [
     {
       "version": "1.0.0",
@@ -1152,59 +1152,74 @@
         "cubesandbox-snapshot-storage-6"
       ],
       "promoted": []
+    },
+    {
+      "version": "3.0.21",
+      "date": "2026-12-29",
+      "event": "daily",
+      "sources": [
+        "s8304420342c0",
+        "sf7c9916732f4",
+        "sc111c316bc17",
+        "s34c433da934f",
+        "s8df6b17c1668",
+        "s3eb0da937a88",
+        "sd6c4a54792cd",
+        "s2b0298b6987b",
+        "sdc935cde2db4",
+        "s92fd5b259557",
+        "sefb5a032abe9"
+      ],
+      "pages": [
+        "agent-interruption-recovery",
+        "agent-knowledge-maintenance",
+        "agent-task-isolation",
+        "check-evaluation",
+        "isolate-gain",
+        "live-compact",
+        "metric-source-routing",
+        "redtech-storage-gateway-routing"
+      ],
+      "created": [],
+      "claims": 28,
+      "claim_ids": [
+        "redtech-storage-gateway-routing-6",
+        "redtech-storage-gateway-routing-7",
+        "agent-interruption-recovery-13",
+        "agent-interruption-recovery-14",
+        "metric-source-routing-14",
+        "metric-source-routing-15",
+        "metric-source-routing-16",
+        "isolate-gain-19",
+        "isolate-gain-20",
+        "isolate-gain-21",
+        "isolate-gain-22",
+        "isolate-gain-23",
+        "live-compact-6",
+        "live-compact-7",
+        "live-compact-8",
+        "agent-task-isolation-41",
+        "agent-task-isolation-42",
+        "agent-task-isolation-43",
+        "agent-task-isolation-44",
+        "agent-task-isolation-45",
+        "check-evaluation-56",
+        "check-evaluation-57",
+        "check-evaluation-58",
+        "check-evaluation-59",
+        "check-evaluation-60",
+        "agent-knowledge-maintenance-25",
+        "agent-knowledge-maintenance-26",
+        "agent-knowledge-maintenance-27"
+      ],
+      "corrected": [],
+      "revised": [
+        "redtech-storage-gateway-routing-5"
+      ],
+      "promoted": []
     }
   ],
   "corrections": [
-    {
-      "id": "agent-knowledge-maintenance",
-      "date": "2026-12-28",
-      "reason": "随增量证据重新编译scope"
-    },
-    {
-      "id": "verify-outcome",
-      "date": "2026-12-28",
-      "reason": "随增量证据重新编译scope"
-    },
-    {
-      "id": "check-evaluation-21",
-      "date": "2026-12-28",
-      "reason": "企业交付指南的转述补充了将日常调优与发布验收分开的流程，也明确要求重跑全量回归。"
-    },
-    {
-      "id": "check-evaluation",
-      "date": "2026-12-28",
-      "reason": "随增量证据重新编译scope"
-    },
-    {
-      "id": "agent-task-isolation",
-      "date": "2026-12-28",
-      "reason": "随增量证据重新编译scope"
-    },
-    {
-      "id": "typed-agent-decisions-4",
-      "date": "2026-12-28",
-      "reason": "得物的界面测试为阶段内的候选选择补充了独立案例。"
-    },
-    {
-      "id": "typed-agent-decisions",
-      "date": "2026-12-28",
-      "reason": "随增量证据重新编译scope"
-    },
-    {
-      "id": "agent-knowledge-maintenance-5",
-      "date": "2026-12-28",
-      "reason": "两个历史案例分别补充了使用中发现失配后的权限边界，以及个人记忆候选转为正式记忆的批准条件。"
-    },
-    {
-      "id": "agent-knowledge-maintenance",
-      "date": "2026-12-28",
-      "reason": "随增量证据重新编译summary"
-    },
-    {
-      "id": "agent-knowledge-maintenance",
-      "date": "2026-12-28",
-      "reason": "随增量证据重新编译scope"
-    },
     {
       "id": "shadow-validation-3",
       "date": "2026-12-28",
@@ -1552,6 +1567,56 @@
     },
     {
       "id": "cubesandbox-snapshot-storage",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "redtech-storage-gateway-routing-5",
+      "date": "2026-12-29",
+      "reason": "10 月架构回顾给出网关覆盖的存储类型，可把常规接入范围与 11 月披露的迁移期行为分开说明。"
+    },
+    {
+      "id": "redtech-storage-gateway-routing",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "agent-interruption-recovery",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "metric-source-routing",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "isolate-gain",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "live-compact",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译summary"
+    },
+    {
+      "id": "live-compact",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "agent-task-isolation",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "check-evaluation",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "agent-knowledge-maintenance",
       "date": "2026-12-29",
       "reason": "随增量证据重新编译scope"
     }

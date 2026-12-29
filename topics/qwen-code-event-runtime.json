@@ -1,5 +1,5 @@
 {
-  "version": "3.0.20",
+  "version": "3.0.21",
   "page": {
     "slug": "qwen-code-event-runtime",
     "title": "Qwen Code 1.0 预览版怎样把事件交给任务？",

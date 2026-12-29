@@ -1,10 +1,10 @@
 {
-  "version": "3.0.20",
+  "version": "3.0.21",
   "page": {
     "slug": "agent-task-isolation",
     "title": "何时拆分智能体任务，怎样限制子任务的上下文与权限？",
     "summary": "拆分任务时同时划定上下文和权限。交接时区分能读到的讨论、可发送的提醒和已获委托的操作，并在业务系统核验执行条件。",
-    "scope": "涵盖多智能体分工、只读评审、前端交付、中间件巡检、DeepSeek Harness、文件整理、迁移依赖与无人值守委托。2026 年秋季的协作案例包括需求管理、腾讯个人智能体、天猫数字员工与小红书数据库助理。另含天猫与支付宝的流程约束、腾讯 LoopForge 的智能代批、Octop 团队模式和 Datawhale 教学示例。",
+    "scope": "涵盖多智能体分工、只读评审、前端交付、中间件巡检、DeepSeek Harness、文件整理、迁移和无人值守委托。2026 年秋季案例涉及需求管理、腾讯个人智能体与 LoopForge、天猫、支付宝、小红书数据库助理、Octop 和 Datawhale 教学示例。另含马来西亚黑客松作品及阿里巴巴公布的 Siri 外发授权设计。",
     "category": "topic",
     "tags": [
       "agent-harness",
@@ -16,7 +16,7 @@
     "open_questions": [
       "在节点迁移中，按依赖划分并行任务后，计入交接、脚本检查和返工的总耗时如何变化？",
       "在相同交接记录上，补查最新排期后，误催办率和漏提醒率各是多少？",
-      "在群聊中替换操作发起人或撤销流程节点资格，哪些写请求仍能通过？"
+      "撤回同意后重试相同的外发任务，哪些请求会再次进入确认流程？"
     ],
     "visibility": "public",
     "claims": [
@@ -535,6 +535,69 @@
             "locator": "L2研发工作流，必选节点，正文第66行"
           }
         ]
+      },
+      {
+        "id": "agent-task-isolation-41",
+        "kind": "fact",
+        "text": "据 2026 年 11 月赛事回顾，Stuff 团队的学生经营助手 Lembur 允许用户修正估算工时，对外发布和联系供应商须经批准。",
+        "evidence": [
+          {
+            "source": "s3eb0da937a88",
+            "locator": "第02节，学生经营项目 Lembur，正文第21行"
+          }
+        ]
+      },
+      {
+        "id": "agent-task-isolation-42",
+        "kind": "fact",
+        "text": "Moomin Valley 团队的校园活动作品 Movents 允许助手在授权范围内准备材料和更新任务，超出该权限的操作转入审批。",
+        "evidence": [
+          {
+            "source": "s3eb0da937a88",
+            "locator": "第02节，社团管理项目 Movents，正文第26行"
+          }
+        ]
+      },
+      {
+        "id": "agent-task-isolation-43",
+        "kind": "fact",
+        "text": "阿里巴巴在 2026 年 10 月公布的 Apple 智能集成方案中将千问设为由用户选择开通的功能。",
+        "evidence": [
+          {
+            "source": "sdc935cde2db4",
+            "locator": "集成功能，用户选择，正文第5行"
+          }
+        ]
+      },
+      {
+        "id": "agent-task-isolation-44",
+        "kind": "fact",
+        "text": "按这份说明，Siri 在把问题、文档或图片发给千问前会先征求用户同意。",
+        "evidence": [
+          {
+            "source": "sdc935cde2db4",
+            "locator": "Siri 问答，发送前确认，正文第2行"
+          }
+        ]
+      },
+      {
+        "id": "agent-task-isolation-45",
+        "kind": "synthesis",
+        "text": "审查外发权限时，可分别检查功能是否开通和具体操作是否获准。Siri 集成说明区分开通与发送材料，Lembur 的审批则针对发布或联系供应商等动作。",
+        "evidence": [
+          {
+            "source": "sdc935cde2db4",
+            "locator": "集成功能，用户选择，正文第5行"
+          },
+          {
+            "source": "sdc935cde2db4",
+            "locator": "Siri 问答，发送前确认，正文第2行"
+          },
+          {
+            "source": "s3eb0da937a88",
+            "locator": "第02节，学生经营项目 Lembur，正文第21行"
+          }
+        ]
       }
     ],
     "links": [
@@ -590,6 +653,13 @@
       "title": "用 Super-agent 的理念，拆解 Octop 团队模式",
       "publisher": "腾讯技术工程",
       "published": "2026-11-16"
+    },
+    {
+      "id": "s3eb0da937a88",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&mid=2247698201&idx=1&sn=92c32716a3bd11e5e409531bae435ae3",
+      "title": "腾讯云开发者社区携 WorkBuddy 出海，拓展马来西亚 AI 生态",
+      "publisher": "腾讯云开发者",
+      "published": "2026-11-13"
     },
     {
       "id": "s486a36912441",
@@ -695,6 +765,13 @@
       "title": "一文读懂Agent Harness",
       "publisher": "腾讯云开发者",
       "published": "2026-12-02"
+    },
+    {
+      "id": "sdc935cde2db4",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247512318&idx=1&sn=9969e18a672d01b5c803a20991f2846e",
+      "title": "阿里巴巴与Apple达成合作，将千问集成至Apple智能",
+      "publisher": "阿里技术",
+      "published": "2026-10-31"
     },
     {
       "id": "sf756fbf02ee7",

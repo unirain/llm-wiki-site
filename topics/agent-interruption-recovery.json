@@ -1,10 +1,10 @@
 {
-  "version": "3.0.20",
+  "version": "3.0.21",
   "page": {
     "slug": "agent-interruption-recovery",
     "title": "智能体暂停或中断后，如何恢复执行并核对外部结果？",
     "summary": "分别核对会话记录、等待回应的事项、执行进度和外部结果。具备检查点的流程可按记录续跑，工具结果未知时先查证再决定是否重试。",
-    "scope": "涵盖得物 Text2SQL 人工选表、腾讯 WeClaw 发布示例、小红书投递超时、DeepSeek Harness 源码解析和多轮归属状态案例。另含小红书 Leto 服务切换时的会话重建与检查点续跑。 得物巡检材料另讨论共享看板的租约接管设计。",
+    "scope": "涵盖得物 Text2SQL 人工选表、腾讯 WeClaw 发布示例、小红书投递超时、DeepSeek Harness 源码解析和多轮归属状态案例。另含小红书 Leto 服务切换时的会话重建与检查点续跑。 得物巡检材料另讨论共享看板的租约接管设计。另含 2026 年 12 月王大鹏在飞书课程答疑原型上对已完成工单的追问测试。",
     "category": "topic",
     "tags": [
       "agent-harness",
@@ -16,7 +16,7 @@
     "open_questions": [
       "原候选快照过期后，恢复流程有多少次需要用户重新选表？",
       "注入外部操作成功但客户端超时的故障时，远端状态可查和暂不可查两组各产生多少次重复操作？",
-      "巡检看板的工作智能体中断后，等待租约到期对完工时延和重复提交分别有多大影响？"
+      "在原话题追问时切换发言人或撤销授权，系统是否重新判定工单范围？"
     ],
     "visibility": "public",
     "claims": [
@@ -179,6 +179,28 @@
             "locator": "第六节，会话状态与恢复边界，推理服务发布中断示例"
           }
         ]
+      },
+      {
+        "id": "agent-interruption-recovery-13",
+        "kind": "fact",
+        "text": "王大鹏在 2026 年 12 月记录的飞书课程测试中，机器人先确认追问，再发送第一课导读和三个思考题。",
+        "evidence": [
+          {
+            "source": "sf7c9916732f4",
+            "locator": "飞书群实测，同话题追问，正文第47行"
+          }
+        ]
+      },
+      {
+        "id": "agent-interruption-recovery-14",
+        "kind": "fact",
+        "text": "作者核对后台发现，这次追问重新打开了已完成的工单，第二轮沿用此前的会话和工作目录。",
+        "evidence": [
+          {
+            "source": "sf7c9916732f4",
+            "locator": "管理面板，第二轮执行，正文第50行"
+          }
+        ]
       }
     ],
     "links": [
@@ -259,6 +281,13 @@
       "title": "小红书自研 Agent Harness 支撑复杂 C 端业务生产落地",
       "publisher": "小红书技术REDtech",
       "published": "2026-12-04"
+    },
+    {
+      "id": "sf7c9916732f4",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247731106&idx=1&sn=65d98cfb318789ec366a9d2b6c042cd7",
+      "title": "终于！我们把DeepSeek超级Agent用明白了",
+      "publisher": "Datawhale",
+      "published": "2026-12-05"
     }
   ]
 }

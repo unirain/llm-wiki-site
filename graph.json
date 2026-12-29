@@ -1,5 +1,5 @@
 {
-  "version": "3.0.20",
+  "version": "3.0.21",
   "nodes": [
     {
       "id": "check-evaluation",
@@ -187,7 +187,7 @@
       "id": "live-compact",
       "title": "长任务怎样压缩上下文并核对前缀缓存开销？",
       "category": "topic",
-      "tier": "supporting",
+      "tier": "core",
       "lifecycle": "draft",
       "tags": [
         "agent-harness",
@@ -433,7 +433,7 @@
       "id": "redtech-storage-gateway-routing",
       "title": "统一网关怎样处理存储位置与访问边界",
       "category": "topic",
-      "tier": "supporting",
+      "tier": "core",
       "lifecycle": "draft",
       "tags": [
         "architecture",

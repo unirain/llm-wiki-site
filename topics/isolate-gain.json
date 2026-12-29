@@ -1,10 +1,10 @@
 {
-  "version": "3.0.20",
+  "version": "3.0.21",
   "page": {
     "slug": "isolate-gain",
     "title": "怎样判断增益来自输入或记忆？",
     "summary": "比较信息渠道时固定任务与评分规则，先看检索证据交给谁。评估器的分类准确率和答题模型的最终正确率衡量不同环节。",
-    "scope": "训练输入、智能体跨会话记忆、淘宝存量研发的方案与企业知识对照，以及中译英社媒文化评估。另含 Qoder 托管平台端到端对照的归因限制。另含元宝搜索团队 2026 年 12 月的 EvoBrowseComp 自测及同期转述的搜索指数。",
+    "scope": "训练输入、智能体跨会话记忆、淘宝存量研发的方案与企业知识对照，以及中译英社媒文化评估。另含 Qoder 托管平台端到端对照的归因限制。另含元宝搜索团队 2026 年 12 月的 EvoBrowseComp 自测及同期转述的搜索指数。还涵盖 2026 年 10 月 AllSpark 的上下文依赖筛选及 11 月腾讯技术工程刊载的代码定位试验。",
     "category": "topic",
     "tags": [
       "evaluation",
@@ -18,7 +18,7 @@
     "open_questions": [
       "固定题集、模型和调用预算，搜索索引更新前后，旗舰版相对无搜索组的正确率差值如何变化？",
       "用按时间切分的新梗评估集复测时，检索为文化有效性分类带来的增益有多大？",
-      "固定需求、技术方案和生码模型后，仅在编码阶段注入企业知识能提高多少交付达标率？"
+      "固定模型、任务和预算，依次移除工程事实、项目语义或历史修复经验，定位成功率与补丁通过率各如何变化？"
     ],
     "visibility": "public",
     "claims": [
@@ -263,6 +263,69 @@
             "locator": "成绩单②，直接作答与接入旗舰版的对照段"
           }
         ]
+      },
+      {
+        "id": "isolate-gain-19",
+        "kind": "fact",
+        "text": "腾讯技术工程 2026 年 11 月刊载的研发案例将工程事实、项目语义和缺陷修复记录分层，关联同仓及跨仓知识。",
+        "evidence": [
+          {
+            "source": "s34c433da934f",
+            "locator": "结语，跨仓知识，正文第144行"
+          }
+        ]
+      },
+      {
+        "id": "isolate-gain-20",
+        "kind": "fact",
+        "text": "该团队报告，内部试验引入图谱后，缺陷定位成功率由 58% 升至 65%，相差 7 个百分点。",
+        "evidence": [
+          {
+            "source": "s34c433da934f",
+            "locator": "第5.1节，内部缺陷定位试验，正文第128行"
+          }
+        ]
+      },
+      {
+        "id": "isolate-gain-21",
+        "kind": "fact",
+        "text": "小红书 AllSpark 团队在筛选合成题时让教师模型分别在有文档和无文档条件下回答同一道题，交由裁判模型分别评分。",
+        "evidence": [
+          {
+            "source": "sd6c4a54792cd",
+            "locator": "Gap Check，配对出题筛选，正文第29行"
+          }
+        ]
+      },
+      {
+        "id": "isolate-gain-22",
+        "kind": "fact",
+        "text": "AllSpark 在 2026 年 10 月报告，采用合成数据训练后，Qwen3.6-35B-A3B 的 CL-Bench 准确率由 13.7% 升至 24.6%。",
+        "evidence": [
+          {
+            "source": "sd6c4a54792cd",
+            "locator": "导言，学生模型基准结果，正文第5行"
+          }
+        ]
+      },
+      {
+        "id": "isolate-gain-23",
+        "kind": "synthesis",
+        "text": "配对改变文档可用性，可以检查教师答题对文档的依赖。三层图谱一同加入时，定位成功率的变化只能反映组合表现，若要判断语义层的贡献，还需单独切换该层再比较。",
+        "evidence": [
+          {
+            "source": "sd6c4a54792cd",
+            "locator": "Gap Check，配对出题筛选，正文第29行"
+          },
+          {
+            "source": "s34c433da934f",
+            "locator": "结语，跨仓知识，正文第144行"
+          },
+          {
+            "source": "s34c433da934f",
+            "locator": "第5.1节，内部缺陷定位试验，正文第128行"
+          }
+        ]
       }
     ],
     "links": [
@@ -330,6 +393,13 @@
       "published": "2026-12-24"
     },
     {
+      "id": "s34c433da934f",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649808188&idx=1&sn=9493b80e2a1e4c6ab409e77f2ac57584",
+      "title": "不只是Memory：Ontology如何让Coding Agent越用越懂项目？",
+      "publisher": "腾讯技术工程",
+      "published": "2026-11-13"
+    },
+    {
       "id": "s581239fe494a",
       "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247512981&idx=1&sn=fb75c04d79ae41f39f89bc3443a9f9a8",
       "title": "Serverless Harness：日 2000 万任务的 Qoder 云端托管智能体架构跃迁",
@@ -349,6 +419,13 @@
       "title": "元宝搜索登榜全球第一梯队：答案准不准，先看搜索强不强",
       "publisher": "腾讯技术工程",
       "published": "2026-12-28"
+    },
+    {
+      "id": "sd6c4a54792cd",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4OTc2MzczNg==&mid=2247496854&idx=1&sn=7f37444de70222f3906b0e06f7de5a98",
+      "title": "怎么让大模型更好地利用上下文？小红书 AllSpark 提出增强上下文学习能力的数据管线",
+      "publisher": "小红书技术REDtech",
+      "published": "2026-10-26"
     },
     {
       "id": "sdd559dd82175",

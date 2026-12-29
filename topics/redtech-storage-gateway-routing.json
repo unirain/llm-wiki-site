@@ -1,10 +1,10 @@
 {
-  "version": "3.0.20",
+  "version": "3.0.21",
   "page": {
     "slug": "redtech-storage-gateway-routing",
     "title": "统一网关怎样处理存储位置与访问边界",
     "summary": "小红书存储与数据库团队在 RedBaaS 中用统一后端入口连接底座，在多云存储网关中用融合访问衔接新旧存储。访问范围和回源条件随服务而定。",
-    "scope": "限于小红书存储与数据库团队 2026 年 11 月和 12 月披露的多云存储网关及 RedBaaS。前者关注迁移期间的读取，后者关注应用后端接入及社区小工具隔离。",
+    "scope": "限于小红书存储与数据库团队在 2026 年 10 至 12 月披露的跨云数据流动、迁移期间的融合访问和 RedBaaS 后端接入与隔离。",
     "category": "topic",
     "tags": [
       "architecture",
@@ -12,10 +12,11 @@
       "migration"
     ],
     "lifecycle": "draft",
-    "tier": "supporting",
+    "tier": "core",
     "open_questions": [
       "多云融合访问在增量迁移高峰期回源占比和尾延迟如何变化？",
-      "RedBaaS 社区侧按用户与工具分区时，热点工具的限流效果如何验证？"
+      "RedBaaS 社区侧按用户与工具分区时，热点工具的限流效果如何验证？",
+      "跨地域迁移中，网关路由切换与数据同步进度不一致时，哪些读取需要回源？"
     ],
     "visibility": "public",
     "claims": [
@@ -66,8 +67,12 @@
       {
         "id": "redtech-storage-gateway-routing-5",
         "kind": "synthesis",
-        "text": "两个案例都在访问层隐藏部分存储位置细节。RedBaaS 封装应用所用的存储底座，多云网关则在迁移期间协调新旧存储的位置与列表。",
+        "text": "判断统一入口隐藏了哪些位置细节，要先看业务接入哪一层。RedBaaS 封装应用依赖的存储服务，多云网关统一对象与文件访问，迁移期间还通过路由和列表合并让业务读到新旧数据。",
         "evidence": [
+          {
+            "source": "s8304420342c0",
+            "locator": "阶段一，大存储布局，正文第28行"
+          },
           {
             "source": "s60dfe91cbe61",
             "locator": "导读，存储体系与 RedBaaS 的位置"
@@ -75,6 +80,28 @@
           {
             "source": "s54bc5b3e07e9",
             "locator": "第 4 节，统一接入方式"
+          }
+        ]
+      },
+      {
+        "id": "redtech-storage-gateway-routing-6",
+        "kind": "fact",
+        "text": "小红书在 2026 年 10 月回顾架构演进时介绍，多云网关为不同云上的对象和文件存储提供共同的访问与调度入口。",
+        "evidence": [
+          {
+            "source": "s8304420342c0",
+            "locator": "阶段一，大存储布局，正文第28行"
+          }
+        ]
+      },
+      {
+        "id": "redtech-storage-gateway-routing-7",
+        "kind": "fact",
+        "text": "该团队将统一管控交给 DMS，由多云网关与 DTS 2.0 负责跨云和跨地域的数据流动。",
+        "evidence": [
+          {
+            "source": "s8304420342c0",
+            "locator": "架构演进回顾，跨云流动，正文第45行"
           }
         ]
       }
@@ -110,6 +137,13 @@
       "title": "拆解小红书存储底座 10｜RedBaaS：小红书自研 AI 原生 BaaS 服务在企业内部和社区的设计与实践",
       "publisher": "小红书技术REDtech",
       "published": "2026-12-01"
+    },
+    {
+      "id": "s8304420342c0",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4OTc2MzczNg==&mid=2247496855&idx=1&sn=f426a8f58708ca0fbef34b7e3308e468",
+      "title": "拆解小红书存储底座 00｜从孤岛走向融合：小红书存储与数据库架构进化",
+      "publisher": "小红书技术REDtech",
+      "published": "2026-10-27"
     }
   ]
 }

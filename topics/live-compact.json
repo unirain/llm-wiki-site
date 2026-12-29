@@ -1,20 +1,21 @@
 {
-  "version": "3.0.20",
+  "version": "3.0.21",
   "page": {
     "slug": "live-compact",
     "title": "长任务怎样压缩上下文并核对前缀缓存开销？",
-    "summary": "按原位置保留可回查的关键片段，并单独测量改写前缀后的累计缓存未命中输入。Live Compact 提供了一次六轮对照。",
-    "scope": "涵盖腾讯云开发者在 2026 年 11 月刊载的上下文压缩方法，以及得物技术同年 12 月披露的 Live Compact 实现及单次六轮对照。",
+    "summary": "压缩历史时，区分需要恢复的规则与可按位置回查的细节。评估成本时另计前缀改写带来的累计缓存未命中输入。",
+    "scope": "涵盖腾讯云开发者在 2026 年 11 月刊载的上下文压缩方法，以及得物技术同年 12 月披露的 Live Compact 实现及单次六轮对照。另含 2026 年 10 月淘宝会场智能体的技能规则恢复。",
     "category": "topic",
     "tags": [
       "agent-harness",
       "systems"
     ],
     "lifecycle": "draft",
-    "tier": "supporting",
+    "tier": "core",
     "open_questions": [
       "固定模型和任务，随轮数增加，缓存未命中输入的累计差额何时反转？",
-      "使用相同对话和缓存策略时，保留位置指引对关键约束召回率与重新读取次数各有什么影响？"
+      "使用相同对话和缓存策略时，保留位置指引对关键约束召回率与重新读取次数各有什么影响？",
+      "在相同预算下，技能正文被截断后，有多少次补读发生在首次应用规则之前？"
     ],
     "visibility": "public",
     "claims": [
@@ -76,6 +77,47 @@
             "locator": "第四节，真实实测，六轮累计与单轮开销段"
           }
         ]
+      },
+      {
+        "id": "live-compact-6",
+        "kind": "fact",
+        "text": "淘宝会场团队在 2026 年 10 月介绍，微压缩时会保留已加载技能的规则消息，避免按普通读取结果清除。",
+        "evidence": [
+          {
+            "source": "s8df6b17c1668",
+            "locator": "视觉规则延续，微压缩，正文第60行"
+          }
+        ]
+      },
+      {
+        "id": "live-compact-7",
+        "kind": "fact",
+        "text": "重建历史或完成整段压缩后，系统依据加载记录和可用预算恢复规则正文，放不下时提示截断和补读。",
+        "evidence": [
+          {
+            "source": "s8df6b17c1668",
+            "locator": "视觉规则延续，完整压缩，正文第61行"
+          }
+        ]
+      },
+      {
+        "id": "live-compact-8",
+        "kind": "synthesis",
+        "text": "检查压缩后的可用性时，可分别测试两种恢复路径。普通材料保留关键片段和位置后能否找回细节，已加载的技能在预算不足时能否提示补读。",
+        "evidence": [
+          {
+            "source": "sf7dc49dcc76b",
+            "locator": "第 04 节第 4 项，上下文折叠，保留片段与位置段"
+          },
+          {
+            "source": "s8df6b17c1668",
+            "locator": "视觉规则延续，微压缩，正文第60行"
+          },
+          {
+            "source": "s8df6b17c1668",
+            "locator": "视觉规则延续，完整压缩，正文第61行"
+          }
+        ]
       }
     ],
     "links": [
@@ -96,6 +138,13 @@
       "title": "AI Agent 上下文越聊越长？我给 Agent 腾出了 4 万 Token｜得物技术",
       "publisher": "得物技术",
       "published": "2026-12-16"
+    },
+    {
+      "id": "s8df6b17c1668",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzAxNDEwNjk5OQ==&mid=2650546485&idx=1&sn=b679cea45f2b32788e0c3eb2d3568cac",
+      "title": "告别 AI Demo 页面：构建支持淘内货品运营、可C端投放的会场 Agent Harness",
+      "publisher": "大淘宝技术",
+      "published": "2026-10-19"
     },
     {
       "id": "sf7dc49dcc76b",

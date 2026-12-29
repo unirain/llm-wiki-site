@@ -1,10 +1,10 @@
 {
-  "version": "3.0.20",
+  "version": "3.0.21",
   "page": {
     "slug": "agent-knowledge-maintenance",
     "title": "研发团队如何维护可跨会话与执行工具复用的知识？",
     "summary": "正式知识与临时会话分开维护。复核时固定证据版本，区分当前实现与已批准的目标设计。对现状知识还要定期回源检查。",
-    "scope": "涵盖 2026 年 11 月得物 Akashic、淘宝直播互动团队 LiveX Wiki、大淘宝直播数据知识编译及淘宝行业经营分析的生产 SQL 规则抽取。还含同年 12 月淘天交易研发跨工具协作、Octop Memory、个人记忆插件、持续任务反馈及架构图维护和跨项目记忆重构案例。 补充 Octop Memory 2026 年 11 月披露的晋升、审批和混合召回配置。",
+    "scope": "涵盖 2026 年 11 至 12 月得物 Akashic、淘宝直播 LiveX Wiki 与数据知识编译、淘宝行业经营分析的生产 SQL 规则抽取、腾讯视频工作台和排障、淘天交易研发跨工具协作、Octop Memory 晋升审批及混合召回、个人记忆插件、持续任务反馈、架构图维护和跨项目记忆重构。",
     "category": "topic",
     "tags": [
       "agent-memory",
@@ -16,7 +16,7 @@
     "open_questions": [
       "将目标设计中尚未实现的部分显式标出后，智能体把计划功能当作现有能力的次数如何变化？",
       "保持工单不变时，生产 SQL 改写后多少已有规则可以自动对齐，多少需要人工确认？",
-      "用同一批带有历史约定的任务比较预取、主动和混合召回时，漏查率和证据核对正确率各是多少？"
+      "将同类故障留作复测，人工校准后更新的技能通过单测时，实际排障误判率如何变化？"
     ],
     "visibility": "public",
     "claims": [
@@ -331,6 +331,43 @@
             "locator": "第 2 节第 4 项，召回与查证，混合召回段"
           }
         ]
+      },
+      {
+        "id": "agent-knowledge-maintenance-25",
+        "kind": "fact",
+        "text": "腾讯视频团队在 2026 年 11 月介绍，数据工作台检测到子仓变化后，按变化内容更新数据知识和任务路由。",
+        "evidence": [
+          {
+            "source": "s92fd5b259557",
+            "locator": "数据工作台，知识更新，正文第121行"
+          }
+        ]
+      },
+      {
+        "id": "agent-knowledge-maintenance-26",
+        "kind": "fact",
+        "text": "腾讯视频的排障流程先由人工校正错误分析并提交参考答案，再由系统蒸馏并更新技能，随后进行单测和负责人审核。",
+        "evidence": [
+          {
+            "source": "s92fd5b259557",
+            "locator": "值班排障，错误校准，正文第271行"
+          }
+        ]
+      },
+      {
+        "id": "agent-knowledge-maintenance-27",
+        "kind": "synthesis",
+        "text": "把使用中发现的错误写成可复用知识时，可分开记录谁发现错误、谁有权修改、修改后怎样验证。LiveX Wiki 限定修订权限，腾讯视频排障流程还为技能更新安排单测和负责人审核。",
+        "evidence": [
+          {
+            "source": "sd86b6becf6c5",
+            "locator": "知识生命周期总览，生产、消费和维护的衔接段"
+          },
+          {
+            "source": "s92fd5b259557",
+            "locator": "值班排障，错误校准，正文第271行"
+          }
+        ]
       }
     ],
     "links": [
@@ -379,6 +416,13 @@
       "title": "从研发经验到团队知识：Akashic知识工程实践｜得物技术",
       "publisher": "得物技术",
       "published": "2026-11-18"
+    },
+    {
+      "id": "s92fd5b259557",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649808124&idx=1&sn=24e1795f9b37a52914a395ced0ec6c7f",
+      "title": "AI从Working、Coding到Oncall：腾讯视频如何让知识流动起来？",
+      "publisher": "腾讯技术工程",
+      "published": "2026-11-10"
     },
     {
       "id": "sce3cd2f91dcb",
