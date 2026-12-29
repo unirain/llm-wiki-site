@@ -1,17 +1,19 @@
 {
-  "version": "3.0.17",
+  "version": "3.0.18",
   "tags": {
     "agent-harness": {
       "label": "Agent 工程脚手架",
       "description": "围绕编程与执行型 Agent 的隔离环境、可观测性与工具封装",
-      "count": 9,
+      "count": 11,
       "pages": [
         "agent-interruption-recovery",
         "agent-task-isolation",
         "check-evaluation",
+        "cubesandbox-snapshot-storage",
         "desktop-agent-feedback",
         "live-compact",
         "orca-local-assistant",
+        "qwen-code-event-runtime",
         "tidal-scheduling",
         "typed-agent-decisions",
         "verify-outcome"
@@ -30,7 +32,7 @@
     "architecture": {
       "label": "系统架构",
       "description": "模型与 Agent 系统的分层设计、状态流与模块边界",
-      "count": 22,
+      "count": 23,
       "pages": [
         "agent-interruption-recovery",
         "agent-task-isolation",
@@ -41,6 +43,7 @@
         "metric-source-routing",
         "nebula-distributed-pic",
         "orca-local-assistant",
+        "qwen-code-event-runtime",
         "qwen-svg-multimodal-demo",
         "qwen4-35b-release-evidence",
         "reddb-wide-table-sharding",
@@ -237,9 +240,10 @@
     "systems": {
       "label": "底层系统与性能",
       "description": "延迟、吞吐、内存与基础设施优化",
-      "count": 19,
+      "count": 20,
       "pages": [
         "ascend-decode-latency-tuning",
+        "cubesandbox-snapshot-storage",
         "deepseek-v4-local-compressed-attention",
         "dfly-draft-cache-sharing",
         "exfold-expert-budgets",

@@ -1,10 +1,10 @@
 {
-  "version": "3.0.17",
+  "version": "3.0.18",
   "page": {
     "slug": "verify-outcome",
     "title": "修正了内部记录，怎样确认任务真的做得更好？",
     "summary": "先区分中间状态和任务终点。跨系统验收追踪最终记录及权限，交付验收还需覆盖用户实际使用条件。",
-    "scope": "覆盖记忆纠错、研发运维、训练泛化、模拟委托、夜间任务、无障碍，以及浏览器和移动端交互任务。含淘天 2026 年双11优惠预演、TaoDesign 设计验收及长期目标的广告投放前校验。 含腾讯 LoopForge 2026 年 11 月披露的自维护交付与待审队列限制。 含腾讯快跑平台的依赖分析交付验收。",
+    "scope": "覆盖记忆纠错、研发运维、训练泛化、模拟委托、夜间任务、无障碍，以及浏览器和移动端交互任务。含淘天 2026 年双11优惠预演、TaoDesign 设计验收及长期目标的广告投放前校验。 含腾讯 LoopForge 2026 年 11 月披露的自维护交付与待审队列限制。 含腾讯快跑平台的依赖分析交付验收。补充淘天 D2C 真机和腾讯智能文档前端验收。",
     "category": "topic",
     "tags": [
       "evaluation",
@@ -16,7 +16,7 @@
     "tier": "core",
     "open_questions": [
       "在退款已发起但尚未入账的测试中，智能体有多少次提前报告到账？",
-      "在同一批设计变更中，逐条触发空态、异常态和流转路径能发现多少静态视觉检查漏掉的问题？",
+      "在同一批界面变更中，状态断言、真机交互走查和静态截图分别发现多少独有问题？",
       "在 LoopForge 的同一批需求中，脚本检查通过后，人工验收又发现了哪些交付缺口？"
     ],
     "visibility": "public",
@@ -392,11 +392,23 @@
       {
         "id": "verify-outcome-29",
         "kind": "synthesis",
-        "text": "交互需求的验收可以沿状态分支核对用户可见结果。TaoDesign 检查触发条件及跳转路径，淘天营销优惠预演在下单环节继续检查订单金额和优惠分配。",
+        "text": "交互验收先触发并核对预期状态，再检查用户可见结果。TaoDesign 检查状态分支及跳转，智能文档前端在比稿截屏前断言目标状态。淘天 D2C 把三端真机结果送入返修循环，并给设计走查保留标注入口。涉及交易时，淘天优惠预演还核验订单金额与优惠分配。",
         "evidence": [
           {
             "source": "s2978fdc299ac",
             "locator": "让设计上下文成为需求交付链条上的共同依据，设计验收段"
+          },
+          {
+            "source": "s909be13e2865",
+            "locator": "自己验收，自动化比稿五步，截图前断言段"
+          },
+          {
+            "source": "s771dbae9bcf0",
+            "locator": "导读，端上界面生成和验收闭环段"
+          },
+          {
+            "source": "s771dbae9bcf0",
+            "locator": "第 5.5 节，走查即自动修复，人工接手段"
           },
           {
             "source": "se63b4a3f9e68",
@@ -453,6 +465,50 @@
           {
             "source": "s68dae23cfe73",
             "locator": "第五节，交付验收，接口分类与断言结果段"
+          }
+        ]
+      },
+      {
+        "id": "verify-outcome-34",
+        "kind": "fact",
+        "text": "淘天用户与内容技术团队在 2026 年 11 月披露，移动端 D2C 将代码生成、编译、三端真机验证和自动返修接成一条流程。",
+        "evidence": [
+          {
+            "source": "s771dbae9bcf0",
+            "locator": "导读，端上界面生成和验收闭环段"
+          }
+        ]
+      },
+      {
+        "id": "verify-outcome-35",
+        "kind": "fact",
+        "text": "该 D2C 流程允许在自动修复之后通过浏览器框选走查发现的问题，再交给智能体修复。",
+        "evidence": [
+          {
+            "source": "s771dbae9bcf0",
+            "locator": "第 5.5 节，走查即自动修复，人工接手段"
+          }
+        ]
+      },
+      {
+        "id": "verify-outcome-36",
+        "kind": "fact",
+        "text": "腾讯云开发者 2026 年 11 月刊载的智能文档前端案例中，智能体逐阶段推进工作，并在阶段末逐项自查。",
+        "evidence": [
+          {
+            "source": "s909be13e2865",
+            "locator": "完整流程一张图，阶段检查段"
+          }
+        ]
+      },
+      {
+        "id": "verify-outcome-37",
+        "kind": "fact",
+        "text": "该智能文档前端流程要求，比较选中态截图前先断言控件已处于选中状态。",
+        "evidence": [
+          {
+            "source": "s909be13e2865",
+            "locator": "自己验收，自动化比稿五步，截图前断言段"
           }
         ]
       }
@@ -614,11 +670,25 @@
       "published": "2026-12-18"
     },
     {
+      "id": "s771dbae9bcf0",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzAxNDEwNjk5OQ==&mid=2650546718&idx=1&sn=4d8dbdf0487988077d6ba83146edce1b",
+      "title": "让 AI 看得见、判得准、改得对—— D2C 从设计稿到三端真机达标的自动化实践",
+      "publisher": "大淘宝技术",
+      "published": "2026-11-02"
+    },
+    {
       "id": "s90016726bed4",
       "url": "https://mp.weixin.qq.com/s?__biz=Mzg4OTc2MzczNg==&mid=2247497589&idx=1&sn=6c275ccde0efcdcf3979f09855e7faf1",
       "title": "从创造力评测到生活世界引擎：Dots 发布 LifeArena 与 LifeWorld",
       "publisher": "小红书技术REDtech",
       "published": "2026-12-24"
+    },
+    {
+      "id": "s909be13e2865",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&mid=2247698317&idx=1&sn=e0ea1437d851a9b10d94c53bde6d9949",
+      "title": "半年用AI写需求，我终于不用给AI当测试了",
+      "publisher": "腾讯云开发者",
+      "published": "2026-11-24"
     },
     {
       "id": "s94d0fe775f6c",

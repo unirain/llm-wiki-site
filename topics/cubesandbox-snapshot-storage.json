@@ -1,0 +1,55 @@
+{
+  "version": "3.0.18",
+  "page": {
+    "slug": "cubesandbox-snapshot-storage",
+    "title": "CubeSandbox v0.8.0 如何共享模板和冷启动沙箱？",
+    "summary": "CubeSandbox v0.8.0 的 JuiceFS 后端预览支持模板跨节点共享。只保存文件系统的快照可用于冷启动新的沙箱。",
+    "scope": "限于腾讯技术工程 2026 年 11 月刊载的 CubeSandbox v0.8.0 发布说明中的模板共享与文件系统快照。",
+    "category": "reference",
+    "tags": [
+      "systems",
+      "agent-harness"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "在同一模板和节点规模下，JuiceFS 共享模板和逐节点分发的首启尾延迟分别是多少？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "cubesandbox-snapshot-storage-1",
+        "kind": "fact",
+        "text": "腾讯技术工程 2026 年 11 月刊载的说明称，CubeSandbox v0.8.0 的 JuiceFS 存储后端以预览形式提供跨节点模板共享能力。",
+        "evidence": [
+          {
+            "source": "s76dc89392d74",
+            "locator": "第 1 节，JuiceFS 存储后端，模板共享与预览状态段"
+          }
+        ]
+      },
+      {
+        "id": "cubesandbox-snapshot-storage-2",
+        "kind": "fact",
+        "text": "该版发布说明称，用户可以从仅包含文件系统的快照冷启动新沙箱。",
+        "evidence": [
+          {
+            "source": "s76dc89392d74",
+            "locator": "第 5 节，仅文件系统快照，冷启动段"
+          }
+        ]
+      }
+    ],
+    "links": [],
+    "related": []
+  },
+  "sources": [
+    {
+      "id": "s76dc89392d74",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649808258&idx=2&sn=5ac2a5154f7b50cbda4ca96997130515",
+      "title": "CubeSandbox v0.8.0 发布：跨机流动再进化，调度可定制，运行可观测",
+      "publisher": "腾讯技术工程",
+      "published": "2026-11-23"
+    }
+  ]
+}

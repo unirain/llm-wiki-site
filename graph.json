@@ -1,5 +1,5 @@
 {
-  "version": "3.0.17",
+  "version": "3.0.18",
   "nodes": [
     {
       "id": "check-evaluation",
@@ -570,9 +570,9 @@
     },
     {
       "id": "redstore-ssd-data-placement",
-      "title": "RedStore 如何为对象和训练文件共用 SSD 数据面？",
-      "category": "reference",
-      "tier": "peripheral",
+      "title": "RedStore 如何定位对象分片并安排 SSD 写入？",
+      "category": "topic",
+      "tier": "supporting",
       "lifecycle": "draft",
       "tags": [
         "systems",
@@ -614,6 +614,28 @@
         "architecture",
         "training",
         "benchmarks"
+      ]
+    },
+    {
+      "id": "qwen-code-event-runtime",
+      "title": "Qwen Code 1.0 预览版怎样把事件交给任务？",
+      "category": "reference",
+      "tier": "peripheral",
+      "lifecycle": "draft",
+      "tags": [
+        "agent-harness",
+        "architecture"
+      ]
+    },
+    {
+      "id": "cubesandbox-snapshot-storage",
+      "title": "CubeSandbox v0.8.0 如何共享模板和冷启动沙箱？",
+      "category": "reference",
+      "tier": "peripheral",
+      "lifecycle": "draft",
+      "tags": [
+        "systems",
+        "agent-harness"
       ]
     }
   ],
@@ -901,10 +923,22 @@
       "reason": "RedDB 案例说明该底座先建设宽表再规划图能力，RedTAO 案例明确生产图存储仍用 MySQL，并将迁移到 RedDB 列为后续方向。"
     },
     {
+      "from": "reddb-wide-table-sharding",
+      "to": "redstore-ssd-data-placement",
+      "type": "related_to",
+      "reason": "在 ROS 读取路径中，RedDB 提供对象的逻辑分块布局与标识，RedStore 通过这些元数据继续定位分片。"
+    },
+    {
       "from": "redtao-graph-query-storage",
       "to": "reddb-wide-table-sharding",
       "type": "related_to",
       "reason": "RedDB 案例说明该底座先建设宽表再规划图能力，RedTAO 案例明确生产图存储仍用 MySQL，并将迁移到 RedDB 列为后续方向。"
+    },
+    {
+      "from": "redstore-ssd-data-placement",
+      "to": "reddb-wide-table-sharding",
+      "type": "related_to",
+      "reason": "在 ROS 读取路径中，RedDB 提供对象的逻辑分块布局与标识，RedStore 通过这些元数据继续定位分片。"
     }
   ]
 }

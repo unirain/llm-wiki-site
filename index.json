@@ -1,6 +1,6 @@
 {
   "schema": "wiki/index-v3",
-  "version": "3.0.17",
+  "version": "3.0.18",
   "pages": [
     {
       "slug": "check-evaluation",
@@ -19,7 +19,7 @@
       "sources_count": 21,
       "html": "index.html#check-evaluation",
       "json": "topics/check-evaluation.json",
-      "added": 1,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -57,10 +57,10 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 19,
+      "sources_count": 21,
       "html": "index.html#verify-outcome",
       "json": "topics/verify-outcome.json",
-      "added": 1,
+      "added": 4,
       "corrected": 0,
       "revised": 1
     },
@@ -105,7 +105,7 @@
     {
       "slug": "shadow-validation",
       "title": "用真实流量或真实变更做影子验证时，该和什么比较？",
-      "summary": "按决策选对照。缺陷修复对齐请求特征，推荐策略先用历史样本筛选再上真实流量，权益策略分开估计绝对增量与相对现行策略的改善。",
+      "summary": "按验证目标选对照。定位缺陷可对齐请求特征，核对迁移逻辑可回放同一份外部调用结果。推荐策略先用历史样本筛选再上真实流量，权益策略分别估计绝对增量和相对现行策略的改善。",
       "category": "topic",
       "tags": [
         "shadow-testing",
@@ -115,10 +115,10 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 5,
+      "sources_count": 6,
       "html": "index.html#shadow-validation",
       "json": "topics/shadow-validation.json",
-      "added": 0,
+      "added": 2,
       "corrected": 0,
       "revised": 0
     },
@@ -208,12 +208,12 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 14,
+      "sources_count": 16,
       "html": "index.html#agent-task-isolation",
       "json": "topics/agent-task-isolation.json",
-      "added": 0,
+      "added": 2,
       "corrected": 0,
-      "revised": 0
+      "revised": 1
     },
     {
       "slug": "happyshrimp-local-editing",
@@ -303,7 +303,7 @@
       "sources_count": 2,
       "html": "index.html#live-compact",
       "json": "topics/live-compact.json",
-      "added": 3,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -459,7 +459,7 @@
     {
       "slug": "typed-agent-decisions",
       "title": "类型化决策怎样控制智能体的下一步？",
-      "summary": "TencentDB 用 Jev 筛选待深度诊断的告警，淘宝直播用调用方限定真机决策候选，规则引擎的形参绑定则可将未达阈值的选择留给人工。",
+      "summary": "类型化决策可以筛选待深度诊断的告警、限定真机动作候选或分流客服请求。检查分类准确率时，还要核对错判是否改变下游承接方。",
       "category": "topic",
       "tags": [
         "agent-harness",
@@ -468,10 +468,10 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 5,
+      "sources_count": 6,
       "html": "index.html#typed-agent-decisions",
       "json": "topics/typed-agent-decisions.json",
-      "added": 0,
+      "added": 3,
       "corrected": 0,
       "revised": 0
     },
@@ -907,20 +907,20 @@
     },
     {
       "slug": "redstore-ssd-data-placement",
-      "title": "RedStore 如何为对象和训练文件共用 SSD 数据面？",
-      "summary": "小红书的对象存储和 RedFS 文件系统共享 RedStore。团队在 R6060 上对照了混合写入和按剩余寿命分组时的稳态写放大。",
-      "category": "reference",
+      "title": "RedStore 如何定位对象分片并安排 SSD 写入？",
+      "summary": "小红书将对象元数据、分片放置和节点内索引分层，用于逐级定位数据。团队在共用的 SSD 数据面另用剩余寿命分组控制稳态写放大。",
+      "category": "topic",
       "tags": [
         "systems",
         "architecture",
         "evaluation"
       ],
       "lifecycle": "draft",
-      "tier": "peripheral",
-      "sources_count": 1,
+      "tier": "supporting",
+      "sources_count": 2,
       "html": "index.html#redstore-ssd-data-placement",
       "json": "topics/redstore-ssd-data-placement.json",
-      "added": 0,
+      "added": 3,
       "corrected": 0,
       "revised": 0
     },
@@ -939,7 +939,7 @@
       "sources_count": 1,
       "html": "index.html#mnn-pocket-mobile-budget",
       "json": "topics/mnn-pocket-mobile-budget.json",
-      "added": 2,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -958,7 +958,7 @@
       "sources_count": 1,
       "html": "index.html#decorl-multi-image-consistency",
       "json": "topics/decorl-multi-image-consistency.json",
-      "added": 2,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -977,6 +977,42 @@
       "sources_count": 1,
       "html": "index.html#glyphanchor-visual-text-layout",
       "json": "topics/glyphanchor-visual-text-layout.json",
+      "added": 0,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "qwen-code-event-runtime",
+      "title": "Qwen Code 1.0 预览版怎样把事件交给任务？",
+      "summary": "千问团队的发布说明描述了一个可嵌入产品的智能体运行基础，用户请求、工具结果和系统反馈都可进入对应任务。",
+      "category": "reference",
+      "tags": [
+        "agent-harness",
+        "architecture"
+      ],
+      "lifecycle": "draft",
+      "tier": "peripheral",
+      "sources_count": 1,
+      "html": "index.html#qwen-code-event-runtime",
+      "json": "topics/qwen-code-event-runtime.json",
+      "added": 2,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "cubesandbox-snapshot-storage",
+      "title": "CubeSandbox v0.8.0 如何共享模板和冷启动沙箱？",
+      "summary": "CubeSandbox v0.8.0 的 JuiceFS 后端预览支持模板跨节点共享。只保存文件系统的快照可用于冷启动新的沙箱。",
+      "category": "reference",
+      "tags": [
+        "systems",
+        "agent-harness"
+      ],
+      "lifecycle": "draft",
+      "tier": "peripheral",
+      "sources_count": 1,
+      "html": "index.html#cubesandbox-snapshot-storage",
+      "json": "topics/cubesandbox-snapshot-storage.json",
       "added": 2,
       "corrected": 0,
       "revised": 0

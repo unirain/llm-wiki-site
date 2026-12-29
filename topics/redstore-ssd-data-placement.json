@@ -1,20 +1,21 @@
 {
-  "version": "3.0.17",
+  "version": "3.0.18",
   "page": {
     "slug": "redstore-ssd-data-placement",
-    "title": "RedStore 如何为对象和训练文件共用 SSD 数据面？",
-    "summary": "小红书的对象存储和 RedFS 文件系统共享 RedStore。团队在 R6060 上对照了混合写入和按剩余寿命分组时的稳态写放大。",
-    "scope": "限于小红书存储与数据库团队 2026 年 11 月披露的 RedStore 和 RedFS 实践。写放大读数限于文中使用的同一 R6060 负载。",
-    "category": "reference",
+    "title": "RedStore 如何定位对象分片并安排 SSD 写入？",
+    "summary": "小红书将对象元数据、分片放置和节点内索引分层，用于逐级定位数据。团队在共用的 SSD 数据面另用剩余寿命分组控制稳态写放大。",
+    "scope": "限于小红书存储与数据库团队 2026 年 11 月披露的 ROS 对象寻址、纠删码示例和 RedStore 与 RedFS 共用的 SSD 实践。写放大对照限于文中的 R6060 负载。",
+    "category": "topic",
     "tags": [
       "systems",
       "architecture",
       "evaluation"
     ],
     "lifecycle": "draft",
-    "tier": "peripheral",
+    "tier": "supporting",
     "open_questions": [
-      "在剩余寿命估计偏差逐步增加时，按寿命分组的稳态写放大和尾延迟怎样变化？"
+      "在剩余寿命估计偏差逐步增加时，按寿命分组的稳态写放大和尾延迟怎样变化？",
+      "同一读请求的分层定位中，布局缓存未命中和节点内索引访问分别增加多少尾延迟？"
     ],
     "visibility": "public",
     "claims": [
@@ -39,12 +40,68 @@
             "locator": "第 3 节，降低 QLC SSD 的写放大，R6060 对照报告段"
           }
         ]
+      },
+      {
+        "id": "redstore-ssd-data-placement-3",
+        "kind": "fact",
+        "text": "小红书存储与数据库团队在 2026 年 11 月介绍，RedStore 读取对象时先按集群标识选择集群，再经空间和卷逐级定位分片。",
+        "evidence": [
+          {
+            "source": "s463dc10531e2",
+            "locator": "第 4.2 节，分层组织与寻址，读取路径段"
+          }
+        ]
+      },
+      {
+        "id": "redstore-ssd-data-placement-4",
+        "kind": "fact",
+        "text": "该团队给出的纠删码例子将一个逻辑分块编码成八份数据分片和三份校验分片，分散放置在数据节点。",
+        "evidence": [
+          {
+            "source": "s463dc10531e2",
+            "locator": "第 4.1 节，对象分块与数据保护，纠删码示例段"
+          }
+        ]
+      },
+      {
+        "id": "redstore-ssd-data-placement-5",
+        "kind": "synthesis",
+        "text": "小红书的两篇 RedStore 案例给出了不同层次的放置决策。ROS 的对象读取依赖集群、空间和卷提供的分片位置。共用的 SSD 引擎还按数据剩余寿命分组写入，以控制设备的稳态写放大。",
+        "evidence": [
+          {
+            "source": "s463dc10531e2",
+            "locator": "第 4.2 节，分层组织与寻址，读取路径段"
+          },
+          {
+            "source": "s9b8ee7334e2b",
+            "locator": "导读，RedStore 底座与 AI 训练文件场景段"
+          },
+          {
+            "source": "s9b8ee7334e2b",
+            "locator": "第 3 节，降低 QLC SSD 的写放大，R6060 对照报告段"
+          }
+        ]
       }
     ],
-    "links": [],
-    "related": []
+    "links": [
+      {
+        "to": "reddb-wide-table-sharding",
+        "type": "related_to",
+        "reason": "在 ROS 读取路径中，RedDB 提供对象的逻辑分块布局与标识，RedStore 通过这些元数据继续定位分片。"
+      }
+    ],
+    "related": [
+      "reddb-wide-table-sharding"
+    ]
   },
   "sources": [
+    {
+      "id": "s463dc10531e2",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4OTc2MzczNg==&mid=2247496995&idx=1&sn=4f8f5120b9fff8d77f0c8c9d9c590fee",
+      "title": "拆解小红书存储底座 03｜从存得下到读得快：小红书自研对象存储实践",
+      "publisher": "小红书技术REDtech",
+      "published": "2026-11-05"
+    },
     {
       "id": "s9b8ee7334e2b",
       "url": "https://mp.weixin.qq.com/s?__biz=Mzg4OTc2MzczNg==&mid=2247497095&idx=1&sn=c498a5620224ad5b758fbcd3b4276e22",

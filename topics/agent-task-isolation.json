@@ -1,10 +1,10 @@
 {
-  "version": "3.0.17",
+  "version": "3.0.18",
   "page": {
     "slug": "agent-task-isolation",
     "title": "何时拆分智能体任务，怎样限制子任务的上下文与权限？",
     "summary": "以实测串行耗时作为拆分依据之一。拆分后用独立上下文和受限的运行权限约束子任务。",
-    "scope": "涵盖多智能体任务拆分、权限约束和共享状态设计，包括最小脚手架、前端交付、只读评审、得物中间件巡检、DeepSeek Harness 工具约束及无人值守委托。补充 2026 年 11 月 Super Agent 需求管理案例和淘天天猫技术团队的分层设计观点。",
+    "scope": "涵盖多智能体任务拆分、权限约束和共享状态设计，包括最小脚手架、前端交付、只读评审、得物中间件巡检、DeepSeek Harness 工具约束及无人值守委托。补充 2026 年 11 月 Super Agent 需求管理案例和淘天天猫技术团队的分层设计观点。 补充淘天直播搜推迁移的任务依赖和文件整理练习的工具检查。",
     "category": "topic",
     "tags": [
       "agent-harness",
@@ -14,7 +14,7 @@
     "lifecycle": "draft",
     "tier": "core",
     "open_questions": [
-      "对同一批无强依赖的任务，计入交接与重试开销后，并行执行能节省多少时间？",
+      "在节点迁移中，按依赖划分并行任务后，计入交接、脚本检查和返工的总耗时如何变化？",
       "无人值守时更换执行环境后，沙箱内部与凭证代理分别能否阻止未授权的业务写入？",
       "按工作项聚合进度和通知后，需要人工即时处理的消息比例及漏报率分别是多少？"
     ],
@@ -224,8 +224,12 @@
       {
         "id": "agent-task-isolation-16",
         "kind": "synthesis",
-        "text": "设计多智能体工作流时，先明确协作层负责的目标、进度和产物。Super Agent 的需求案例用进度档接续工作，由产物库托管结果。淘天天猫技术团队成员则建议由协同层确认目标，再交给执行层。是否进一步拆分并行执行，可按任务依赖和实测串行时长判断。",
+        "text": "多智能体工作流先明确谁维护目标、进度与产物。Super Agent 的需求案例由进度档接续工作，产物库托管结果。淘天天猫技术团队成员建议协同层先确认目标，再交给执行层。决定是否并行时，先确认任务依赖与实测串行耗时。淘天直播搜推迁移把同层节点并行安排，下游等待上游产物通过检查。",
         "evidence": [
+          {
+            "source": "sa75f2e49b12e",
+            "locator": "第 9.2 节，按依赖关系划分阶段，拓扑迁移段"
+          },
           {
             "source": "s1059270b6268",
             "locator": "第 6 节，需求池到 PRD，流程对照后的职责分工"
@@ -309,6 +313,28 @@
             "locator": "怎么组织，业务单元内主题与工作项段"
           }
         ]
+      },
+      {
+        "id": "agent-task-isolation-23",
+        "kind": "fact",
+        "text": "淘天直播搜推工程团队在 2026 年 10 月披露的迁移中，按依赖排序组织节点任务，同层可并行，下游任务等上游产物通过检查后再启动。",
+        "evidence": [
+          {
+            "source": "sa75f2e49b12e",
+            "locator": "第 9.2 节，按依赖关系划分阶段，拓扑迁移段"
+          }
+        ]
+      },
+      {
+        "id": "agent-task-isolation-24",
+        "kind": "fact",
+        "text": "Datawhale 2026 年 12 月对 DeepLearning.AI 本地文件整理练习的介绍称，练习在工具调用和返回两处加入代码检查，包括拒绝读取敏感文件。",
+        "evidence": [
+          {
+            "source": "sf95d0a3aa160",
+            "locator": "课程实践，代码级安全拦截段"
+          }
+        ]
       }
     ],
     "links": [
@@ -380,6 +406,13 @@
       "published": "2026-12-24"
     },
     {
+      "id": "sa75f2e49b12e",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzAxNDEwNjk5OQ==&mid=2650546649&idx=1&sn=2976d10c9e33ceab48cd6ba5a82ead51",
+      "title": "从 AI Friendly 架构到可复制的 AI 迁移能力 - 淘宝直播搜推在线架构升级实践",
+      "publisher": "大淘宝技术",
+      "published": "2026-10-30"
+    },
+    {
       "id": "sb00860121163",
       "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649812348&idx=1&sn=777283e18e45bce159d330ea0e69e891",
       "title": "从0到1手搓一个 Agent Harness",
@@ -420,6 +453,13 @@
       "title": "一文读懂Agent Harness",
       "publisher": "腾讯云开发者",
       "published": "2026-12-02"
+    },
+    {
+      "id": "sf95d0a3aa160",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247731266&idx=1&sn=462262d99f812a4899628c8b2e7c8d77",
+      "title": "吴恩达开新课了！1小时上手 Agent Harness！",
+      "publisher": "Datawhale",
+      "published": "2026-12-08"
     }
   ]
 }

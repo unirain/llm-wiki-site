@@ -1,10 +1,10 @@
 {
-  "version": "3.0.17",
+  "version": "3.0.18",
   "page": {
     "slug": "shadow-validation",
     "title": "用真实流量或真实变更做影子验证时，该和什么比较？",
-    "summary": "按决策选对照。缺陷修复对齐请求特征，推荐策略先用历史样本筛选再上真实流量，权益策略分开估计绝对增量与相对现行策略的改善。",
-    "scope": "限于 Anthropic 的 Messages API 迁移、代码审查助手试运行指南及淘天集团天猫技术部算法团队的首页推荐策略案例。 另含淘特团队 2026 年 11 月披露的进端权益策略在线分桶实验。 另含得物 2026 年 10 月的资产验收草稿规则旁路试跑。",
+    "summary": "按验证目标选对照。定位缺陷可对齐请求特征，核对迁移逻辑可回放同一份外部调用结果。推荐策略先用历史样本筛选再上真实流量，权益策略分别估计绝对增量和相对现行策略的改善。",
+    "scope": "限于 Anthropic 的 Messages API 迁移、代码审查助手试运行指南及淘天集团天猫技术部算法团队的首页推荐策略案例。 另含淘特团队 2026 年 11 月披露的进端权益策略在线分桶实验。 另含得物 2026 年 10 月的资产验收草稿规则旁路试跑。 补充淘天直播搜推迁移时的外部调用录制与回放。",
     "category": "topic",
     "tags": [
       "shadow-testing",
@@ -17,7 +17,7 @@
     "open_questions": [
       "在影子审查模式下，如何低成本识别“审查助手与人工团队共同漏掉的缺陷”？",
       "推荐影子回放筛出的候选，在真实流量对照中有多少保持了相同的变化方向？",
-      "验收规则试跑中，草稿与现行版本的分歧有多少对应人工复核确认的错误？"
+      "直播搜推迁移回放定位出的首个差异，有多少在接入真实服务后仍能复现？"
     ],
     "visibility": "public",
     "claims": [
@@ -128,6 +128,32 @@
             "locator": "第三节第二部分，试跑与回测，旁路写入限制"
           }
         ]
+      },
+      {
+        "id": "shadow-validation-9",
+        "kind": "fact",
+        "text": "淘天直播搜推工程团队在 2026 年 10 月披露，迁移对照先记录旧链路调用召回与打分服务的请求及结果，再在新链路的对应位置回放同一份数据。",
+        "evidence": [
+          {
+            "source": "sa75f2e49b12e",
+            "locator": "第 10.2 节，固定外部输入，录制和回放段"
+          }
+        ]
+      },
+      {
+        "id": "shadow-validation-10",
+        "kind": "synthesis",
+        "text": "迁移验证的对照取决于要归因的差异。淘天直播搜推用同一批外部返回隔离实时数据变化，比较新旧实现。Anthropic 的 Messages API 迁移则用相近请求特征筛选样本，对比有无修复的版本中同一缺陷指纹的频次。",
+        "evidence": [
+          {
+            "source": "sa75f2e49b12e",
+            "locator": "第 10.2 节，固定外部输入，录制和回放段"
+          },
+          {
+            "source": "s69fbec9981f8",
+            "locator": "Outer loop，图 13 前按请求特征比较两个版本的段落"
+          }
+        ]
       }
     ],
     "links": [
@@ -167,6 +193,13 @@
       "url": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
       "title": "The path to an AI-native SDLC: where and how to start",
       "publisher": "Claude"
+    },
+    {
+      "id": "sa75f2e49b12e",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzAxNDEwNjk5OQ==&mid=2650546649&idx=1&sn=2976d10c9e33ceab48cd6ba5a82ead51",
+      "title": "从 AI Friendly 架构到可复制的 AI 迁移能力 - 淘宝直播搜推在线架构升级实践",
+      "publisher": "大淘宝技术",
+      "published": "2026-10-30"
     },
     {
       "id": "sb891b46448df",

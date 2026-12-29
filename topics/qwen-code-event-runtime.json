@@ -1,0 +1,55 @@
+{
+  "version": "3.0.18",
+  "page": {
+    "slug": "qwen-code-event-runtime",
+    "title": "Qwen Code 1.0 预览版怎样把事件交给任务？",
+    "summary": "千问团队的发布说明描述了一个可嵌入产品的智能体运行基础，用户请求、工具结果和系统反馈都可进入对应任务。",
+    "scope": "限于阿里技术 2026 年 11 月的 Qwen Code 1.0 预览版发布说明，涉及事件接入与任务推进。",
+    "category": "reference",
+    "tags": [
+      "agent-harness",
+      "architecture"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "同一任务收到乱序或重复的工具结果时，运行时如何核对事件归属并避免重复推进？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "qwen-code-event-runtime-1",
+        "kind": "fact",
+        "text": "2026 年 11 月，阿里发布说明称开源的 Qwen Code 1.0 预览版整合了 Qoder 与 Qwen Code 的运行脚手架能力。",
+        "evidence": [
+          {
+            "source": "s3e0edcc0baec",
+            "locator": "Qwen Code 1.0 章节，预览版发布与开源段"
+          }
+        ]
+      },
+      {
+        "id": "qwen-code-event-runtime-2",
+        "kind": "fact",
+        "text": "该说明描述的事件设计把用户要求、工具结果和系统反馈传给相应任务，由后续处理使用。",
+        "evidence": [
+          {
+            "source": "s3e0edcc0baec",
+            "locator": "Qwen Code 1.0 章节，事件与任务段"
+          }
+        ]
+      }
+    ],
+    "links": [],
+    "related": []
+  },
+  "sources": [
+    {
+      "id": "s3e0edcc0baec",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247512488&idx=1&sn=8a921e6683912e7b07038d4b16e25f58",
+      "title": "Qwen4-Max 预览版上线，Qwen Code 1.0 Preview 发布",
+      "publisher": "阿里技术",
+      "published": "2026-11-11"
+    }
+  ]
+}

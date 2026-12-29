@@ -1,5 +1,5 @@
 {
-  "version": "3.0.17",
+  "version": "3.0.18",
   "page": {
     "slug": "scarf-simulation",
     "title": "用代码生成动画时，怎样验收模拟和连续镜头？",

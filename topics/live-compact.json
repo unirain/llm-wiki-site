@@ -1,5 +1,5 @@
 {
-  "version": "3.0.17",
+  "version": "3.0.18",
   "page": {
     "slug": "live-compact",
     "title": "长任务怎样压缩上下文并核对前缀缓存开销？",

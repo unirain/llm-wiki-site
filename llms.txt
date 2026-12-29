@@ -16,16 +16,17 @@
 - [修正了内部记录，怎样确认任务真的做得更好？](https://unirain.github.io/llm-wiki-site/topics/verify-outcome.json) (topic, core) [evaluation, agent-memory, agent-harness, observability]: 先区分中间状态和任务终点。跨系统验收追踪最终记录及权限，交付验收还需覆盖用户实际使用条件。
 - [同一任务重跑 k 次，怎样判断一次好结果能否稳定重现？](https://unirain.github.io/llm-wiki-site/topics/repeat-success.json) (topic, core) [evaluation, reliability, inference, observability]: 先确认每轮可见的证据可比，再逐次判定成败。能从多次尝试中挑到好结果，仍可能达不到每次都成功的要求。
 - [用代码生成动画时，怎样验收模拟和连续镜头？](https://unirain.github.io/llm-wiki-site/topics/scarf-simulation.json) (topic, supporting) [simulation, evaluation]: 围巾案例用布料模拟生成连续动作，山水短片案例用代码计算三维场景。两案提供了从动作过渡和逐帧检查入手的验收线索。
-- [用真实流量或真实变更做影子验证时，该和什么比较？](https://unirain.github.io/llm-wiki-site/topics/shadow-validation.json) (topic, core) [shadow-testing, evaluation, migration, sdlc]: 按决策选对照。缺陷修复对齐请求特征，推荐策略先用历史样本筛选再上真实流量，权益策略分开估计绝对增量与相对现行策略的改善。
+- [用真实流量或真实变更做影子验证时，该和什么比较？](https://unirain.github.io/llm-wiki-site/topics/shadow-validation.json) (topic, core) [shadow-testing, evaluation, migration, sdlc]: 按验证目标选对照。定位缺陷可对齐请求特征，核对迁移逻辑可回放同一份外部调用结果。推荐策略先用历史样本筛选再上真实流量，权益策略分别估计绝对增量和相对现行策略的改善。
 - [何时拆分智能体任务，怎样限制子任务的上下文与权限？](https://unirain.github.io/llm-wiki-site/topics/agent-task-isolation.json) (topic, core) [agent-harness, architecture, safety]: 以实测串行耗时作为拆分依据之一。拆分后用独立上下文和受限的运行权限约束子任务。
 - [局部音频编辑怎样界定修改目标和保留范围？](https://unirain.github.io/llm-wiki-site/topics/happyshrimp-local-editing.json) (topic, supporting) [inference, evaluation, benchmarks]: 语音和歌曲编辑都需定义局部目标。发布材料描述了不同的定位方式及保留要求，语音编辑另有分任务评测。
 - [同一指标何时可以走多条取数路径？](https://unirain.github.io/llm-wiki-site/topics/metric-source-routing.json) (topic, core) [architecture, retrieval]: 先确认指标口径并筛选能满足口径的物理路径。多条实时路径并存时持续对账，查询完成后保留可回放的执行证据。
 - [长任务怎样压缩上下文并核对前缀缓存开销？](https://unirain.github.io/llm-wiki-site/topics/live-compact.json) (topic, supporting) [agent-harness, systems]: 按原位置保留可回查的关键片段，并单独测量改写前缀后的累计缓存未命中输入。Live Compact 提供了一次六轮对照。
 - [智能体暂停或中断后，如何恢复执行并核对外部结果？](https://unirain.github.io/llm-wiki-site/topics/agent-interruption-recovery.json) (topic, core) [agent-harness, reliability, architecture]: 分别核对会话记录、等待回应的事项、执行进度和外部结果。具备检查点的流程可按记录续跑，工具结果未知时先查证再决定是否重试。
-- [类型化决策怎样控制智能体的下一步？](https://unirain.github.io/llm-wiki-site/topics/typed-agent-decisions.json) (topic, core) [agent-harness, architecture, reasoning]: TencentDB 用 Jev 筛选待深度诊断的告警，淘宝直播用调用方限定真机决策候选，规则引擎的形参绑定则可将未达阈值的选择留给人工。
+- [类型化决策怎样控制智能体的下一步？](https://unirain.github.io/llm-wiki-site/topics/typed-agent-decisions.json) (topic, core) [agent-harness, architecture, reasoning]: 类型化决策可以筛选待深度诊断的告警、限定真机动作候选或分流客服请求。检查分类准确率时，还要核对错判是否改变下游承接方。
 - [研发团队如何维护可跨会话与执行工具复用的知识？](https://unirain.github.io/llm-wiki-site/topics/agent-knowledge-maintenance.json) (topic, core) [agent-memory, retrieval, sdlc]: 正式知识与临时会话分开维护。复核时固定证据版本，区分当前实现与已批准的目标设计。对现状知识还要定期回源检查。
 - [桌面智能体如何取得动作后的界面反馈？](https://unirain.github.io/llm-wiki-site/topics/desktop-agent-feedback.json) (topic, core) [agent-harness, tooling, evaluation]: 截图循环可在执行后等待变化的新帧。采用连续桌面视频时，观察可与动作执行重叠。界面变化之后仍需核对预期结果。
 - [统一网关怎样处理存储位置与访问边界](https://unirain.github.io/llm-wiki-site/topics/redtech-storage-gateway-routing.json) (topic, supporting) [architecture, systems, migration]: 小红书存储与数据库团队在 RedBaaS 中用统一后端入口连接底座，在多云存储网关中用融合访问衔接新旧存储。访问范围和回源条件随服务而定。
+- [RedStore 如何定位对象分片并安排 SSD 写入？](https://unirain.github.io/llm-wiki-site/topics/redstore-ssd-data-placement.json) (topic, supporting) [systems, architecture, evaluation]: 小红书将对象元数据、分片放置和节点内索引分层，用于逐级定位数据。团队在共用的 SSD 数据面另用剩余寿命分组控制稳态写放大。
 
 ## Single-Source References
 
@@ -62,7 +63,8 @@
 - [淘宝主搜 TSGR 如何在有限名额下兼顾商品覆盖与规格优选？](https://unirain.github.io/llm-wiki-site/topics/tsgr-sku-allocation.json) (reference) [retrieval, architecture, evaluation]: 先给排名靠前的商品各留一个代表规格，再让剩余规格按综合分竞争。这样既给商品覆盖留出名额，也让同一商品的其他规格有机会入选。
 - [RedTAO 如何分配多跳查询的执行状态与存储职责？](https://unirain.github.io/llm-wiki-site/topics/redtao-graph-query-storage.json) (reference) [architecture, systems]: 小红书的图数据库按遍历需求保留执行状态。团队在 2026 年 11 月披露，生产存储使用 MySQL，RedDB 是计划探索的方向。
 - [DeepSeek-V4-Pro 如何并用滑动窗口和压缩注意力？](https://unirain.github.io/llm-wiki-site/topics/deepseek-v4-local-compressed-attention.json) (reference) [architecture, inference, systems]: 腾讯技术工程刊载的技术解读将每层的近端滑动窗口和历史压缩表示分开说明。
-- [RedStore 如何为对象和训练文件共用 SSD 数据面？](https://unirain.github.io/llm-wiki-site/topics/redstore-ssd-data-placement.json) (reference) [systems, architecture, evaluation]: 小红书的对象存储和 RedFS 文件系统共享 RedStore。团队在 R6060 上对照了混合写入和按剩余寿命分组时的稳态写放大。
 - [MNN-Pocket-0.3B 如何衡量端侧部署开销与模型能力？](https://unirain.github.io/llm-wiki-site/topics/mnn-pocket-mobile-budget.json) (reference) [inference, systems, benchmarks]: 淘宝 MNN 团队分别报告部署文件体积、设备运行内存增量和任务评测均分。
 - [DeCoRL 怎样检查多图合成是否保留了每个目标？](https://unirain.github.io/llm-wiki-site/topics/decorl-multi-image-consistency.json) (reference) [training, evaluation, benchmarks]: 小红书智创 AIGC 团队按参考目标分别评价合成一致性，并将缺失目标计入惩罚。
 - [GlyphAnchor 如何在生成图像时约束字形与文字位置？](https://unirain.github.io/llm-wiki-site/topics/glyphanchor-visual-text-layout.json) (reference) [architecture, training, benchmarks]: GlyphAnchor 按目标文本框为字形图块分配位置，并在富文本任务中分别评估词级准确性和短语命中。
+- [Qwen Code 1.0 预览版怎样把事件交给任务？](https://unirain.github.io/llm-wiki-site/topics/qwen-code-event-runtime.json) (reference) [agent-harness, architecture]: 千问团队的发布说明描述了一个可嵌入产品的智能体运行基础，用户请求、工具结果和系统反馈都可进入对应任务。
+- [CubeSandbox v0.8.0 如何共享模板和冷启动沙箱？](https://unirain.github.io/llm-wiki-site/topics/cubesandbox-snapshot-storage.json) (reference) [systems, agent-harness]: CubeSandbox v0.8.0 的 JuiceFS 后端预览支持模板跨节点共享。只保存文件系统的快照可用于冷启动新的沙箱。

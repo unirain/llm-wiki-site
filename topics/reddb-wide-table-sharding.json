@@ -1,5 +1,5 @@
 {
-  "version": "3.0.17",
+  "version": "3.0.18",
   "page": {
     "slug": "reddb-wide-table-sharding",
     "title": "RedDB 宽表分片与多模底座",
@@ -50,11 +50,17 @@
         "to": "redtao-graph-query-storage",
         "type": "related_to",
         "reason": "RedDB 案例说明该底座先建设宽表再规划图能力，RedTAO 案例明确生产图存储仍用 MySQL，并将迁移到 RedDB 列为后续方向。"
+      },
+      {
+        "to": "redstore-ssd-data-placement",
+        "type": "related_to",
+        "reason": "在 ROS 读取路径中，RedDB 提供对象的逻辑分块布局与标识，RedStore 通过这些元数据继续定位分片。"
       }
     ],
     "related": [
       "redtech-storage-gateway-routing",
-      "redtao-graph-query-storage"
+      "redtao-graph-query-storage",
+      "redstore-ssd-data-placement"
     ]
   },
   "sources": [
