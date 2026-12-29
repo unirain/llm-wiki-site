@@ -1,10 +1,10 @@
 {
-  "version": "3.0.33",
+  "version": "3.0.34",
   "page": {
     "slug": "prompt-example-regression",
     "title": "怎样把提示词示例转成团队技能的回归用例？",
     "summary": "项目里反复出现的错误可作为回归用例。先比较加载和不加载技能时的成功率，再检查同义改写后哪些任务由成功转为失败。",
-    "scope": "涵盖 2026 年 10 月阿里 CODA 对协同训练技能的评测及 11 月腾讯的提示建议与 WorkBuddy 策划模板。团队模板没有报告 CODA 测试结果。补充阿里技术 2026 年 10 月综述中的 SkillOpt。另含 Datawhale 于 2026 年 11 月转述的 Claude Code 访谈建议，未提供插件对照成绩。",
+    "scope": "涵盖 2026 年 10 月阿里 CODA 对协同训练技能的评测及 11 月腾讯的提示建议与 WorkBuddy 策划模板。团队模板没有报告 CODA 测试结果。补充阿里技术 2026 年 10 月综述中的 SkillOpt。另含 Datawhale 于 2026 年 11 月转述的 Claude Code 访谈建议，未提供插件对照成绩。含2026年10月技能触发与按需阅读建议。",
     "category": "topic",
     "tags": [
       "prompting",
@@ -14,9 +14,9 @@
     "lifecycle": "draft",
     "tier": "core",
     "open_questions": [
+      "收窄迁移技能的描述后，普通查询误触发率和迁移任务漏选率各如何变化？",
       "固定模型和任务集，针对重复错误补入最小规则后，复发率和原本成功任务的失败率各变化多少？",
-      "通过验证集筛选的技能版本，在留出任务上有多少原本成功的用例转为失败？",
-      "固定输入与模型，对同一技能做多次同义改写后，原本成功的任务中有多少转为失败？"
+      "通过验证集筛选的技能版本，在留出任务上有多少原本成功的用例转为失败？"
     ],
     "visibility": "public",
     "claims": [
@@ -156,6 +156,43 @@
             "locator": "零规则起步，复发再补，技能评估插件，正文第15行"
           }
         ]
+      },
+      {
+        "id": "prompt-example-regression-12",
+        "kind": "fact",
+        "text": "2026 年 10 月 Datawhale 转述的提示建议把数据库迁移技能限定在迁移任务上，选中后才读取操作步骤。",
+        "evidence": [
+          {
+            "source": "sd5fe29876320",
+            "locator": "第一节，迁移技能的使用范围，正文第15行"
+          }
+        ]
+      },
+      {
+        "id": "prompt-example-regression-13",
+        "kind": "fact",
+        "text": "文中转述 Eric Provencher 对 GPT-6 Astra 的建议，取消每次修改前的无条件通读要求，让模型沿调用关系查找所需信息。",
+        "evidence": [
+          {
+            "source": "sd5fe29876320",
+            "locator": "第二节，仓库文档的读取范围，正文第23行"
+          }
+        ]
+      },
+      {
+        "id": "prompt-example-regression-14",
+        "kind": "synthesis",
+        "text": "调整迁移技能的触发描述时，可沿用大淘宝技能路由案例的回归方法。把曾误选迁移技能的普通查询和原本选对的迁移任务一起回放，分别检查误选和漏选。",
+        "evidence": [
+          {
+            "source": "sd5fe29876320",
+            "locator": "第一节，迁移技能的使用范围，正文第15行"
+          },
+          {
+            "source": "s5f845bf45e76",
+            "locator": "用回归结果检验修改，先测目标与保护例"
+          }
+        ]
       }
     ],
     "links": [
@@ -191,6 +228,13 @@
       "published": "2026-11-05"
     },
     {
+      "id": "s5f845bf45e76",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzAxNDEwNjk5OQ==&mid=2650547420&idx=1&sn=10bd1fc1dd839915d3a6d0bdbef5768c",
+      "title": "Skill 路由优化实战：基于真实业务请求的 description 自进化",
+      "publisher": "大淘宝技术",
+      "published": "2026-12-11"
+    },
+    {
       "id": "s830b2d087279",
       "url": "https://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&mid=2247698097&idx=1&sn=b892a4bb35fb1a7012f5e5141dd26879",
       "title": "为什么AI干得总是差点意思？教你怎么把需求一次说清楚",
@@ -210,6 +254,13 @@
       "title": "高分智能体为何反而更脆弱？阿里 Token Foundry 揭示「协同进化陷阱」，提出 CODA 可靠性评测协议",
       "publisher": "阿里技术",
       "published": "2026-10-22"
+    },
+    {
+      "id": "sd5fe29876320",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247728639&idx=1&sn=c47d1c2735eb23d58c214ad698efd624",
+      "title": "重磅！OpenAI 官方 Prompt 指南升级",
+      "publisher": "Datawhale",
+      "published": "2026-10-14"
     }
   ]
 }

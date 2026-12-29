@@ -1,10 +1,10 @@
 {
-  "version": "3.0.33",
+  "version": "3.0.34",
   "page": {
     "slug": "agent-task-isolation",
     "title": "何时拆分智能体任务，怎样限制子任务的上下文与权限？",
     "summary": "拆分任务时同时划定上下文和权限。交接时区分能读到的讨论、可发送的提醒和已获委托的操作，并在业务系统核验执行条件。",
-    "scope": "涵盖研发、迁移、巡检、个人委托和业务代办中的上下文、交接与执行授权。包含 Anthropic 企业分工建议和微软研究院 Agensh 的限时软件复现实验，未比较等预算下的架构优劣。",
+    "scope": "涵盖研发、迁移、巡检、个人委托和业务代办中的上下文、交接与执行授权。包含 Anthropic 企业分工建议和微软研究院 Agensh 的限时软件复现实验，未比较等预算下的架构优劣。另含2026年10月 Octo 群消息接收、DeepSeek Bot 分派演示和 Instinct 创始人对执行前风控的描述。",
     "category": "topic",
     "tags": [
       "agent-harness",
@@ -14,9 +14,9 @@
     "lifecycle": "draft",
     "tier": "core",
     "open_questions": [
+      "在同一群聊中分别发送普通消息和点名消息，哪些成员收到内容，哪些成员实际回复？",
       "给定相同的总调用预算，Agensh 在文档转换任务上的隐藏测试通过率如何随人数变化？",
-      "开启独立邮箱后，社媒助手面对代发请求时能否继续遵守只读规则？",
-      "同一项个人委托中，哪些操作即使取得批准仍须由人亲自执行？"
+      "开启独立邮箱后，社媒助手面对代发请求时能否继续遵守只读规则？"
     ],
     "visibility": "public",
     "claims": [
@@ -861,6 +861,102 @@
             "locator": "导言，文档转换复现实验，正文第4行"
           }
         ]
+      },
+      {
+        "id": "agent-task-isolation-67",
+        "kind": "fact",
+        "text": "Datawhale 成员筱可在 2026 年 10 月介绍 Octo 时，将讨论子区放在频道下，频道再归入分组和空间。",
+        "evidence": [
+          {
+            "source": "s23522257c8ab",
+            "locator": "第二节，组织层级，正文第22行"
+          }
+        ]
+      },
+      {
+        "id": "agent-task-isolation-68",
+        "kind": "fact",
+        "text": "按该文描述，Octo 默认只把群消息交给受到呼叫的智能体。",
+        "evidence": [
+          {
+            "source": "s23522257c8ab",
+            "locator": "第二节，群消息接收，正文第23行"
+          }
+        ]
+      },
+      {
+        "id": "agent-task-isolation-69",
+        "kind": "fact",
+        "text": "2026 年 10 月，开发者 FeiZ 的 DeepSeek Bot 演示由主管 Chief 创建写手和程序员两个成员并组群。",
+        "evidence": [
+          {
+            "source": "s335fcbc07821",
+            "locator": "导语，创建团队演示，正文第8行"
+          }
+        ]
+      },
+      {
+        "id": "agent-task-isolation-70",
+        "kind": "fact",
+        "text": "按文中介绍，DeepSeek Bot 默认让管理员先回应群消息，再视任务需要调用其他成员。",
+        "evidence": [
+          {
+            "source": "s335fcbc07821",
+            "locator": "第一节，群聊响应顺序，正文第15行"
+          }
+        ]
+      },
+      {
+        "id": "agent-task-isolation-71",
+        "kind": "fact",
+        "text": "在博客演示中，写手先拟标题和提纲，Chief 随后请程序员说明如何搭建网站。",
+        "evidence": [
+          {
+            "source": "s335fcbc07821",
+            "locator": "第一节，博客建站演示，正文第16行"
+          }
+        ]
+      },
+      {
+        "id": "agent-task-isolation-72",
+        "kind": "fact",
+        "text": "据 2026 年 10 月访谈，Instinct 创始人 Noah 称，独立于主决策系统的风控机制会在执行前检查指令，可拦截行动或要求用户再次确认。",
+        "evidence": [
+          {
+            "source": "sd11a72e27cbc",
+            "locator": "第三节，执行前审查，正文第30行"
+          }
+        ]
+      },
+      {
+        "id": "agent-task-isolation-73",
+        "kind": "fact",
+        "text": "Noah 以同事协作为例，称助手间共享的范围限于已获授权的日程和项目邮件。",
+        "evidence": [
+          {
+            "source": "sd11a72e27cbc",
+            "locator": "第三节，同事之间的共享权限，正文第31行"
+          }
+        ]
+      },
+      {
+        "id": "agent-task-isolation-74",
+        "kind": "synthesis",
+        "text": "核查群聊分工时，分别查消息送达、回复顺序和操作授权。Octo 的点名规则限制谁收到内容，DeepSeek Bot 的管理员首答规则说明谁先回应，不能据此推断其他成员看不到消息。LoopForge 还要求核对授权人，群友不能代为授权。",
+        "evidence": [
+          {
+            "source": "s23522257c8ab",
+            "locator": "第二节，群消息接收，正文第23行"
+          },
+          {
+            "source": "s335fcbc07821",
+            "locator": "第一节，群聊响应顺序，正文第15行"
+          },
+          {
+            "source": "sf756fbf02ee7",
+            "locator": "多人共享对话，智能代批，正文第50行"
+          }
+        ]
       }
     ],
     "links": [
@@ -904,6 +1000,13 @@
       "published": "2026-11-05"
     },
     {
+      "id": "s23522257c8ab",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247728553&idx=1&sn=8363478f39c0c1b8cb7afc6bff05ddf4",
+      "title": "5000个Agent一起工作！拆解企业级Agent项目Octo！",
+      "publisher": "Datawhale",
+      "published": "2026-10-12"
+    },
+    {
       "id": "s2a830a017812",
       "url": "https://mp.weixin.qq.com/s?__biz=MzAxNDEwNjk5OQ==&mid=2650546608&idx=1&sn=cd648c4e0239dac99c2b47563e5f7b43",
       "title": "天猫数字员工（实践篇）- 接管全链路：交付能力与技术拆解",
@@ -916,6 +1019,13 @@
       "title": "多 Agent 架构的三次反转：从中心调度到自驱协作｜得物技术",
       "publisher": "得物技术",
       "published": "2026-11-04"
+    },
+    {
+      "id": "s335fcbc07821",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247728499&idx=1&sn=5501ec5e0167820b1dcd66a82f1bcab8",
+      "title": "DeepSeek Bot发布！装个插件就能用！",
+      "publisher": "Datawhale",
+      "published": "2026-10-11"
     },
     {
       "id": "s37855b2774de",
@@ -1070,6 +1180,13 @@
       "title": "整理了最新Grok Bot的全网爆火用法！",
       "publisher": "Datawhale",
       "published": "2026-11-27"
+    },
+    {
+      "id": "sd11a72e27cbc",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247728480&idx=1&sn=f4a8355abddfc270117cc7c9b5bf6680",
+      "title": "今年最火00后诞生！Instinct创始人深度专访来了",
+      "publisher": "Datawhale",
+      "published": "2026-10-10"
     },
     {
       "id": "sd1f35347d7fb",

@@ -1,5 +1,5 @@
 {
-  "version": "3.0.33",
+  "version": "3.0.34",
   "tags": {
     "agent-harness": {
       "label": "Agent 工程脚手架",
@@ -111,7 +111,7 @@
     "evaluation": {
       "label": "评估与验证",
       "description": "模型、Agent 或系统的评估流程、指标设计与可信度检验",
-      "count": 37,
+      "count": 38,
       "pages": [
         "auditagent-process-credit",
         "check-evaluation",
@@ -127,6 +127,7 @@
         "isolate-gain",
         "lifearena-preferences",
         "livestream-hat",
+        "multilingual-generation-cost",
         "persona-vector-bias",
         "polygen-mesh-topology-release",
         "prompt-example-regression",
@@ -155,7 +156,7 @@
     "inference": {
       "label": "推理与采样",
       "description": "解码、概率采样、生成路径与推理阶段行为",
-      "count": 24,
+      "count": 25,
       "pages": [
         "ascend-decode-latency-tuning",
         "deepseek-v4-local-compressed-attention",
@@ -167,6 +168,7 @@
         "happywan-reference-editing",
         "mnn-pocket-mobile-budget",
         "model-cold-start-phase-timing",
+        "multilingual-generation-cost",
         "nebula-distributed-pic",
         "persona-vector-bias",
         "qwen-svg-multimodal-demo",

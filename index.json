@@ -1,6 +1,6 @@
 {
   "schema": "wiki/index-v3",
-  "version": "3.0.33",
+  "version": "3.0.34",
   "pages": [
     {
       "slug": "check-evaluation",
@@ -16,10 +16,10 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 35,
+      "sources_count": 37,
       "html": "index.html#check-evaluation",
       "json": "topics/check-evaluation.json",
-      "added": 0,
+      "added": 6,
       "corrected": 0,
       "revised": 0
     },
@@ -208,12 +208,12 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 37,
+      "sources_count": 40,
       "html": "index.html#agent-task-isolation",
       "json": "topics/agent-task-isolation.json",
-      "added": 4,
+      "added": 8,
       "corrected": 0,
-      "revised": 1
+      "revised": 0
     },
     {
       "slug": "happyshrimp-local-editing",
@@ -358,7 +358,7 @@
       "sources_count": 10,
       "html": "index.html#agent-interruption-recovery",
       "json": "topics/agent-interruption-recovery.json",
-      "added": 2,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -412,12 +412,12 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 5,
+      "sources_count": 6,
       "html": "index.html#orca-local-assistant",
       "json": "topics/orca-local-assistant.json",
-      "added": 4,
+      "added": 2,
       "corrected": 0,
-      "revised": 1
+      "revised": 0
     },
     {
       "slug": "qwen-svg-multimodal-demo",
@@ -1179,10 +1179,10 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 5,
+      "sources_count": 7,
       "html": "index.html#prompt-example-regression",
       "json": "topics/prompt-example-regression.json",
-      "added": 0,
+      "added": 3,
       "corrected": 0,
       "revised": 0
     },
@@ -1361,12 +1361,12 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 4,
+      "sources_count": 5,
       "html": "index.html#coding-delivery-time",
       "json": "topics/coding-delivery-time.json",
-      "added": 3,
+      "added": 1,
       "corrected": 0,
-      "revised": 0
+      "revised": 1
     },
     {
       "slug": "vela-behavior-supervision",
@@ -1397,10 +1397,10 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 5,
+      "sources_count": 6,
       "html": "index.html#gezao-project-learning",
       "json": "topics/gezao-project-learning.json",
-      "added": 2,
+      "added": 1,
       "corrected": 0,
       "revised": 0
     },
@@ -1691,9 +1691,9 @@
       "sources_count": 3,
       "html": "index.html#training-tutorial-practice",
       "json": "topics/training-tutorial-practice.json",
-      "added": 2,
+      "added": 0,
       "corrected": 0,
-      "revised": 1
+      "revised": 0
     },
     {
       "slug": "monkeyhub-building-constraints",
@@ -1762,7 +1762,7 @@
       "sources_count": 1,
       "html": "index.html#deepseek-flash-task-cost",
       "json": "topics/deepseek-flash-task-cost.json",
-      "added": 3,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -1780,6 +1780,24 @@
       "sources_count": 1,
       "html": "index.html#spark-laptop-power",
       "json": "topics/spark-laptop-power.json",
+      "added": 0,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "multilingual-generation-cost",
+      "title": "同一份文本的多语言生成费用怎样换算成劳动时间？",
+      "summary": "比较生成费用时保留币种和文本版本。估算支付负担时，还要记录当地平均时薪。",
+      "category": "reference",
+      "tags": [
+        "inference",
+        "evaluation"
+      ],
+      "lifecycle": "draft",
+      "tier": "peripheral",
+      "sources_count": 1,
+      "html": "index.html#multilingual-generation-cost",
+      "json": "topics/multilingual-generation-cost.json",
       "added": 2,
       "corrected": 0,
       "revised": 0

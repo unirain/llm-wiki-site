@@ -1,10 +1,10 @@
 {
-  "version": "3.0.33",
+  "version": "3.0.34",
   "page": {
     "slug": "check-evaluation",
     "title": "分数变好之前，怎样确认评估流程可信？",
     "summary": "先用已知条件检验评估流程，再用独立证据或未见样本比较版本。用开发错例选优时，另查原先正确的任务是否退化。",
-    "scope": "涵盖训练调试、事故回放、代码与界面验收、技能路由、图像质检、智能体评测、代理性能及 RedKV 历史实验。另含经营取数、图片轻量化、候选筛查、满意度消融、代码审查、插件回归、Harbor 判分与输入法打标。补充小红书推荐回放和淘宝购物助手购后评测。另含快速需求验收、操作顺序和形式化命题核对。含基座模型跨代评估和 Hydrogen 训推转换校验。",
+    "scope": "涵盖训练调试、事故回放、代码与界面验收、技能路由、图像质检、智能体评测、代理性能及 RedKV 历史实验。另含经营取数、图片轻量化、候选筛查、满意度消融、代码审查、插件回归、Harbor 判分与输入法打标。补充小红书推荐回放和淘宝购物助手购后评测。另含快速需求验收、操作顺序和形式化命题核对。含基座模型跨代评估和 Hydrogen 训推转换校验。补充2026年10月榜单口径与数学手稿核查。",
     "category": "topic",
     "tags": [
       "evaluation",
@@ -16,9 +16,9 @@
     "lifecycle": "draft",
     "tier": "core",
     "open_questions": [
+      "在接近满分的基准上，换用同领域新题后，模型间分差是否扩大？",
       "在同一批样本上，零梯度导出后的偏差与实际更新后的分数变化各有多大？",
-      "更换保留代码样本后，各代基座模型的对数困惑度排序是否稳定？",
-      "在单测通过的改动中，执行记录能检出多少先改动后备份的违规操作？"
+      "更换保留代码样本后，各代基座模型的对数困惑度排序是否稳定？"
     ],
     "visibility": "public",
     "claims": [
@@ -1012,6 +1012,76 @@
             "locator": "本地部署，量化版本上线前精度建议"
           }
         ]
+      },
+      {
+        "id": "check-evaluation-78",
+        "kind": "fact",
+        "text": "据 Datawhale 2026 年 10 月 13 日转述，Air Street Capital 年报当时列出的 Artificial Analysis 智能指数由 Anthropic 领先。",
+        "evidence": [
+          {
+            "source": "se8ed42099f2d",
+            "locator": "第一节，智能指数，正文第13行"
+          }
+        ]
+      },
+      {
+        "id": "check-evaluation-79",
+        "kind": "fact",
+        "text": "同一期年报中，按用户对回答的偏好排序的 Arena 榜单由 Google 领先。",
+        "evidence": [
+          {
+            "source": "se8ed42099f2d",
+            "locator": "第一节，用户偏好榜，正文第13行"
+          }
+        ]
+      },
+      {
+        "id": "check-evaluation-80",
+        "kind": "fact",
+        "text": "该年报指出，当时部分数学、科学推理和编程基准在几个月内就接近满分，早于设计预期。",
+        "evidence": [
+          {
+            "source": "se8ed42099f2d",
+            "locator": "第二节，基准得分上限，正文第18行"
+          }
+        ]
+      },
+      {
+        "id": "check-evaluation-81",
+        "kind": "fact",
+        "text": "据 Datawhale 2026 年 10 月 8 日报道，OpenAI 公布的数学成果中有一部分附带可机检的 Lean 证明。",
+        "evidence": [
+          {
+            "source": "se2fc11510d45",
+            "locator": "数学手稿，形式化附件，正文第1行"
+          }
+        ]
+      },
+      {
+        "id": "check-evaluation-82",
+        "kind": "fact",
+        "text": "该报道将社区核查标为初步结果，数学结论当时仍待同行审阅。",
+        "evidence": [
+          {
+            "source": "se2fc11510d45",
+            "locator": "社区初查，审阅状态，正文第1行"
+          }
+        ]
+      },
+      {
+        "id": "check-evaluation-83",
+        "kind": "synthesis",
+        "text": "核查数学成果时可分别记录是否提供 Lean 证明、机器检查是否通过，以及形式化命题是否对应原问题。2026 年十月报道说明部分成果提供了证明，十一月关于黎曼猜想的报道则说明命题对应关系仍需人核对。",
+        "evidence": [
+          {
+            "source": "se2fc11510d45",
+            "locator": "数学手稿，形式化附件，正文第1行"
+          },
+          {
+            "source": "s0edf3c93e40b",
+            "locator": "文末，机器检查的范围，正文第22行"
+          }
+        ]
       }
     ],
     "links": [
@@ -1301,6 +1371,20 @@
       "title": "如何为 RCA Agent 构建高质量评测集？——来自真实故障的实践与取舍",
       "publisher": "阿里技术",
       "published": "2026-12-03"
+    },
+    {
+      "id": "se2fc11510d45",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247728150&idx=1&sn=f1d207d9d68c5fc02d8d03afcb422e9f",
+      "title": "OpenAI一夜放出700多道数学证明！",
+      "publisher": "Datawhale",
+      "published": "2026-10-08"
+    },
+    {
+      "id": "se8ed42099f2d",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247728614&idx=1&sn=a0339840bc3ba25a7e64f462786ce26c",
+      "title": "今年最全面的AI行业报告来了",
+      "publisher": "Datawhale",
+      "published": "2026-10-13"
     },
     {
       "id": "sea7bb9344166",

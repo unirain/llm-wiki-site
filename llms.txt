@@ -110,3 +110,4 @@
 - [Genie 4 研究预览描述了哪些场景交互？](https://unirain.github.io/llm-wiki-site/topics/genie-interactive-preview.json) (reference) [simulation]: 报道描述了移动镜头、修改天气和与角色对话等操作，开放范围仅反映报道当时的情况。
 - [DeepSeek V4.1 Flash 更新时怎样比较 DeepSWE 通过率与费用？](https://unirain.github.io/llm-wiki-site/topics/deepseek-flash-task-cost.json) (reference) [benchmarks, evaluation]: 发布材料分别给出 DeepSWE 通过率和指定框架下的平均任务费用。解读时需保留旧版档位和费用分母。
 - [RTX Spark 笔记本运行 180B 模型时测了哪些功耗和温度指标？](https://unirain.github.io/llm-wiki-site/topics/spark-laptop-power.json) (reference) [inference, systems]: 这次笔记本测试分别报告了插座端的整机功率和核心峰值温度，未给出同步测量的单位输出能耗。
+- [同一份文本的多语言生成费用怎样换算成劳动时间？](https://unirain.github.io/llm-wiki-site/topics/multilingual-generation-cost.json) (reference) [inference, evaluation]: 比较生成费用时保留币种和文本版本。估算支付负担时，还要记录当地平均时薪。

@@ -1,5 +1,5 @@
 {
-  "version": "3.0.33",
+  "version": "3.0.34",
   "changes": [
     {
       "version": "1.0.0",
@@ -1995,44 +1995,69 @@
         "training-tutorial-practice-4"
       ],
       "promoted": []
+    },
+    {
+      "version": "3.0.34",
+      "date": "2026-12-29",
+      "event": "daily",
+      "sources": [
+        "s5772501d337d",
+        "sd5fe29876320",
+        "se8ed42099f2d",
+        "se2fc11510d45",
+        "s23522257c8ab",
+        "s335fcbc07821",
+        "sd11a72e27cbc",
+        "sbc41a9205703",
+        "s950661df1806",
+        "sf059918a5449"
+      ],
+      "pages": [
+        "agent-task-isolation",
+        "check-evaluation",
+        "coding-delivery-time",
+        "gezao-project-learning",
+        "multilingual-generation-cost",
+        "orca-local-assistant",
+        "prompt-example-regression"
+      ],
+      "created": [
+        "multilingual-generation-cost"
+      ],
+      "claims": 23,
+      "claim_ids": [
+        "check-evaluation-78",
+        "check-evaluation-79",
+        "check-evaluation-80",
+        "check-evaluation-81",
+        "check-evaluation-82",
+        "check-evaluation-83",
+        "agent-task-isolation-67",
+        "agent-task-isolation-68",
+        "agent-task-isolation-69",
+        "agent-task-isolation-70",
+        "agent-task-isolation-71",
+        "agent-task-isolation-72",
+        "agent-task-isolation-73",
+        "agent-task-isolation-74",
+        "orca-local-assistant-11",
+        "orca-local-assistant-12",
+        "prompt-example-regression-12",
+        "prompt-example-regression-13",
+        "prompt-example-regression-14",
+        "coding-delivery-time-11",
+        "gezao-project-learning-9",
+        "multilingual-generation-cost-1",
+        "multilingual-generation-cost-2"
+      ],
+      "corrected": [],
+      "revised": [
+        "coding-delivery-time-10"
+      ],
+      "promoted": []
     }
   ],
   "corrections": [
-    {
-      "id": "prompt-example-regression-5",
-      "date": "2026-12-29",
-      "reason": "原模板只改变任务材料，补入保持语义的技能改写，以区分结果稳定与任务成功。"
-    },
-    {
-      "id": "prompt-example-regression",
-      "date": "2026-12-29",
-      "reason": "随增量证据重新编译summary"
-    },
-    {
-      "id": "prompt-example-regression",
-      "date": "2026-12-29",
-      "reason": "随增量证据重新编译scope"
-    },
-    {
-      "id": "transformer-causal-mask",
-      "date": "2026-12-29",
-      "reason": "获得多来源佐证，由单篇参考提升为综合页"
-    },
-    {
-      "id": "transformer-causal-mask",
-      "date": "2026-12-29",
-      "reason": "主题升级后更新标题"
-    },
-    {
-      "id": "transformer-causal-mask",
-      "date": "2026-12-29",
-      "reason": "随增量证据重新编译summary"
-    },
-    {
-      "id": "transformer-causal-mask",
-      "date": "2026-12-29",
-      "reason": "随增量证据重新编译scope"
-    },
     {
       "id": "auditagent-process-credit-5",
       "date": "2026-12-29",
@@ -2395,6 +2420,41 @@
     },
     {
       "id": "agent-interruption-recovery",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "check-evaluation",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "agent-task-isolation",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "orca-local-assistant",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "prompt-example-regression",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "coding-delivery-time-10",
+      "date": "2026-12-29",
+      "reason": "补入长时间连续运行的案例，区分模型运行时长、人工投入和交付耗时。"
+    },
+    {
+      "id": "coding-delivery-time",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "gezao-project-learning",
       "date": "2026-12-29",
       "reason": "随增量证据重新编译scope"
     }

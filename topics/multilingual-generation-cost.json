@@ -1,0 +1,56 @@
+{
+  "version": "3.0.34",
+  "page": {
+    "slug": "multilingual-generation-cost",
+    "title": "同一份文本的多语言生成费用怎样换算成劳动时间？",
+    "summary": "比较生成费用时保留币种和文本版本。估算支付负担时，还要记录当地平均时薪。",
+    "scope": "仅限 Datawhale 2026 年 10 月转述的 GPT-4o 生成各语种世界人权宣言的例子。未核验工资数据年份和其他模型的费用。",
+    "category": "reference",
+    "tags": [
+      "inference",
+      "evaluation"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "固定文本版本和计费日期后，各语种实际生成的词元数和费用分别是多少？",
+      "用同一年度的时薪中位数替代平均值后，两地所需劳动时间的比值如何变化？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "multilingual-generation-cost-1",
+        "kind": "fact",
+        "text": "据 2026 年 10 月 Datawhale 对分词综述的介绍，研究者用 GPT-4o 生成不同语言的《世界人权宣言》，将费用除以当地平均时薪来估算所需工时。",
+        "evidence": [
+          {
+            "source": "sf059918a5449",
+            "locator": "第三节，多语言成本的折算方法，正文第70行"
+          }
+        ]
+      },
+      {
+        "id": "multilingual-generation-cost-2",
+        "kind": "fact",
+        "text": "按这个例子的折算口径，缅甸支付生成费用所需的劳动时间是美国的 54.3 倍。",
+        "evidence": [
+          {
+            "source": "sf059918a5449",
+            "locator": "第三节，美国与缅甸的劳动时间，正文第70行"
+          }
+        ]
+      }
+    ],
+    "links": [],
+    "related": []
+  },
+  "sources": [
+    {
+      "id": "sf059918a5449",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247728190&idx=1&sn=605013c07f56c04d7cc51da204299d7c",
+      "title": "这是一篇把\"Token\"讲明白的科普级综述！",
+      "publisher": "Datawhale",
+      "published": "2026-10-08"
+    }
+  ]
+}
