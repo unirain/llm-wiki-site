@@ -1,10 +1,10 @@
 {
-  "version": "3.0.31",
+  "version": "3.0.32",
   "page": {
     "slug": "qwen-code-event-runtime",
     "title": "智能体如何把用户消息与后台工具结果交给对应任务？",
     "summary": "异步消息要分别核对任务归属、事件类型和界面呈现。宿主收到插话后，桥接层漏传字段仍会使用户看不到消息。",
-    "scope": "限于2026年11月的 Qwen Code 预览说明、Super-agent 原型解读及 Datawhale 的 Maeve 插话排障记录。未比较并发性能。",
+    "scope": "涵盖 2026 年 10 至 11 月对 DeepSeek Super-agent 原型的解读、Qwen Code 预览说明和 Maeve 插话故障。限于事件路径，未比较并发性能。",
     "category": "topic",
     "tags": [
       "agent-harness",
@@ -15,7 +15,7 @@
     "open_questions": [
       "宿主已接收的插话中，有多少在桥接数据或界面渲染阶段丢失？",
       "多个执行者订阅同一话题后，取消其中一个订阅时，已经在途的消息会交给谁？",
-      "后台任务启动后若用户切换话题，迟到的工具结果是否仍会交给原任务？"
+      "在有标注意图的群消息中，来源规则和语义判断各漏掉多少需要介入的事件？"
     ],
     "visibility": "public",
     "claims": [
@@ -66,8 +66,16 @@
       {
         "id": "qwen-code-event-runtime-5",
         "kind": "synthesis",
-        "text": "排查异步消息时，按 Qwen Code 的设计核对目标任务。在 Super-agent 原型中，未订阅的消息查路由，已订阅的查线程与执行者的对应关系，并区分启动通知和实际结果。若像 Maeve 一样宿主已收到插话而界面无显示，再核对桥接字段及渲染。",
+        "text": "异步消息未到达时，先查事件是否通过入口筛选。Super-agent 对群消息先做规则初筛，再做语义判断。对进入分派的消息，已有订阅就查线程与执行者的映射，否则查路由决策。按 Qwen Code 的设计核对目标任务，并区分后台启动和结果回流。若宿主已收到插话，仍须像 Maeve 案例那样核对界面桥接字段。",
         "evidence": [
+          {
+            "source": "s06c07b4a4d3b",
+            "locator": "两级事件过滤，初筛和语义判断，正文第21行"
+          },
+          {
+            "source": "s06c07b4a4d3b",
+            "locator": "两级事件过滤，规则层，正文第21行"
+          },
           {
             "source": "s1942653153fb",
             "locator": "老项目实测，宿主队列，正文非空段第32段"
@@ -141,6 +149,39 @@
             "locator": "老项目实测，桥接层定位，正文非空段第32段"
           }
         ]
+      },
+      {
+        "id": "qwen-code-event-runtime-10",
+        "kind": "fact",
+        "text": "据 Datawhale 2026 年 10 月对 DeepSeek 原型的解读，执行会话分别处理单项任务，向路由层汇报，不直接回复用户。",
+        "evidence": [
+          {
+            "source": "s06c07b4a4d3b",
+            "locator": "双层架构，执行会话，正文第15行"
+          }
+        ]
+      },
+      {
+        "id": "qwen-code-event-runtime-11",
+        "kind": "fact",
+        "text": "群消息经过初筛后，只有候选事件才交由模型判断语义。",
+        "evidence": [
+          {
+            "source": "s06c07b4a4d3b",
+            "locator": "两级事件过滤，初筛和语义判断，正文第21行"
+          }
+        ]
+      },
+      {
+        "id": "qwen-code-event-runtime-12",
+        "kind": "fact",
+        "text": "初筛由程序执行，规则可以限定来源范围或使用白名单。",
+        "evidence": [
+          {
+            "source": "s06c07b4a4d3b",
+            "locator": "两级事件过滤，规则层，正文第21行"
+          }
+        ]
       }
     ],
     "links": [
@@ -155,6 +196,13 @@
     ]
   },
   "sources": [
+    {
+      "id": "s06c07b4a4d3b",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247729468&idx=1&sn=bd795ee34c526db407dbbab056db88c8",
+      "title": "突发！DeepSeek重磅开源：超级Agent架构！",
+      "publisher": "Datawhale",
+      "published": "2026-10-31"
+    },
     {
       "id": "s1942653153fb",
       "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247730550&idx=1&sn=ba44ed603cd4c870222ab2e63b466d10",

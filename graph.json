@@ -1,5 +1,5 @@
 {
-  "version": "3.0.31",
+  "version": "3.0.32",
   "nodes": [
     {
       "id": "check-evaluation",
@@ -59,7 +59,7 @@
       "id": "scarf-simulation",
       "title": "用代码生成动画时，怎样验收模拟和连续镜头？",
       "category": "topic",
-      "tier": "supporting",
+      "tier": "core",
       "lifecycle": "draft",
       "tags": [
         "simulation",
@@ -513,9 +513,9 @@
     },
     {
       "id": "dfly-draft-cache-sharing",
-      "title": "腾讯混元 DFly2 的长上下文草稿缓存复用",
-      "category": "reference",
-      "tier": "peripheral",
+      "title": "投机解码的加速倍数如何按任务和计时范围解读？",
+      "category": "topic",
+      "tier": "supporting",
       "lifecycle": "draft",
       "tags": [
         "inference",
@@ -1045,6 +1045,49 @@
         "safety",
         "tooling"
       ]
+    },
+    {
+      "id": "training-tutorial-practice",
+      "title": "中文大模型训练教程怎样衔接原理、实现和对照实验？",
+      "category": "topic",
+      "tier": "supporting",
+      "lifecycle": "draft",
+      "tags": [
+        "training",
+        "tooling"
+      ]
+    },
+    {
+      "id": "monkeyhub-building-constraints",
+      "title": "烤鸽团队怎样处理街区排布冲突和构件修改？",
+      "category": "reference",
+      "tier": "peripheral",
+      "lifecycle": "draft",
+      "tags": [
+        "tooling",
+        "simulation"
+      ]
+    },
+    {
+      "id": "unirec-query-ablation",
+      "title": "腾讯 UniRec 工业赛道如何检验查询生成模块的贡献？",
+      "category": "reference",
+      "tier": "peripheral",
+      "lifecycle": "draft",
+      "tags": [
+        "architecture",
+        "evaluation"
+      ]
+    },
+    {
+      "id": "genie-interactive-preview",
+      "title": "Genie 4 研究预览描述了哪些场景交互？",
+      "category": "reference",
+      "tier": "peripheral",
+      "lifecycle": "draft",
+      "tags": [
+        "simulation"
+      ]
     }
   ],
   "edges": [
@@ -1149,6 +1192,12 @@
       "to": "vela-behavior-supervision",
       "type": "related_to",
       "reason": "要从完整训练方案的分差中分离行为历史的贡献，还需保持任务和评分方式不变并改变输入。"
+    },
+    {
+      "from": "isolate-gain",
+      "to": "unirec-query-ablation",
+      "type": "related_to",
+      "reason": "查询回退消融比较的是特征交互方式。若要判断新输入本身的价值，还需固定模块再做输入对照。"
     },
     {
       "from": "verify-outcome",
@@ -1421,6 +1470,18 @@
       "reason": "该管线通过实际操作前后的状态变化判定三维场景交互是否生效，对应任务终态验收。"
     },
     {
+      "from": "ascend-decode-latency-tuning",
+      "to": "dfly-draft-cache-sharing",
+      "type": "related_to",
+      "reason": "得物报告非投机解码的分项延迟，比较优化收益前同样需要核对基线配置和计时区间。"
+    },
+    {
+      "from": "dfly-draft-cache-sharing",
+      "to": "ascend-decode-latency-tuning",
+      "type": "related_to",
+      "reason": "得物报告非投机解码的分项延迟，比较优化收益前同样需要核对基线配置和计时区间。"
+    },
+    {
       "from": "reddb-wide-table-sharding",
       "to": "redtech-storage-gateway-routing",
       "type": "related_to",
@@ -1529,6 +1590,12 @@
       "reason": "Mads-Opt 用任务成功率约束成本优化，为学生项目在可运行演示之外设置验收指标提供了实例。"
     },
     {
+      "from": "sglang-learning-path",
+      "to": "training-tutorial-practice",
+      "type": "related_to",
+      "reason": "两页都按可运行的中间步骤组织练习，本页检查策略更新，推理服务页检查缓存与批处理。"
+    },
+    {
       "from": "spatialscout-coverage",
       "to": "check-evaluation",
       "type": "extends",
@@ -1551,6 +1618,18 @@
       "to": "redrsi-serve-validation",
       "type": "related_to",
       "reason": "借助 RedRSI-Serve 的单轮测试计时，说明评估实验效率与评估提出方案的能力需要哪些不同证据。"
+    },
+    {
+      "from": "training-tutorial-practice",
+      "to": "sglang-learning-path",
+      "type": "related_to",
+      "reason": "两页都按可运行的中间步骤组织练习，本页检查策略更新，推理服务页检查缓存与批处理。"
+    },
+    {
+      "from": "unirec-query-ablation",
+      "to": "isolate-gain",
+      "type": "related_to",
+      "reason": "查询回退消融比较的是特征交互方式。若要判断新输入本身的价值，还需固定模块再做输入对照。"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "schema": "wiki/index-v3",
-  "version": "3.0.31",
+  "version": "3.0.32",
   "pages": [
     {
       "slug": "check-evaluation",
@@ -19,7 +19,7 @@
       "sources_count": 35,
       "html": "index.html#check-evaluation",
       "json": "topics/check-evaluation.json",
-      "added": 4,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -60,9 +60,9 @@
       "sources_count": 26,
       "html": "index.html#verify-outcome",
       "json": "topics/verify-outcome.json",
-      "added": 2,
+      "added": 0,
       "corrected": 0,
-      "revised": 1
+      "revised": 0
     },
     {
       "slug": "repeat-success",
@@ -87,20 +87,20 @@
     {
       "slug": "scarf-simulation",
       "title": "用代码生成动画时，怎样验收模拟和连续镜头？",
-      "summary": "围巾案例用布料模拟生成连续动作，山水短片案例用代码计算三维场景。两案提供了从动作过渡和逐帧检查入手的验收线索。",
+      "summary": "逐帧检查要围绕动作设计。围巾挂住羊角要看接触前后，骑行则要持续检查脚蹼与踏板的相对位置。",
       "category": "topic",
       "tags": [
         "simulation",
         "evaluation"
       ],
       "lifecycle": "draft",
-      "tier": "supporting",
-      "sources_count": 2,
+      "tier": "core",
+      "sources_count": 3,
       "html": "index.html#scarf-simulation",
       "json": "topics/scarf-simulation.json",
-      "added": 0,
+      "added": 1,
       "corrected": 0,
-      "revised": 0
+      "revised": 1
     },
     {
       "slug": "shadow-validation",
@@ -815,20 +815,20 @@
     },
     {
       "slug": "dfly-draft-cache-sharing",
-      "title": "腾讯混元 DFly2 的长上下文草稿缓存复用",
-      "summary": "DFly2 在投机解码中复用目标模型的历史缓存和稀疏索引。腾讯混元对智能体任务报告了单项及多项平均加速。",
-      "category": "reference",
+      "title": "投机解码的加速倍数如何按任务和计时范围解读？",
+      "summary": "DFly2 报告智能体任务的单项与平均加速，DSpark 报告文档样本的总解码耗时。比较前先核对基线、汇总方法和输出一致性。",
+      "category": "topic",
       "tags": [
         "inference",
         "systems",
         "benchmarks"
       ],
       "lifecycle": "draft",
-      "tier": "peripheral",
-      "sources_count": 1,
+      "tier": "supporting",
+      "sources_count": 2,
       "html": "index.html#dfly-draft-cache-sharing",
       "json": "topics/dfly-draft-cache-sharing.json",
-      "added": 0,
+      "added": 6,
       "corrected": 0,
       "revised": 0
     },
@@ -993,12 +993,12 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 4,
+      "sources_count": 5,
       "html": "index.html#qwen-code-event-runtime",
       "json": "topics/qwen-code-event-runtime.json",
-      "added": 0,
+      "added": 3,
       "corrected": 0,
-      "revised": 0
+      "revised": 1
     },
     {
       "slug": "cubesandbox-snapshot-storage",
@@ -1397,12 +1397,12 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 3,
+      "sources_count": 4,
       "html": "index.html#gezao-project-learning",
       "json": "topics/gezao-project-learning.json",
-      "added": 0,
+      "added": 2,
       "corrected": 0,
-      "revised": 0
+      "revised": 1
     },
     {
       "slug": "red-ohc-read-throughput",
@@ -1618,7 +1618,7 @@
       "sources_count": 2,
       "html": "index.html#voice-turn-timing",
       "json": "topics/voice-turn-timing.json",
-      "added": 7,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -1637,7 +1637,7 @@
       "sources_count": 2,
       "html": "index.html#image-animation-handoff",
       "json": "topics/image-animation-handoff.json",
-      "added": 6,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -1655,7 +1655,7 @@
       "sources_count": 2,
       "html": "index.html#research-system-improvement",
       "json": "topics/research-system-improvement.json",
-      "added": 3,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -1673,7 +1673,78 @@
       "sources_count": 1,
       "html": "index.html#siri-qwen-consent",
       "json": "topics/siri-qwen-consent.json",
+      "added": 0,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "training-tutorial-practice",
+      "title": "中文大模型训练教程怎样衔接原理、实现和对照实验？",
+      "summary": "CS336 中文教程补充原理与作业指导，Agentic RL Lab 给出了从一次策略更新到修改奖励做对照的练习顺序。",
+      "category": "topic",
+      "tags": [
+        "training",
+        "tooling"
+      ],
+      "lifecycle": "draft",
+      "tier": "supporting",
+      "sources_count": 2,
+      "html": "index.html#training-tutorial-practice",
+      "json": "topics/training-tutorial-practice.json",
+      "added": 4,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "monkeyhub-building-constraints",
+      "title": "烤鸽团队怎样处理街区排布冲突和构件修改？",
+      "summary": "街区排布遇到挤占时先替换楼型，仍放不下才移除。修改窗宽时则依靠构件身份找到原对象，重算相关墙体。",
+      "category": "reference",
+      "tags": [
+        "tooling",
+        "simulation"
+      ],
+      "lifecycle": "draft",
+      "tier": "peripheral",
+      "sources_count": 1,
+      "html": "index.html#monkeyhub-building-constraints",
+      "json": "topics/monkeyhub-building-constraints.json",
       "added": 3,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "unirec-query-ablation",
+      "title": "腾讯 UniRec 工业赛道如何检验查询生成模块的贡献？",
+      "summary": "日之光面队先让用户和广告特征交互，再生成查询。回退到简单投影后，验证集 AUC 下降。",
+      "category": "reference",
+      "tags": [
+        "architecture",
+        "evaluation"
+      ],
+      "lifecycle": "draft",
+      "tier": "peripheral",
+      "sources_count": 1,
+      "html": "index.html#unirec-query-ablation",
+      "json": "topics/unirec-query-ablation.json",
+      "added": 2,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "genie-interactive-preview",
+      "title": "Genie 4 研究预览描述了哪些场景交互？",
+      "summary": "报道描述了移动镜头、修改天气和与角色对话等操作，开放范围仅反映报道当时的情况。",
+      "category": "reference",
+      "tags": [
+        "simulation"
+      ],
+      "lifecycle": "draft",
+      "tier": "peripheral",
+      "sources_count": 1,
+      "html": "index.html#genie-interactive-preview",
+      "json": "topics/genie-interactive-preview.json",
+      "added": 2,
       "corrected": 0,
       "revised": 0
     }

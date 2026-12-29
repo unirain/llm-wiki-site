@@ -1,5 +1,5 @@
 {
-  "version": "3.0.31",
+  "version": "3.0.32",
   "page": {
     "slug": "ascend-decode-latency-tuning",
     "title": "得物昇腾 910C 推理解码延迟优化",
@@ -64,8 +64,16 @@
         ]
       }
     ],
-    "links": [],
-    "related": []
+    "links": [
+      {
+        "to": "dfly-draft-cache-sharing",
+        "type": "related_to",
+        "reason": "得物报告非投机解码的分项延迟，比较优化收益前同样需要核对基线配置和计时区间。"
+      }
+    ],
+    "related": [
+      "dfly-draft-cache-sharing"
+    ]
   },
   "sources": [
     {

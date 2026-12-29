@@ -1,0 +1,63 @@
+{
+  "version": "3.0.32",
+  "page": {
+    "slug": "unirec-query-ablation",
+    "title": "腾讯 UniRec 工业赛道如何检验查询生成模块的贡献？",
+    "summary": "日之光面队先让用户和广告特征交互，再生成查询。回退到简单投影后，验证集 AUC 下降。",
+    "scope": "限于 Datawhale 2026 年 10 月对腾讯广告算法大赛工业赛道的复盘，消融差值仅对应验证集。",
+    "category": "reference",
+    "tags": [
+      "architecture",
+      "evaluation"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "固定数据切分后重复训练，查询模块相对简单投影的 AUC 差值在不同随机种子下如何分布？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "unirec-query-ablation-1",
+        "kind": "fact",
+        "text": "据 2026 年 10 月赛事复盘，工业冠军日之光面队在查询生成前先筛特征，再用自注意力与交叉注意力组织用户和广告特征的交互。",
+        "evidence": [
+          {
+            "source": "sc9ba7174442f",
+            "locator": "优化数据进入模型，查询生成桥，正文第34行"
+          }
+        ]
+      },
+      {
+        "id": "unirec-query-ablation-2",
+        "kind": "fact",
+        "text": "该队将注意力查询生成模块换回原有的简单多层感知机后，验证集 AUC 绝对下降 0.00038。",
+        "evidence": [
+          {
+            "source": "sc9ba7174442f",
+            "locator": "优化数据进入模型，回退消融，正文第35行"
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "to": "isolate-gain",
+        "type": "related_to",
+        "reason": "查询回退消融比较的是特征交互方式。若要判断新输入本身的价值，还需固定模块再做输入对照。"
+      }
+    ],
+    "related": [
+      "isolate-gain"
+    ]
+  },
+  "sources": [
+    {
+      "id": "sc9ba7174442f",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247729433&idx=1&sn=6c806d0b64242915110474673cbb012b",
+      "title": "拿走 600 万！腾讯广告算法大赛所有获奖方案汇总！",
+      "publisher": "Datawhale",
+      "published": "2026-10-29"
+    }
+  ]
+}

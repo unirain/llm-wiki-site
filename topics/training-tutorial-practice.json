@@ -1,0 +1,100 @@
+{
+  "version": "3.0.32",
+  "page": {
+    "slug": "training-tutorial-practice",
+    "title": "中文大模型训练教程怎样衔接原理、实现和对照实验？",
+    "summary": "CS336 中文教程补充原理与作业指导，Agentic RL Lab 给出了从一次策略更新到修改奖励做对照的练习顺序。",
+    "scope": "限于 Datawhale 在 2026 年 10 月和 11 月说明的两套教程设计，未测量学习效果。",
+    "category": "topic",
+    "tags": [
+      "training",
+      "tooling"
+    ],
+    "lifecycle": "draft",
+    "tier": "supporting",
+    "open_questions": [
+      "学员能否在固定数据和采样配置下只改奖励，并根据训练记录解释输出差异？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "training-tutorial-practice-1",
+        "kind": "fact",
+        "text": "Datawhale 在 2026 年 11 月的 Agentic RL Lab 指南中建议先用 GRPO 练习一次策略更新，依次完成采样、计算奖励和更新参数。",
+        "evidence": [
+          {
+            "source": "sea1ab33b3aad",
+            "locator": "学习指南，理解一次策略更新，正文第12行"
+          }
+        ]
+      },
+      {
+        "id": "training-tutorial-practice-2",
+        "kind": "fact",
+        "text": "指南建议先检查小实验的训练记录与模型输出，熟悉流程后再通过更换数据或调整奖励做对照。",
+        "evidence": [
+          {
+            "source": "sea1ab33b3aad",
+            "locator": "学习指南，实验建议，正文第20行"
+          }
+        ]
+      },
+      {
+        "id": "training-tutorial-practice-3",
+        "kind": "fact",
+        "text": "Datawhale 在 2026 年 10 月说明，社区制作 CS336 中文教程时补充了背景与原理说明，并完善了作业实现指导。",
+        "evidence": [
+          {
+            "source": "s5c7bf2b0b894",
+            "locator": "本地化改造，原理与作业，正文第1行"
+          }
+        ]
+      },
+      {
+        "id": "training-tutorial-practice-4",
+        "kind": "synthesis",
+        "text": "设计训练练习时，可以把原理说明和作业步骤对应起来。以策略更新为例，先让学员指出奖励在哪一步参与训练，跑通后保留日志与输出，再单独改变奖励做对照。这是结合两套教程提出的练习设计。",
+        "evidence": [
+          {
+            "source": "s5c7bf2b0b894",
+            "locator": "本地化改造，原理与作业，正文第1行"
+          },
+          {
+            "source": "sea1ab33b3aad",
+            "locator": "学习指南，理解一次策略更新，正文第12行"
+          },
+          {
+            "source": "sea1ab33b3aad",
+            "locator": "学习指南，实验建议，正文第20行"
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "to": "sglang-learning-path",
+        "type": "related_to",
+        "reason": "两页都按可运行的中间步骤组织练习，本页检查策略更新，推理服务页检查缓存与批处理。"
+      }
+    ],
+    "related": [
+      "sglang-learning-path"
+    ]
+  },
+  "sources": [
+    {
+      "id": "s5c7bf2b0b894",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247729434&idx=1&sn=7271edff7b20903dbe40e8229bb44c3c",
+      "title": "刚刚 ! 斯坦福CS336中文教程发布了!",
+      "publisher": "Datawhale",
+      "published": "2026-10-30"
+    },
+    {
+      "id": "sea1ab33b3aad",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247729523&idx=1&sn=29f334f9289a59210e13a88b72fb4547",
+      "title": "刚刚！首个成体系的Agentic RL中文项目来了！",
+      "publisher": "Datawhale",
+      "published": "2026-11-02"
+    }
+  ]
+}

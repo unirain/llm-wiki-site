@@ -1,10 +1,10 @@
 {
-  "version": "3.0.31",
+  "version": "3.0.32",
   "page": {
     "slug": "gezao-project-learning",
     "title": "学生 AI 项目由谁指导，阶段成果怎样验收？",
     "summary": "导师来源、交付物和验收指标要分别记录。格造社以可运行演示为阶段目标，哈佛 CS2680 的优化作业还要求保持任务成功率。",
-    "scope": "涵盖 2026 年 10 月格造社启动计划、11 月开源年会会前材料中的学院介绍与同期介绍的哈佛 CS2680 课程要求，未核实实际完成情况。",
+    "scope": "涵盖 2026 年 10 月格造社启动计划、11 月开源年会会前材料中的学院介绍与同期介绍的哈佛 CS2680 课程要求，未核实实际完成情况。另含 Datawhale 2026 年 10 月介绍的斯坦福 CS146S 开源贡献要求。",
     "category": "topic",
     "tags": [
       "sdlc",
@@ -14,7 +14,8 @@
     "tier": "core",
     "open_questions": [
       "首批课题中有多少在学期结束时提交了可由其他小组复现的演示？",
-      "学院的真实项目中，高校、社区和产业导师分别参与哪些阶段的评审，验收记录如何保存？"
+      "学院的真实项目中，高校、社区和产业导师分别参与哪些阶段的评审，验收记录如何保存？",
+      "CS146S 如何分别记录提交、通过维护者审查和最终合并的贡献数量？"
     ],
     "visibility": "public",
     "claims": [
@@ -54,8 +55,12 @@
       {
         "id": "gezao-project-learning-4",
         "kind": "synthesis",
-        "text": "项目计划中应分别列出导师来源、交付物和验收指标。学院介绍列出了三类导师，格造社希望学生在一学期内做出可运行的演示。若项目目标是降低智能体成本，可参照 Mads-Opt 另设任务成功率不下降的条件，仅展示一次运行无法验证这一点。",
+        "text": "学生项目可按目标确定验收人和交付证据。学院介绍列出高校、社区和产业导师，格造社以一学期内可运行的演示为目标。CS146S 的开源贡献还需维护者审查通过，Mads-Opt 的成本优化则要核对任务成功率是否保持。",
         "evidence": [
+          {
+            "source": "s22a76efb789d",
+            "locator": "开源贡献要求，维护者审查，正文第15行"
+          },
           {
             "source": "s0480e72d7bc6",
             "locator": "嘉宾介绍，徐旭初，学院教学安排，正文第86行"
@@ -67,6 +72,28 @@
           {
             "source": "s1fbb4f94118d",
             "locator": "五个贯穿式作业，Mads-Opt，正文第20行"
+          }
+        ]
+      },
+      {
+        "id": "gezao-project-learning-5",
+        "kind": "fact",
+        "text": "据 Datawhale 2026 年 10 月的斯坦福 CS146S 课程介绍，期末项目占总评的 50%，真实开源库的变更提交占 30%。",
+        "evidence": [
+          {
+            "source": "s22a76efb789d",
+            "locator": "开源贡献要求，成绩构成，正文第15行"
+          }
+        ]
+      },
+      {
+        "id": "gezao-project-learning-6",
+        "kind": "fact",
+        "text": "该介绍将通过开源项目核心维护者的代码审查列为学生贡献要求。",
+        "evidence": [
+          {
+            "source": "s22a76efb789d",
+            "locator": "开源贡献要求，维护者审查，正文第15行"
           }
         ]
       }
@@ -96,6 +123,13 @@
       "title": "哈佛最新 AI 课发布：从 Agent 一路学到 GPU！",
       "publisher": "Datawhale",
       "published": "2026-11-15"
+    },
+    {
+      "id": "s22a76efb789d",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247729448&idx=1&sn=2913a438cc1dabeaf83b0f10be6c479e",
+      "title": "斯坦福最新课程发布：200行写Claude Code，批量培养「AI 原生开发者」！",
+      "publisher": "Datawhale",
+      "published": "2026-10-30"
     },
     {
       "id": "s8a461319de3b",

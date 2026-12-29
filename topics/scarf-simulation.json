@@ -1,20 +1,21 @@
 {
-  "version": "3.0.31",
+  "version": "3.0.32",
   "page": {
     "slug": "scarf-simulation",
     "title": "用代码生成动画时，怎样验收模拟和连续镜头？",
-    "summary": "围巾案例用布料模拟生成连续动作，山水短片案例用代码计算三维场景。两案提供了从动作过渡和逐帧检查入手的验收线索。",
-    "scope": "限于 OpenAI 布料镜头及 Datawhale 发布的个人三维山水短片案例。两案均为案例展示。",
+    "summary": "逐帧检查要围绕动作设计。围巾挂住羊角要看接触前后，骑行则要持续检查脚蹼与踏板的相对位置。",
+    "scope": "限于 OpenAI 围巾模拟、个人山水短片和 Datawhale 2026 年 10 月的 Kimi 骑行动画体验。作者观察未给出重复成功率。",
     "category": "topic",
     "tags": [
       "simulation",
       "evaluation"
     ],
     "lifecycle": "draft",
-    "tier": "supporting",
+    "tier": "core",
     "open_questions": [
       "固定验收区间后，更换初始条件重跑布料模拟，围巾仍能挂住的比例是多少？",
-      "复验山水短片时，逐帧检查能发现哪些单张关键帧漏掉的连续性问题？"
+      "复验山水短片时，逐帧检查能发现哪些单张关键帧漏掉的连续性问题？",
+      "按完整踏板周期逐帧复查，脚蹼在多少帧发生脱离或穿模？"
     ],
     "visibility": "public",
     "claims": [
@@ -65,8 +66,12 @@
       {
         "id": "scarf-simulation-5",
         "kind": "synthesis",
-        "text": "当作品要求动作随时间连续发生时，可把逐帧验收集中在事件前后的帧序列。例如检查围巾接触羊角前的运动和接触后的状态，留存这一段的检查结果。",
+        "text": "逐帧验收时按动作选取检查区间。围巾挂上羊角属于一次接触，要保留接触前后的帧。骑行属于周期动作，可沿完整一圈检查脚蹼是否持续贴合踏板，单张骑姿图无法证明全程没有穿模。",
         "evidence": [
+          {
+            "source": "s31bb932bac5f",
+            "locator": "三维场景实测，鹈鹕骑行，正文第9行"
+          },
           {
             "source": "s0e6b777be26e",
             "locator": "导读，执行与验证过程段"
@@ -74,6 +79,17 @@
           {
             "source": "s7c825765ca73",
             "locator": "From code to screen，红围巾镜头下方关于受力与羊角接触的说明"
+          }
+        ]
+      },
+      {
+        "id": "scarf-simulation-6",
+        "kind": "fact",
+        "text": "据 Datawhale 2026 年 10 月的 Kimi K3.1 Pro 体验记录，作者在鹈鹕骑行样片中观察到脚蹼随踏板连续转动，未见穿模。",
+        "evidence": [
+          {
+            "source": "s31bb932bac5f",
+            "locator": "三维场景实测，鹈鹕骑行，正文第9行"
           }
         ]
       }
@@ -102,6 +118,13 @@
       "title": "我用 GPT-6.3 Astra 重现九百年前的《千里江山图》，完整提示词来了！",
       "publisher": "Datawhale",
       "published": "2026-12-24"
+    },
+    {
+      "id": "s31bb932bac5f",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247729304&idx=1&sn=350883678a31ec64e98ccde8633e70fd",
+      "title": "实测近一周，对 Kimi K3.1 Pro 的真实评价",
+      "publisher": "Datawhale",
+      "published": "2026-10-27"
     },
     {
       "id": "s7c825765ca73",

@@ -1,0 +1,66 @@
+{
+  "version": "3.0.32",
+  "page": {
+    "slug": "monkeyhub-building-constraints",
+    "title": "烤鸽团队怎样处理街区排布冲突和构件修改？",
+    "summary": "街区排布遇到挤占时先替换楼型，仍放不下才移除。修改窗宽时则依靠构件身份找到原对象，重算相关墙体。",
+    "scope": "限于 2026 年 11 月烤鸽团队分享的《此城未逝》街区生成和 MonkeyHub 建筑设计实践，两个场景分别记录。",
+    "category": "reference",
+    "tags": [
+      "tooling",
+      "simulation"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "连续修改同一扇窗的宽度后，如何验证相邻墙体已更新且无关构件保持原状？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "monkeyhub-building-constraints-1",
+        "kind": "fact",
+        "text": "烤鸽团队介绍，《此城未逝》在地块内放置楼体时，若与邻楼冲突就改试较窄楼型，仍有冲突才移除待放楼体。",
+        "evidence": [
+          {
+            "source": "s122126d4e7fd",
+            "locator": "游戏山城，地块放置规则，正文第12行"
+          }
+        ]
+      },
+      {
+        "id": "monkeyhub-building-constraints-2",
+        "kind": "fact",
+        "text": "据团队 2026 年 11 月的分享，MonkeyHub 将图纸和模型连同批注与版本历史保存在同一项目中，供设计者比较。",
+        "evidence": [
+          {
+            "source": "s122126d4e7fd",
+            "locator": "工作台，项目记录，正文第44行"
+          }
+        ]
+      },
+      {
+        "id": "monkeyhub-building-constraints-3",
+        "kind": "fact",
+        "text": "在团队的开窗示例中，程序定位原有构件后改动窗宽，并重新计算受影响的墙体。",
+        "evidence": [
+          {
+            "source": "s122126d4e7fd",
+            "locator": "工作台，开窗参数变更，正文第47行"
+          }
+        ]
+      }
+    ],
+    "links": [],
+    "related": []
+  },
+  "sources": [
+    {
+      "id": "s122126d4e7fd",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247729497&idx=1&sn=136112866f6be4e9660d0f3e1ccdaa3f",
+      "title": "学建筑的00后，5天用AI造了座重庆山城！",
+      "publisher": "Datawhale",
+      "published": "2026-11-01"
+    }
+  ]
+}

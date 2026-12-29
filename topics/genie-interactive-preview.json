@@ -1,0 +1,54 @@
+{
+  "version": "3.0.32",
+  "page": {
+    "slug": "genie-interactive-preview",
+    "title": "Genie 4 研究预览描述了哪些场景交互？",
+    "summary": "报道描述了移动镜头、修改天气和与角色对话等操作，开放范围仅反映报道当时的情况。",
+    "scope": "限于 Datawhale 2026 年 10 月 28 日对 Google DeepMind 研究预览的转述，无延迟测量或独立体验记录。",
+    "category": "reference",
+    "tags": [
+      "simulation"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "连续切换天气并返回原视角后，场景物体的位置和角色状态能保持多久？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "genie-interactive-preview-1",
+        "kind": "fact",
+        "text": "据 Datawhale 转述，Google DeepMind 的 Genie 4 演示允许用户移动镜头、调整天气、添加人物并与场景角色交谈。",
+        "evidence": [
+          {
+            "source": "s46b7091f70ad",
+            "locator": "演示介绍，场景交互，正文第1行"
+          }
+        ]
+      },
+      {
+        "id": "genie-interactive-preview-2",
+        "kind": "fact",
+        "text": "按 2026 年 10 月 28 日报道，Genie 4 当时处于研究预览期，只有部分测试者可以使用。",
+        "evidence": [
+          {
+            "source": "s46b7091f70ad",
+            "locator": "开放状态，报道末段，正文第1行"
+          }
+        ]
+      }
+    ],
+    "links": [],
+    "related": []
+  },
+  "sources": [
+    {
+      "id": "s46b7091f70ad",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247729344&idx=1&sn=dfdee5d6c1c1df3f9fd361f5dc5368cb",
+      "title": "谷歌世界模型Genie 4来了！生成世界可探索",
+      "publisher": "Datawhale",
+      "published": "2026-10-28"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "version": "3.0.31",
+  "version": "3.0.32",
   "page": {
     "slug": "sglang-learning-path",
     "title": "如何通过引擎实现和智能体任务学习推理服务？",
@@ -99,10 +99,16 @@
         "to": "gezao-project-learning",
         "type": "related_to",
         "reason": "Mads-Opt 用任务成功率约束成本优化，为学生项目在可运行演示之外设置验收指标提供了实例。"
+      },
+      {
+        "to": "training-tutorial-practice",
+        "type": "related_to",
+        "reason": "两页都按可运行的中间步骤组织练习，本页检查策略更新，推理服务页检查缓存与批处理。"
       }
     ],
     "related": [
-      "gezao-project-learning"
+      "gezao-project-learning",
+      "training-tutorial-practice"
     ]
   },
   "sources": [

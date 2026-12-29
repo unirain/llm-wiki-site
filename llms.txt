@@ -15,7 +15,7 @@
 - [怎样判断增益来自输入或记忆？](https://unirain.github.io/llm-wiki-site/topics/isolate-gain.json) (topic, core) [evaluation, agent-memory, benchmarks, training, sdlc]: 比较信息渠道时固定任务与评分规则，先看检索证据交给谁。评估器的分类准确率和答题模型的最终正确率衡量不同环节。
 - [修正了内部记录，怎样确认任务真的做得更好？](https://unirain.github.io/llm-wiki-site/topics/verify-outcome.json) (topic, core) [evaluation, agent-memory, agent-harness, observability]: 先区分中间状态和任务终点。跨系统验收追踪最终记录及权限，交付验收还需覆盖用户实际使用条件。
 - [同一任务重跑 k 次，怎样判断一次好结果能否稳定重现？](https://unirain.github.io/llm-wiki-site/topics/repeat-success.json) (topic, core) [evaluation, reliability, inference, observability]: 先确认每轮可见的证据可比，再逐次判定成败。能从多次尝试中挑到好结果，仍可能达不到每次都成功的要求。
-- [用代码生成动画时，怎样验收模拟和连续镜头？](https://unirain.github.io/llm-wiki-site/topics/scarf-simulation.json) (topic, supporting) [simulation, evaluation]: 围巾案例用布料模拟生成连续动作，山水短片案例用代码计算三维场景。两案提供了从动作过渡和逐帧检查入手的验收线索。
+- [用代码生成动画时，怎样验收模拟和连续镜头？](https://unirain.github.io/llm-wiki-site/topics/scarf-simulation.json) (topic, core) [simulation, evaluation]: 逐帧检查要围绕动作设计。围巾挂住羊角要看接触前后，骑行则要持续检查脚蹼与踏板的相对位置。
 - [用真实流量或真实变更做影子验证时，该和什么比较？](https://unirain.github.io/llm-wiki-site/topics/shadow-validation.json) (topic, core) [shadow-testing, evaluation, migration, sdlc]: 按验证目标选对照。定位缺陷可对齐请求特征，核对迁移逻辑可回放同一份外部调用结果。推荐策略先用历史样本筛选再上真实流量，权益策略分别估计绝对增量和相对现行策略的改善。
 - [何时拆分智能体任务，怎样限制子任务的上下文与权限？](https://unirain.github.io/llm-wiki-site/topics/agent-task-isolation.json) (topic, core) [agent-harness, architecture, safety]: 拆分任务时同时划定上下文和权限。交接时区分能读到的讨论、可发送的提醒和已获委托的操作，并在业务系统核验执行条件。
 - [局部音频编辑怎样界定修改目标和保留范围？](https://unirain.github.io/llm-wiki-site/topics/happyshrimp-local-editing.json) (topic, supporting) [inference, evaluation, benchmarks]: 语音和歌曲编辑都需定义局部目标。发布材料描述了不同的定位方式及保留要求，语音编辑另有分任务评测。
@@ -30,6 +30,7 @@
 - [统一网关怎样处理存储位置与访问边界](https://unirain.github.io/llm-wiki-site/topics/redtech-storage-gateway-routing.json) (topic, core) [architecture, systems, migration]: 小红书存储与数据库团队在 RedBaaS 中用统一后端入口连接底座，在多云存储网关中用融合访问衔接新旧存储。访问范围和回源条件随服务而定。
 - [三维网格生成如何区分顶点位置、拓扑连接与面片统计？](https://unirain.github.io/llm-wiki-site/topics/polygen-mesh-topology-release.json) (topic, supporting) [evaluation, tooling]: TaoFlowForge 分阶段生成顶点和连接关系。PolyGen 的发布样例统计四边面比例，评价几何保真度还需另测位置误差。
 - [合成训练任务时，如何让环境、要求和验收标准一致？](https://unirain.github.io/llm-wiki-site/topics/three-d-code-factory-validation.json) (topic, core) [simulation, training, evaluation]: 先让任务与评分共享设计依据，再通过执行验证可达性。复查高分轨迹时还要检查是否绕过了预设挑战。
+- [投机解码的加速倍数如何按任务和计时范围解读？](https://unirain.github.io/llm-wiki-site/topics/dfly-draft-cache-sharing.json) (topic, supporting) [inference, systems, benchmarks]: DFly2 报告智能体任务的单项与平均加速，DSpark 报告文档样本的总解码耗时。比较前先核对基线、汇总方法和输出一致性。
 - [RedStore 如何定位对象分片并安排 SSD 写入？](https://unirain.github.io/llm-wiki-site/topics/redstore-ssd-data-placement.json) (topic, supporting) [systems, architecture, evaluation]: 小红书将对象元数据、分片放置和节点内索引分层，用于逐级定位数据。团队在共用的 SSD 数据面另用剩余寿命分组控制稳态写放大。
 - [智能体如何把用户消息与后台工具结果交给对应任务？](https://unirain.github.io/llm-wiki-site/topics/qwen-code-event-runtime.json) (topic, core) [agent-harness, architecture]: 异步消息要分别核对任务归属、事件类型和界面呈现。宿主收到插话后，桥接层漏传字段仍会使用户看不到消息。
 - [沙箱恢复时，文件可访问和应用就绪如何区分？](https://unirain.github.io/llm-wiki-site/topics/cubesandbox-snapshot-storage.json) (topic, core) [systems, agent-harness]: 先明确快照保留哪些状态，再分别计量文件可访问和应用就绪。文件系统快照可用于冷启动，运行时状态需另查。
@@ -42,6 +43,7 @@
 - [实时语音助手如何决定何时接话与停声？](https://unirain.github.io/llm-wiki-site/topics/voice-turn-timing.json) (topic, supporting) [architecture, inference, evaluation]: 分段式系统可调整判定句末的静音时长，全双工模型则逐窗决定接下来发声还是静音。
 - [怎样从静态参考图制作动图并验收动作素材？](https://unirain.github.io/llm-wiki-site/topics/image-animation-handoff.json) (topic, supporting) [tooling, prompting, evaluation]: 可以直接请求 GIF，也可以先生成多帧再拼接。商品动效先核对静态标识，游戏动作还需检查逐帧对齐。
 - [怎样区分实验提速与研究系统的递归自我改进？](https://unirain.github.io/llm-wiki-site/topics/research-system-improvement.json) (topic, supporting) [evaluation, agent-harness]: 按 Jeff Dean 在对谈中的定义，需追踪提出改进方案的系统本身是否受益。单轮测试耗时只衡量流程效率。
+- [中文大模型训练教程怎样衔接原理、实现和对照实验？](https://unirain.github.io/llm-wiki-site/topics/training-tutorial-practice.json) (topic, supporting) [training, tooling]: CS336 中文教程补充原理与作业指导，Agentic RL Lab 给出了从一次策略更新到修改奖励做对照的练习顺序。
 
 ## Single-Source References
 
@@ -69,7 +71,6 @@
 - [得物昇腾 910C 推理解码延迟优化](https://unirain.github.io/llm-wiki-site/topics/ascend-decode-latency-tuning.json) (reference) [inference, systems, benchmarks]: 得物在单并发测试中逐项叠加优化，并在另一组非投机解码对照中比较优化前后的昇腾 910C 与 H20。
 - [RedSQL 的热点行更新与 DDL 锁等待](https://unirain.github.io/llm-wiki-site/topics/redsql-hot-row-and-ddl.json) (reference) [systems, architecture, reliability]: 小红书关系型数据库团队用事务合并处理热点行更新，并通过间歇性重试缓解表结构变更期间的请求堆积。
 - [中文技术文档的词性与句间前提审查](https://unirain.github.io/llm-wiki-site/topics/chinese-expression-audit.json) (reference) [prompting, tooling, sdlc]: Datawhale 的审稿案例先核对词语在单句中的作用，再检查句间前提和读者实际获得的信息。
-- [腾讯混元 DFly2 的长上下文草稿缓存复用](https://unirain.github.io/llm-wiki-site/topics/dfly-draft-cache-sharing.json) (reference) [inference, systems, benchmarks]: DFly2 在投机解码中复用目标模型的历史缓存和稀疏索引。腾讯混元对智能体任务报告了单项及多项平均加速。
 - [RedDB 宽表分片与多模底座](https://unirain.github.io/llm-wiki-site/topics/reddb-wide-table-sharding.json) (reference) [systems, architecture]: 小红书在搜索、推荐和广告场景先建设宽表能力。分片按主键范围组织，将逻辑分裂与物理迁移分开。
 - [淘宝主搜 TSGR 如何在有限名额下兼顾商品覆盖与规格优选？](https://unirain.github.io/llm-wiki-site/topics/tsgr-sku-allocation.json) (reference) [retrieval, architecture, evaluation]: 先给排名靠前的商品各留一个代表规格，再让剩余规格按综合分竞争。这样既给商品覆盖留出名额，也让同一商品的其他规格有机会入选。
 - [RedTAO 如何分配多跳查询的执行状态与存储职责？](https://unirain.github.io/llm-wiki-site/topics/redtao-graph-query-storage.json) (reference) [architecture, systems]: 小红书的图数据库按遍历需求保留执行状态。团队在 2026 年 11 月披露，生产存储使用 MySQL，RedDB 是计划探索的方向。
@@ -104,3 +105,6 @@
 - [FashionMind 怎样分别写入明确指令和风格偏好？](https://unirain.github.io/llm-wiki-site/topics/fashionmind-memory-writes.json) (reference) [agent-memory, retrieval, architecture]: 确定的事实在当前回合同步保存，偏好在后台归纳，新会话分别读取两类信息。
 - [SpatialScout 怎样区分目标遗漏和三维定位误差？](https://unirain.github.io/llm-wiki-site/topics/spatialscout-coverage.json) (reference) [benchmarks, evaluation, simulation]: 全目标均值计入遗漏损失，已提交目标均值反映已给出坐标的定位质量。两项应配对报告。
 - [国行 Siri 调用千问前有哪些授权步骤？](https://unirain.github.io/llm-wiki-site/topics/siri-qwen-consent.json) (reference) [safety, tooling]: 发布前报道区分了开启集成与每次外发内容前的授权。
+- [烤鸽团队怎样处理街区排布冲突和构件修改？](https://unirain.github.io/llm-wiki-site/topics/monkeyhub-building-constraints.json) (reference) [tooling, simulation]: 街区排布遇到挤占时先替换楼型，仍放不下才移除。修改窗宽时则依靠构件身份找到原对象，重算相关墙体。
+- [腾讯 UniRec 工业赛道如何检验查询生成模块的贡献？](https://unirain.github.io/llm-wiki-site/topics/unirec-query-ablation.json) (reference) [architecture, evaluation]: 日之光面队先让用户和广告特征交互，再生成查询。回退到简单投影后，验证集 AUC 下降。
+- [Genie 4 研究预览描述了哪些场景交互？](https://unirain.github.io/llm-wiki-site/topics/genie-interactive-preview.json) (reference) [simulation]: 报道描述了移动镜头、修改天气和与角色对话等操作，开放范围仅反映报道当时的情况。

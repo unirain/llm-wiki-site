@@ -1,5 +1,5 @@
 {
-  "version": "3.0.31",
+  "version": "3.0.32",
   "tags": {
     "agent-harness": {
       "label": "Agent 工程脚手架",
@@ -41,7 +41,7 @@
     "architecture": {
       "label": "系统架构",
       "description": "模型与 Agent 系统的分层设计、状态流与模块边界",
-      "count": 29,
+      "count": 30,
       "pages": [
         "agent-interruption-recovery",
         "agent-task-isolation",
@@ -70,6 +70,7 @@
         "transformer-causal-mask",
         "tsgr-sku-allocation",
         "typed-agent-decisions",
+        "unirec-query-ablation",
         "voice-turn-timing",
         "workbuddy-confidential-inference"
       ]
@@ -109,7 +110,7 @@
     "evaluation": {
       "label": "评估与验证",
       "description": "模型、Agent 或系统的评估流程、指标设计与可信度检验",
-      "count": 35,
+      "count": 36,
       "pages": [
         "auditagent-process-credit",
         "check-evaluation",
@@ -142,6 +143,7 @@
         "three-d-code-factory-validation",
         "tsgr-sku-allocation",
         "typed-agent-decisions",
+        "unirec-query-ablation",
         "verify-outcome",
         "voice-turn-timing",
         "wmt-document-translation",
@@ -291,8 +293,10 @@
     "simulation": {
       "label": "物理与世界模拟",
       "description": "AI 驱动的物理模拟、动画生成与连续过程约束",
-      "count": 5,
+      "count": 7,
       "pages": [
+        "genie-interactive-preview",
+        "monkeyhub-building-constraints",
         "pupper-visual-tracking",
         "roboflywheel-recipe",
         "scarf-simulation",
@@ -339,22 +343,24 @@
     "tooling": {
       "label": "工具与协议",
       "description": "函数调用、外部接口、浏览器/终端工具集成",
-      "count": 8,
+      "count": 10,
       "pages": [
         "chinese-expression-audit",
         "desktop-agent-feedback",
         "happywan-reference-editing",
         "image-animation-handoff",
         "mcp-host-tool-selection",
+        "monkeyhub-building-constraints",
         "polygen-mesh-topology-release",
         "siri-qwen-consent",
+        "training-tutorial-practice",
         "workrally-character-assets"
       ]
     },
     "training": {
       "label": "模型训练",
       "description": "神经网络训练调试、初始化检查、过拟合与正则化",
-      "count": 18,
+      "count": 19,
       "pages": [
         "auditagent-process-credit",
         "check-evaluation",
@@ -372,6 +378,7 @@
         "sparsegear-pooling",
         "spear-search-rewriting",
         "three-d-code-factory-validation",
+        "training-tutorial-practice",
         "vela-behavior-supervision",
         "wmt-document-translation"
       ]

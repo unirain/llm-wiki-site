@@ -1,20 +1,21 @@
 {
-  "version": "3.0.31",
+  "version": "3.0.32",
   "page": {
     "slug": "dfly-draft-cache-sharing",
-    "title": "腾讯混元 DFly2 的长上下文草稿缓存复用",
-    "summary": "DFly2 在投机解码中复用目标模型的历史缓存和稀疏索引。腾讯混元对智能体任务报告了单项及多项平均加速。",
-    "scope": "限于腾讯混元团队 2026 年 12 月发布的 DFly2 和 Hy4 flash 实验。",
-    "category": "reference",
+    "title": "投机解码的加速倍数如何按任务和计时范围解读？",
+    "summary": "DFly2 报告智能体任务的单项与平均加速，DSpark 报告文档样本的总解码耗时。比较前先核对基线、汇总方法和输出一致性。",
+    "scope": "限于腾讯混元 2026 年 12 月的 Hy4 flash 与 DFly2 实验，以及 Datawhale 2026 年 10 月在 GB10 上的 MiniCPM-OCR 解码对照。不能据此给两种草稿模型排名。",
+    "category": "topic",
     "tags": [
       "inference",
       "systems",
       "benchmarks"
     ],
     "lifecycle": "draft",
-    "tier": "peripheral",
+    "tier": "supporting",
     "open_questions": [
-      "固定目标模型和输出设置后，按不同上下文长度分别统计端到端延迟、草稿接受长度和显存占用，会得到怎样的分布？"
+      "固定目标模型和输出设置后，按不同上下文长度分别统计端到端延迟、草稿接受长度和显存占用，会得到怎样的分布？",
+      "在相同文档集上加入图像预处理及结果判别耗时后，DSpark 的端到端加速比是多少？"
     ],
     "visibility": "public",
     "claims": [
@@ -39,12 +40,109 @@
             "locator": "实测对比，同等训练条件下的智能体任务"
           }
         ]
+      },
+      {
+        "id": "dfly-draft-cache-sharing-3",
+        "kind": "fact",
+        "text": "Datawhale 在 2026 年 10 月的 MiniCPM-OCR 教程中使用 NVIDIA GB10 和 PyTorch 2.14.0+cu130 测试 DSpark。",
+        "evidence": [
+          {
+            "source": "s464efef7d109",
+            "locator": "真机对比实验，硬件与样本，正文第48行"
+          }
+        ]
+      },
+      {
+        "id": "dfly-draft-cache-sharing-4",
+        "kind": "fact",
+        "text": "测试对照标准贪婪解码与开启 DSpark 的解码，四组文档样本共生成 343 个词元。",
+        "evidence": [
+          {
+            "source": "s464efef7d109",
+            "locator": "真机对比实验，解码基线，正文第48行"
+          }
+        ]
+      },
+      {
+        "id": "dfly-draft-cache-sharing-5",
+        "kind": "fact",
+        "text": "作者报告开启 DSpark 后总解码用时 1.968 秒，按总耗时计算的加速比为 2.36 倍。",
+        "evidence": [
+          {
+            "source": "s464efef7d109",
+            "locator": "真机对比实验，汇总耗时，正文第49行"
+          }
+        ]
+      },
+      {
+        "id": "dfly-draft-cache-sharing-6",
+        "kind": "fact",
+        "text": "四组输出的 343 个位置均与贪婪解码一致。这项检查衡量两种解码结果是否相同。",
+        "evidence": [
+          {
+            "source": "s464efef7d109",
+            "locator": "真机对比实验，逐位置核对，正文第51行"
+          }
+        ]
+      },
+      {
+        "id": "dfly-draft-cache-sharing-7",
+        "kind": "fact",
+        "text": "基线生成 343 个词元时，主模型执行了 343 次前向计算，共耗时 4.646 秒。",
+        "evidence": [
+          {
+            "source": "s464efef7d109",
+            "locator": "真机对比实验，未加速耗时，正文第49行"
+          }
+        ]
+      },
+      {
+        "id": "dfly-draft-cache-sharing-8",
+        "kind": "synthesis",
+        "text": "报告投机解码收益时，应注明汇总方式。DFly2 的 4.20 倍是单项结果，约 3.2 倍是四项平均。DSpark 的 2.36 倍来自四组文档合计耗时之比。任务与汇总口径不同，不能直接比较模型优劣。词元与贪婪解码一致也不能证明识别内容符合原件。",
+        "evidence": [
+          {
+            "source": "s464efef7d109",
+            "locator": "真机对比实验，解码基线，正文第48行"
+          },
+          {
+            "source": "s464efef7d109",
+            "locator": "真机对比实验，汇总耗时，正文第49行"
+          },
+          {
+            "source": "s464efef7d109",
+            "locator": "真机对比实验，逐位置核对，正文第51行"
+          },
+          {
+            "source": "s464efef7d109",
+            "locator": "真机对比实验，未加速耗时，正文第49行"
+          },
+          {
+            "source": "sdffecad9e67a",
+            "locator": "实测对比，同等训练条件下的智能体任务"
+          }
+        ]
       }
     ],
-    "links": [],
-    "related": []
+    "links": [
+      {
+        "to": "ascend-decode-latency-tuning",
+        "type": "related_to",
+        "reason": "得物报告非投机解码的分项延迟，比较优化收益前同样需要核对基线配置和计时区间。"
+      }
+    ],
+    "related": [
+      "ascend-decode-latency-tuning"
+    ]
   },
   "sources": [
+    {
+      "id": "s464efef7d109",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247729378&idx=1&sn=c637e87e32174e4409c8d280ca2b21aa",
+      "title": "首个Jev版OCR模型发布，最全教程来了！",
+      "publisher": "Datawhale",
+      "published": "2026-10-28"
+    },
     {
       "id": "sdffecad9e67a",
       "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649810004&idx=1&sn=b35ba02a3ba02c7204c12a483b58e9a8",

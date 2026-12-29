@@ -1,5 +1,5 @@
 {
-  "version": "3.0.31",
+  "version": "3.0.32",
   "page": {
     "slug": "isolate-gain",
     "title": "怎样判断增益来自输入或记忆？",
@@ -358,6 +358,11 @@
         "to": "vela-behavior-supervision",
         "type": "related_to",
         "reason": "要从完整训练方案的分差中分离行为历史的贡献，还需保持任务和评分方式不变并改变输入。"
+      },
+      {
+        "to": "unirec-query-ablation",
+        "type": "related_to",
+        "reason": "查询回退消融比较的是特征交互方式。若要判断新输入本身的价值，还需固定模块再做输入对照。"
       }
     ],
     "related": [
@@ -366,7 +371,8 @@
       "repeat-success",
       "metric-source-routing",
       "auditagent-process-credit",
-      "vela-behavior-supervision"
+      "vela-behavior-supervision",
+      "unirec-query-ablation"
     ]
   },
   "sources": [
