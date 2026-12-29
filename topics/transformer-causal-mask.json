@@ -1,18 +1,19 @@
 {
-  "version": "3.0.25",
+  "version": "3.0.26",
   "page": {
     "slug": "transformer-causal-mask",
     "title": "因果掩码限制可见位置，为什么各行仍能并行？",
     "summary": "掩码排除未来位置。输入齐备时，同层较早位置的输出无需作为后续行的输入。",
-    "scope": "综合 2026 年 10 月腾讯技术工程和 11 月腾讯云开发者对标准注意力的说明。只讨论单层输入已知的情形，不推断自回归生成速度。",
+    "scope": "综合 2026 年 10 月腾讯技术工程和 11 月腾讯云开发者对标准注意力的说明。只讨论单层输入已知的情形，不推断自回归生成速度。补充阿里技术 2026 年 10 月教程的多头实现。",
     "category": "concept",
     "tags": [
       "architecture",
       "inference"
     ],
     "lifecycle": "draft",
-    "tier": "supporting",
+    "tier": "core",
     "open_questions": [
+      "拼接各头前逐头检查时，替换未来词元会改变任一头的前缀输出吗？",
       "在输入已齐备的同一层，逐行计算与批量计算得到的各位置输出在给定误差范围内是否一致？",
       "固定前缀并替换后缀时，因果解码器在前缀各位置的输出是否保持一致？"
     ],
@@ -80,6 +81,28 @@
             "locator": "注意力并行，输出依赖，正文第107行"
           }
         ]
+      },
+      {
+        "id": "transformer-causal-mask-6",
+        "kind": "fact",
+        "text": "阿里技术教程中的原始翻译模型用编码器处理源文，解码器预测下一个词时还会读取已有译文。",
+        "evidence": [
+          {
+            "source": "s47cb01f49a1a",
+            "locator": "第5.1节，原始翻译架构，正文第103行"
+          }
+        ]
+      },
+      {
+        "id": "transformer-causal-mask-7",
+        "kind": "fact",
+        "text": "在教程的因果多头实现中，各头分别应用掩码后才拼接输出。",
+        "evidence": [
+          {
+            "source": "s47cb01f49a1a",
+            "locator": "多头注意力，拼接前的计算，正文第222行"
+          }
+        ]
       }
     ],
     "links": [
@@ -94,6 +117,13 @@
     ]
   },
   "sources": [
+    {
+      "id": "s47cb01f49a1a",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247512119&idx=1&sn=a4ac67dac7423d561fae8beb1cb626e4",
+      "title": "手把手带工程同学从零实现一个完整的 LLM（CS336）——Transformer 篇",
+      "publisher": "阿里技术",
+      "published": "2026-10-14"
+    },
     {
       "id": "s9340d71d5002",
       "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649807939&idx=1&sn=3f07a83e3ddf3f5bd3b97854077f66b1",

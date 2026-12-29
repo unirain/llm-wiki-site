@@ -1,10 +1,10 @@
 {
-  "version": "3.0.25",
+  "version": "3.0.26",
   "page": {
     "slug": "auditagent-process-credit",
     "title": "后训练怎样区分样本筛选与监督方式的收益？",
     "summary": "固定样本后再比较监督方式。审核任务还需检查过程评分是否覆盖规则条件，并区分评分内容和奖励权重。",
-    "scope": "小红书 2026 年 10 月的 AdaptEvo 内容审核和 ROSS 蒸馏后再学习，以及 12 月 AuditAgent 审核对照。各任务的分数不能直接横比。",
+    "scope": "小红书 2026 年 10 月的 AdaptEvo 内容审核和 ROSS 蒸馏后再学习，以及 12 月 AuditAgent 审核对照。各任务的分数不能直接横比。另含小红书 AllSpark 2026 年 9 月的 PACT 代码基准和数学消融。",
     "category": "topic",
     "tags": [
       "training",
@@ -14,9 +14,9 @@
     "lifecycle": "draft",
     "tier": "core",
     "open_questions": [
+      "固定代码任务数据与更新顺序，仅移除 Critic 重要性采样修正后，代码通过率变化多少？",
       "固定审核样本和评分细则，在参考判断支持较弱的子集上，自适应权重相对固定权重如何影响精确标签准确率？",
-      "固定审核后的轨迹与上下文，在不同训练轮次重复移除掩码，均分差异有多大？",
-      "固定精筛数据与训练预算后，ASCA 带来的精确标签准确率增量在各队列和多次训练之间有多大波动？"
+      "固定审核后的轨迹与上下文，在不同训练轮次重复移除掩码，均分差异有多大？"
     ],
     "visibility": "public",
     "claims": [
@@ -116,6 +116,62 @@
             "locator": "自适应训练，奖励权重，正文第35行"
           }
         ]
+      },
+      {
+        "id": "auditagent-process-credit-8",
+        "kind": "fact",
+        "text": "小红书 AllSpark 报告，PACT 在 SWE-bench Verified 上的通过率为 67.4%，高于 GRPO 2.0 个百分点。",
+        "evidence": [
+          {
+            "source": "seb73196459e3",
+            "locator": "导读，代码基准，正文第6行"
+          }
+        ]
+      },
+      {
+        "id": "auditagent-process-credit-9",
+        "kind": "fact",
+        "text": "在 Qwen3.5-4B 数学实验中，PACT 的四项基准按 Avg@16 统计，平均准确率为 72.87%。",
+        "evidence": [
+          {
+            "source": "seb73196459e3",
+            "locator": "第五节，数学评测口径，正文第44行"
+          }
+        ]
+      },
+      {
+        "id": "auditagent-process-credit-10",
+        "kind": "fact",
+        "text": "在 PACT 的数学对照中，仅取消 Critic 的重要性采样修正，平均准确率从 72.87% 降到 67.74%。",
+        "evidence": [
+          {
+            "source": "seb73196459e3",
+            "locator": "第五节，Critic 消融，正文第45行"
+          }
+        ]
+      },
+      {
+        "id": "auditagent-process-credit-11",
+        "kind": "synthesis",
+        "text": "估计单项训练改动的贡献时，可像 ROSS 对照那样固定上下文再切换监督掩码，或像 PACT 那样只移除采样修正。PACT 与 GRPO 的代码通过率差距不能据此归因于该修正，单项对照测的是数学任务。",
+        "evidence": [
+          {
+            "source": "s5ce3cc1d2c3a",
+            "locator": "消融实验，词元级监督，正文第87行"
+          },
+          {
+            "source": "s5ce3cc1d2c3a",
+            "locator": "消融实验，多教师蒸馏均分，正文第94行"
+          },
+          {
+            "source": "seb73196459e3",
+            "locator": "导读，代码基准，正文第6行"
+          },
+          {
+            "source": "seb73196459e3",
+            "locator": "第五节，Critic 消融，正文第45行"
+          }
+        ]
       }
     ],
     "links": [
@@ -150,6 +206,13 @@
       "title": "让审核轨迹「赏罚分明」：小红书 AuditAgent 长程推理与跨场景泛化的后训练技术突破",
       "publisher": "小红书技术REDtech",
       "published": "2026-12-15"
+    },
+    {
+      "id": "seb73196459e3",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4OTc2MzczNg==&mid=2247496544&idx=1&sn=b2047c66838ad9dc81976aca9757724d",
+      "title": "长程 Agent 如何论功行赏？小红书 AllSpark 提出 PACT",
+      "publisher": "小红书技术REDtech",
+      "published": "2026-09-29"
     }
   ]
 }

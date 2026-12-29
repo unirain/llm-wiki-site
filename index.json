@@ -1,6 +1,6 @@
 {
   "schema": "wiki/index-v3",
-  "version": "3.0.25",
+  "version": "3.0.26",
   "pages": [
     {
       "slug": "check-evaluation",
@@ -16,10 +16,10 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 30,
+      "sources_count": 33,
       "html": "index.html#check-evaluation",
       "json": "topics/check-evaluation.json",
-      "added": 0,
+      "added": 6,
       "corrected": 0,
       "revised": 0
     },
@@ -208,12 +208,12 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 32,
+      "sources_count": 33,
       "html": "index.html#agent-task-isolation",
       "json": "topics/agent-task-isolation.json",
-      "added": 0,
+      "added": 2,
       "corrected": 0,
-      "revised": 0
+      "revised": 1
     },
     {
       "slug": "happyshrimp-local-editing",
@@ -285,9 +285,9 @@
       "sources_count": 8,
       "html": "index.html#metric-source-routing",
       "json": "topics/metric-source-routing.json",
-      "added": 2,
+      "added": 0,
       "corrected": 0,
-      "revised": 1
+      "revised": 0
     },
     {
       "slug": "live-compact",
@@ -355,12 +355,12 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 8,
+      "sources_count": 9,
       "html": "index.html#agent-interruption-recovery",
       "json": "topics/agent-interruption-recovery.json",
-      "added": 0,
+      "added": 2,
       "corrected": 0,
-      "revised": 0
+      "revised": 1
     },
     {
       "slug": "systop-recorded-performance",
@@ -393,12 +393,12 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 3,
+      "sources_count": 4,
       "html": "index.html#auditagent-process-credit",
       "json": "topics/auditagent-process-credit.json",
-      "added": 2,
+      "added": 4,
       "corrected": 0,
-      "revised": 1
+      "revised": 0
     },
     {
       "slug": "orca-local-assistant",
@@ -581,10 +581,10 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 14,
+      "sources_count": 15,
       "html": "index.html#agent-knowledge-maintenance",
       "json": "topics/agent-knowledge-maintenance.json",
-      "added": 0,
+      "added": 2,
       "corrected": 0,
       "revised": 0
     },
@@ -1014,9 +1014,9 @@
       "sources_count": 4,
       "html": "index.html#cubesandbox-snapshot-storage",
       "json": "topics/cubesandbox-snapshot-storage.json",
-      "added": 2,
+      "added": 0,
       "corrected": 0,
-      "revised": 1
+      "revised": 0
     },
     {
       "slug": "sparsegear-pooling",
@@ -1179,7 +1179,7 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 3,
+      "sources_count": 4,
       "html": "index.html#prompt-example-regression",
       "json": "topics/prompt-example-regression.json",
       "added": 2,
@@ -1252,11 +1252,11 @@
         "inference"
       ],
       "lifecycle": "draft",
-      "tier": "supporting",
-      "sources_count": 2,
+      "tier": "core",
+      "sources_count": 3,
       "html": "index.html#transformer-causal-mask",
       "json": "topics/transformer-causal-mask.json",
-      "added": 3,
+      "added": 2,
       "corrected": 0,
       "revised": 0
     },
@@ -1298,19 +1298,19 @@
     },
     {
       "slug": "mcp-host-tool-selection",
-      "title": "MCP 文档搜索示例中，模型和宿主各自做什么？",
-      "summary": "宿主把工具列表转换为模型可用的函数定义，模型选定工具后由宿主发起调用。",
-      "category": "reference",
+      "title": "MCP 调用中谁选工具，谁执行，谁决定后端？",
+      "summary": "模型可选择工具，宿主负责发起调用。接入多个后端时，还要核对后端由谁选择、会话内是否允许切换。",
+      "category": "topic",
       "tags": [
         "tooling",
         "agent-harness"
       ],
       "lifecycle": "draft",
-      "tier": "peripheral",
-      "sources_count": 1,
+      "tier": "supporting",
+      "sources_count": 2,
       "html": "index.html#mcp-host-tool-selection",
       "json": "topics/mcp-host-tool-selection.json",
-      "added": 0,
+      "added": 3,
       "corrected": 0,
       "revised": 0
     },
@@ -1346,7 +1346,7 @@
       "sources_count": 1,
       "html": "index.html#tgr-slate-prediction",
       "json": "topics/tgr-slate-prediction.json",
-      "added": 2,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -1364,7 +1364,7 @@
       "sources_count": 2,
       "html": "index.html#coding-delivery-time",
       "json": "topics/coding-delivery-time.json",
-      "added": 5,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -1382,7 +1382,7 @@
       "sources_count": 1,
       "html": "index.html#vela-behavior-supervision",
       "json": "topics/vela-behavior-supervision.json",
-      "added": 2,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -1399,7 +1399,25 @@
       "sources_count": 1,
       "html": "index.html#gezao-project-learning",
       "json": "topics/gezao-project-learning.json",
-      "added": 2,
+      "added": 0,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "red-ohc-read-throughput",
+      "title": "RED OHC 的读路径如何设计，吞吐倍数以什么为基线？",
+      "summary": "小红书的稳态读取省去互斥锁。比较吞吐时要同时注明线程数、读写比例和两套缓存的淘汰策略。",
+      "category": "reference",
+      "tags": [
+        "systems",
+        "benchmarks"
+      ],
+      "lifecycle": "draft",
+      "tier": "peripheral",
+      "sources_count": 1,
+      "html": "index.html#red-ohc-read-throughput",
+      "json": "topics/red-ohc-read-throughput.json",
+      "added": 3,
       "corrected": 0,
       "revised": 0
     }

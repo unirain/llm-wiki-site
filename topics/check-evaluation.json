@@ -1,10 +1,10 @@
 {
-  "version": "3.0.25",
+  "version": "3.0.26",
   "page": {
     "slug": "check-evaluation",
     "title": "分数变好之前，怎样确认评估流程可信？",
     "summary": "先用已知条件检验评估流程，再用独立证据或未见样本比较版本。用开发错例选优时，另查原先正确的任务是否退化。",
-    "scope": "涵盖训练调试、事故回放、代码与界面验收、技能路由、图像质检、智能体评测、代理性能及 RedKV 历史实验。2026 年秋冬案例还涉及经营取数、图片轻量化、候选筛查、满意度消融、代码审查、插件回归、Harbor 判分与输入法打标。补充小红书推荐回放和淘宝购物助手购后评测。",
+    "scope": "涵盖训练调试、事故回放、代码与界面验收、技能路由、图像质检、智能体评测、代理性能及 RedKV 历史实验。2026 年秋冬案例还涉及经营取数、图片轻量化、候选筛查、满意度消融、代码审查、插件回归、Harbor 判分与输入法打标。补充小红书推荐回放和淘宝购物助手购后评测。另含快速需求验收、操作顺序和形式化命题核对。",
     "category": "topic",
     "tags": [
       "evaluation",
@@ -16,9 +16,9 @@
     "lifecycle": "draft",
     "tier": "core",
     "open_questions": [
+      "在单测通过的改动中，执行记录能检出多少先改动后备份的违规操作？",
       "同一批购后请求固定输入重评后，哪些人机分歧来自解析错误，哪些来自评分规则？",
-      "把相同数量的暂存文件与项目文件分别交给插件时，误拦截率和漏拦截率各是多少？",
-      "将结构不合规的输出计入端到端失败后，经营分析取数助手在未见真实提问上的完整回答正确率是多少？"
+      "把相同数量的暂存文件与项目文件分别交给插件时，误拦截率和漏拦截率各是多少？"
     ],
     "visibility": "public",
     "claims": [
@@ -864,6 +864,76 @@
             "locator": "失败归因，数据层问题段"
           }
         ]
+      },
+      {
+        "id": "check-evaluation-66",
+        "kind": "fact",
+        "text": "沈淦在 2026 年 10 月分享中，把接到需求后三天内能上线的工作归为快速需求。",
+        "evidence": [
+          {
+            "source": "sec0847cd8a02",
+            "locator": "第2.4节，快速需求的定义，正文第84行"
+          }
+        ]
+      },
+      {
+        "id": "check-evaluation-67",
+        "kind": "fact",
+        "text": "该团队用工具检查交付内容和执行记录，再由人重跑智能体做过的单元测试。",
+        "evidence": [
+          {
+            "source": "sec0847cd8a02",
+            "locator": "第2.4节，后级验收，正文第96行"
+          }
+        ]
+      },
+      {
+        "id": "check-evaluation-68",
+        "kind": "fact",
+        "text": "腾讯云开发者 2026 年 10 月文章介绍了一种分工，由独立评估器操作界面、截图并按标准检查功能。",
+        "evidence": [
+          {
+            "source": "sea7bb9344166",
+            "locator": "误区六，评估器操作，正文第31行"
+          }
+        ]
+      },
+      {
+        "id": "check-evaluation-69",
+        "kind": "fact",
+        "text": "作者以智能体跳过指定备份步骤直接删除文件为例，说明验收还需核对操作顺序。",
+        "evidence": [
+          {
+            "source": "sea7bb9344166",
+            "locator": "误区七，操作顺序示例，正文第36行"
+          }
+        ]
+      },
+      {
+        "id": "check-evaluation-70",
+        "kind": "synthesis",
+        "text": "验收有操作顺序要求的代码任务时，可用单测复核功能，再按执行记录查找首次修改前的备份证据。单测通过本身无法回答备份发生在何时。",
+        "evidence": [
+          {
+            "source": "sec0847cd8a02",
+            "locator": "第2.4节，后级验收，正文第96行"
+          },
+          {
+            "source": "sea7bb9344166",
+            "locator": "误区七，操作顺序示例，正文第36行"
+          }
+        ]
+      },
+      {
+        "id": "check-evaluation-71",
+        "kind": "fact",
+        "text": "Datawhale 在 2026 年 11 月的 Lean 报道中指出，机器检查之外，形式化定义是否准确表达黎曼猜想仍需人工核对。",
+        "evidence": [
+          {
+            "source": "s0edf3c93e40b",
+            "locator": "文末，机器检查的范围，正文第22行"
+          }
+        ]
       }
     ],
     "links": [
@@ -958,6 +1028,13 @@
       "title": "淘宝AI购物助手在线评测落地实践",
       "publisher": "大淘宝技术",
       "published": "2026-10-12"
+    },
+    {
+      "id": "s0edf3c93e40b",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247730698&idx=1&sn=88d22e18b8bf3f02f7265e47ef51d4cf",
+      "title": "刚刚：黎曼猜想证明正式通过独立验证！",
+      "publisher": "Datawhale",
+      "published": "2026-11-29"
     },
     {
       "id": "s112a31aa2108",
@@ -1128,11 +1205,25 @@
       "published": "2026-12-03"
     },
     {
+      "id": "sea7bb9344166",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&mid=2247697854&idx=1&sn=e3712442caedb37e56364ab1a592c6c9",
+      "title": "换模型效果归零？一文扒透Harness落地11个坑",
+      "publisher": "腾讯云开发者",
+      "published": "2026-10-23"
+    },
+    {
       "id": "seaa95a74db38",
       "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247732038&idx=1&sn=25325af1413b80e33101426031639a83",
       "title": "推荐 6 个免费skill，让 AI 做的网页不再千篇一律！",
       "publisher": "Datawhale",
       "published": "2026-12-27"
+    },
+    {
+      "id": "sec0847cd8a02",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&mid=2247697948&idx=1&sn=e1a100be78c3b43413ee3e979e69fc72",
+      "title": "一个人+AI就是一个团队？拆开“个体团队”的黄金三件套",
+      "publisher": "腾讯云开发者",
+      "published": "2026-10-28"
     },
     {
       "id": "sefb5a032abe9",

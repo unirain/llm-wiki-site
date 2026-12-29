@@ -1,10 +1,10 @@
 {
-  "version": "3.0.25",
+  "version": "3.0.26",
   "page": {
     "slug": "agent-knowledge-maintenance",
     "title": "研发团队如何维护可跨会话与执行工具复用的知识？",
     "summary": "正式知识与临时会话分开维护。复核时固定证据版本，区分当前实现与已批准的目标设计。对现状知识还要定期回源检查。",
-    "scope": "涵盖 2026 年 11 至 12 月得物 Akashic、淘宝直播 LiveX Wiki 与数据知识编译、淘宝行业经营分析的生产 SQL 规则抽取、腾讯视频工作台和排障、淘天交易研发跨工具协作、Octop Memory 晋升审批及混合召回、个人记忆插件、持续任务反馈、架构图维护和跨项目记忆重构。另含 2026 年 9 月大淘宝商家财务团队的本体写回流程。",
+    "scope": "涵盖 2026 年 10 至 12 月得物 Akashic、淘宝直播 LiveX Wiki 与数据知识编译、淘宝行业经营分析的生产 SQL 规则抽取、腾讯视频工作台和排障、淘天交易研发跨工具协作、Octop Memory 晋升审批及混合召回、个人记忆插件和多端交接、持续任务反馈、架构图维护和跨项目记忆重构。另含 2026 年 9 月大淘宝商家财务团队的本体写回流程。",
     "category": "topic",
     "tags": [
       "agent-memory",
@@ -14,9 +14,9 @@
     "lifecycle": "draft",
     "tier": "core",
     "open_questions": [
+      "切换设备后，仅凭近期记录能找回多少未决事项，哪些还需重读原始材料？",
       "缺失材料或口径冲突的回归用例能拦下多少不适合写入长期知识的规则？",
-      "将目标设计中尚未实现的部分显式标出后，智能体把计划功能当作现有能力的次数如何变化？",
-      "保持工单不变时，生产 SQL 改写后多少已有规则可以自动对齐，多少需要人工确认？"
+      "将目标设计中尚未实现的部分显式标出后，智能体把计划功能当作现有能力的次数如何变化？"
     ],
     "visibility": "public",
     "claims": [
@@ -383,6 +383,28 @@
             "locator": "知识写回，候选评审，正文第102行"
           }
         ]
+      },
+      {
+        "id": "agent-knowledge-maintenance-29",
+        "kind": "fact",
+        "text": "腾讯技术工程的个人实践中，两个助手共用资料仓库时仍各自保有会话。",
+        "evidence": [
+          {
+            "source": "s2b7630c6bb9d",
+            "locator": "多设备协作，会话边界，正文第37行"
+          }
+        ]
+      },
+      {
+        "id": "agent-knowledge-maintenance-30",
+        "kind": "fact",
+        "text": "作者为交接记录近期动作、变化和未决事项，接手者可据此回查笔记与原始材料。",
+        "evidence": [
+          {
+            "source": "s2b7630c6bb9d",
+            "locator": "多设备协作，近期记录，正文第38行"
+          }
+        ]
       }
     ],
     "links": [
@@ -416,6 +438,13 @@
       "title": "改变世界前先认识世界 : Ontology 决策结构化实践",
       "publisher": "大淘宝技术",
       "published": "2026-09-28"
+    },
+    {
+      "id": "s2b7630c6bb9d",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649804831&idx=1&sn=bcfae266ff83331edd3f2a72643592d3",
+      "title": "你的Personal Agent 如何真正跑起来？Agent实战指南",
+      "publisher": "腾讯技术工程",
+      "published": "2026-10-26"
     },
     {
       "id": "s36ab3a71cf50",

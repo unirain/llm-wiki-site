@@ -1,10 +1,10 @@
 {
-  "version": "3.0.25",
+  "version": "3.0.26",
   "page": {
     "slug": "agent-task-isolation",
     "title": "何时拆分智能体任务，怎样限制子任务的上下文与权限？",
     "summary": "拆分任务时同时划定上下文和权限。交接时区分能读到的讨论、可发送的提醒和已获委托的操作，并在业务系统核验执行条件。",
-    "scope": "涵盖多智能体分工、只读评审、前端交付、中间件巡检、DeepSeek Harness、文件整理、迁移和无人值守委托。2026 年秋季案例包括需求管理、腾讯个人智能体、消息分流与 LoopForge、天猫、支付宝、小红书数据库助理、Octop、Datawhale 教学、马来西亚黑客松、Siri 外发授权、Antigravity Swarm 和腾讯 Siboot。另含阿里技术十月综述中的个人委托建议。",
+    "scope": "涵盖多智能体分工、只读评审、前端交付、中间件巡检、DeepSeek Harness、文件整理、迁移和无人值守委托。2026 年秋季案例包括需求管理、腾讯个人智能体、消息分流与 LoopForge、天猫、支付宝、小红书数据库助理、Octop、Datawhale 教学、马来西亚黑客松、Siri 和 Grok Bot 外发授权、Antigravity Swarm 和腾讯 Siboot。含个人委托建议。",
     "category": "topic",
     "tags": [
       "agent-harness",
@@ -14,9 +14,9 @@
     "lifecycle": "draft",
     "tier": "core",
     "open_questions": [
+      "开启独立邮箱后，社媒助手面对代发请求时能否继续遵守只读规则？",
       "同一项个人委托中，哪些操作即使取得批准仍须由人亲自执行？",
-      "多个话题并行时，按话题隔离和按序号增量读取分别会漏掉哪些跨话题依赖？",
-      "已有人联系负责人时，加入接手状态检查会减少多少重复提醒，又会漏掉多少必要跟进？"
+      "多个话题并行时，按话题隔离和按序号增量读取分别会漏掉哪些跨话题依赖？"
     ],
     "visibility": "public",
     "claims": [
@@ -587,7 +587,7 @@
       {
         "id": "agent-task-isolation-45",
         "kind": "synthesis",
-        "text": "审查外发权限时，可分别检查功能是否开通和具体操作是否获准。Siri 集成说明区分开通与发送材料，Lembur 的审批则针对发布或联系供应商等动作。",
+        "text": "审查外发权限时，分别核对可用渠道、逐次审批和明确禁止的动作。Siri 集成说明区分功能开通和材料发送，Lembur 对发布或联系供应商设置审批，Lauren Tan 则把公开发帖保留给本人。",
         "evidence": [
           {
             "source": "sdc935cde2db4",
@@ -600,6 +600,14 @@
           {
             "source": "s3eb0da937a88",
             "locator": "第02节，学生经营项目 Lembur，正文第21行"
+          },
+          {
+            "source": "scd4d17127dc0",
+            "locator": "功能介绍，独立邮箱，正文第10行"
+          },
+          {
+            "source": "scd4d17127dc0",
+            "locator": "第三节，社媒助手规则，正文第56行"
           }
         ]
       },
@@ -726,6 +734,28 @@
           {
             "source": "sc1381b696da2",
             "locator": "需求流转优化实践，执行授权段"
+          }
+        ]
+      },
+      {
+        "id": "agent-task-isolation-56",
+        "kind": "fact",
+        "text": "据 Datawhale 2026 年 11 月的介绍，Grok Bot 可用自己的邮箱注册服务或联系商家。",
+        "evidence": [
+          {
+            "source": "scd4d17127dc0",
+            "locator": "功能介绍，独立邮箱，正文第10行"
+          }
+        ]
+      },
+      {
+        "id": "agent-task-isolation-57",
+        "kind": "fact",
+        "text": "在 Lauren Tan 的社媒监测案例中，她明确禁止助手代为公开发帖。",
+        "evidence": [
+          {
+            "source": "scd4d17127dc0",
+            "locator": "第三节，社媒助手规则，正文第56行"
           }
         ]
       }
@@ -909,6 +939,13 @@
       "title": "小红书推荐系统潮汐计算 Agent：让闲置算力持续创造业务价值",
       "publisher": "小红书技术REDtech",
       "published": "2026-12-22"
+    },
+    {
+      "id": "scd4d17127dc0",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247730684&idx=1&sn=592128a596b371c818f6a81686262be0",
+      "title": "整理了最新Grok Bot的全网爆火用法！",
+      "publisher": "Datawhale",
+      "published": "2026-11-27"
     },
     {
       "id": "sd1f35347d7fb",

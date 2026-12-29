@@ -1,18 +1,19 @@
 {
-  "version": "3.0.25",
+  "version": "3.0.26",
   "page": {
     "slug": "mcp-host-tool-selection",
-    "title": "MCP 文档搜索示例中，模型和宿主各自做什么？",
-    "summary": "宿主把工具列表转换为模型可用的函数定义，模型选定工具后由宿主发起调用。",
-    "scope": "限于腾讯云开发者 2026 年 11 月教程的工具调用示例，不作为协议版本或强制字段的规范。",
-    "category": "reference",
+    "title": "MCP 调用中谁选工具，谁执行，谁决定后端？",
+    "summary": "模型可选择工具，宿主负责发起调用。接入多个后端时，还要核对后端由谁选择、会话内是否允许切换。",
+    "scope": "比较腾讯云开发者在 2026 年 10 月介绍的 REA 适配层与 11 月的 MCP 教程。会话绑定和结果字段仅限该案例。",
+    "category": "topic",
     "tags": [
       "tooling",
       "agent-harness"
     ],
     "lifecycle": "draft",
-    "tier": "peripheral",
+    "tier": "supporting",
     "open_questions": [
+      "同一会话中后端不可用时，宿主能否明确区分调用失败和正常空结果？",
       "当服务端撤回已列出的工具时，宿主会在何时刷新模型可见的工具清单？"
     ],
     "visibility": "public",
@@ -38,10 +39,55 @@
             "locator": "第一章，工具选定后的调用，正文第24个非空段"
           }
         ]
+      },
+      {
+        "id": "mcp-host-tool-selection-3",
+        "kind": "fact",
+        "text": "据文中介绍，REA 要求 MCP 调用结果说明发现、证据来源、置信程度及限制。",
+        "evidence": [
+          {
+            "source": "s73a0aecbc573",
+            "locator": "导语，工具返回信息，正文第5行"
+          }
+        ]
+      },
+      {
+        "id": "mcp-host-tool-selection-4",
+        "kind": "fact",
+        "text": "REA 由调用方选定会话使用的引擎，运行失败时保留原选择。",
+        "evidence": [
+          {
+            "source": "s73a0aecbc573",
+            "locator": "第4.1节，适配层，正文第52行"
+          }
+        ]
+      },
+      {
+        "id": "mcp-host-tool-selection-5",
+        "kind": "synthesis",
+        "text": "排查调用失败时可分开核对模型选中的工具和宿主发出的请求。若采用 REA 这类适配层，还要确认会话绑定的引擎，不能假设失败后已有其他引擎接手。",
+        "evidence": [
+          {
+            "source": "s4ba89c14214c",
+            "locator": "第一章，工具选定后的调用，正文第24个非空段"
+          },
+          {
+            "source": "s73a0aecbc573",
+            "locator": "第4.1节，适配层，正文第52行"
+          }
+        ]
       }
     ],
-    "links": [],
-    "related": []
+    "links": [
+      {
+        "to": "typed-agent-decisions",
+        "type": "related_to",
+        "reason": "两页都区分模型的选择和执行层实际允许的动作，本页具体讨论工具调用。"
+      }
+    ],
+    "related": [
+      "typed-agent-decisions"
+    ]
   },
   "sources": [
     {
@@ -50,6 +96,13 @@
       "title": "一文搞懂MCP开发",
       "publisher": "腾讯云开发者",
       "published": "2026-11-03"
+    },
+    {
+      "id": "s73a0aecbc573",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&mid=2247697904&idx=1&sn=d593ff48cba425ac128c5c665fdc5827",
+      "title": "33万star、超过Ghidra三倍：REA为什么一夜爆火",
+      "publisher": "腾讯云开发者",
+      "published": "2026-10-27"
     }
   ]
 }

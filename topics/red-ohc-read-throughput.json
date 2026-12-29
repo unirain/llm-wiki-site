@@ -1,0 +1,66 @@
+{
+  "version": "3.0.26",
+  "page": {
+    "slug": "red-ohc-read-throughput",
+    "title": "RED OHC 的读路径如何设计，吞吐倍数以什么为基线？",
+    "summary": "小红书的稳态读取省去互斥锁。比较吞吐时要同时注明线程数、读写比例和两套缓存的淘汰策略。",
+    "scope": "限于小红书 2026 年 10 月公布的 Java 堆外缓存基准。整套引擎的差异不能单独归因于读锁。",
+    "category": "reference",
+    "tags": [
+      "systems",
+      "benchmarks"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "两套引擎都采用相同淘汰策略时，32 线程纯读吞吐比是多少？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "red-ohc-read-throughput-1",
+        "kind": "fact",
+        "text": "小红书 RED OHC 允许多个线程并发查询，稳态下的读取无需取得互斥锁。",
+        "evidence": [
+          {
+            "source": "sd0c0c3fad793",
+            "locator": "第三节，读路径，正文第34行"
+          }
+        ]
+      },
+      {
+        "id": "red-ohc-read-throughput-2",
+        "kind": "fact",
+        "text": "五轮测试分别沿用 RED OHC 的 S3-FIFO 和 Cassandra OHC 的 LRU 淘汰策略。",
+        "evidence": [
+          {
+            "source": "sd0c0c3fad793",
+            "locator": "第五节，基准配置，正文第64行"
+          }
+        ]
+      },
+      {
+        "id": "red-ohc-read-throughput-3",
+        "kind": "fact",
+        "text": "以 Cassandra OHC 吞吐为分母，32 线程下 RED OHC 纯读为 3.38 倍，读写比为九比一时为 2.60 倍。",
+        "evidence": [
+          {
+            "source": "sd0c0c3fad793",
+            "locator": "开篇，缓存吞吐对照，正文第1行"
+          }
+        ]
+      }
+    ],
+    "links": [],
+    "related": []
+  },
+  "sources": [
+    {
+      "id": "sd0c0c3fad793",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4OTc2MzczNg==&mid=2247496567&idx=1&sn=707a1262ada97313ce809fadbed18c69",
+      "title": "RED OHC 开源：刷新 Java 堆外缓存 SOTA，多线程性能最高达基线 3.38 倍",
+      "publisher": "小红书技术REDtech",
+      "published": "2026-10-09"
+    }
+  ]
+}

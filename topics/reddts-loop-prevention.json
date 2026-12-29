@@ -1,5 +1,5 @@
 {
-  "version": "3.0.25",
+  "version": "3.0.26",
   "page": {
     "slug": "reddts-loop-prevention",
     "title": "RedDTS 如何识别跨区同步回环？",

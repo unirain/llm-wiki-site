@@ -1,5 +1,5 @@
 {
-  "version": "3.0.25",
+  "version": "3.0.26",
   "page": {
     "slug": "qwen-svg-multimodal-demo",
     "title": "Qwen-SVG 如何在同一文件中组织动作、字幕和声音？",

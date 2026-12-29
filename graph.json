@@ -1,5 +1,5 @@
 {
-  "version": "3.0.25",
+  "version": "3.0.26",
   "nodes": [
     {
       "id": "check-evaluation",
@@ -783,7 +783,7 @@
       "id": "transformer-causal-mask",
       "title": "因果掩码限制可见位置，为什么各行仍能并行？",
       "category": "concept",
-      "tier": "supporting",
+      "tier": "core",
       "lifecycle": "draft",
       "tags": [
         "architecture",
@@ -814,9 +814,9 @@
     },
     {
       "id": "mcp-host-tool-selection",
-      "title": "MCP 文档搜索示例中，模型和宿主各自做什么？",
-      "category": "reference",
-      "tier": "peripheral",
+      "title": "MCP 调用中谁选工具，谁执行，谁决定后端？",
+      "category": "topic",
+      "tier": "supporting",
       "lifecycle": "draft",
       "tags": [
         "tooling",
@@ -875,6 +875,17 @@
       "lifecycle": "draft",
       "tags": [
         "sdlc"
+      ]
+    },
+    {
+      "id": "red-ohc-read-throughput",
+      "title": "RED OHC 的读路径如何设计，吞吐倍数以什么为基线？",
+      "category": "reference",
+      "tier": "peripheral",
+      "lifecycle": "draft",
+      "tags": [
+        "systems",
+        "benchmarks"
       ]
     }
   ],
@@ -1168,6 +1179,12 @@
       "reason": "移动端案例将逐步决策与任务终态核验分开，终态验收沿用独立检查结果的做法。"
     },
     {
+      "from": "typed-agent-decisions",
+      "to": "mcp-host-tool-selection",
+      "type": "related_to",
+      "reason": "两页都区分模型的选择和执行层实际允许的动作，本页具体讨论工具调用。"
+    },
+    {
       "from": "persona-vector-bias",
       "to": "check-evaluation",
       "type": "related_to",
@@ -1286,6 +1303,12 @@
       "to": "deepseek-v4-local-compressed-attention",
       "type": "related_to",
       "reason": "分析解码器能访问的历史时，因果掩码限定时间方向，窗口和压缩机制进一步决定历史信息的表示方式。"
+    },
+    {
+      "from": "mcp-host-tool-selection",
+      "to": "typed-agent-decisions",
+      "type": "related_to",
+      "reason": "两页都区分模型的选择和执行层实际允许的动作，本页具体讨论工具调用。"
     },
     {
       "from": "coding-delivery-time",

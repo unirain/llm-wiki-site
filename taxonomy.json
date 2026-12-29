@@ -1,5 +1,5 @@
 {
-  "version": "3.0.25",
+  "version": "3.0.26",
   "tags": {
     "agent-harness": {
       "label": "Agent 工程脚手架",
@@ -71,7 +71,7 @@
     "benchmarks": {
       "label": "基准测试",
       "description": "公开评测集设计、消融对照与统计波动解读",
-      "count": 13,
+      "count": 14,
       "pages": [
         "ascend-decode-latency-tuning",
         "decorl-multi-image-consistency",
@@ -84,6 +84,7 @@
         "lifearena-preferences",
         "mnn-pocket-mobile-budget",
         "qwen4-35b-release-evidence",
+        "red-ohc-read-throughput",
         "storefront-weight-search",
         "vela-behavior-supervision"
       ]
@@ -277,7 +278,7 @@
     "systems": {
       "label": "底层系统与性能",
       "description": "延迟、吞吐、内存与基础设施优化",
-      "count": 25,
+      "count": 26,
       "pages": [
         "ascend-decode-latency-tuning",
         "cubesandbox-snapshot-storage",
@@ -292,6 +293,7 @@
         "model-cold-start-phase-timing",
         "nebula-distributed-pic",
         "protobuf-rpc-field-evolution",
+        "red-ohc-read-throughput",
         "reddb-wide-table-sharding",
         "reddts-loop-prevention",
         "redrsi-serve-validation",

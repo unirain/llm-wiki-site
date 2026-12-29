@@ -34,7 +34,8 @@
 - [智能体如何把用户消息与后台工具结果交给对应任务？](https://unirain.github.io/llm-wiki-site/topics/qwen-code-event-runtime.json) (topic, core) [agent-harness, architecture]: 先核对事件所属任务和订阅关系，再区分后台任务的启动通知与结果返回。
 - [沙箱恢复时，文件可访问和应用就绪如何区分？](https://unirain.github.io/llm-wiki-site/topics/cubesandbox-snapshot-storage.json) (topic, core) [systems, agent-harness]: 先明确快照保留哪些状态，再分别计量文件可访问和应用就绪。文件系统快照可用于冷启动，运行时状态需另查。
 - [怎样把提示词示例转成团队技能的回归用例？](https://unirain.github.io/llm-wiki-site/topics/prompt-example-regression.json) (topic, core) [prompting, evaluation, agent-harness]: 回归测试可分别改变任务输入和技能措辞。前者检验边界处理，后者逐题核对结果是否稳定。
-- [因果掩码限制可见位置，为什么各行仍能并行？](https://unirain.github.io/llm-wiki-site/topics/transformer-causal-mask.json) (concept, supporting) [architecture, inference]: 掩码排除未来位置。输入齐备时，同层较早位置的输出无需作为后续行的输入。
+- [因果掩码限制可见位置，为什么各行仍能并行？](https://unirain.github.io/llm-wiki-site/topics/transformer-causal-mask.json) (concept, core) [architecture, inference]: 掩码排除未来位置。输入齐备时，同层较早位置的输出无需作为后续行的输入。
+- [MCP 调用中谁选工具，谁执行，谁决定后端？](https://unirain.github.io/llm-wiki-site/topics/mcp-host-tool-selection.json) (topic, supporting) [tooling, agent-harness]: 模型可选择工具，宿主负责发起调用。接入多个后端时，还要核对后端由谁选择、会话内是否允许切换。
 - [怎样核算 AI 编程节省的交付时间？](https://unirain.github.io/llm-wiki-site/topics/coding-delivery-time.json) (topic, supporting) [sdlc, evaluation]: 按需求追踪澄清、编码、验证和返工，用独立用例守住验收标准，再比较总耗时与上线缺陷。
 
 ## Single-Source References
@@ -84,8 +85,8 @@
 - [世界杯转播如何兼顾实时增强与局部色彩保护？](https://unirain.github.io/llm-wiki-site/topics/football-video-enhancement.json) (reference) [systems, inference]: 小红书将直播和回放分开处理，按草坪、球衣和人脸分别调整色彩。
 - [如何理解 Anthropic 在 2026 年 11 月披露的预训练延期？](https://unirain.github.io/llm-wiki-site/topics/frontier-pretraining-delay.json) (reference) [training, safety]: 据 Datawhale 转述，延期针对下一代模型的预训练，小规模内部研究仍在继续。
 - [社区报平安项目如何处理登记识别和未读提醒？](https://unirain.github.io/llm-wiki-site/topics/community-check-in.json) (reference) [reliability, evaluation]: 邻里帮调整纸表和笔迹以便识别，易挂念在全天未读时提示家属联系。
-- [MCP 文档搜索示例中，模型和宿主各自做什么？](https://unirain.github.io/llm-wiki-site/topics/mcp-host-tool-selection.json) (reference) [tooling, agent-harness]: 宿主把工具列表转换为模型可用的函数定义，模型选定工具后由宿主发起调用。
 - [Datawhale 四足机器人仿真课如何接入视觉追球？](https://unirain.github.io/llm-wiki-site/topics/pupper-visual-tracking.json) (reference) [simulation, training]: 课程安排步态策略训练，最后把语言指令与相机视觉接入追球任务。
 - [腾讯 TGR 如何选择预测单位并评估整屏推荐？](https://unirain.github.io/llm-wiki-site/topics/tgr-slate-prediction.json) (reference) [architecture, evaluation]: 先区分生成单位，再按数据集与参数量读离线结果。HiGR 的同规模对照基线是 OneRec。
 - [Vela 如何利用用户行为训练模型？](https://unirain.github.io/llm-wiki-site/topics/vela-behavior-supervision.json) (reference) [training, benchmarks]: 从匿名化历史构造任务与回答轨迹，在用户理解基准上与同规模基座比较。
 - [格造社如何安排学生 AI 项目的阶段验收？](https://unirain.github.io/llm-wiki-site/topics/gezao-project-learning.json) (reference) [sdlc]: 校企导师共同指导项目，以学期内可运行的演示为阶段目标。
+- [RED OHC 的读路径如何设计，吞吐倍数以什么为基线？](https://unirain.github.io/llm-wiki-site/topics/red-ohc-read-throughput.json) (reference) [systems, benchmarks]: 小红书的稳态读取省去互斥锁。比较吞吐时要同时注明线程数、读写比例和两套缓存的淘汰策略。

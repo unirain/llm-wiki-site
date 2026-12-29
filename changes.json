@@ -1,5 +1,5 @@
 {
-  "version": "3.0.25",
+  "version": "3.0.26",
   "changes": [
     {
       "version": "1.0.0",
@@ -1511,79 +1511,79 @@
       "promoted": [
         "transformer-causal-mask"
       ]
+    },
+    {
+      "version": "3.0.26",
+      "date": "2026-12-29",
+      "event": "daily",
+      "sources": [
+        "sec0847cd8a02",
+        "sea7bb9344166",
+        "s0edf3c93e40b",
+        "sd0c0c3fad793",
+        "s47cb01f49a1a",
+        "s2b7630c6bb9d",
+        "s73a0aecbc573",
+        "s188460aa7754",
+        "scd4d17127dc0",
+        "sc2dafd7a2578",
+        "seb73196459e3"
+      ],
+      "pages": [
+        "agent-interruption-recovery",
+        "agent-knowledge-maintenance",
+        "agent-task-isolation",
+        "auditagent-process-credit",
+        "check-evaluation",
+        "mcp-host-tool-selection",
+        "prompt-example-regression",
+        "red-ohc-read-throughput",
+        "transformer-causal-mask"
+      ],
+      "created": [
+        "red-ohc-read-throughput"
+      ],
+      "claims": 26,
+      "claim_ids": [
+        "check-evaluation-66",
+        "check-evaluation-67",
+        "check-evaluation-68",
+        "check-evaluation-69",
+        "check-evaluation-70",
+        "check-evaluation-71",
+        "red-ohc-read-throughput-1",
+        "red-ohc-read-throughput-2",
+        "red-ohc-read-throughput-3",
+        "transformer-causal-mask-6",
+        "transformer-causal-mask-7",
+        "agent-knowledge-maintenance-29",
+        "agent-knowledge-maintenance-30",
+        "mcp-host-tool-selection-3",
+        "mcp-host-tool-selection-4",
+        "mcp-host-tool-selection-5",
+        "agent-interruption-recovery-15",
+        "agent-interruption-recovery-16",
+        "agent-task-isolation-56",
+        "agent-task-isolation-57",
+        "prompt-example-regression-8",
+        "prompt-example-regression-9",
+        "auditagent-process-credit-8",
+        "auditagent-process-credit-9",
+        "auditagent-process-credit-10",
+        "auditagent-process-credit-11"
+      ],
+      "corrected": [],
+      "revised": [
+        "agent-interruption-recovery-5",
+        "agent-task-isolation-45",
+        "prompt-example-regression-5"
+      ],
+      "promoted": [
+        "mcp-host-tool-selection"
+      ]
     }
   ],
   "corrections": [
-    {
-      "id": "redstore-ssd-data-placement",
-      "date": "2026-12-29",
-      "reason": "主题升级后更新标题"
-    },
-    {
-      "id": "redstore-ssd-data-placement",
-      "date": "2026-12-29",
-      "reason": "随增量证据重新编译summary"
-    },
-    {
-      "id": "redstore-ssd-data-placement",
-      "date": "2026-12-29",
-      "reason": "随增量证据重新编译scope"
-    },
-    {
-      "id": "agent-task-isolation-16",
-      "date": "2026-12-29",
-      "reason": "直播搜推迁移案例补充了有依赖的子任务如何按阶段放行。"
-    },
-    {
-      "id": "agent-task-isolation",
-      "date": "2026-12-29",
-      "reason": "随增量证据重新编译scope"
-    },
-    {
-      "id": "shadow-validation",
-      "date": "2026-12-29",
-      "reason": "随增量证据重新编译summary"
-    },
-    {
-      "id": "shadow-validation",
-      "date": "2026-12-29",
-      "reason": "随增量证据重新编译scope"
-    },
-    {
-      "id": "agent-task-isolation",
-      "date": "2026-12-29",
-      "reason": "随增量证据重新编译summary"
-    },
-    {
-      "id": "agent-task-isolation",
-      "date": "2026-12-29",
-      "reason": "随增量证据重新编译scope"
-    },
-    {
-      "id": "cubesandbox-snapshot-storage",
-      "date": "2026-12-29",
-      "reason": "获得多来源佐证，由单篇参考提升为综合页"
-    },
-    {
-      "id": "cubesandbox-snapshot-storage",
-      "date": "2026-12-29",
-      "reason": "主题升级后更新标题"
-    },
-    {
-      "id": "cubesandbox-snapshot-storage",
-      "date": "2026-12-29",
-      "reason": "随增量证据重新编译summary"
-    },
-    {
-      "id": "cubesandbox-snapshot-storage",
-      "date": "2026-12-29",
-      "reason": "随增量证据重新编译scope"
-    },
-    {
-      "id": "polygen-mesh-topology-release",
-      "date": "2026-12-29",
-      "reason": "获得多来源佐证，由单篇参考提升为综合页"
-    },
     {
       "id": "polygen-mesh-topology-release",
       "date": "2026-12-29",
@@ -1911,6 +1911,76 @@
     },
     {
       "id": "metric-source-routing",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "check-evaluation",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "transformer-causal-mask",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "agent-knowledge-maintenance",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "mcp-host-tool-selection",
+      "date": "2026-12-29",
+      "reason": "获得多来源佐证，由单篇参考提升为综合页"
+    },
+    {
+      "id": "mcp-host-tool-selection",
+      "date": "2026-12-29",
+      "reason": "主题升级后更新标题"
+    },
+    {
+      "id": "mcp-host-tool-selection",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译summary"
+    },
+    {
+      "id": "mcp-host-tool-selection",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "agent-interruption-recovery-5",
+      "date": "2026-12-29",
+      "reason": "小红书的发布案例补充了至少一次执行下如何跟踪未确认动作。"
+    },
+    {
+      "id": "agent-interruption-recovery",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "agent-task-isolation-45",
+      "date": "2026-12-29",
+      "reason": "社媒案例补充了即使配有通信工具，某类动作也可始终由人负责的边界。"
+    },
+    {
+      "id": "agent-task-isolation",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "prompt-example-regression-5",
+      "date": "2026-12-29",
+      "reason": "将候选版本的选用条件与留出任务上的一致性、退化检查分开。"
+    },
+    {
+      "id": "prompt-example-regression",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "auditagent-process-credit",
       "date": "2026-12-29",
       "reason": "随增量证据重新编译scope"
     }

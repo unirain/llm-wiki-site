@@ -1,10 +1,10 @@
 {
-  "version": "3.0.25",
+  "version": "3.0.26",
   "page": {
     "slug": "prompt-example-regression",
     "title": "怎样把提示词示例转成团队技能的回归用例？",
     "summary": "回归测试可分别改变任务输入和技能措辞。前者检验边界处理，后者逐题核对结果是否稳定。",
-    "scope": "涵盖 2026 年 10 月阿里 CODA 对协同训练技能的评测及 11 月腾讯的提示建议与 WorkBuddy 策划模板。团队模板没有报告 CODA 测试结果。",
+    "scope": "涵盖 2026 年 10 月阿里 CODA 对协同训练技能的评测及 11 月腾讯的提示建议与 WorkBuddy 策划模板。团队模板没有报告 CODA 测试结果。补充阿里技术 2026 年 10 月综述中的 SkillOpt。",
     "category": "topic",
     "tags": [
       "prompting",
@@ -14,6 +14,7 @@
     "lifecycle": "draft",
     "tier": "core",
     "open_questions": [
+      "通过验证集筛选的技能版本，在留出任务上有多少原本成功的用例转为失败？",
       "固定输入与模型，对同一技能做多次同义改写后，原本成功的任务中有多少转为失败？",
       "固定规则和模型，在未见过的冲突用例上，加入边界示例后擅选口径的比例如何变化？"
     ],
@@ -66,7 +67,7 @@
       {
         "id": "prompt-example-regression-5",
         "kind": "synthesis",
-        "text": "设计团队技能回归时可做两组测试。一组保持技能不变，从正常材料派生缺件和口径冲突用例，留出部分检查流程选择。另一组固定任务，只改写技能措辞，按 CODA 逐题比对成败。两次都失败也算一致，因此还要单列成功率。",
+        "text": "技能回归可固定技能，改变输入以覆盖缺件和口径冲突，再固定任务，按 CODA 逐题比较改写前后的成败。对 SkillOpt 这类按验证集提分选出的版本，可另用留出任务统计成功率及由成功转为失败的题数，因为两次失败也会计入一致率。",
         "evidence": [
           {
             "source": "s830b2d087279",
@@ -83,6 +84,10 @@
           {
             "source": "sc53cf70b61a9",
             "locator": "第五节，一致率，正文第37行"
+          },
+          {
+            "source": "sc2dafd7a2578",
+            "locator": "第五节，SkillOpt 候选筛选，正文第73行"
           }
         ]
       },
@@ -105,6 +110,28 @@
           {
             "source": "sc53cf70b61a9",
             "locator": "第五节，一致率，正文第37行"
+          }
+        ]
+      },
+      {
+        "id": "prompt-example-regression-8",
+        "kind": "fact",
+        "text": "阿里技术综述介绍，SkillOpt 以每轮允许的编辑次数控制技能文本的改动幅度。",
+        "evidence": [
+          {
+            "source": "sc2dafd7a2578",
+            "locator": "第五节，SkillOpt 修改幅度，正文第72行"
+          }
+        ]
+      },
+      {
+        "id": "prompt-example-regression-9",
+        "kind": "fact",
+        "text": "SkillOpt 仅接纳验证分数提高的修改，同时保留失败编辑供后续参考。",
+        "evidence": [
+          {
+            "source": "sc2dafd7a2578",
+            "locator": "第五节，SkillOpt 候选筛选，正文第73行"
           }
         ]
       }
@@ -140,6 +167,13 @@
       "title": "为什么AI干得总是差点意思？教你怎么把需求一次说清楚",
       "publisher": "腾讯云开发者",
       "published": "2026-11-06"
+    },
+    {
+      "id": "sc2dafd7a2578",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247511873&idx=1&sn=8f45da7e2e5dc1513a6fb0ebc0490553",
+      "title": "深度解析 RSI：当 AI 开始实现自我迭代提升",
+      "publisher": "阿里技术",
+      "published": "2026-10-13"
     },
     {
       "id": "sc53cf70b61a9",
