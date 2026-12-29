@@ -1,10 +1,10 @@
 {
-  "version": "3.0.19",
+  "version": "3.0.20",
   "page": {
     "slug": "verify-outcome",
     "title": "修正了内部记录，怎样确认任务真的做得更好？",
     "summary": "先区分中间状态和任务终点。跨系统验收追踪最终记录及权限，交付验收还需覆盖用户实际使用条件。",
-    "scope": "覆盖记忆纠错、研发运维、训练泛化、模拟委托、夜间任务、无障碍，以及浏览器和移动端交互任务。含淘天 2026 年双11优惠预演、TaoDesign 设计验收及长期目标的广告投放前校验。 含腾讯 LoopForge 2026 年 11 月披露的自维护交付与待审队列限制。 含腾讯快跑平台的依赖分析交付验收。补充淘天 D2C 真机和腾讯智能文档前端验收。",
+    "scope": "覆盖记忆纠错、研发运维、训练泛化、模拟委托、夜间任务、无障碍，以及浏览器和移动端交互任务。含淘天 2026 年双11优惠预演、TaoDesign 设计验收及长期目标的广告投放前校验。含腾讯 LoopForge 自维护与待审限制。 含腾讯快跑平台的依赖分析交付验收。补充淘天 D2C 真机和腾讯智能文档前端验收。另含小红书 Lab1327 的用例取证与支付宝大促研发验收。",
     "category": "topic",
     "tags": [
       "evaluation",
@@ -16,7 +16,7 @@
     "tier": "core",
     "open_questions": [
       "在退款已发起但尚未入账的测试中，智能体有多少次提前报告到账？",
-      "在同一批界面变更中，状态断言、真机交互走查和静态截图分别发现多少独有问题？",
+      "同批界面用例中，待补证后有多少转为失败，静态截图漏掉了哪些问题？",
       "在 LoopForge 的同一批需求中，脚本检查通过后，人工验收又发现了哪些交付缺口？"
     ],
     "visibility": "public",
@@ -511,6 +511,54 @@
             "locator": "自己验收，自动化比稿五步，截图前断言段"
           }
         ]
+      },
+      {
+        "id": "verify-outcome-38",
+        "kind": "fact",
+        "text": "小红书 Lab1327 在 2026 年 10 月介绍，QE Agent 先读当前用例的前提、操作、预期和进度，需要时再查截图与日志。",
+        "evidence": [
+          {
+            "source": "sd8b6058e447e",
+            "locator": "第2.1节，用例读取，正文第13行"
+          }
+        ]
+      },
+      {
+        "id": "verify-outcome-39",
+        "kind": "fact",
+        "text": "QE Agent 将证据不足或相互矛盾的用例标为待补证，重新安排取证。只有证据充分且符合预期才判通过。",
+        "evidence": [
+          {
+            "source": "sd8b6058e447e",
+            "locator": "第3.3节，联合断言，正文第44行"
+          }
+        ]
+      },
+      {
+        "id": "verify-outcome-40",
+        "kind": "fact",
+        "text": "支付宝大促技术团队在 2026 年 11 月介绍，系统分析、代码和自测报告分别有进入下一阶段的条件。",
+        "evidence": [
+          {
+            "source": "s16fa1e8c9639",
+            "locator": "L2研发工作流，关键经验，正文第65行"
+          }
+        ]
+      },
+      {
+        "id": "verify-outcome-41",
+        "kind": "synthesis",
+        "text": "检查研发交付时可把证据是否齐全和谁负责放行分开记录。小红书的用例缺证时重新取证，腾讯 LoopForge 的关键节点则等待人工核对证据后决定是否放行。",
+        "evidence": [
+          {
+            "source": "sd8b6058e447e",
+            "locator": "第3.3节，联合断言，正文第44行"
+          },
+          {
+            "source": "s40c032ebaa84",
+            "locator": "第 3 部分，交付 SOP，脚本与人工关口段"
+          }
+        ]
       }
     ],
     "links": [
@@ -635,6 +683,13 @@
       "published": "2026-11-25"
     },
     {
+      "id": "s16fa1e8c9639",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247512420&idx=1&sn=9cbbdf991c3fb80c11592f078ad64f0b",
+      "title": "双11：当 AI 接管支付宝大促交付，模型之外还要建什么？",
+      "publisher": "阿里技术",
+      "published": "2026-11-05"
+    },
+    {
       "id": "s2978fdc299ac",
       "url": "https://mp.weixin.qq.com/s?__biz=MzAxNDEwNjk5OQ==&mid=2650547166&idx=1&sn=bde8139cdeb253d696b9aa289b06ac96",
       "title": "当设计经验开始自我进化：TaoDesign 的探索与实践",
@@ -710,6 +765,13 @@
       "title": "小红书推荐系统潮汐计算 Agent：让闲置算力持续创造业务价值",
       "publisher": "小红书技术REDtech",
       "published": "2026-12-22"
+    },
+    {
+      "id": "sd8b6058e447e",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4OTc2MzczNg==&mid=2247496927&idx=1&sn=5bdb6dfef74cdd8442eef924e7ad9c15",
+      "title": "QECon北京2026｜小红书创新产品的 AI Native 质量工程实践",
+      "publisher": "小红书技术REDtech",
+      "published": "2026-10-30"
     },
     {
       "id": "sdb66df6912cb",

@@ -1,5 +1,5 @@
 {
-  "version": "3.0.19",
+  "version": "3.0.20",
   "tags": {
     "agent-harness": {
       "label": "Agent 工程脚手架",
@@ -139,9 +139,10 @@
     "migration": {
       "label": "系统迁移",
       "description": "语言重写、服务迁移与兼容性回归验证",
-      "count": 3,
+      "count": 4,
       "pages": [
         "protobuf-rpc-field-evolution",
+        "reddts-loop-prevention",
         "redtech-storage-gateway-routing",
         "shadow-validation"
       ]
@@ -178,9 +179,10 @@
     "reliability": {
       "label": "稳定性与复现",
       "description": "非确定性系统的多次重试、pass@k / pass^k 与一致性保障",
-      "count": 4,
+      "count": 5,
       "pages": [
         "agent-interruption-recovery",
+        "reddts-loop-prevention",
         "redsql-hot-row-and-ddl",
         "repeat-success",
         "tidal-scheduling"
@@ -242,7 +244,7 @@
     "systems": {
       "label": "底层系统与性能",
       "description": "延迟、吞吐、内存与基础设施优化",
-      "count": 21,
+      "count": 22,
       "pages": [
         "ascend-decode-latency-tuning",
         "cubesandbox-snapshot-storage",
@@ -256,6 +258,7 @@
         "nebula-distributed-pic",
         "protobuf-rpc-field-evolution",
         "reddb-wide-table-sharding",
+        "reddts-loop-prevention",
         "redrsi-serve-validation",
         "redsql-hot-row-and-ddl",
         "redstore-ssd-data-placement",

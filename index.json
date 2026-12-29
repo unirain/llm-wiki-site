@@ -1,6 +1,6 @@
 {
   "schema": "wiki/index-v3",
-  "version": "3.0.19",
+  "version": "3.0.20",
   "pages": [
     {
       "slug": "check-evaluation",
@@ -16,12 +16,12 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 25,
+      "sources_count": 26,
       "html": "index.html#check-evaluation",
       "json": "topics/check-evaluation.json",
-      "added": 9,
+      "added": 2,
       "corrected": 0,
-      "revised": 1
+      "revised": 0
     },
     {
       "slug": "isolate-gain",
@@ -57,10 +57,10 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 21,
+      "sources_count": 23,
       "html": "index.html#verify-outcome",
       "json": "topics/verify-outcome.json",
-      "added": 0,
+      "added": 4,
       "corrected": 0,
       "revised": 0
     },
@@ -208,12 +208,12 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 19,
+      "sources_count": 25,
       "html": "index.html#agent-task-isolation",
       "json": "topics/agent-task-isolation.json",
-      "added": 7,
+      "added": 9,
       "corrected": 0,
-      "revised": 0
+      "revised": 1
     },
     {
       "slug": "happyshrimp-local-editing",
@@ -282,10 +282,10 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 5,
+      "sources_count": 6,
       "html": "index.html#metric-source-routing",
       "json": "topics/metric-source-routing.json",
-      "added": 0,
+      "added": 3,
       "corrected": 0,
       "revised": 0
     },
@@ -472,7 +472,7 @@
       "sources_count": 7,
       "html": "index.html#typed-agent-decisions",
       "json": "topics/typed-agent-decisions.json",
-      "added": 3,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -733,7 +733,7 @@
       "sources_count": 2,
       "html": "index.html#polygen-mesh-topology-release",
       "json": "topics/polygen-mesh-topology-release.json",
-      "added": 3,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -1010,13 +1010,13 @@
         "agent-harness"
       ],
       "lifecycle": "draft",
-      "tier": "supporting",
-      "sources_count": 2,
+      "tier": "core",
+      "sources_count": 3,
       "html": "index.html#cubesandbox-snapshot-storage",
       "json": "topics/cubesandbox-snapshot-storage.json",
-      "added": 4,
+      "added": 2,
       "corrected": 0,
-      "revised": 0
+      "revised": 1
     },
     {
       "slug": "sparsegear-pooling",
@@ -1033,7 +1033,26 @@
       "sources_count": 1,
       "html": "index.html#sparsegear-pooling",
       "json": "topics/sparsegear-pooling.json",
-      "added": 3,
+      "added": 0,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "reddts-loop-prevention",
+      "title": "RedDTS 如何识别跨区同步回环？",
+      "summary": "数据逐跳记录途经的逻辑分区。下一目标已在路径中时，RedDTS 丢弃该条回流数据。",
+      "category": "reference",
+      "tags": [
+        "migration",
+        "systems",
+        "reliability"
+      ],
+      "lifecycle": "draft",
+      "tier": "peripheral",
+      "sources_count": 1,
+      "html": "index.html#reddts-loop-prevention",
+      "json": "topics/reddts-loop-prevention.json",
+      "added": 2,
       "corrected": 0,
       "revised": 0
     }

@@ -1,5 +1,5 @@
 {
-  "version": "3.0.19",
+  "version": "3.0.20",
   "nodes": [
     {
       "id": "check-evaluation",
@@ -632,7 +632,7 @@
       "id": "cubesandbox-snapshot-storage",
       "title": "沙箱恢复时，文件可访问和应用就绪如何区分？",
       "category": "topic",
-      "tier": "supporting",
+      "tier": "core",
       "lifecycle": "draft",
       "tags": [
         "systems",
@@ -649,6 +649,18 @@
         "systems",
         "training",
         "architecture"
+      ]
+    },
+    {
+      "id": "reddts-loop-prevention",
+      "title": "RedDTS 如何识别跨区同步回环？",
+      "category": "reference",
+      "tier": "peripheral",
+      "lifecycle": "draft",
+      "tags": [
+        "migration",
+        "systems",
+        "reliability"
       ]
     }
   ],

@@ -1,10 +1,10 @@
 {
-  "version": "3.0.19",
+  "version": "3.0.20",
   "page": {
     "slug": "metric-source-routing",
     "title": "同一指标何时可以走多条取数路径？",
     "summary": "先确认指标口径并筛选能满足口径的物理路径。多条实时路径并存时持续对账，查询完成后保留可回放的执行证据。",
-    "scope": "涵盖大淘宝技术 2026 年 11 月的 Agent-SuperData 取数设计，以及同年 12 月的小红书交易数仓 DWA、淘宝闪购语义平台和罗盘 3.0。小红书的 DGMV 查询为虚构示例。 补充淘宝闪购 2026 年 11 月披露的本体检索架构和图遍历边界。",
+    "scope": "涵盖大淘宝技术 2026 年 11 月的 Agent-SuperData 取数设计，以及同年 12 月的小红书交易数仓 DWA、淘宝闪购语义平台和罗盘 3.0。小红书的 DGMV 查询为虚构示例。 补充淘宝闪购 2026 年 11 月披露的本体检索架构和图遍历边界。另含高德 2026 年 11 月提出的有无指标定义两种查数流程。",
     "category": "topic",
     "tags": [
       "architecture",
@@ -14,7 +14,7 @@
     "tier": "core",
     "open_questions": [
       "将同一业务指标固定到相同时间窗和分组维度后，不同粒度来源会在哪些迟到数据或去重场景下产生差异？",
-      "口径变更上线后，参考 SQL 与多条物理路径的筛选或聚合逻辑如何做一致性验证？",
+      "没有指标定义时生成的查询，经业务负责人复核后有多少需要重写筛选条件？",
       "两代本体检索并行时，同一指标的关系查询在哪些更新延迟条件下会返回不同的邻接结果？"
     ],
     "visibility": "public",
@@ -148,6 +148,43 @@
             "locator": "第三张表，读者问题与能力边界，图遍历行"
           }
         ]
+      },
+      {
+        "id": "metric-source-routing-11",
+        "kind": "fact",
+        "text": "高德团队在 2026 年 11 月提出，先从官方词典查找候选指标，再定位表和字段，生成并校验 SQL。",
+        "evidence": [
+          {
+            "source": "sd2aed70d8fae",
+            "locator": "第2.3节，指标查询主线，正文第92行"
+          }
+        ]
+      },
+      {
+        "id": "metric-source-routing-12",
+        "kind": "fact",
+        "text": "缺少指标定义时，高德建议先找能回答问题的表，读懂元数据后再生成 SQL，仍需经过校验。",
+        "evidence": [
+          {
+            "source": "sd2aed70d8fae",
+            "locator": "第2.3节，无定义支线，正文第93行"
+          }
+        ]
+      },
+      {
+        "id": "metric-source-routing-13",
+        "kind": "synthesis",
+        "text": "缺少指标定义时，可按高德的支线先生成候选查询。若要把它作为正式指标复用，可参照罗盘的职责划分，另请业务域负责人确认口径，单凭查询通过校验无法确认业务含义。",
+        "evidence": [
+          {
+            "source": "sd2aed70d8fae",
+            "locator": "第2.3节，无定义支线，正文第93行"
+          },
+          {
+            "source": "sd55e1d9041da",
+            "locator": "第 3.2 节，指标口径确认职责"
+          }
+        ]
       }
     ],
     "links": [
@@ -189,6 +226,13 @@
       "title": "AI时代的数据研发-Semantic（语义层）带来的工业革命",
       "publisher": "大淘宝技术",
       "published": "2026-11-27"
+    },
+    {
+      "id": "sd2aed70d8fae",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247512389&idx=1&sn=ce00de88385556da121f3cf2ebe8396b",
+      "title": "高德 Data Agent 实践：从业务问题到可信数据（上篇）",
+      "publisher": "阿里技术",
+      "published": "2026-11-04"
     },
     {
       "id": "sd55e1d9041da",

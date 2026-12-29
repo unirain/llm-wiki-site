@@ -1,10 +1,10 @@
 {
-  "version": "3.0.19",
+  "version": "3.0.20",
   "page": {
     "slug": "agent-task-isolation",
     "title": "何时拆分智能体任务，怎样限制子任务的上下文与权限？",
     "summary": "拆分任务时同时划定上下文和权限。交接时区分能读到的讨论、可发送的提醒和已获委托的操作，并在业务系统核验执行条件。",
-    "scope": "涵盖多智能体分工、只读评审、前端交付、中间件巡检、DeepSeek Harness、文件整理、迁移依赖与无人值守委托。2026 年秋季的协作案例包括需求管理、腾讯个人智能体、天猫数字员工与小红书数据库助理。",
+    "scope": "涵盖多智能体分工、只读评审、前端交付、中间件巡检、DeepSeek Harness、文件整理、迁移依赖与无人值守委托。2026 年秋季的协作案例包括需求管理、腾讯个人智能体、天猫数字员工与小红书数据库助理。另含天猫与支付宝的流程约束、腾讯 LoopForge 的智能代批、Octop 团队模式和 Datawhale 教学示例。",
     "category": "topic",
     "tags": [
       "agent-harness",
@@ -16,7 +16,7 @@
     "open_questions": [
       "在节点迁移中，按依赖划分并行任务后，计入交接、脚本检查和返工的总耗时如何变化？",
       "在相同交接记录上，补查最新排期后，误催办率和漏提醒率各是多少？",
-      "分别撤销代理白名单、用户权限或审批节点资格时，数据库助理是否在写入前停止？"
+      "在群聊中替换操作发起人或撤销流程节点资格，哪些写请求仍能通过？"
     ],
     "visibility": "public",
     "claims": [
@@ -405,11 +405,15 @@
       {
         "id": "agent-task-isolation-31",
         "kind": "synthesis",
-        "text": "跨岗位委托可分三步核验。先确定接手方能读取哪些讨论，再确认是否获准代办，最后由目标系统判断当前用户能否在该流程节点执行。",
+        "text": "跨岗位协作要分开核验信息与授权。天猫把各端改动汇入共同方案，具体代办仍需委托和确认。LoopForge 智能代批只认当前操作人的授权，群友发言不能代替。进入审批环节后，小红书数据库助理还由业务系统核验操作权限和流程节点。",
         "evidence": [
           {
-            "source": "s6518f3618891",
-            "locator": "意图传递，个人智能体回读讨论段"
+            "source": "sfcc3e456706b",
+            "locator": "听全场的日常，方案生成，正文第76行"
+          },
+          {
+            "source": "sf756fbf02ee7",
+            "locator": "多人共享对话，智能代批，正文第50行"
           },
           {
             "source": "sc1381b696da2",
@@ -418,6 +422,117 @@
           {
             "source": "sfa293f5cf6f7",
             "locator": "技术实践第3节，审批操作段"
+          }
+        ]
+      },
+      {
+        "id": "agent-task-isolation-32",
+        "kind": "fact",
+        "text": "支付宝大促研发流程将智能预审、约束条件和项目规范纳入必经检查。",
+        "evidence": [
+          {
+            "source": "s16fa1e8c9639",
+            "locator": "L2研发工作流，必选节点，正文第66行"
+          }
+        ]
+      },
+      {
+        "id": "agent-task-isolation-33",
+        "kind": "fact",
+        "text": "腾讯轻量云团队在 2026 年 11 月说明，LoopForge 的智能代批模式不接受群友替操作人授权。高风险或未获授权的操作交由人工确认。",
+        "evidence": [
+          {
+            "source": "sf756fbf02ee7",
+            "locator": "多人共享对话，智能代批，正文第50行"
+          }
+        ]
+      },
+      {
+        "id": "agent-task-isolation-34",
+        "kind": "fact",
+        "text": "天猫技术团队在 2026 年 10 月介绍，由主智能体识别需求类型，再选择子智能体、技能或工具。",
+        "evidence": [
+          {
+            "source": "s2a830a017812",
+            "locator": "交付架构，动态规划与流程约束，正文第12行"
+          }
+        ]
+      },
+      {
+        "id": "agent-task-isolation-35",
+        "kind": "fact",
+        "text": "天猫数字员工进入评审、测试和发布环节后，执行步骤受既定流程和检查条件约束。",
+        "evidence": [
+          {
+            "source": "s2a830a017812",
+            "locator": "交付架构，稳定环节，正文第12行"
+          }
+        ]
+      },
+      {
+        "id": "agent-task-isolation-36",
+        "kind": "fact",
+        "text": "Datawhale 在 2026 年 12 月介绍的教学示例用分镜、画面制作、接点审阅和配音等角色比较委派、交接与团队协作。",
+        "evidence": [
+          {
+            "source": "s816026342238",
+            "locator": "实战项目效果演示，第6章美食短片，正文第22行"
+          }
+        ]
+      },
+      {
+        "id": "agent-task-isolation-37",
+        "kind": "fact",
+        "text": "腾讯云 Octop 负责人在 2026 年 11 月介绍，团队模式为各专家分设工作目录、记忆与会话。",
+        "evidence": [
+          {
+            "source": "s37855b2774de",
+            "locator": "团队模式，专家隔离，正文第46行"
+          }
+        ]
+      },
+      {
+        "id": "agent-task-isolation-38",
+        "kind": "fact",
+        "text": "Octop 允许不同专家独立执行任务，分给同一专家的多项任务进入该专家的专用队列。",
+        "evidence": [
+          {
+            "source": "s37855b2774de",
+            "locator": "团队模式，任务分配，正文第50行"
+          }
+        ]
+      },
+      {
+        "id": "agent-task-isolation-39",
+        "kind": "fact",
+        "text": "天猫技术团队在 2026 年 10 月介绍，数字员工将需求背景、各端改动、涉及接口和待确认事项汇入同一份产品技术方案。",
+        "evidence": [
+          {
+            "source": "sfcc3e456706b",
+            "locator": "听全场的日常，方案生成，正文第76行"
+          }
+        ]
+      },
+      {
+        "id": "agent-task-isolation-40",
+        "kind": "synthesis",
+        "text": "对需求类型多变的研发任务，可分别定义任务选择和阶段放行。天猫按意图调度工具，在评审等稳定环节收紧流程。支付宝大促则为系统分析、代码和自测报告分别规定放行条件。",
+        "evidence": [
+          {
+            "source": "s2a830a017812",
+            "locator": "交付架构，动态规划与流程约束，正文第12行"
+          },
+          {
+            "source": "s2a830a017812",
+            "locator": "交付架构，稳定环节，正文第12行"
+          },
+          {
+            "source": "s16fa1e8c9639",
+            "locator": "L2研发工作流，关键经验，正文第65行"
+          },
+          {
+            "source": "s16fa1e8c9639",
+            "locator": "L2研发工作流，必选节点，正文第66行"
           }
         ]
       }
@@ -449,11 +564,32 @@
       "published": "2026-12-25"
     },
     {
+      "id": "s16fa1e8c9639",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247512420&idx=1&sn=9cbbdf991c3fb80c11592f078ad64f0b",
+      "title": "双11：当 AI 接管支付宝大促交付，模型之外还要建什么？",
+      "publisher": "阿里技术",
+      "published": "2026-11-05"
+    },
+    {
+      "id": "s2a830a017812",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzAxNDEwNjk5OQ==&mid=2650546608&idx=1&sn=cd648c4e0239dac99c2b47563e5f7b43",
+      "title": "天猫数字员工（实践篇）- 接管全链路：交付能力与技术拆解",
+      "publisher": "大淘宝技术",
+      "published": "2026-10-23"
+    },
+    {
       "id": "s30b5489137a6",
       "url": "https://mp.weixin.qq.com/s?__biz=MzkxNTE3ODU0NA==&mid=2247547547&idx=1&sn=29d59aedf6f185f365e2c214889fc01f",
       "title": "多 Agent 架构的三次反转：从中心调度到自驱协作｜得物技术",
       "publisher": "得物技术",
       "published": "2026-11-04"
+    },
+    {
+      "id": "s37855b2774de",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649808189&idx=1&sn=bde97fbc46f8cb2e118267dce763042c",
+      "title": "用 Super-agent 的理念，拆解 Octop 团队模式",
+      "publisher": "腾讯技术工程",
+      "published": "2026-11-16"
     },
     {
       "id": "s486a36912441",
@@ -482,6 +618,13 @@
       "title": "数字员工：有关AI Native新流水线的思考",
       "publisher": "大淘宝技术",
       "published": "2026-11-09"
+    },
+    {
+      "id": "s816026342238",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247731140&idx=1&sn=b0b3b0d8f5f00e44e21555494ed3882f",
+      "title": "全网爆火的Hello-Agents出续作了！从零做出智能体！",
+      "publisher": "Datawhale",
+      "published": "2026-12-06"
     },
     {
       "id": "s94d0fe775f6c",
@@ -554,6 +697,13 @@
       "published": "2026-12-02"
     },
     {
+      "id": "sf756fbf02ee7",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649808207&idx=1&sn=2e8dc64891bdc8488ea11e48c33711b4",
+      "title": "登上GitHub Trending｜腾讯开源 LoopForge",
+      "publisher": "腾讯技术工程",
+      "published": "2026-11-17"
+    },
+    {
       "id": "sf95d0a3aa160",
       "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247731266&idx=1&sn=462262d99f812a4899628c8b2e7c8d77",
       "title": "吴恩达开新课了！1小时上手 Agent Harness！",
@@ -566,6 +716,13 @@
       "title": "拆解小红书存储底座 02｜让 AI 成为团队的一员：存储数据库助理实践",
       "publisher": "小红书技术REDtech",
       "published": "2026-11-03"
+    },
+    {
+      "id": "sfcc3e456706b",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzAxNDEwNjk5OQ==&mid=2650546508&idx=1&sn=2b2b8c196cc45f7043b59d2c5c3ce81c",
+      "title": "天猫数字员工（协作篇）- 研发的暗物质与 AI Native 组织协作",
+      "publisher": "大淘宝技术",
+      "published": "2026-10-21"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "version": "3.0.19",
+  "version": "3.0.20",
   "page": {
     "slug": "redtao-graph-query-storage",
     "title": "RedTAO 如何分配多跳查询的执行状态与存储职责？",

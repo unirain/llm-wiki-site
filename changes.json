@@ -1,5 +1,5 @@
 {
-  "version": "3.0.19",
+  "version": "3.0.20",
   "changes": [
     {
       "version": "1.0.0",
@@ -1092,44 +1092,69 @@
         "cubesandbox-snapshot-storage",
         "polygen-mesh-topology-release"
       ]
+    },
+    {
+      "version": "3.0.20",
+      "date": "2026-12-29",
+      "event": "daily",
+      "sources": [
+        "sd8b6058e447e",
+        "s16fa1e8c9639",
+        "sf756fbf02ee7",
+        "s2a830a017812",
+        "s155ff46cd562",
+        "se1f17f35aa75",
+        "s816026342238",
+        "sd2aed70d8fae",
+        "s37855b2774de",
+        "sfcc3e456706b",
+        "s4af8d27ecf49"
+      ],
+      "pages": [
+        "agent-task-isolation",
+        "check-evaluation",
+        "cubesandbox-snapshot-storage",
+        "metric-source-routing",
+        "reddts-loop-prevention",
+        "verify-outcome"
+      ],
+      "created": [
+        "reddts-loop-prevention"
+      ],
+      "claims": 22,
+      "claim_ids": [
+        "verify-outcome-38",
+        "verify-outcome-39",
+        "verify-outcome-40",
+        "verify-outcome-41",
+        "agent-task-isolation-32",
+        "agent-task-isolation-33",
+        "agent-task-isolation-34",
+        "agent-task-isolation-35",
+        "agent-task-isolation-36",
+        "agent-task-isolation-37",
+        "agent-task-isolation-38",
+        "agent-task-isolation-39",
+        "agent-task-isolation-40",
+        "check-evaluation-54",
+        "check-evaluation-55",
+        "metric-source-routing-11",
+        "metric-source-routing-12",
+        "metric-source-routing-13",
+        "cubesandbox-snapshot-storage-7",
+        "cubesandbox-snapshot-storage-8",
+        "reddts-loop-prevention-1",
+        "reddts-loop-prevention-2"
+      ],
+      "corrected": [],
+      "revised": [
+        "agent-task-isolation-31",
+        "cubesandbox-snapshot-storage-6"
+      ],
+      "promoted": []
     }
   ],
   "corrections": [
-    {
-      "id": "desktop-agent-feedback",
-      "date": "2026-12-28",
-      "reason": "随增量证据重新编译scope"
-    },
-    {
-      "id": "agent-task-isolation-5",
-      "date": "2026-12-28",
-      "reason": "结合链式委托的设计建议，明确子任务授权范围与工具执行限制各自需要落实。"
-    },
-    {
-      "id": "agent-task-isolation",
-      "date": "2026-12-28",
-      "reason": "随增量证据重新编译scope"
-    },
-    {
-      "id": "agent-interruption-recovery",
-      "date": "2026-12-28",
-      "reason": "随增量证据重新编译scope"
-    },
-    {
-      "id": "verify-outcome-1",
-      "date": "2026-12-28",
-      "reason": "将可由程序判定的投放前约束纳入验收判断，保留各类任务的验收依据。"
-    },
-    {
-      "id": "verify-outcome",
-      "date": "2026-12-28",
-      "reason": "随增量证据重新编译scope"
-    },
-    {
-      "id": "agent-knowledge-maintenance-5",
-      "date": "2026-12-28",
-      "reason": "加入持续任务中识别候选规则的办法，保留确认与版本追溯两道维护环节。"
-    },
     {
       "id": "agent-knowledge-maintenance",
       "date": "2026-12-28",
@@ -1492,6 +1517,41 @@
     },
     {
       "id": "check-evaluation",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "verify-outcome",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "agent-task-isolation-31",
+      "date": "2026-12-29",
+      "reason": "群内共同方案说明参与者共享哪些信息，智能代批进一步限定谁可以授权。"
+    },
+    {
+      "id": "agent-task-isolation",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "check-evaluation",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "metric-source-routing",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "cubesandbox-snapshot-storage-6",
+      "date": "2026-12-29",
+      "reason": "同版发布说明补足完整快照的状态范围，便于区分恢复起点。"
+    },
+    {
+      "id": "cubesandbox-snapshot-storage",
       "date": "2026-12-29",
       "reason": "随增量证据重新编译scope"
     }

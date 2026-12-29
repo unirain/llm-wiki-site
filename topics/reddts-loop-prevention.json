@@ -1,0 +1,56 @@
+{
+  "version": "3.0.20",
+  "page": {
+    "slug": "reddts-loop-prevention",
+    "title": "RedDTS 如何识别跨区同步回环？",
+    "summary": "数据逐跳记录途经的逻辑分区。下一目标已在路径中时，RedDTS 丢弃该条回流数据。",
+    "scope": "限于小红书存储数据库团队 2026 年 10 月披露的 RedDTS 2.0 级联双向同步。单任务速率取自同城极限场景。",
+    "category": "reference",
+    "tags": [
+      "migration",
+      "systems",
+      "reliability"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "在三地级联中改变转发路径后，合法更新误丢和重复回写各有多少？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "reddts-loop-prevention-1",
+        "kind": "fact",
+        "text": "小红书 RedDTS 2.0 逐跳追加途经的逻辑分区，若目标分区已出现在路径中，就判为回环并丢弃该条数据。",
+        "evidence": [
+          {
+            "source": "se1f17f35aa75",
+            "locator": "第4.1节，血缘过滤，正文第37行"
+          }
+        ]
+      },
+      {
+        "id": "reddts-loop-prevention-2",
+        "kind": "fact",
+        "text": "团队报告的同城极限传输速率为单任务每秒 100 MB。",
+        "evidence": [
+          {
+            "source": "se1f17f35aa75",
+            "locator": "第3节，传输优化结果，正文第28行"
+          }
+        ]
+      }
+    ],
+    "links": [],
+    "related": []
+  },
+  "sources": [
+    {
+      "id": "se1f17f35aa75",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4OTc2MzczNg==&mid=2247496885&idx=1&sn=fcecfc62b3f876191ebaf931ace2ecc4",
+      "title": "拆解小红书存储底座 01｜多源数据传输总线 RedDTS 2.0",
+      "publisher": "小红书技术REDtech",
+      "published": "2026-10-29"
+    }
+  ]
+}

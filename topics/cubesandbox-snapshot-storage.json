@@ -1,20 +1,21 @@
 {
-  "version": "3.0.19",
+  "version": "3.0.20",
   "page": {
     "slug": "cubesandbox-snapshot-storage",
     "title": "沙箱恢复时，文件可访问和应用就绪如何区分？",
     "summary": "先明确快照保留哪些状态，再分别计量文件可访问和应用就绪。文件系统快照可用于冷启动，运行时状态需另查。",
-    "scope": "限于 2026 年 11 月的 CubeSandbox v0.8.0 模板与文件系统快照说明，以及腾讯 EROX 单工作区测试。地域数据只计挂载至可访问。",
+    "scope": "限于 2026 年 11 月的 CubeSandbox v0.8.0 模板与文件系统快照说明，以及腾讯 EROX 单工作区测试。地域数据只计挂载至可访问。同时区分 CubeSandbox 同节点重启和快照冷启动。",
     "category": "topic",
     "tags": [
       "systems",
       "agent-harness"
     ],
     "lifecycle": "draft",
-    "tier": "supporting",
+    "tier": "core",
     "open_questions": [
       "在同一模板和节点规模下，JuiceFS 共享模板和逐节点分发的首启尾延迟分别是多少？",
-      "在同一工作区和缓存状态下，从文件可访问到应用就绪还要多久？"
+      "在同一工作区和缓存状态下，从文件可访问到应用就绪还要多久？",
+      "服务故障后从同节点重启到应用可接收请求，耗时分布如何？"
     ],
     "visibility": "public",
     "claims": [
@@ -76,8 +77,12 @@
       {
         "id": "cubesandbox-snapshot-storage-6",
         "kind": "synthesis",
-        "text": "CubeSandbox 的文件系统快照能用于冷启动新沙箱。评测这类恢复时可沿用 EROX 的分段计时，单凭文件可访问的时间无法判断应用何时就绪。",
+        "text": "评估恢复先注明快照类型。CubeSandbox 的完整快照包括内存，只有文件系统的快照可用于冷启动。计时可沿用 EROX 的划分，分别记录工作区可访问和应用启动就绪，避免用挂载耗时代替完整恢复耗时。",
         "evidence": [
+          {
+            "source": "s4af8d27ecf49",
+            "locator": "第5节，快照内容，正文第15行"
+          },
           {
             "source": "s76dc89392d74",
             "locator": "第 5 节，仅文件系统快照，冷启动段"
@@ -89,6 +94,28 @@
           {
             "source": "sc7d8cee30eb9",
             "locator": "第7.3节，单个50 GB工作区挂载至已有文件可访问"
+          }
+        ]
+      },
+      {
+        "id": "cubesandbox-snapshot-storage-7",
+        "kind": "fact",
+        "text": "CubeSandbox v0.8.0 的 2026 年 11 月发布说明指出，完整快照同时保留文件系统和内存状态。",
+        "evidence": [
+          {
+            "source": "s4af8d27ecf49",
+            "locator": "第5节，快照内容，正文第15行"
+          }
+        ]
+      },
+      {
+        "id": "cubesandbox-snapshot-storage-8",
+        "kind": "fact",
+        "text": "CubeSandbox v0.8.0 可配置重启策略，在内部服务发生故障时由原节点自动重启沙箱。",
+        "evidence": [
+          {
+            "source": "s4af8d27ecf49",
+            "locator": "第4节，重启策略，正文第13行"
           }
         ]
       }
@@ -105,6 +132,13 @@
     ]
   },
   "sources": [
+    {
+      "id": "s4af8d27ecf49",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&mid=2247698212&idx=2&sn=5b1ca78bba0e6e182f19551689db60f5",
+      "title": "CubeSandbox v0.8.0 发布：跨机流动再进化，调度可定制，运行可观测",
+      "publisher": "腾讯云开发者",
+      "published": "2026-11-17"
+    },
     {
       "id": "s76dc89392d74",
       "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649808258&idx=2&sn=5ac2a5154f7b50cbda4ca96997130515",
