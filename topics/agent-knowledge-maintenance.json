@@ -1,10 +1,10 @@
 {
-  "version": "3.0.26",
+  "version": "3.0.27",
   "page": {
     "slug": "agent-knowledge-maintenance",
     "title": "研发团队如何维护可跨会话与执行工具复用的知识？",
     "summary": "正式知识与临时会话分开维护。复核时固定证据版本，区分当前实现与已批准的目标设计。对现状知识还要定期回源检查。",
-    "scope": "涵盖 2026 年 10 至 12 月得物 Akashic、淘宝直播 LiveX Wiki 与数据知识编译、淘宝行业经营分析的生产 SQL 规则抽取、腾讯视频工作台和排障、淘天交易研发跨工具协作、Octop Memory 晋升审批及混合召回、个人记忆插件和多端交接、持续任务反馈、架构图维护和跨项目记忆重构。另含 2026 年 9 月大淘宝商家财务团队的本体写回流程。",
+    "scope": "2026年10至12月得物 Akashic、淘宝直播 LiveX Wiki 与数据知识编译、淘宝行业经营分析的生产 SQL 规则抽取、腾讯视频工作台和排障、淘天交易研发跨工具协作、Octop Memory 晋升审批及混合召回、个人记忆插件和多端交接、持续任务反馈、架构图维护和跨项目记忆重构。9月含大淘宝财务本体写回。同期含阿里稳定性前端规范和绘图技能。",
     "category": "topic",
     "tags": [
       "agent-memory",
@@ -14,9 +14,9 @@
     "lifecycle": "draft",
     "tier": "core",
     "open_questions": [
+      "在不同技术栈复用前端规范时，按项目加载补充规则能减少多少误用？",
       "切换设备后，仅凭近期记录能找回多少未决事项，哪些还需重读原始材料？",
-      "缺失材料或口径冲突的回归用例能拦下多少不适合写入长期知识的规则？",
-      "将目标设计中尚未实现的部分显式标出后，智能体把计划功能当作现有能力的次数如何变化？"
+      "缺失材料或口径冲突的回归用例能拦下多少不适合写入长期知识的规则？"
     ],
     "visibility": "public",
     "claims": [
@@ -405,6 +405,43 @@
             "locator": "多设备协作，近期记录，正文第38行"
           }
         ]
+      },
+      {
+        "id": "agent-knowledge-maintenance-31",
+        "kind": "fact",
+        "text": "阿里稳定性前端团队在2026年9月复盘中说明，通用技能按任务需要加载国际化或项目专属规则。",
+        "evidence": [
+          {
+            "source": "saf8b356ce038",
+            "locator": "前端技能五维结构，补充能力，正文非空段第60段"
+          }
+        ]
+      },
+      {
+        "id": "agent-knowledge-maintenance-32",
+        "kind": "fact",
+        "text": "团队将绘图能力封装为技能，开发者可在 Qoder 或千问办公会话中生成标准的 drawio 文件。",
+        "evidence": [
+          {
+            "source": "saf8b356ce038",
+            "locator": "流程图助手，工具接入，正文非空段第195段"
+          }
+        ]
+      },
+      {
+        "id": "agent-knowledge-maintenance-33",
+        "kind": "synthesis",
+        "text": "跨项目维护前端知识时，可将得物按任务与实现分层的思路用于规则加载。通用层保留如何选择规范的说明，项目实现限制由对应项目维护，任务匹配后再读取。",
+        "evidence": [
+          {
+            "source": "saf8b356ce038",
+            "locator": "前端技能五维结构，补充能力，正文非空段第60段"
+          },
+          {
+            "source": "s8ca4cb1e9005",
+            "locator": "第三节，知识库结构，分层原则段"
+          }
+        ]
       }
     ],
     "links": [
@@ -480,6 +517,13 @@
       "title": "AI从Working、Coding到Oncall：腾讯视频如何让知识流动起来？",
       "publisher": "腾讯技术工程",
       "published": "2026-11-10"
+    },
+    {
+      "id": "saf8b356ce038",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247511817&idx=1&sn=5284ab741c2a5ccd9520c86e9261770d",
+      "title": "AI Native 回忆录：稳定性前端 S1 实践复盘",
+      "publisher": "阿里技术",
+      "published": "2026-09-29"
     },
     {
       "id": "sce3cd2f91dcb",

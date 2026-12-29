@@ -1,6 +1,6 @@
 {
   "schema": "wiki/index-v3",
-  "version": "3.0.26",
+  "version": "3.0.27",
   "pages": [
     {
       "slug": "check-evaluation",
@@ -16,10 +16,10 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 33,
+      "sources_count": 34,
       "html": "index.html#check-evaluation",
       "json": "topics/check-evaluation.json",
-      "added": 6,
+      "added": 2,
       "corrected": 0,
       "revised": 0
     },
@@ -211,9 +211,9 @@
       "sources_count": 33,
       "html": "index.html#agent-task-isolation",
       "json": "topics/agent-task-isolation.json",
-      "added": 2,
+      "added": 0,
       "corrected": 0,
-      "revised": 1
+      "revised": 0
     },
     {
       "slug": "happyshrimp-local-editing",
@@ -282,12 +282,12 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 8,
+      "sources_count": 9,
       "html": "index.html#metric-source-routing",
       "json": "topics/metric-source-routing.json",
-      "added": 0,
+      "added": 2,
       "corrected": 0,
-      "revised": 0
+      "revised": 1
     },
     {
       "slug": "live-compact",
@@ -358,9 +358,9 @@
       "sources_count": 9,
       "html": "index.html#agent-interruption-recovery",
       "json": "topics/agent-interruption-recovery.json",
-      "added": 2,
+      "added": 0,
       "corrected": 0,
-      "revised": 1
+      "revised": 0
     },
     {
       "slug": "systop-recorded-performance",
@@ -396,7 +396,7 @@
       "sources_count": 4,
       "html": "index.html#auditagent-process-credit",
       "json": "topics/auditagent-process-credit.json",
-      "added": 4,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -469,10 +469,10 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 8,
+      "sources_count": 10,
       "html": "index.html#typed-agent-decisions",
       "json": "topics/typed-agent-decisions.json",
-      "added": 0,
+      "added": 8,
       "corrected": 0,
       "revised": 0
     },
@@ -581,10 +581,10 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 15,
+      "sources_count": 16,
       "html": "index.html#agent-knowledge-maintenance",
       "json": "topics/agent-knowledge-maintenance.json",
-      "added": 2,
+      "added": 3,
       "corrected": 0,
       "revised": 0
     },
@@ -985,7 +985,7 @@
     {
       "slug": "qwen-code-event-runtime",
       "title": "智能体如何把用户消息与后台工具结果交给对应任务？",
-      "summary": "先核对事件所属任务和订阅关系，再区分后台任务的启动通知与结果返回。",
+      "summary": "异步消息要分别核对任务归属、事件类型和界面呈现。宿主收到插话后，桥接层漏传字段仍会使用户看不到消息。",
       "category": "topic",
       "tags": [
         "agent-harness",
@@ -993,12 +993,12 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 3,
+      "sources_count": 4,
       "html": "index.html#qwen-code-event-runtime",
       "json": "topics/qwen-code-event-runtime.json",
-      "added": 0,
+      "added": 2,
       "corrected": 0,
-      "revised": 0
+      "revised": 1
     },
     {
       "slug": "cubesandbox-snapshot-storage",
@@ -1182,9 +1182,9 @@
       "sources_count": 4,
       "html": "index.html#prompt-example-regression",
       "json": "topics/prompt-example-regression.json",
-      "added": 2,
+      "added": 0,
       "corrected": 0,
-      "revised": 1
+      "revised": 0
     },
     {
       "slug": "livestream-hat",
@@ -1256,7 +1256,7 @@
       "sources_count": 3,
       "html": "index.html#transformer-causal-mask",
       "json": "topics/transformer-causal-mask.json",
-      "added": 2,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -1310,7 +1310,7 @@
       "sources_count": 2,
       "html": "index.html#mcp-host-tool-selection",
       "json": "topics/mcp-host-tool-selection.json",
-      "added": 3,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -1417,7 +1417,61 @@
       "sources_count": 1,
       "html": "index.html#red-ohc-read-throughput",
       "json": "topics/red-ohc-read-throughput.json",
+      "added": 0,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "live-room-overload",
+      "title": "小红书世界杯直播如何在高峰期保护进房流程？",
+      "summary": "对进房请求做裁剪，对高频互动限流，长连接单条消息出错时隔离影响。",
+      "category": "reference",
+      "tags": [
+        "reliability",
+        "systems"
+      ],
+      "lifecycle": "draft",
+      "tier": "peripheral",
+      "sources_count": 1,
+      "html": "index.html#live-room-overload",
+      "json": "topics/live-room-overload.json",
       "added": 3,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "workrally-character-assets",
+      "title": "《龙舟》如何在不同分镜间复用角色声音和造型？",
+      "summary": "创作者把语音样本与角色一起保存，也把变形后的龙作为独立角色管理。",
+      "category": "reference",
+      "tags": [
+        "tooling"
+      ],
+      "lifecycle": "draft",
+      "tier": "peripheral",
+      "sources_count": 1,
+      "html": "index.html#workrally-character-assets",
+      "json": "topics/workrally-character-assets.json",
+      "added": 3,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "roboflywheel-recipe",
+      "title": "RoboFlywheel 如何追踪具身数据配方并安排验证？",
+      "summary": "把数据处理、训练权重和评测连在同一份记录中，替换其中的变量做对照。仿真承担前期检查，最终仍要上真机。",
+      "category": "reference",
+      "tags": [
+        "simulation",
+        "training",
+        "evaluation"
+      ],
+      "lifecycle": "draft",
+      "tier": "peripheral",
+      "sources_count": 1,
+      "html": "index.html#roboflywheel-recipe",
+      "json": "topics/roboflywheel-recipe.json",
+      "added": 2,
       "corrected": 0,
       "revised": 0
     }

@@ -31,7 +31,7 @@
 - [三维网格生成如何区分顶点位置、拓扑连接与面片统计？](https://unirain.github.io/llm-wiki-site/topics/polygen-mesh-topology-release.json) (topic, supporting) [evaluation, tooling]: TaoFlowForge 分阶段生成顶点和连接关系。PolyGen 的发布样例统计四边面比例，评价几何保真度还需另测位置误差。
 - [合成训练任务时，如何让环境、要求和验收标准一致？](https://unirain.github.io/llm-wiki-site/topics/three-d-code-factory-validation.json) (topic, core) [simulation, training, evaluation]: 先让任务与评分共享设计依据，再通过执行验证可达性。复查高分轨迹时还要检查是否绕过了预设挑战。
 - [RedStore 如何定位对象分片并安排 SSD 写入？](https://unirain.github.io/llm-wiki-site/topics/redstore-ssd-data-placement.json) (topic, supporting) [systems, architecture, evaluation]: 小红书将对象元数据、分片放置和节点内索引分层，用于逐级定位数据。团队在共用的 SSD 数据面另用剩余寿命分组控制稳态写放大。
-- [智能体如何把用户消息与后台工具结果交给对应任务？](https://unirain.github.io/llm-wiki-site/topics/qwen-code-event-runtime.json) (topic, core) [agent-harness, architecture]: 先核对事件所属任务和订阅关系，再区分后台任务的启动通知与结果返回。
+- [智能体如何把用户消息与后台工具结果交给对应任务？](https://unirain.github.io/llm-wiki-site/topics/qwen-code-event-runtime.json) (topic, core) [agent-harness, architecture]: 异步消息要分别核对任务归属、事件类型和界面呈现。宿主收到插话后，桥接层漏传字段仍会使用户看不到消息。
 - [沙箱恢复时，文件可访问和应用就绪如何区分？](https://unirain.github.io/llm-wiki-site/topics/cubesandbox-snapshot-storage.json) (topic, core) [systems, agent-harness]: 先明确快照保留哪些状态，再分别计量文件可访问和应用就绪。文件系统快照可用于冷启动，运行时状态需另查。
 - [怎样把提示词示例转成团队技能的回归用例？](https://unirain.github.io/llm-wiki-site/topics/prompt-example-regression.json) (topic, core) [prompting, evaluation, agent-harness]: 回归测试可分别改变任务输入和技能措辞。前者检验边界处理，后者逐题核对结果是否稳定。
 - [因果掩码限制可见位置，为什么各行仍能并行？](https://unirain.github.io/llm-wiki-site/topics/transformer-causal-mask.json) (concept, core) [architecture, inference]: 掩码排除未来位置。输入齐备时，同层较早位置的输出无需作为后续行的输入。
@@ -90,3 +90,6 @@
 - [Vela 如何利用用户行为训练模型？](https://unirain.github.io/llm-wiki-site/topics/vela-behavior-supervision.json) (reference) [training, benchmarks]: 从匿名化历史构造任务与回答轨迹，在用户理解基准上与同规模基座比较。
 - [格造社如何安排学生 AI 项目的阶段验收？](https://unirain.github.io/llm-wiki-site/topics/gezao-project-learning.json) (reference) [sdlc]: 校企导师共同指导项目，以学期内可运行的演示为阶段目标。
 - [RED OHC 的读路径如何设计，吞吐倍数以什么为基线？](https://unirain.github.io/llm-wiki-site/topics/red-ohc-read-throughput.json) (reference) [systems, benchmarks]: 小红书的稳态读取省去互斥锁。比较吞吐时要同时注明线程数、读写比例和两套缓存的淘汰策略。
+- [小红书世界杯直播如何在高峰期保护进房流程？](https://unirain.github.io/llm-wiki-site/topics/live-room-overload.json) (reference) [reliability, systems]: 对进房请求做裁剪，对高频互动限流，长连接单条消息出错时隔离影响。
+- [《龙舟》如何在不同分镜间复用角色声音和造型？](https://unirain.github.io/llm-wiki-site/topics/workrally-character-assets.json) (reference) [tooling]: 创作者把语音样本与角色一起保存，也把变形后的龙作为独立角色管理。
+- [RoboFlywheel 如何追踪具身数据配方并安排验证？](https://unirain.github.io/llm-wiki-site/topics/roboflywheel-recipe.json) (reference) [simulation, training, evaluation]: 把数据处理、训练权重和评测连在同一份记录中，替换其中的变量做对照。仿真承担前期检查，最终仍要上真机。

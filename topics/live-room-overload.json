@@ -1,0 +1,66 @@
+{
+  "version": "3.0.27",
+  "page": {
+    "slug": "live-room-overload",
+    "title": "小红书世界杯直播如何在高峰期保护进房流程？",
+    "summary": "对进房请求做裁剪，对高频互动限流，长连接单条消息出错时隔离影响。",
+    "scope": "限于小红书直播团队2026年9月对世界杯客户端保障的复盘，未分离各措施对成功率的贡献。",
+    "category": "reference",
+    "tags": [
+      "reliability",
+      "systems"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "同一峰值负载下，仅启用请求裁剪时的进房成功率与延迟怎样变化？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "live-room-overload-1",
+        "kind": "fact",
+        "text": "小红书直播团队为世界杯功能设置服务端控制、三端独立开关和核心接口限流，服务端调整对新进房用户生效。",
+        "evidence": [
+          {
+            "source": "s07da7514919d",
+            "locator": "稳定性，第一道防线，正文非空段第36段"
+          }
+        ]
+      },
+      {
+        "id": "live-room-overload-2",
+        "kind": "fact",
+        "text": "进房保护模式会减少非必要请求。高频评论触发限流后，客户端只在本地展示。",
+        "evidence": [
+          {
+            "source": "s07da7514919d",
+            "locator": "稳定性，第二道防线，正文非空段第37段"
+          }
+        ]
+      },
+      {
+        "id": "live-room-overload-3",
+        "kind": "fact",
+        "text": "团队隔离长连接中的异常消息，避免单条非法消息影响主流程。",
+        "evidence": [
+          {
+            "source": "s07da7514919d",
+            "locator": "稳定性，长连接保护，正文非空段第37段"
+          }
+        ]
+      }
+    ],
+    "links": [],
+    "related": []
+  },
+  "sources": [
+    {
+      "id": "s07da7514919d",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4OTc2MzczNg==&mid=2247496515&idx=1&sn=3262cf5c22fc2264cbe093b71387127a",
+      "title": "【世界杯专题02】直播的三套技术底座，如何实现 3 周交付 40+ 需求、千万级 PCU 零事故",
+      "publisher": "小红书技术REDtech",
+      "published": "2026-09-28"
+    }
+  ]
+}

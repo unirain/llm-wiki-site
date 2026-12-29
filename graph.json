@@ -1,5 +1,5 @@
 {
-  "version": "3.0.26",
+  "version": "3.0.27",
   "nodes": [
     {
       "id": "check-evaluation",
@@ -886,6 +886,39 @@
       "tags": [
         "systems",
         "benchmarks"
+      ]
+    },
+    {
+      "id": "live-room-overload",
+      "title": "小红书世界杯直播如何在高峰期保护进房流程？",
+      "category": "reference",
+      "tier": "peripheral",
+      "lifecycle": "draft",
+      "tags": [
+        "reliability",
+        "systems"
+      ]
+    },
+    {
+      "id": "workrally-character-assets",
+      "title": "《龙舟》如何在不同分镜间复用角色声音和造型？",
+      "category": "reference",
+      "tier": "peripheral",
+      "lifecycle": "draft",
+      "tags": [
+        "tooling"
+      ]
+    },
+    {
+      "id": "roboflywheel-recipe",
+      "title": "RoboFlywheel 如何追踪具身数据配方并安排验证？",
+      "category": "reference",
+      "tier": "peripheral",
+      "lifecycle": "draft",
+      "tags": [
+        "simulation",
+        "training",
+        "evaluation"
       ]
     }
   ],

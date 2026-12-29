@@ -1,10 +1,10 @@
 {
-  "version": "3.0.26",
+  "version": "3.0.27",
   "page": {
     "slug": "qwen-code-event-runtime",
     "title": "智能体如何把用户消息与后台工具结果交给对应任务？",
-    "summary": "先核对事件所属任务和订阅关系，再区分后台任务的启动通知与结果返回。",
-    "scope": "限于 2026 年 11 月 Qwen Code 1.0 预览说明和腾讯云开发者对 DeepSeek Harness 原型设计的解读，未比较两者的并发性能。",
+    "summary": "异步消息要分别核对任务归属、事件类型和界面呈现。宿主收到插话后，桥接层漏传字段仍会使用户看不到消息。",
+    "scope": "限于2026年11月的 Qwen Code 预览说明、Super-agent 原型解读及 Datawhale 的 Maeve 插话排障记录。未比较并发性能。",
     "category": "topic",
     "tags": [
       "agent-harness",
@@ -13,9 +13,9 @@
     "lifecycle": "draft",
     "tier": "core",
     "open_questions": [
+      "宿主已接收的插话中，有多少在桥接数据或界面渲染阶段丢失？",
       "多个执行者订阅同一话题后，取消其中一个订阅时，已经在途的消息会交给谁？",
-      "后台任务启动后若用户切换话题，迟到的工具结果是否仍会交给原任务？",
-      "同一任务收到乱序或重复的工具结果时，运行时如何核对事件归属并避免重复推进？"
+      "后台任务启动后若用户切换话题，迟到的工具结果是否仍会交给原任务？"
     ],
     "visibility": "public",
     "claims": [
@@ -66,8 +66,16 @@
       {
         "id": "qwen-code-event-runtime-5",
         "kind": "synthesis",
-        "text": "检查异步事件时，先按 Qwen Code 的设计核对目标任务。对于 Super-agent 原型，未订阅的新消息查路由判断，已订阅的消息查线程与执行者的对应关系。再确认交给任务的是后台启动通知还是实际结果。",
+        "text": "排查异步消息时，按 Qwen Code 的设计核对目标任务。在 Super-agent 原型中，未订阅的消息查路由，已订阅的查线程与执行者的对应关系，并区分启动通知和实际结果。若像 Maeve 一样宿主已收到插话而界面无显示，再核对桥接字段及渲染。",
         "evidence": [
+          {
+            "source": "s1942653153fb",
+            "locator": "老项目实测，宿主队列，正文非空段第32段"
+          },
+          {
+            "source": "s1942653153fb",
+            "locator": "老项目实测，桥接层定位，正文非空段第32段"
+          },
           {
             "source": "s3e0edcc0baec",
             "locator": "Qwen Code 1.0 章节，事件与任务段"
@@ -111,6 +119,28 @@
             "locator": "第四节第四小节，多对多订阅，正文第102行"
           }
         ]
+      },
+      {
+        "id": "qwen-code-event-runtime-8",
+        "kind": "fact",
+        "text": "Datawhale 2026年11月记录的 GLM-5.4 排查 Maeve 案例中，宿主已有插话队列，执行下一步前能读到消息。",
+        "evidence": [
+          {
+            "source": "s1942653153fb",
+            "locator": "老项目实测，宿主队列，正文非空段第32段"
+          }
+        ]
+      },
+      {
+        "id": "qwen-code-event-runtime-9",
+        "kind": "fact",
+        "text": "在该案例中，桥接层向 Flutter 传递轮次数据时遗漏了插话字段，导致界面没有显示消息。",
+        "evidence": [
+          {
+            "source": "s1942653153fb",
+            "locator": "老项目实测，桥接层定位，正文非空段第32段"
+          }
+        ]
       }
     ],
     "links": [
@@ -125,6 +155,13 @@
     ]
   },
   "sources": [
+    {
+      "id": "s1942653153fb",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247730550&idx=1&sn=ba44ed603cd4c870222ab2e63b466d10",
+      "title": "全新的Loop Transformer架构！GLM-5.4实测来了",
+      "publisher": "Datawhale",
+      "published": "2026-11-24"
+    },
     {
       "id": "s35f436d927fc",
       "url": "https://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&mid=2247698141&idx=1&sn=7934b5a33583a433f7e8a0c0099e8e9b",

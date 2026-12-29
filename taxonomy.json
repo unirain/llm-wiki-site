@@ -1,5 +1,5 @@
 {
-  "version": "3.0.26",
+  "version": "3.0.27",
   "tags": {
     "agent-harness": {
       "label": "Agent 工程脚手架",
@@ -102,7 +102,7 @@
     "evaluation": {
       "label": "评估与验证",
       "description": "模型、Agent 或系统的评估流程、指标设计与可信度检验",
-      "count": 28,
+      "count": 29,
       "pages": [
         "auditagent-process-credit",
         "check-evaluation",
@@ -121,6 +121,7 @@
         "redrsi-serve-validation",
         "redstore-ssd-data-placement",
         "repeat-success",
+        "roboflywheel-recipe",
         "scarf-simulation",
         "shadow-validation",
         "spear-search-rewriting",
@@ -208,10 +209,11 @@
     "reliability": {
       "label": "稳定性与复现",
       "description": "非确定性系统的多次重试、pass@k / pass^k 与一致性保障",
-      "count": 6,
+      "count": 7,
       "pages": [
         "agent-interruption-recovery",
         "community-check-in",
+        "live-room-overload",
         "reddts-loop-prevention",
         "redsql-hot-row-and-ddl",
         "repeat-success",
@@ -268,9 +270,10 @@
     "simulation": {
       "label": "物理与世界模拟",
       "description": "AI 驱动的物理模拟、动画生成与连续过程约束",
-      "count": 3,
+      "count": 4,
       "pages": [
         "pupper-visual-tracking",
+        "roboflywheel-recipe",
         "scarf-simulation",
         "three-d-code-factory-validation"
       ]
@@ -278,7 +281,7 @@
     "systems": {
       "label": "底层系统与性能",
       "description": "延迟、吞吐、内存与基础设施优化",
-      "count": 26,
+      "count": 27,
       "pages": [
         "ascend-decode-latency-tuning",
         "cubesandbox-snapshot-storage",
@@ -289,6 +292,7 @@
         "football-video-enhancement",
         "gcore-training-stack",
         "live-compact",
+        "live-room-overload",
         "mnn-pocket-mobile-budget",
         "model-cold-start-phase-timing",
         "nebula-distributed-pic",
@@ -311,19 +315,20 @@
     "tooling": {
       "label": "工具与协议",
       "description": "函数调用、外部接口、浏览器/终端工具集成",
-      "count": 5,
+      "count": 6,
       "pages": [
         "chinese-expression-audit",
         "desktop-agent-feedback",
         "happywan-reference-editing",
         "mcp-host-tool-selection",
-        "polygen-mesh-topology-release"
+        "polygen-mesh-topology-release",
+        "workrally-character-assets"
       ]
     },
     "training": {
       "label": "模型训练",
       "description": "神经网络训练调试、初始化检查、过拟合与正则化",
-      "count": 17,
+      "count": 18,
       "pages": [
         "auditagent-process-credit",
         "check-evaluation",
@@ -336,6 +341,7 @@
         "livestream-hat",
         "opensearcher-question-viability",
         "pupper-visual-tracking",
+        "roboflywheel-recipe",
         "simplehc-memory-access",
         "sparsegear-pooling",
         "spear-search-rewriting",

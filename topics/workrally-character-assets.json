@@ -1,0 +1,65 @@
+{
+  "version": "3.0.27",
+  "page": {
+    "slug": "workrally-character-assets",
+    "title": "《龙舟》如何在不同分镜间复用角色声音和造型？",
+    "summary": "创作者把语音样本与角色一起保存，也把变形后的龙作为独立角色管理。",
+    "scope": "限于腾讯技术工程2026年10月刊载的《龙舟》个人创作记录，生成数量不代表成片采用量。",
+    "category": "reference",
+    "tags": [
+      "tooling"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "同一角色跨镜头生成时，提供或省略音色参考会怎样影响盲听辨认率？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "workrally-character-assets-1",
+        "kind": "fact",
+        "text": "《龙舟》作者先生成角色说话的视频，再把声音导出为 WAV 存入 WorkRally 的角色库，供后续镜头参考。",
+        "evidence": [
+          {
+            "source": "s7b36f5cbccab",
+            "locator": "第四节，角色音色，正文非空段第58段"
+          }
+        ]
+      },
+      {
+        "id": "workrally-character-assets-2",
+        "kind": "fact",
+        "text": "为保持龙舟变形后的造型一致，作者把龙单独登记为角色。",
+        "evidence": [
+          {
+            "source": "s7b36f5cbccab",
+            "locator": "第四节，变形后角色，正文非空段第60段"
+          }
+        ]
+      },
+      {
+        "id": "workrally-character-assets-3",
+        "kind": "fact",
+        "text": "作者统计项目画布共生成788张图片和850段视频。",
+        "evidence": [
+          {
+            "source": "s7b36f5cbccab",
+            "locator": "分镜视频，画布统计，正文非空段第65段"
+          }
+        ]
+      }
+    ],
+    "links": [],
+    "related": []
+  },
+  "sources": [
+    {
+      "id": "s7b36f5cbccab",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649804711&idx=1&sn=1add203ae7aaa06235a346eb6ee940e2",
+      "title": "从0到1打造AI电影！基于WorkRally的创作实践",
+      "publisher": "腾讯技术工程",
+      "published": "2026-10-20"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "version": "3.0.26",
+  "version": "3.0.27",
   "changes": [
     {
       "version": "1.0.0",
@@ -1581,49 +1581,74 @@
       "promoted": [
         "mcp-host-tool-selection"
       ]
+    },
+    {
+      "version": "3.0.27",
+      "date": "2026-12-29",
+      "event": "daily",
+      "sources": [
+        "sa596bfd49cf9",
+        "s08f5c48c4129",
+        "sed342d6a26a6",
+        "s1942653153fb",
+        "saf8b356ce038",
+        "sa194c525c130",
+        "s07da7514919d",
+        "s7b36f5cbccab",
+        "s603bce5bfa33"
+      ],
+      "pages": [
+        "agent-knowledge-maintenance",
+        "check-evaluation",
+        "live-room-overload",
+        "metric-source-routing",
+        "qwen-code-event-runtime",
+        "roboflywheel-recipe",
+        "typed-agent-decisions",
+        "workrally-character-assets"
+      ],
+      "created": [
+        "live-room-overload",
+        "workrally-character-assets",
+        "roboflywheel-recipe"
+      ],
+      "claims": 25,
+      "claim_ids": [
+        "metric-source-routing-19",
+        "metric-source-routing-20",
+        "typed-agent-decisions-17",
+        "typed-agent-decisions-18",
+        "typed-agent-decisions-19",
+        "typed-agent-decisions-20",
+        "typed-agent-decisions-21",
+        "typed-agent-decisions-22",
+        "typed-agent-decisions-23",
+        "typed-agent-decisions-24",
+        "qwen-code-event-runtime-8",
+        "qwen-code-event-runtime-9",
+        "agent-knowledge-maintenance-31",
+        "agent-knowledge-maintenance-32",
+        "agent-knowledge-maintenance-33",
+        "check-evaluation-72",
+        "check-evaluation-73",
+        "live-room-overload-1",
+        "live-room-overload-2",
+        "live-room-overload-3",
+        "workrally-character-assets-1",
+        "workrally-character-assets-2",
+        "workrally-character-assets-3",
+        "roboflywheel-recipe-1",
+        "roboflywheel-recipe-2"
+      ],
+      "corrected": [],
+      "revised": [
+        "metric-source-routing-16",
+        "qwen-code-event-runtime-5"
+      ],
+      "promoted": []
     }
   ],
   "corrections": [
-    {
-      "id": "polygen-mesh-topology-release",
-      "date": "2026-12-29",
-      "reason": "主题升级后更新标题"
-    },
-    {
-      "id": "polygen-mesh-topology-release",
-      "date": "2026-12-29",
-      "reason": "随增量证据重新编译summary"
-    },
-    {
-      "id": "polygen-mesh-topology-release",
-      "date": "2026-12-29",
-      "reason": "随增量证据重新编译scope"
-    },
-    {
-      "id": "typed-agent-decisions",
-      "date": "2026-12-29",
-      "reason": "随增量证据重新编译scope"
-    },
-    {
-      "id": "check-evaluation-21",
-      "date": "2026-12-29",
-      "reason": "RRSI 补充了评分前检查改动文件的步骤。保留原有的入池、回归和交付验收边界。"
-    },
-    {
-      "id": "check-evaluation",
-      "date": "2026-12-29",
-      "reason": "随增量证据重新编译scope"
-    },
-    {
-      "id": "verify-outcome",
-      "date": "2026-12-29",
-      "reason": "随增量证据重新编译scope"
-    },
-    {
-      "id": "agent-task-isolation-31",
-      "date": "2026-12-29",
-      "reason": "群内共同方案说明参与者共享哪些信息，智能代批进一步限定谁可以授权。"
-    },
     {
       "id": "agent-task-isolation",
       "date": "2026-12-29",
@@ -1981,6 +2006,46 @@
     },
     {
       "id": "auditagent-process-credit",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "metric-source-routing-16",
+      "date": "2026-12-29",
+      "reason": "9月的实践补充了11月归因流程中口径歧义的处理及人工审阅职责。"
+    },
+    {
+      "id": "metric-source-routing",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "typed-agent-decisions",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "qwen-code-event-runtime-5",
+      "date": "2026-12-29",
+      "reason": "补充宿主接收成功但前端仍不可见的故障，避免仅据界面判断队列缺失。"
+    },
+    {
+      "id": "qwen-code-event-runtime",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译summary"
+    },
+    {
+      "id": "qwen-code-event-runtime",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "agent-knowledge-maintenance",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "check-evaluation",
       "date": "2026-12-29",
       "reason": "随增量证据重新编译scope"
     }

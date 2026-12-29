@@ -1,0 +1,56 @@
+{
+  "version": "3.0.27",
+  "page": {
+    "slug": "roboflywheel-recipe",
+    "title": "RoboFlywheel 如何追踪具身数据配方并安排验证？",
+    "summary": "把数据处理、训练权重和评测连在同一份记录中，替换其中的变量做对照。仿真承担前期检查，最终仍要上真机。",
+    "scope": "限于2026年9月阿里巴巴、清华大学和上海交通大学联合发布的方案，未据此推断真机成功率。",
+    "category": "reference",
+    "tags": [
+      "simulation",
+      "training",
+      "evaluation"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "只替换一个清洗算子时，仿真和真机上的任务成功率变化是否同向？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "roboflywheel-recipe-1",
+        "kind": "fact",
+        "text": "据阿里技术发布说明，RoboFlywheel 可按配方追踪原始数据、处理过程、训练、权重与评测结果，支持替换数据、算子或模型进行比较。",
+        "evidence": [
+          {
+            "source": "s603bce5bfa33",
+            "locator": "配方框架，对照实验，正文非空段第24段"
+          }
+        ]
+      },
+      {
+        "id": "roboflywheel-recipe-2",
+        "kind": "fact",
+        "text": "该方案用仿真提前暴露问题，最终验证仍需在真实机器人上进行。",
+        "evidence": [
+          {
+            "source": "s603bce5bfa33",
+            "locator": "仿真平台，验证边界，正文非空段第12段"
+          }
+        ]
+      }
+    ],
+    "links": [],
+    "related": []
+  },
+  "sources": [
+    {
+      "id": "s603bce5bfa33",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247511604&idx=2&sn=e86e3982aecd1e77775c6759f38c5a17",
+      "title": "实现高质量数据闭环，RoboFlywheel驱动具身智能自衍进",
+      "publisher": "阿里技术",
+      "published": "2026-09-28"
+    }
+  ]
+}

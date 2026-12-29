@@ -1,5 +1,5 @@
 {
-  "version": "3.0.26",
+  "version": "3.0.27",
   "page": {
     "slug": "mcp-host-tool-selection",
     "title": "MCP 调用中谁选工具，谁执行，谁决定后端？",
