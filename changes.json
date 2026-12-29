@@ -1,5 +1,5 @@
 {
-  "version": "3.0.37",
+  "version": "3.0.38",
   "changes": [
     {
       "version": "1.0.0",
@@ -2161,14 +2161,26 @@
       ],
       "revised": [],
       "promoted": []
+    },
+    {
+      "version": "3.0.38",
+      "date": "2026-12-30",
+      "event": "daily",
+      "sources": [],
+      "pages": [
+        "check-evaluation"
+      ],
+      "created": [],
+      "claims": 0,
+      "claim_ids": [],
+      "corrected": [
+        "check-evaluation-40"
+      ],
+      "revised": [],
+      "promoted": []
     }
   ],
   "corrections": [
-    {
-      "id": "mcp-host-tool-selection",
-      "date": "2026-12-29",
-      "reason": "随增量证据重新编译summary"
-    },
     {
       "id": "mcp-host-tool-selection",
       "date": "2026-12-29",
@@ -2564,6 +2576,12 @@
       "date": "2026-12-30",
       "source": "s1560f2b4869a",
       "reason": "原文第2.6节只排除强依赖，旧句要求任务相互独立，额外排除了存在弱依赖的任务。"
+    },
+    {
+      "id": "check-evaluation-40",
+      "date": "2026-12-30",
+      "source": "s95448a1b76b6",
+      "reason": "旧句把全量评测扩大到每个子候选。入池规则明确排除内容完全重复的版本，全量指进入评测的版本覆盖全部黄金用例。"
     }
   ]
 }

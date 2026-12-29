@@ -1,6 +1,6 @@
 {
   "schema": "wiki/index-v3",
-  "version": "3.0.37",
+  "version": "3.0.38",
   "pages": [
     {
       "slug": "check-evaluation",
@@ -20,7 +20,7 @@
       "html": "index.html#check-evaluation",
       "json": "topics/check-evaluation.json",
       "added": 0,
-      "corrected": 0,
+      "corrected": 1,
       "revised": 0
     },
     {
@@ -212,7 +212,7 @@
       "html": "index.html#agent-task-isolation",
       "json": "topics/agent-task-isolation.json",
       "added": 0,
-      "corrected": 1,
+      "corrected": 0,
       "revised": 0
     },
     {
