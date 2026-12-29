@@ -1,0 +1,66 @@
+{
+  "version": "3.0.24",
+  "page": {
+    "slug": "community-check-in",
+    "title": "社区报平安项目如何处理登记识别和未读提醒？",
+    "summary": "邻里帮调整纸表和笔迹以便识别，易挂念在全天未读时提示家属联系。",
+    "scope": "限于阿里技术 2026 年 10 月介绍的两个公益项目，未评估健康事件识别能力。",
+    "category": "reference",
+    "tags": [
+      "reliability",
+      "evaluation"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "同一批登记表在弱光下拍摄时，放大表格和更换笔迹分别减少多少漏识别？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "community-check-in-1",
+        "kind": "fact",
+        "text": "邻里帮团队在社区试用中发现，环境光线不足时，照片里的登记勾选容易被误读。",
+        "evidence": [
+          {
+            "source": "sa7f0c31203cc",
+            "locator": "邻里帮，纸表识别，正文第11个非空段"
+          }
+        ]
+      },
+      {
+        "id": "community-check-in-2",
+        "kind": "fact",
+        "text": "邻里帮在采集端做了两项调整，放大打印的登记表，改用黑色记号笔勾选。",
+        "evidence": [
+          {
+            "source": "sa7f0c31203cc",
+            "locator": "邻里帮，采集调整，正文第11个非空段"
+          }
+        ]
+      },
+      {
+        "id": "community-check-in-3",
+        "kind": "fact",
+        "text": "易挂念小程序在消息整天未被点开时向子女发出提醒。",
+        "evidence": [
+          {
+            "source": "sa7f0c31203cc",
+            "locator": "易挂念，未读处理，正文第19个非空段"
+          }
+        ]
+      }
+    ],
+    "links": [],
+    "related": []
+  },
+  "sources": [
+    {
+      "id": "sa7f0c31203cc",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247512172&idx=1&sn=b114ef2ea2f00876009cea96b5bf5825",
+      "title": "今年 1024，我们想讲 5 个「想用、管用」的故事",
+      "publisher": "阿里技术",
+      "published": "2026-10-24"
+    }
+  ]
+}

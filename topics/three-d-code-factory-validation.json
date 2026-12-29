@@ -1,20 +1,21 @@
 {
-  "version": "3.0.23",
+  "version": "3.0.24",
   "page": {
     "slug": "three-d-code-factory-validation",
-    "title": "3DCodeFactory 如何为合成三维任务设定和执行验收？",
-    "summary": "小红书 Dots 后训练团队以合成参考图为任务和评分准则的共同依据，再通过实际操作检验交互状态变化。",
-    "scope": "限于小红书 Dots 后训练团队 2026 年 11 月发布的 3DCodeFactory 数据合成和沙箱验收流程。",
-    "category": "reference",
+    "title": "合成训练任务时，如何让环境、要求和验收标准一致？",
+    "summary": "先让任务与评分共享设计依据，再通过执行验证可达性。复查高分轨迹时还要检查是否绕过了预设挑战。",
+    "scope": "比较小红书 AllSpark 在 2026 年 10 月介绍的 Skill2Env 与 CompoWorld，以及 Dots 后训练团队 11 月介绍的 3DCodeFactory。基准数字仅适用于各自的训练对照。",
+    "category": "topic",
     "tags": [
       "simulation",
       "training",
       "evaluation"
     ],
     "lifecycle": "draft",
-    "tier": "peripheral",
+    "tier": "core",
     "open_questions": [
-      "在未参与筛选器开发的独立三维任务上，分开统计视觉和功能缺陷时，各自的漏判率是多少？"
+      "在未参与筛选器开发的独立三维任务上，分开统计视觉和功能缺陷时，各自的漏判率是多少？",
+      "在能通过参考解的任务中，有多少仍可绕开预定的信息依赖拿到满分？"
     ],
     "visibility": "public",
     "claims": [
@@ -39,6 +40,140 @@
             "locator": "3DCodeFactory 三阶段管线，第 3 步，规格与功能评估"
           }
         ]
+      },
+      {
+        "id": "three-d-code-factory-validation-3",
+        "kind": "fact",
+        "text": "小红书 AllSpark 的 Skill2Env 用同一份设计蓝图生成指令、依赖环境、工作区初态和评分器。",
+        "evidence": [
+          {
+            "source": "sdc10da7842b4",
+            "locator": "任务蓝图，环境构建，正文第22个非空段"
+          }
+        ]
+      },
+      {
+        "id": "three-d-code-factory-validation-4",
+        "kind": "fact",
+        "text": "Skill2Env 在诊断时回查蓝图，区分智能体真正解决的难点与执行中绕开的要求。",
+        "evidence": [
+          {
+            "source": "sdc10da7842b4",
+            "locator": "迭代任务强化，诊断，正文第27个非空段"
+          }
+        ]
+      },
+      {
+        "id": "three-d-code-factory-validation-5",
+        "kind": "fact",
+        "text": "在对账示例中，两轮调整后文件由 10 份增至 21 份，预设的对账异常由 3 项增至 12 项。这里统计的是任务设计规模。",
+        "evidence": [
+          {
+            "source": "sdc10da7842b4",
+            "locator": "对账任务，两轮加难，正文第36个非空段"
+          }
+        ]
+      },
+      {
+        "id": "three-d-code-factory-validation-6",
+        "kind": "fact",
+        "text": "AllSpark 的 CompoWorld 实际调用工具试做任务，既检查目标能否实现，也检查验收程序能否认可参考结果。",
+        "evidence": [
+          {
+            "source": "sc8cf7064ba71",
+            "locator": "任务生成第三步，执行验证，正文第30个非空段"
+          }
+        ]
+      },
+      {
+        "id": "three-d-code-factory-validation-7",
+        "kind": "fact",
+        "text": "CompoWorld 主实验从 Qwen3.6-35B-A3B 出发，使用三千条监督微调轨迹和一千个强化学习任务。",
+        "evidence": [
+          {
+            "source": "sc8cf7064ba71",
+            "locator": "八项基准，训练设置，正文第41个非空段"
+          }
+        ]
+      },
+      {
+        "id": "three-d-code-factory-validation-8",
+        "kind": "fact",
+        "text": "主实验中，团队报告 CompoWorld 在 AutomationBench 上的任务成功率为 32.33%，比基座高 22.00 个百分点。",
+        "evidence": [
+          {
+            "source": "sc8cf7064ba71",
+            "locator": "八项基准，自动化任务成功率，正文第42个非空段"
+          }
+        ]
+      },
+      {
+        "id": "three-d-code-factory-validation-9",
+        "kind": "synthesis",
+        "text": "合成任务可先检查要求和评分是否依据同一份材料。三维任务用参考图，技能任务用蓝图。再用参考执行确认验收程序能接受正确结果，并回查轨迹中是否绕过了关键要求。",
+        "evidence": [
+          {
+            "source": "s2a1e51173b3d",
+            "locator": "3DCodeFactory 三阶段管线，第 2 步，参考图引导的任务与评分准则合成"
+          },
+          {
+            "source": "sdc10da7842b4",
+            "locator": "任务蓝图，环境构建，正文第22个非空段"
+          },
+          {
+            "source": "sc8cf7064ba71",
+            "locator": "任务生成第三步，执行验证，正文第30个非空段"
+          },
+          {
+            "source": "sdc10da7842b4",
+            "locator": "迭代任务强化，诊断，正文第27个非空段"
+          }
+        ]
+      },
+      {
+        "id": "three-d-code-factory-validation-10",
+        "kind": "fact",
+        "text": "另一组 CompoWorld 对照固定监督微调流程、环境数量和一千条轨迹的预算，比较单环境与组合环境训练。",
+        "evidence": [
+          {
+            "source": "sc8cf7064ba71",
+            "locator": "同预算对照，训练条件，正文第44个非空段"
+          }
+        ]
+      },
+      {
+        "id": "three-d-code-factory-validation-11",
+        "kind": "fact",
+        "text": "这组对照在 AutomationBench 上的单环境成绩为 12.83%，组合环境为 33.33%，相差 20.50 个百分点。",
+        "evidence": [
+          {
+            "source": "sc8cf7064ba71",
+            "locator": "同预算对照，自动化任务，正文第45个非空段"
+          }
+        ]
+      },
+      {
+        "id": "three-d-code-factory-validation-12",
+        "kind": "synthesis",
+        "text": "若要比较环境组合方式，宜使用固定微调预算的单环境对照。主实验还用了强化学习，不能把它相对基座的全部增幅归给环境组合。",
+        "evidence": [
+          {
+            "source": "sc8cf7064ba71",
+            "locator": "八项基准，训练设置，正文第41个非空段"
+          },
+          {
+            "source": "sc8cf7064ba71",
+            "locator": "八项基准，自动化任务成功率，正文第42个非空段"
+          },
+          {
+            "source": "sc8cf7064ba71",
+            "locator": "同预算对照，训练条件，正文第44个非空段"
+          },
+          {
+            "source": "sc8cf7064ba71",
+            "locator": "同预算对照，自动化任务，正文第45个非空段"
+          }
+        ]
       }
     ],
     "links": [
@@ -59,6 +194,20 @@
       "title": "一句话让AI创造3D世界：小红书开源 3DCodeFactory",
       "publisher": "小红书技术REDtech",
       "published": "2026-11-25"
+    },
+    {
+      "id": "sc8cf7064ba71",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4OTc2MzczNg==&mid=2247496655&idx=1&sn=3463687dc709bc15539816a09b9b9dbe",
+      "title": "从单服务到跨应用工作流：小红书 AllSpark 提出 CompoWorld，探索组合式环境扩展",
+      "publisher": "小红书技术REDtech",
+      "published": "2026-10-15"
+    },
+    {
+      "id": "sdc10da7842b4",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4OTc2MzczNg==&mid=2247496671&idx=1&sn=ed1e455ae168cec4bb7dee2e17b58025",
+      "title": "如何把 Skills 变成 Agent 的训练场？小红书 AllSpark 提出 Skill2Env",
+      "publisher": "小红书技术REDtech",
+      "published": "2026-10-16"
     }
   ]
 }

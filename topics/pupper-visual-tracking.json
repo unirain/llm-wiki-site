@@ -1,0 +1,55 @@
+{
+  "version": "3.0.24",
+  "page": {
+    "slug": "pupper-visual-tracking",
+    "title": "Datawhale 四足机器人仿真课如何接入视觉追球？",
+    "summary": "课程安排步态策略训练，最后把语言指令与相机视觉接入追球任务。",
+    "scope": "限于 Datawhale 在 2026 年 11 月介绍的四足机器人仿真课程，不推断真机表现。",
+    "category": "reference",
+    "tags": [
+      "simulation",
+      "training"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "在相同初始距离下改变球的移动速度，仿真策略跟踪丢失的频率如何变化？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "pupper-visual-tracking-1",
+        "kind": "fact",
+        "text": "Datawhale 介绍的四足机器人课程共八章，均可在仿真中完成。",
+        "evidence": [
+          {
+            "source": "sf78aa50e986b",
+            "locator": "四足机器人课程，实验条件，正文第26个非空段"
+          }
+        ]
+      },
+      {
+        "id": "pupper-visual-tracking-2",
+        "kind": "fact",
+        "text": "课程安排学员比较步态并训练 PPO 策略，随后接入语言模型指令与机载相机视觉，完成追球练习。",
+        "evidence": [
+          {
+            "source": "sf78aa50e986b",
+            "locator": "四足机器人课程，步态与视觉，正文第26个非空段"
+          }
+        ]
+      }
+    ],
+    "links": [],
+    "related": []
+  },
+  "sources": [
+    {
+      "id": "sf78aa50e986b",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247730904&idx=1&sn=168c5ba556585466e54bd2b1b1b97403",
+      "title": "首个成体系的具身智能中文教程开源了！",
+      "publisher": "Datawhale",
+      "published": "2026-11-29"
+    }
+  ]
+}

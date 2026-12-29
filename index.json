@@ -1,6 +1,6 @@
 {
   "schema": "wiki/index-v3",
-  "version": "3.0.23",
+  "version": "3.0.24",
   "pages": [
     {
       "slug": "check-evaluation",
@@ -208,12 +208,12 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 30,
+      "sources_count": 32,
       "html": "index.html#agent-task-isolation",
       "json": "topics/agent-task-isolation.json",
-      "added": 1,
+      "added": 4,
       "corrected": 0,
-      "revised": 1
+      "revised": 0
     },
     {
       "slug": "happyshrimp-local-editing",
@@ -303,9 +303,9 @@
       "sources_count": 4,
       "html": "index.html#live-compact",
       "json": "topics/live-compact.json",
-      "added": 3,
+      "added": 0,
       "corrected": 0,
-      "revised": 1
+      "revised": 0
     },
     {
       "slug": "opensearcher-question-viability",
@@ -396,26 +396,26 @@
       "sources_count": 2,
       "html": "index.html#auditagent-process-credit",
       "json": "topics/auditagent-process-credit.json",
-      "added": 3,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
     {
       "slug": "orca-local-assistant",
-      "title": "Orca Bot 怎样在本地组织个人研发工作？",
-      "summary": "个人案例将对话、工作区派活和待处理回执归到同一入口，正式知识与临时会话记忆分开保存。",
-      "category": "reference",
+      "title": "个人研发助手怎样从对话进入项目工作区？",
+      "summary": "OpenClaw 案例记录了助手如何说明当前仓库，Orca Bot 案例还展示了向不同工作区派活和收取回执的入口。",
+      "category": "topic",
       "tags": [
         "agent-harness",
         "architecture",
         "retrieval"
       ],
       "lifecycle": "draft",
-      "tier": "peripheral",
-      "sources_count": 1,
+      "tier": "supporting",
+      "sources_count": 2,
       "html": "index.html#orca-local-assistant",
       "json": "topics/orca-local-assistant.json",
-      "added": 0,
+      "added": 2,
       "corrected": 0,
       "revised": 0
     },
@@ -472,7 +472,7 @@
       "sources_count": 8,
       "html": "index.html#typed-agent-decisions",
       "json": "topics/typed-agent-decisions.json",
-      "added": 1,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -584,9 +584,9 @@
       "sources_count": 14,
       "html": "index.html#agent-knowledge-maintenance",
       "json": "topics/agent-knowledge-maintenance.json",
-      "added": 1,
+      "added": 0,
       "corrected": 0,
-      "revised": 1
+      "revised": 0
     },
     {
       "slug": "desktop-agent-feedback",
@@ -739,20 +739,20 @@
     },
     {
       "slug": "three-d-code-factory-validation",
-      "title": "3DCodeFactory 如何为合成三维任务设定和执行验收？",
-      "summary": "小红书 Dots 后训练团队以合成参考图为任务和评分准则的共同依据，再通过实际操作检验交互状态变化。",
-      "category": "reference",
+      "title": "合成训练任务时，如何让环境、要求和验收标准一致？",
+      "summary": "先让任务与评分共享设计依据，再通过执行验证可达性。复查高分轨迹时还要检查是否绕过了预设挑战。",
+      "category": "topic",
       "tags": [
         "simulation",
         "training",
         "evaluation"
       ],
       "lifecycle": "draft",
-      "tier": "peripheral",
-      "sources_count": 1,
+      "tier": "core",
+      "sources_count": 3,
       "html": "index.html#three-d-code-factory-validation",
       "json": "topics/three-d-code-factory-validation.json",
-      "added": 0,
+      "added": 10,
       "corrected": 0,
       "revised": 0
     },
@@ -996,9 +996,9 @@
       "sources_count": 3,
       "html": "index.html#qwen-code-event-runtime",
       "json": "topics/qwen-code-event-runtime.json",
-      "added": 2,
+      "added": 0,
       "corrected": 0,
-      "revised": 1
+      "revised": 0
     },
     {
       "slug": "cubesandbox-snapshot-storage",
@@ -1144,7 +1144,7 @@
       "sources_count": 1,
       "html": "index.html#dosa-indexer",
       "json": "topics/dosa-indexer.json",
-      "added": 2,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -1163,7 +1163,7 @@
       "sources_count": 1,
       "html": "index.html#xmaas-gpu-hours",
       "json": "topics/xmaas-gpu-hours.json",
-      "added": 2,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -1182,7 +1182,7 @@
       "sources_count": 2,
       "html": "index.html#prompt-example-regression",
       "json": "topics/prompt-example-regression.json",
-      "added": 5,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -1201,7 +1201,7 @@
       "sources_count": 1,
       "html": "index.html#livestream-hat",
       "json": "topics/livestream-hat.json",
-      "added": 4,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -1220,6 +1220,114 @@
       "sources_count": 1,
       "html": "index.html#hy-four-workbuddy",
       "json": "topics/hy-four-workbuddy.json",
+      "added": 0,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "football-video-enhancement",
+      "title": "世界杯转播如何兼顾实时增强与局部色彩保护？",
+      "summary": "小红书将直播和回放分开处理，按草坪、球衣和人脸分别调整色彩。",
+      "category": "reference",
+      "tags": [
+        "systems",
+        "inference"
+      ],
+      "lifecycle": "draft",
+      "tier": "peripheral",
+      "sources_count": 1,
+      "html": "index.html#football-video-enhancement",
+      "json": "topics/football-video-enhancement.json",
+      "added": 2,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "transformer-causal-mask",
+      "title": "因果掩码怎样限制解码器能看到的位置？",
+      "summary": "因果掩码在归一化前排除未来位置，双向编码示例允许词元参考两侧上下文。",
+      "category": "reference",
+      "tags": [
+        "architecture",
+        "inference"
+      ],
+      "lifecycle": "draft",
+      "tier": "peripheral",
+      "sources_count": 1,
+      "html": "index.html#transformer-causal-mask",
+      "json": "topics/transformer-causal-mask.json",
+      "added": 2,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "frontier-pretraining-delay",
+      "title": "如何理解 Anthropic 在 2026 年 11 月披露的预训练延期？",
+      "summary": "据 Datawhale 转述，延期针对下一代模型的预训练，小规模内部研究仍在继续。",
+      "category": "reference",
+      "tags": [
+        "training",
+        "safety"
+      ],
+      "lifecycle": "draft",
+      "tier": "peripheral",
+      "sources_count": 1,
+      "html": "index.html#frontier-pretraining-delay",
+      "json": "topics/frontier-pretraining-delay.json",
+      "added": 2,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "community-check-in",
+      "title": "社区报平安项目如何处理登记识别和未读提醒？",
+      "summary": "邻里帮调整纸表和笔迹以便识别，易挂念在全天未读时提示家属联系。",
+      "category": "reference",
+      "tags": [
+        "reliability",
+        "evaluation"
+      ],
+      "lifecycle": "draft",
+      "tier": "peripheral",
+      "sources_count": 1,
+      "html": "index.html#community-check-in",
+      "json": "topics/community-check-in.json",
+      "added": 3,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "mcp-host-tool-selection",
+      "title": "MCP 文档搜索示例中，模型和宿主各自做什么？",
+      "summary": "宿主把工具列表转换为模型可用的函数定义，模型选定工具后由宿主发起调用。",
+      "category": "reference",
+      "tags": [
+        "tooling",
+        "agent-harness"
+      ],
+      "lifecycle": "draft",
+      "tier": "peripheral",
+      "sources_count": 1,
+      "html": "index.html#mcp-host-tool-selection",
+      "json": "topics/mcp-host-tool-selection.json",
+      "added": 2,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "pupper-visual-tracking",
+      "title": "Datawhale 四足机器人仿真课如何接入视觉追球？",
+      "summary": "课程安排步态策略训练，最后把语言指令与相机视觉接入追球任务。",
+      "category": "reference",
+      "tags": [
+        "simulation",
+        "training"
+      ],
+      "lifecycle": "draft",
+      "tier": "peripheral",
+      "sources_count": 1,
+      "html": "index.html#pupper-visual-tracking",
+      "json": "topics/pupper-visual-tracking.json",
       "added": 2,
       "corrected": 0,
       "revised": 0

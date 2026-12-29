@@ -1,5 +1,5 @@
 {
-  "version": "3.0.23",
+  "version": "3.0.24",
   "nodes": [
     {
       "id": "check-evaluation",
@@ -254,9 +254,9 @@
     },
     {
       "id": "orca-local-assistant",
-      "title": "Orca Bot 怎样在本地组织个人研发工作？",
-      "category": "reference",
-      "tier": "peripheral",
+      "title": "个人研发助手怎样从对话进入项目工作区？",
+      "category": "topic",
+      "tier": "supporting",
       "lifecycle": "draft",
       "tags": [
         "agent-harness",
@@ -465,9 +465,9 @@
     },
     {
       "id": "three-d-code-factory-validation",
-      "title": "3DCodeFactory 如何为合成三维任务设定和执行验收？",
-      "category": "reference",
-      "tier": "peripheral",
+      "title": "合成训练任务时，如何让环境、要求和验收标准一致？",
+      "category": "topic",
+      "tier": "core",
       "lifecycle": "draft",
       "tags": [
         "simulation",
@@ -766,6 +766,72 @@
         "evaluation",
         "agent-harness",
         "benchmarks"
+      ]
+    },
+    {
+      "id": "football-video-enhancement",
+      "title": "世界杯转播如何兼顾实时增强与局部色彩保护？",
+      "category": "reference",
+      "tier": "peripheral",
+      "lifecycle": "draft",
+      "tags": [
+        "systems",
+        "inference"
+      ]
+    },
+    {
+      "id": "transformer-causal-mask",
+      "title": "因果掩码怎样限制解码器能看到的位置？",
+      "category": "reference",
+      "tier": "peripheral",
+      "lifecycle": "draft",
+      "tags": [
+        "architecture",
+        "inference"
+      ]
+    },
+    {
+      "id": "frontier-pretraining-delay",
+      "title": "如何理解 Anthropic 在 2026 年 11 月披露的预训练延期？",
+      "category": "reference",
+      "tier": "peripheral",
+      "lifecycle": "draft",
+      "tags": [
+        "training",
+        "safety"
+      ]
+    },
+    {
+      "id": "community-check-in",
+      "title": "社区报平安项目如何处理登记识别和未读提醒？",
+      "category": "reference",
+      "tier": "peripheral",
+      "lifecycle": "draft",
+      "tags": [
+        "reliability",
+        "evaluation"
+      ]
+    },
+    {
+      "id": "mcp-host-tool-selection",
+      "title": "MCP 文档搜索示例中，模型和宿主各自做什么？",
+      "category": "reference",
+      "tier": "peripheral",
+      "lifecycle": "draft",
+      "tags": [
+        "tooling",
+        "agent-harness"
+      ]
+    },
+    {
+      "id": "pupper-visual-tracking",
+      "title": "Datawhale 四足机器人仿真课如何接入视觉追球？",
+      "category": "reference",
+      "tier": "peripheral",
+      "lifecycle": "draft",
+      "tags": [
+        "simulation",
+        "training"
       ]
     }
   ],

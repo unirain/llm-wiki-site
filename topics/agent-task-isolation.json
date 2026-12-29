@@ -1,10 +1,10 @@
 {
-  "version": "3.0.23",
+  "version": "3.0.24",
   "page": {
     "slug": "agent-task-isolation",
     "title": "何时拆分智能体任务，怎样限制子任务的上下文与权限？",
     "summary": "拆分任务时同时划定上下文和权限。交接时区分能读到的讨论、可发送的提醒和已获委托的操作，并在业务系统核验执行条件。",
-    "scope": "涵盖多智能体分工、只读评审、前端交付、中间件巡检、DeepSeek Harness、文件整理、迁移和无人值守委托。2026 年秋季案例包括需求管理、腾讯个人智能体与 LoopForge、天猫、支付宝、小红书数据库助理、Octop、Datawhale 教学、马来西亚黑客松、Siri 外发授权、Antigravity Swarm 和腾讯 Siboot。另含阿里技术十月综述中的个人委托建议。",
+    "scope": "涵盖多智能体分工、只读评审、前端交付、中间件巡检、DeepSeek Harness、文件整理、迁移和无人值守委托。2026 年秋季案例包括需求管理、腾讯个人智能体、消息分流与 LoopForge、天猫、支付宝、小红书数据库助理、Octop、Datawhale 教学、马来西亚黑客松、Siri 外发授权、Antigravity Swarm 和腾讯 Siboot。另含阿里技术十月综述中的个人委托建议。",
     "category": "topic",
     "tags": [
       "agent-harness",
@@ -16,7 +16,7 @@
     "open_questions": [
       "同一项个人委托中，哪些操作即使取得批准仍须由人亲自执行？",
       "多个话题并行时，按话题隔离和按序号增量读取分别会漏掉哪些跨话题依赖？",
-      "在节点迁移中，按依赖划分并行任务后，计入交接、脚本检查和返工的总耗时如何变化？"
+      "已有人联系负责人时，加入接手状态检查会减少多少重复提醒，又会漏掉多少必要跟进？"
     ],
     "visibility": "public",
     "claims": [
@@ -672,6 +672,62 @@
             "locator": "第六节，个人智能体的边界，正文第55行"
           }
         ]
+      },
+      {
+        "id": "agent-task-isolation-52",
+        "kind": "fact",
+        "text": "阿里技术 2026 年 10 月的个人智能体设计讨论把数据源变化视为具有独立身份的助手可以响应的事件。",
+        "evidence": [
+          {
+            "source": "sf68385de7317",
+            "locator": "第一节第一小节，事件来源，正文第9个非空段"
+          }
+        ]
+      },
+      {
+        "id": "agent-task-isolation-53",
+        "kind": "fact",
+        "text": "作者建议按子任务风险逐项授权，长期目标本身只指明方向。",
+        "evidence": [
+          {
+            "source": "sf68385de7317",
+            "locator": "第二节第二小节，子任务权限，正文第24个非空段"
+          }
+        ]
+      },
+      {
+        "id": "agent-task-isolation-54",
+        "kind": "fact",
+        "text": "腾讯技术工程 2026 年 11 月刊载的消息分流实验中，作者将已有人联系负责人的情况纳入评判，允许自己无需介入。",
+        "evidence": [
+          {
+            "source": "sa61e6dde1d8e",
+            "locator": "消息分流实验，评测标准修正，正文第79个非空段"
+          }
+        ]
+      },
+      {
+        "id": "agent-task-isolation-55",
+        "kind": "synthesis",
+        "text": "个人助手收到事件后，先核对是否已有人联系负责人，再区分提醒和代办。即使确需跟进，代办操作仍要逐项核对委托与确认。",
+        "evidence": [
+          {
+            "source": "sf68385de7317",
+            "locator": "第一节第一小节，事件来源，正文第9个非空段"
+          },
+          {
+            "source": "sa61e6dde1d8e",
+            "locator": "消息分流实验，评测标准修正，正文第79个非空段"
+          },
+          {
+            "source": "sf68385de7317",
+            "locator": "第二节第二小节，子任务权限，正文第24个非空段"
+          },
+          {
+            "source": "sc1381b696da2",
+            "locator": "需求流转优化实践，执行授权段"
+          }
+        ]
       }
     ],
     "links": [
@@ -792,6 +848,13 @@
       "published": "2026-12-23"
     },
     {
+      "id": "sa61e6dde1d8e",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649807992&idx=1&sn=821997daaf7926936b0b4f59fd82ceb0",
+      "title": "从OpenClaw，怎么走到了Super Agent？",
+      "publisher": "腾讯技术工程",
+      "published": "2026-11-03"
+    },
+    {
       "id": "sa67e47a07731",
       "url": "https://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&mid=2247698766&idx=1&sn=ee36864586e3ac845240d955848f2204",
       "title": "当程序员当上了三个Agent的项目经理：AI自动接力实践",
@@ -867,6 +930,13 @@
       "title": "阿里巴巴与Apple达成合作，将千问集成至Apple智能",
       "publisher": "阿里技术",
       "published": "2026-10-31"
+    },
+    {
+      "id": "sf68385de7317",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247512178&idx=1&sn=78ebbd60fa0df076d9e53b5ae7d109e0",
+      "title": "Personal Agent 落地思考：主动性从哪来，又卡在哪？",
+      "publisher": "阿里技术",
+      "published": "2026-10-26"
     },
     {
       "id": "sf756fbf02ee7",

@@ -1,0 +1,55 @@
+{
+  "version": "3.0.24",
+  "page": {
+    "slug": "football-video-enhancement",
+    "title": "世界杯转播如何兼顾实时增强与局部色彩保护？",
+    "summary": "小红书将直播和回放分开处理，按草坪、球衣和人脸分别调整色彩。",
+    "scope": "限于小红书技术团队 2026 年 10 月回顾的世界杯画质处理流程。",
+    "category": "reference",
+    "tags": [
+      "systems",
+      "inference"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "在相同码率下，分区处理相对统一增强对球衣色差和单帧耗时各有何影响？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "football-video-enhancement-1",
+        "kind": "fact",
+        "text": "小红书世界杯转播的两条处理路径共享基础算法。直播用轻量模型实时处理，回放允许离线模型使用更多计算。",
+        "evidence": [
+          {
+            "source": "s05efcc381b60",
+            "locator": "画质增强，直播与回放分支，正文第8个非空段"
+          }
+        ]
+      },
+      {
+        "id": "football-video-enhancement-2",
+        "kind": "fact",
+        "text": "团队按区域处理同一画面，局部增强草坪绿色，压缩高饱和度球衣的色域，并用软掩膜保护面部。",
+        "evidence": [
+          {
+            "source": "s05efcc381b60",
+            "locator": "色彩增强，分区保护，正文第20个非空段"
+          }
+        ]
+      }
+    ],
+    "links": [],
+    "related": []
+  },
+  "sources": [
+    {
+      "id": "s05efcc381b60",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4OTc2MzczNg==&mid=2247496704&idx=1&sn=c748f43b7be11ef29fa3bdcc78a720d3",
+      "title": "【世界杯专题03】让 4K 抵达每一块屏幕：世界杯音画质保障实战",
+      "publisher": "小红书技术REDtech",
+      "published": "2026-10-19"
+    }
+  ]
+}

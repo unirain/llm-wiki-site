@@ -1,0 +1,55 @@
+{
+  "version": "3.0.24",
+  "page": {
+    "slug": "transformer-causal-mask",
+    "title": "因果掩码怎样限制解码器能看到的位置？",
+    "summary": "因果掩码在归一化前排除未来位置，双向编码示例允许词元参考两侧上下文。",
+    "scope": "限于腾讯云开发者 2026 年 11 月教程中的标准注意力示例，不据此预测长对话的召回率。",
+    "category": "reference",
+    "tags": [
+      "architecture",
+      "inference"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "固定前缀并替换后缀时，因果解码器在前缀各位置的输出是否保持一致？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "transformer-causal-mask-1",
+        "kind": "fact",
+        "text": "教程用矩阵上三角表示未来位置，在归一化前把这些分数设为负无穷，使对应注意力权重为零。",
+        "evidence": [
+          {
+            "source": "sec8d6e7e9d4b",
+            "locator": "第五章第二节，未来位置，正文第82个非空段"
+          }
+        ]
+      },
+      {
+        "id": "transformer-causal-mask-2",
+        "kind": "fact",
+        "text": "文中的双向编码器示例允许每个词参考序列中的所有词。",
+        "evidence": [
+          {
+            "source": "sec8d6e7e9d4b",
+            "locator": "第五章第二节，编码器对照，正文第85个非空段"
+          }
+        ]
+      }
+    ],
+    "links": [],
+    "related": []
+  },
+  "sources": [
+    {
+      "id": "sec8d6e7e9d4b",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&mid=2247698042&idx=1&sn=faf1cd3d844af4ec10baeae8ab2b3481",
+      "title": "为什么AI会“选择性失忆”：搞懂Transformer架构",
+      "publisher": "腾讯云开发者",
+      "published": "2026-11-04"
+    }
+  ]
+}

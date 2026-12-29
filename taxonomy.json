@@ -1,10 +1,10 @@
 {
-  "version": "3.0.23",
+  "version": "3.0.24",
   "tags": {
     "agent-harness": {
       "label": "Agent 工程脚手架",
       "description": "围绕编程与执行型 Agent 的隔离环境、可观测性与工具封装",
-      "count": 15,
+      "count": 16,
       "pages": [
         "agent-interruption-recovery",
         "agent-task-isolation",
@@ -14,6 +14,7 @@
         "hy-four-workbuddy",
         "live-compact",
         "livestream-hat",
+        "mcp-host-tool-selection",
         "orca-local-assistant",
         "prompt-example-regression",
         "qwen-code-event-runtime",
@@ -36,7 +37,7 @@
     "architecture": {
       "label": "系统架构",
       "description": "模型与 Agent 系统的分层设计、状态流与模块边界",
-      "count": 25,
+      "count": 26,
       "pages": [
         "agent-interruption-recovery",
         "agent-task-isolation",
@@ -60,6 +61,7 @@
         "taomate-audio-face-restoration",
         "taomate-streaming-latency",
         "tencent-ad-code-retirement",
+        "transformer-causal-mask",
         "tsgr-sku-allocation",
         "typed-agent-decisions",
         "workbuddy-confidential-inference"
@@ -97,10 +99,11 @@
     "evaluation": {
       "label": "评估与验证",
       "description": "模型、Agent 或系统的评估流程、指标设计与可信度检验",
-      "count": 25,
+      "count": 26,
       "pages": [
         "auditagent-process-credit",
         "check-evaluation",
+        "community-check-in",
         "decorl-multi-image-consistency",
         "desktop-agent-feedback",
         "happyshrimp-local-editing",
@@ -129,13 +132,14 @@
     "inference": {
       "label": "推理与采样",
       "description": "解码、概率采样、生成路径与推理阶段行为",
-      "count": 19,
+      "count": 21,
       "pages": [
         "ascend-decode-latency-tuning",
         "deepseek-v4-local-compressed-attention",
         "dfly-draft-cache-sharing",
         "dosa-indexer",
         "exfold-expert-budgets",
+        "football-video-enhancement",
         "happyshrimp-local-editing",
         "happywan-reference-editing",
         "mnn-pocket-mobile-budget",
@@ -148,6 +152,7 @@
         "repeat-success",
         "taomate-audio-face-restoration",
         "taomate-streaming-latency",
+        "transformer-causal-mask",
         "workbuddy-confidential-inference",
         "xmaas-gpu-hours"
       ]
@@ -198,9 +203,10 @@
     "reliability": {
       "label": "稳定性与复现",
       "description": "非确定性系统的多次重试、pass@k / pass^k 与一致性保障",
-      "count": 5,
+      "count": 6,
       "pages": [
         "agent-interruption-recovery",
+        "community-check-in",
         "reddts-loop-prevention",
         "redsql-hot-row-and-ddl",
         "repeat-success",
@@ -224,9 +230,10 @@
     "safety": {
       "label": "安全与边界",
       "description": "沙箱隔离、权限最小化、防注入与输出审计",
-      "count": 3,
+      "count": 4,
       "pages": [
         "agent-task-isolation",
+        "frontier-pretraining-delay",
         "persona-vector-bias",
         "workbuddy-confidential-inference"
       ]
@@ -254,8 +261,9 @@
     "simulation": {
       "label": "物理与世界模拟",
       "description": "AI 驱动的物理模拟、动画生成与连续过程约束",
-      "count": 2,
+      "count": 3,
       "pages": [
+        "pupper-visual-tracking",
         "scarf-simulation",
         "three-d-code-factory-validation"
       ]
@@ -263,7 +271,7 @@
     "systems": {
       "label": "底层系统与性能",
       "description": "延迟、吞吐、内存与基础设施优化",
-      "count": 24,
+      "count": 25,
       "pages": [
         "ascend-decode-latency-tuning",
         "cubesandbox-snapshot-storage",
@@ -271,6 +279,7 @@
         "dfly-draft-cache-sharing",
         "dosa-indexer",
         "exfold-expert-budgets",
+        "football-video-enhancement",
         "gcore-training-stack",
         "live-compact",
         "mnn-pocket-mobile-budget",
@@ -294,28 +303,31 @@
     "tooling": {
       "label": "工具与协议",
       "description": "函数调用、外部接口、浏览器/终端工具集成",
-      "count": 4,
+      "count": 5,
       "pages": [
         "chinese-expression-audit",
         "desktop-agent-feedback",
         "happywan-reference-editing",
+        "mcp-host-tool-selection",
         "polygen-mesh-topology-release"
       ]
     },
     "training": {
       "label": "模型训练",
       "description": "神经网络训练调试、初始化检查、过拟合与正则化",
-      "count": 14,
+      "count": 16,
       "pages": [
         "auditagent-process-credit",
         "check-evaluation",
         "decorl-multi-image-consistency",
+        "frontier-pretraining-delay",
         "gcore-training-stack",
         "glyphanchor-visual-text-layout",
         "hint-tuning-prefix",
         "isolate-gain",
         "livestream-hat",
         "opensearcher-question-viability",
+        "pupper-visual-tracking",
         "simplehc-memory-access",
         "sparsegear-pooling",
         "spear-search-rewriting",

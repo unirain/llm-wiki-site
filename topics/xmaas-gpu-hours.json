@@ -1,5 +1,5 @@
 {
-  "version": "3.0.23",
+  "version": "3.0.24",
   "page": {
     "slug": "xmaas-gpu-hours",
     "title": "xMaaS 怎样衡量推理集群中已占用的算力？",

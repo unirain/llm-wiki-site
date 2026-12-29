@@ -1,0 +1,55 @@
+{
+  "version": "3.0.24",
+  "page": {
+    "slug": "mcp-host-tool-selection",
+    "title": "MCP 文档搜索示例中，模型和宿主各自做什么？",
+    "summary": "宿主把工具列表转换为模型可用的函数定义，模型选定工具后由宿主发起调用。",
+    "scope": "限于腾讯云开发者 2026 年 11 月教程的工具调用示例，不作为协议版本或强制字段的规范。",
+    "category": "reference",
+    "tags": [
+      "tooling",
+      "agent-harness"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "当服务端撤回已列出的工具时，宿主会在何时刷新模型可见的工具清单？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "mcp-host-tool-selection-1",
+        "kind": "fact",
+        "text": "教程中的宿主将服务端列出的工具转换为函数调用定义，再提供给模型。",
+        "evidence": [
+          {
+            "source": "s4ba89c14214c",
+            "locator": "第一章，函数调用与协议衔接，正文第24个非空段"
+          }
+        ]
+      },
+      {
+        "id": "mcp-host-tool-selection-2",
+        "kind": "fact",
+        "text": "模型作出工具选择后，实际向 MCP 服务发起调用的职责在宿主一侧。",
+        "evidence": [
+          {
+            "source": "s4ba89c14214c",
+            "locator": "第一章，工具选定后的调用，正文第24个非空段"
+          }
+        ]
+      }
+    ],
+    "links": [],
+    "related": []
+  },
+  "sources": [
+    {
+      "id": "s4ba89c14214c",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&mid=2247698015&idx=1&sn=f1f89afb2f27a4da9fbc748f7aff7b8a",
+      "title": "一文搞懂MCP开发",
+      "publisher": "腾讯云开发者",
+      "published": "2026-11-03"
+    }
+  ]
+}

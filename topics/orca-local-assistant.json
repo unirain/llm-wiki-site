@@ -1,20 +1,21 @@
 {
-  "version": "3.0.23",
+  "version": "3.0.24",
   "page": {
     "slug": "orca-local-assistant",
-    "title": "Orca Bot 怎样在本地组织个人研发工作？",
-    "summary": "个人案例将对话、工作区派活和待处理回执归到同一入口，正式知识与临时会话记忆分开保存。",
-    "scope": "限于淘天集团用户与内容技术团队成员在 2026 年 12 月分享的个人研发工作流及其选型记录。",
-    "category": "reference",
+    "title": "个人研发助手怎样从对话进入项目工作区？",
+    "summary": "OpenClaw 案例记录了助手如何说明当前仓库，Orca Bot 案例还展示了向不同工作区派活和收取回执的入口。",
+    "scope": "比较 2026 年 11 月腾讯技术工程的内网版对话记录与 12 月淘天集团成员的本地研发工作流。记忆分层仅见于后者。",
+    "category": "topic",
     "tags": [
       "agent-harness",
       "architecture",
       "retrieval"
     ],
     "lifecycle": "draft",
-    "tier": "peripheral",
+    "tier": "supporting",
     "open_questions": [
-      "为相同的历史决策查询做盲评时，分开索引比混合索引能多召回多少条正确记录？"
+      "为相同的历史决策查询做盲评时，分开索引比混合索引能多召回多少条正确记录？",
+      "切换同名项目时，助手报告的仓库与实际工具操作目录有多少次不一致？"
     ],
     "visibility": "public",
     "claims": [
@@ -39,6 +40,32 @@
             "locator": "第5.5节，知识库选型，正式知识与会话记忆分层段"
           }
         ]
+      },
+      {
+        "id": "orca-local-assistant-3",
+        "kind": "fact",
+        "text": "在腾讯技术工程刊载的 OpenClaw 内网版对话中，助手自述位于目标仓库，并表示接下来会查看项目结构。",
+        "evidence": [
+          {
+            "source": "sa61e6dde1d8e",
+            "locator": "内网版使用记录，项目问答，正文第15个非空段"
+          }
+        ]
+      },
+      {
+        "id": "orca-local-assistant-4",
+        "kind": "synthesis",
+        "text": "验收聊天入口与项目工作区的衔接时，可分别核对助手识别的仓库、任务实际派往的工作区和返回的待办。仅有仓库自述无法验证后两步。",
+        "evidence": [
+          {
+            "source": "sa61e6dde1d8e",
+            "locator": "内网版使用记录，项目问答，正文第15个非空段"
+          },
+          {
+            "source": "sd40309adf240",
+            "locator": "第五节，四种底座比较后的一体编排方案段"
+          }
+        ]
       }
     ],
     "links": [
@@ -53,6 +80,13 @@
     ]
   },
   "sources": [
+    {
+      "id": "sa61e6dde1d8e",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649807992&idx=1&sn=821997daaf7926936b0b4f59fd82ceb0",
+      "title": "从OpenClaw，怎么走到了Super Agent？",
+      "publisher": "腾讯技术工程",
+      "published": "2026-11-03"
+    },
     {
       "id": "sd40309adf240",
       "url": "https://mp.weixin.qq.com/s?__biz=MzAxNDEwNjk5OQ==&mid=2650547496&idx=1&sn=47f2f41ebbc8c3d4630e9c8449c2d5f4",

@@ -1,5 +1,5 @@
 {
-  "version": "3.0.23",
+  "version": "3.0.24",
   "changes": [
     {
       "version": "1.0.0",
@@ -1368,54 +1368,83 @@
       "promoted": [
         "auditagent-process-credit"
       ]
+    },
+    {
+      "version": "3.0.24",
+      "date": "2026-12-29",
+      "event": "daily",
+      "sources": [
+        "s05efcc381b60",
+        "sf68385de7317",
+        "sa61e6dde1d8e",
+        "sec8d6e7e9d4b",
+        "sdc10da7842b4",
+        "s9f4acaabcc15",
+        "sa7f0c31203cc",
+        "s4ba89c14214c",
+        "sc8cf7064ba71",
+        "sf78aa50e986b"
+      ],
+      "pages": [
+        "agent-task-isolation",
+        "community-check-in",
+        "football-video-enhancement",
+        "frontier-pretraining-delay",
+        "mcp-host-tool-selection",
+        "orca-local-assistant",
+        "pupper-visual-tracking",
+        "three-d-code-factory-validation",
+        "transformer-causal-mask"
+      ],
+      "created": [
+        "football-video-enhancement",
+        "transformer-causal-mask",
+        "frontier-pretraining-delay",
+        "community-check-in",
+        "mcp-host-tool-selection",
+        "pupper-visual-tracking"
+      ],
+      "claims": 29,
+      "claim_ids": [
+        "football-video-enhancement-1",
+        "football-video-enhancement-2",
+        "agent-task-isolation-52",
+        "agent-task-isolation-53",
+        "agent-task-isolation-54",
+        "agent-task-isolation-55",
+        "orca-local-assistant-3",
+        "orca-local-assistant-4",
+        "transformer-causal-mask-1",
+        "transformer-causal-mask-2",
+        "three-d-code-factory-validation-3",
+        "three-d-code-factory-validation-4",
+        "three-d-code-factory-validation-5",
+        "three-d-code-factory-validation-6",
+        "three-d-code-factory-validation-7",
+        "three-d-code-factory-validation-8",
+        "three-d-code-factory-validation-9",
+        "three-d-code-factory-validation-10",
+        "three-d-code-factory-validation-11",
+        "three-d-code-factory-validation-12",
+        "frontier-pretraining-delay-1",
+        "frontier-pretraining-delay-2",
+        "community-check-in-1",
+        "community-check-in-2",
+        "community-check-in-3",
+        "mcp-host-tool-selection-1",
+        "mcp-host-tool-selection-2",
+        "pupper-visual-tracking-1",
+        "pupper-visual-tracking-2"
+      ],
+      "corrected": [],
+      "revised": [],
+      "promoted": [
+        "orca-local-assistant",
+        "three-d-code-factory-validation"
+      ]
     }
   ],
   "corrections": [
-    {
-      "id": "agent-knowledge-maintenance",
-      "date": "2026-12-29",
-      "reason": "随增量证据重新编译scope"
-    },
-    {
-      "id": "metric-source-routing",
-      "date": "2026-12-29",
-      "reason": "随增量证据重新编译scope"
-    },
-    {
-      "id": "agent-task-isolation-16",
-      "date": "2026-12-29",
-      "reason": "补入较早的需求协作设计及其实例，明确协同层与拆分执行各自解决的问题。"
-    },
-    {
-      "id": "agent-task-isolation",
-      "date": "2026-12-29",
-      "reason": "随增量证据重新编译scope"
-    },
-    {
-      "id": "happyshrimp-local-editing",
-      "date": "2026-12-29",
-      "reason": "获得多来源佐证，由单篇参考提升为综合页"
-    },
-    {
-      "id": "happyshrimp-local-editing",
-      "date": "2026-12-29",
-      "reason": "主题升级后更新标题"
-    },
-    {
-      "id": "happyshrimp-local-editing",
-      "date": "2026-12-29",
-      "reason": "随增量证据重新编译summary"
-    },
-    {
-      "id": "happyshrimp-local-editing",
-      "date": "2026-12-29",
-      "reason": "随增量证据重新编译scope"
-    },
-    {
-      "id": "verify-outcome",
-      "date": "2026-12-29",
-      "reason": "随增量证据重新编译scope"
-    },
     {
       "id": "check-evaluation",
       "date": "2026-12-29",
@@ -1770,6 +1799,51 @@
       "id": "qwen-code-event-runtime",
       "date": "2026-12-29",
       "reason": "随增量证据重新编译summary"
+    },
+    {
+      "id": "agent-task-isolation",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "orca-local-assistant",
+      "date": "2026-12-29",
+      "reason": "获得多来源佐证，由单篇参考提升为综合页"
+    },
+    {
+      "id": "orca-local-assistant",
+      "date": "2026-12-29",
+      "reason": "主题升级后更新标题"
+    },
+    {
+      "id": "orca-local-assistant",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译summary"
+    },
+    {
+      "id": "orca-local-assistant",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "three-d-code-factory-validation",
+      "date": "2026-12-29",
+      "reason": "获得多来源佐证，由单篇参考提升为综合页"
+    },
+    {
+      "id": "three-d-code-factory-validation",
+      "date": "2026-12-29",
+      "reason": "主题升级后更新标题"
+    },
+    {
+      "id": "three-d-code-factory-validation",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译summary"
+    },
+    {
+      "id": "three-d-code-factory-validation",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
     }
   ]
 }
