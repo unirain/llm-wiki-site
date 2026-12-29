@@ -1,5 +1,5 @@
 {
-  "version": "3.0.16",
+  "version": "3.0.17",
   "tags": {
     "agent-harness": {
       "label": "Agent 工程脚手架",
@@ -30,13 +30,14 @@
     "architecture": {
       "label": "系统架构",
       "description": "模型与 Agent 系统的分层设计、状态流与模块边界",
-      "count": 21,
+      "count": 22,
       "pages": [
         "agent-interruption-recovery",
         "agent-task-isolation",
         "community-topic-tracking",
         "deepseek-v4-local-compressed-attention",
         "gcore-training-stack",
+        "glyphanchor-visual-text-layout",
         "metric-source-routing",
         "nebula-distributed-pic",
         "orca-local-assistant",
@@ -58,13 +59,16 @@
     "benchmarks": {
       "label": "基准测试",
       "description": "公开评测集设计、消融对照与统计波动解读",
-      "count": 6,
+      "count": 9,
       "pages": [
         "ascend-decode-latency-tuning",
+        "decorl-multi-image-consistency",
         "dfly-draft-cache-sharing",
+        "glyphanchor-visual-text-layout",
         "happyshrimp-local-editing",
         "isolate-gain",
         "lifearena-preferences",
+        "mnn-pocket-mobile-budget",
         "qwen4-35b-release-evidence"
       ]
     },
@@ -81,10 +85,11 @@
     "evaluation": {
       "label": "评估与验证",
       "description": "模型、Agent 或系统的评估流程、指标设计与可信度检验",
-      "count": 18,
+      "count": 19,
       "pages": [
         "auditagent-process-credit",
         "check-evaluation",
+        "decorl-multi-image-consistency",
         "desktop-agent-feedback",
         "happyshrimp-local-editing",
         "isolate-gain",
@@ -106,7 +111,7 @@
     "inference": {
       "label": "推理与采样",
       "description": "解码、概率采样、生成路径与推理阶段行为",
-      "count": 15,
+      "count": 16,
       "pages": [
         "ascend-decode-latency-tuning",
         "deepseek-v4-local-compressed-attention",
@@ -114,6 +119,7 @@
         "exfold-expert-budgets",
         "happyshrimp-local-editing",
         "happywan-reference-editing",
+        "mnn-pocket-mobile-budget",
         "model-cold-start-phase-timing",
         "nebula-distributed-pic",
         "persona-vector-bias",
@@ -231,7 +237,7 @@
     "systems": {
       "label": "底层系统与性能",
       "description": "延迟、吞吐、内存与基础设施优化",
-      "count": 18,
+      "count": 19,
       "pages": [
         "ascend-decode-latency-tuning",
         "deepseek-v4-local-compressed-attention",
@@ -239,6 +245,7 @@
         "exfold-expert-budgets",
         "gcore-training-stack",
         "live-compact",
+        "mnn-pocket-mobile-budget",
         "model-cold-start-phase-timing",
         "nebula-distributed-pic",
         "protobuf-rpc-field-evolution",
@@ -267,11 +274,13 @@
     "training": {
       "label": "模型训练",
       "description": "神经网络训练调试、初始化检查、过拟合与正则化",
-      "count": 8,
+      "count": 10,
       "pages": [
         "auditagent-process-credit",
         "check-evaluation",
+        "decorl-multi-image-consistency",
         "gcore-training-stack",
+        "glyphanchor-visual-text-layout",
         "isolate-gain",
         "opensearcher-question-viability",
         "simplehc-memory-access",

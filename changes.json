@@ -1,5 +1,5 @@
 {
-  "version": "3.0.16",
+  "version": "3.0.17",
   "changes": [
     {
       "version": "1.0.0",
@@ -920,39 +920,55 @@
       "promoted": [
         "happyshrimp-local-editing"
       ]
+    },
+    {
+      "version": "3.0.17",
+      "date": "2026-12-29",
+      "event": "daily",
+      "sources": [
+        "s98a4fdab2074",
+        "sb14263d4c298",
+        "s68dae23cfe73",
+        "sf7dc49dcc76b",
+        "s4f1b7daa4a7b"
+      ],
+      "pages": [
+        "check-evaluation",
+        "decorl-multi-image-consistency",
+        "glyphanchor-visual-text-layout",
+        "live-compact",
+        "mnn-pocket-mobile-budget",
+        "verify-outcome"
+      ],
+      "created": [
+        "mnn-pocket-mobile-budget",
+        "decorl-multi-image-consistency",
+        "glyphanchor-visual-text-layout"
+      ],
+      "claims": 11,
+      "claim_ids": [
+        "mnn-pocket-mobile-budget-1",
+        "mnn-pocket-mobile-budget-2",
+        "decorl-multi-image-consistency-1",
+        "decorl-multi-image-consistency-2",
+        "glyphanchor-visual-text-layout-1",
+        "glyphanchor-visual-text-layout-2",
+        "check-evaluation-44",
+        "verify-outcome-33",
+        "live-compact-3",
+        "live-compact-4",
+        "live-compact-5"
+      ],
+      "corrected": [],
+      "revised": [
+        "verify-outcome-32"
+      ],
+      "promoted": [
+        "live-compact"
+      ]
     }
   ],
   "corrections": [
-    {
-      "id": "check-evaluation-5",
-      "date": "2026-12-28",
-      "reason": "模拟响应曾漏掉接口问题，QuizHub 的正常页面截图也无法验证失败处理。将入口可见和恢复可用分开验收。"
-    },
-    {
-      "id": "check-evaluation",
-      "date": "2026-12-28",
-      "reason": "随增量证据重新编译scope"
-    },
-    {
-      "id": "verify-outcome-18",
-      "date": "2026-12-28",
-      "reason": "补入交互任务的终态核验，并用侧边栏案例区分对话状态与后台执行状态。"
-    },
-    {
-      "id": "verify-outcome",
-      "date": "2026-12-28",
-      "reason": "随增量证据重新编译scope"
-    },
-    {
-      "id": "metric-source-routing-4",
-      "date": "2026-12-28",
-      "reason": "区分业务口径的治理决定、离线物理表绑定和多路径取数。"
-    },
-    {
-      "id": "metric-source-routing",
-      "date": "2026-12-28",
-      "reason": "随增量证据重新编译summary"
-    },
     {
       "id": "metric-source-routing",
       "date": "2026-12-28",
@@ -1320,6 +1336,36 @@
     },
     {
       "id": "agent-knowledge-maintenance",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "verify-outcome-32",
+      "date": "2026-12-29",
+      "reason": "新增结果页核验案例，补充人工验收时能够核对的业务证据。"
+    },
+    {
+      "id": "verify-outcome",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "live-compact",
+      "date": "2026-12-29",
+      "reason": "获得多来源佐证，由单篇参考提升为综合页"
+    },
+    {
+      "id": "live-compact",
+      "date": "2026-12-29",
+      "reason": "主题升级后更新标题"
+    },
+    {
+      "id": "live-compact",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译summary"
+    },
+    {
+      "id": "live-compact",
       "date": "2026-12-29",
       "reason": "随增量证据重新编译scope"
     }

@@ -1,5 +1,5 @@
 {
-  "version": "3.0.16",
+  "version": "3.0.17",
   "page": {
     "slug": "redstore-ssd-data-placement",
     "title": "RedStore 如何为对象和训练文件共用 SSD 数据面？",

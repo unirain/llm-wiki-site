@@ -1,5 +1,5 @@
 {
-  "version": "3.0.16",
+  "version": "3.0.17",
   "page": {
     "slug": "check-evaluation",
     "title": "分数变好之前，怎样确认评估流程可信？",
@@ -602,6 +602,17 @@
             "locator": "Code2Video 帧级验收示例，脚本分离与参考帧"
           }
         ]
+      },
+      {
+        "id": "check-evaluation-44",
+        "kind": "fact",
+        "text": "腾讯快跑平台团队在 CodeBuddy 协助下开发接口依赖分析功能时，先运行真实浏览器测试，观察到实现入口未就绪导致用例失败，补齐实现后再运行同一组用例。",
+        "evidence": [
+          {
+            "source": "s68dae23cfe73",
+            "locator": "第三节，真实浏览器测试，先失败再补实现段"
+          }
+        ]
       }
     ],
     "links": [
@@ -714,6 +725,13 @@
       "title": "Skill 路由优化实战：基于真实业务请求的 description 自进化",
       "publisher": "大淘宝技术",
       "published": "2026-12-11"
+    },
+    {
+      "id": "s68dae23cfe73",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649808323&idx=1&sn=efa282d3273912ecf90ce04af25cfe6f",
+      "title": "CodeBuddy 三位一体 AI 全栈开发落地实践",
+      "publisher": "腾讯技术工程",
+      "published": "2026-11-25"
     },
     {
       "id": "s6bd9b3545bc9",

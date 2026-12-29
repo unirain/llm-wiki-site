@@ -1,0 +1,56 @@
+{
+  "version": "3.0.17",
+  "page": {
+    "slug": "glyphanchor-visual-text-layout",
+    "title": "GlyphAnchor 如何在生成图像时约束字形与文字位置？",
+    "summary": "GlyphAnchor 按目标文本框为字形图块分配位置，并在富文本任务中分别评估词级准确性和短语命中。",
+    "scope": "限于小红书智创 AIGC 团队 2026 年 11 月刊载的 GlyphAnchor 方法及 FireRed-Image-Edit-1.1 在 InfoTextBench 上的对照。",
+    "category": "reference",
+    "tags": [
+      "architecture",
+      "training",
+      "benchmarks"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "保持字形条件不变时，用自动规划的文字框替代人工给定的文字框，长文本的漏字率如何变化？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "glyphanchor-visual-text-layout-1",
+        "kind": "fact",
+        "text": "小红书智创 AIGC 团队介绍，GlyphAnchor 通过位置编码将字形图块的中心对准目标图像里相应文本框的中心。",
+        "evidence": [
+          {
+            "source": "s4f1b7daa4a7b",
+            "locator": "第 03 节，方法，字形图块的位置编号段"
+          }
+        ]
+      },
+      {
+        "id": "glyphanchor-visual-text-layout-2",
+        "kind": "fact",
+        "text": "团队报告，在 InfoTextBench 上为 FireRed-Image-Edit-1.1 加入 GlyphAnchor 后，词级 F1 从 0.433 升至 0.898，短语命中率从 0.154 升至 0.713。",
+        "evidence": [
+          {
+            "source": "s4f1b7daa4a7b",
+            "locator": "第 04 节，效果与对比，InfoTextBench 富文本结果段"
+          }
+        ]
+      }
+    ],
+    "links": [],
+    "related": []
+  },
+  "sources": [
+    {
+      "id": "s4f1b7daa4a7b",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4OTc2MzczNg==&mid=2247497009&idx=1&sn=598fd22f9e2aff98bb97a20176bb727a",
+      "title": "NeurIPS 2026 | 小红书智创 AIGC 团队提出视觉文本生成新方法 GlyphAnchor",
+      "publisher": "小红书技术REDtech",
+      "published": "2026-11-06"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "version": "3.0.17",
+  "page": {
+    "slug": "mnn-pocket-mobile-budget",
+    "title": "MNN-Pocket-0.3B 如何衡量端侧部署开销与模型能力？",
+    "summary": "淘宝 MNN 团队分别报告部署文件体积、设备运行内存增量和任务评测均分。",
+    "scope": "限于淘宝 MNN 团队 2026 年 11 月披露的 MNN-Pocket-0.3B 端侧测试。内存数字限于文中的 iPad Pro M5 测试，任务均分采用报告所列题集。",
+    "category": "reference",
+    "tags": [
+      "inference",
+      "systems",
+      "benchmarks"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "固定后端和输出长度时，输入上下文超过 512 词元后，峰值驻留内存增量如何变化？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "mnn-pocket-mobile-budget-1",
+        "kind": "fact",
+        "text": "在 iPad Pro M5 的 Metal 后端和 512 词元配置下，淘宝 MNN 团队报告 MNN-Pocket-0.3B 的 INT4 部署文件为 173 MB，加载和推理时 Metal 峰值驻留内存较加载前多 228 MB。",
+        "evidence": [
+          {
+            "source": "s98a4fdab2074",
+            "locator": "0.3B参数，如何做到轻量与高速，部署体积与运行内存段"
+          }
+        ]
+      },
+      {
+        "id": "mnn-pocket-mobile-budget-2",
+        "kind": "fact",
+        "text": "淘宝 MNN 团队在涵盖中英文知识、推理、数学、代码和指令遵循的十一项评测中，报告 MNN-Pocket-0.3B 的平均分为 50.00。",
+        "evidence": [
+          {
+            "source": "s98a4fdab2074",
+            "locator": "0.3B参数，任务表现同样出色，模型的能力表现段"
+          }
+        ]
+      }
+    ],
+    "links": [],
+    "related": []
+  },
+  "sources": [
+    {
+      "id": "s98a4fdab2074",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzAxNDEwNjk5OQ==&mid=2650546792&idx=1&sn=de39dc3d838f9aeb9cfbf92196d6ca1c",
+      "title": "淘宝MNN团队开源0.3B手机模型，iPhone 18 Pro上离线跑出350 token/s",
+      "publisher": "大淘宝技术",
+      "published": "2026-11-06"
+    }
+  ]
+}

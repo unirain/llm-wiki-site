@@ -1,0 +1,56 @@
+{
+  "version": "3.0.17",
+  "page": {
+    "slug": "decorl-multi-image-consistency",
+    "title": "DeCoRL 怎样检查多图合成是否保留了每个目标？",
+    "summary": "小红书智创 AIGC 团队按参考目标分别评价合成一致性，并将缺失目标计入惩罚。",
+    "scope": "限于小红书智创 AIGC 团队 2026 年 11 月披露的多参考图合成后训练和 DeCo-Bench 对照。",
+    "category": "reference",
+    "tags": [
+      "training",
+      "evaluation",
+      "benchmarks"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "同类别目标在参考图中外观相近时，错配和漏检分别占多少？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "decorl-multi-image-consistency-1",
+        "kind": "fact",
+        "text": "小红书智创 AIGC 团队在 DeCoRL 后训练中汇总各目标的一致性评价，对生成图缺少或检测不到的必需目标计入惩罚。",
+        "evidence": [
+          {
+            "source": "sb14263d4c298",
+            "locator": "第 01 节，方法，多目标奖励汇总段"
+          }
+        ]
+      },
+      {
+        "id": "decorl-multi-image-consistency-2",
+        "kind": "fact",
+        "text": "在团队报告的 DeCo-Bench 六张参考图设置中，监督微调基线得分为 6.15，加入 DeCoRL 后为 7.61。",
+        "evidence": [
+          {
+            "source": "sb14263d4c298",
+            "locator": "第 02 节，效果与对比，DeCo-Bench 六参考图实验段"
+          }
+        ]
+      }
+    ],
+    "links": [],
+    "related": []
+  },
+  "sources": [
+    {
+      "id": "sb14263d4c298",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4OTc2MzczNg==&mid=2247497028&idx=1&sn=bdde1a2c4c7bd2ded7340590ca5817c2",
+      "title": "NeurIPS 2026｜小红书内容智能与生成组 AIGC 算法团队提出多图合成一致性优化新方法 DeCoRL",
+      "publisher": "小红书技术REDtech",
+      "published": "2026-11-09"
+    }
+  ]
+}

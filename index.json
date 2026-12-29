@@ -1,6 +1,6 @@
 {
   "schema": "wiki/index-v3",
-  "version": "3.0.16",
+  "version": "3.0.17",
   "pages": [
     {
       "slug": "check-evaluation",
@@ -16,10 +16,10 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 20,
+      "sources_count": 21,
       "html": "index.html#check-evaluation",
       "json": "topics/check-evaluation.json",
-      "added": 3,
+      "added": 1,
       "corrected": 0,
       "revised": 0
     },
@@ -57,12 +57,12 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 18,
+      "sources_count": 19,
       "html": "index.html#verify-outcome",
       "json": "topics/verify-outcome.json",
-      "added": 3,
+      "added": 1,
       "corrected": 0,
-      "revised": 0
+      "revised": 1
     },
     {
       "slug": "repeat-success",
@@ -211,9 +211,9 @@
       "sources_count": 14,
       "html": "index.html#agent-task-isolation",
       "json": "topics/agent-task-isolation.json",
-      "added": 4,
+      "added": 0,
       "corrected": 0,
-      "revised": 1
+      "revised": 0
     },
     {
       "slug": "happyshrimp-local-editing",
@@ -230,7 +230,7 @@
       "sources_count": 2,
       "html": "index.html#happyshrimp-local-editing",
       "json": "topics/happyshrimp-local-editing.json",
-      "added": 3,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -291,19 +291,19 @@
     },
     {
       "slug": "live-compact",
-      "title": "Live Compact 怎样在压缩对话时复用缓存？",
-      "summary": "前缀稳定时逐字节复用旧摘录卡。一次六轮审计对照中，切分后仍有额外的累计未命中输入。",
-      "category": "reference",
+      "title": "长任务怎样压缩上下文并核对前缀缓存开销？",
+      "summary": "按原位置保留可回查的关键片段，并单独测量改写前缀后的累计缓存未命中输入。Live Compact 提供了一次六轮对照。",
+      "category": "topic",
       "tags": [
         "agent-harness",
         "systems"
       ],
       "lifecycle": "draft",
-      "tier": "peripheral",
-      "sources_count": 1,
+      "tier": "supporting",
+      "sources_count": 2,
       "html": "index.html#live-compact",
       "json": "topics/live-compact.json",
-      "added": 0,
+      "added": 3,
       "corrected": 0,
       "revised": 0
     },
@@ -583,9 +583,9 @@
       "sources_count": 12,
       "html": "index.html#agent-knowledge-maintenance",
       "json": "topics/agent-knowledge-maintenance.json",
-      "added": 2,
+      "added": 0,
       "corrected": 0,
-      "revised": 1
+      "revised": 0
     },
     {
       "slug": "desktop-agent-feedback",
@@ -920,6 +920,63 @@
       "sources_count": 1,
       "html": "index.html#redstore-ssd-data-placement",
       "json": "topics/redstore-ssd-data-placement.json",
+      "added": 0,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "mnn-pocket-mobile-budget",
+      "title": "MNN-Pocket-0.3B 如何衡量端侧部署开销与模型能力？",
+      "summary": "淘宝 MNN 团队分别报告部署文件体积、设备运行内存增量和任务评测均分。",
+      "category": "reference",
+      "tags": [
+        "inference",
+        "systems",
+        "benchmarks"
+      ],
+      "lifecycle": "draft",
+      "tier": "peripheral",
+      "sources_count": 1,
+      "html": "index.html#mnn-pocket-mobile-budget",
+      "json": "topics/mnn-pocket-mobile-budget.json",
+      "added": 2,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "decorl-multi-image-consistency",
+      "title": "DeCoRL 怎样检查多图合成是否保留了每个目标？",
+      "summary": "小红书智创 AIGC 团队按参考目标分别评价合成一致性，并将缺失目标计入惩罚。",
+      "category": "reference",
+      "tags": [
+        "training",
+        "evaluation",
+        "benchmarks"
+      ],
+      "lifecycle": "draft",
+      "tier": "peripheral",
+      "sources_count": 1,
+      "html": "index.html#decorl-multi-image-consistency",
+      "json": "topics/decorl-multi-image-consistency.json",
+      "added": 2,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "glyphanchor-visual-text-layout",
+      "title": "GlyphAnchor 如何在生成图像时约束字形与文字位置？",
+      "summary": "GlyphAnchor 按目标文本框为字形图块分配位置，并在富文本任务中分别评估词级准确性和短语命中。",
+      "category": "reference",
+      "tags": [
+        "architecture",
+        "training",
+        "benchmarks"
+      ],
+      "lifecycle": "draft",
+      "tier": "peripheral",
+      "sources_count": 1,
+      "html": "index.html#glyphanchor-visual-text-layout",
+      "json": "topics/glyphanchor-visual-text-layout.json",
       "added": 2,
       "corrected": 0,
       "revised": 0

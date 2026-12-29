@@ -1,5 +1,5 @@
 {
-  "version": "3.0.16",
+  "version": "3.0.17",
   "page": {
     "slug": "agent-interruption-recovery",
     "title": "智能体暂停或中断后，如何恢复执行并核对外部结果？",
@@ -191,11 +191,17 @@
         "to": "redtech-storage-gateway-routing",
         "type": "related_to",
         "reason": "工作流重试和迁移回源都以操作结果是否明确为前提。多云存储案例具体区分了对象不存在、超时和权限错误。"
+      },
+      {
+        "to": "live-compact",
+        "type": "related_to",
+        "reason": "压缩与恢复都需要决定哪些历史细节可按位置找回。恢复还要从持久记录重建会话，核对待确认事项和外部操作。"
       }
     ],
     "related": [
       "verify-outcome",
-      "redtech-storage-gateway-routing"
+      "redtech-storage-gateway-routing",
+      "live-compact"
     ]
   },
   "sources": [

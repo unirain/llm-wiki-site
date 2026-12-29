@@ -1,19 +1,20 @@
 {
-  "version": "3.0.16",
+  "version": "3.0.17",
   "page": {
     "slug": "live-compact",
-    "title": "Live Compact 怎样在压缩对话时复用缓存？",
-    "summary": "前缀稳定时逐字节复用旧摘录卡。一次六轮审计对照中，切分后仍有额外的累计未命中输入。",
-    "scope": "限于得物技术 2026 年 12 月发布的 Live Compact 实现及单个 Codex CLI 源码审计任务的对照记录。",
-    "category": "reference",
+    "title": "长任务怎样压缩上下文并核对前缀缓存开销？",
+    "summary": "按原位置保留可回查的关键片段，并单独测量改写前缀后的累计缓存未命中输入。Live Compact 提供了一次六轮对照。",
+    "scope": "涵盖腾讯云开发者在 2026 年 11 月刊载的上下文压缩方法，以及得物技术同年 12 月披露的 Live Compact 实现及单次六轮对照。",
+    "category": "topic",
     "tags": [
       "agent-harness",
       "systems"
     ],
     "lifecycle": "draft",
-    "tier": "peripheral",
+    "tier": "supporting",
     "open_questions": [
-      "固定模型和任务，随轮数增加，缓存未命中输入的累计差额何时反转？"
+      "固定模型和任务，随轮数增加，缓存未命中输入的累计差额何时反转？",
+      "使用相同对话和缓存策略时，保留位置指引对关键约束召回率与重新读取次数各有什么影响？"
     ],
     "visibility": "public",
     "claims": [
@@ -38,10 +39,55 @@
             "locator": "第四节，真实实测，六轮累计与单轮开销段"
           }
         ]
+      },
+      {
+        "id": "live-compact-3",
+        "kind": "fact",
+        "text": "腾讯云开发者刊载的工程解读指出，在要求前缀相同才可复用的缓存中，改写一条历史消息会使从那条消息开始的缓存无法复用。",
+        "evidence": [
+          {
+            "source": "sf7dc49dcc76b",
+            "locator": "第 03 节，压缩评价，前缀缓存改写段"
+          }
+        ]
+      },
+      {
+        "id": "live-compact-4",
+        "kind": "fact",
+        "text": "该工程解读的折叠示例保留关键片段和原文位置，供后续任务按需查看细节。",
+        "evidence": [
+          {
+            "source": "sf7dc49dcc76b",
+            "locator": "第 04 节第 4 项，上下文折叠，保留片段与位置段"
+          }
+        ]
+      },
+      {
+        "id": "live-compact-5",
+        "kind": "synthesis",
+        "text": "评估长任务压缩时，可以单独测量每轮上下文长度和累计缓存未命中输入。改写历史会改变可复用前缀，得物的六轮对照就报告了使用 Live Compact 后累计未命中输入仍高于对照。",
+        "evidence": [
+          {
+            "source": "sf7dc49dcc76b",
+            "locator": "第 03 节，压缩评价，前缀缓存改写段"
+          },
+          {
+            "source": "s41de828bdb4f",
+            "locator": "第四节，真实实测，六轮累计与单轮开销段"
+          }
+        ]
       }
     ],
-    "links": [],
-    "related": []
+    "links": [
+      {
+        "to": "agent-interruption-recovery",
+        "type": "related_to",
+        "reason": "压缩与恢复都需要决定哪些历史细节可按位置找回。恢复还要从持久记录重建会话，核对待确认事项和外部操作。"
+      }
+    ],
+    "related": [
+      "agent-interruption-recovery"
+    ]
   },
   "sources": [
     {
@@ -50,6 +96,13 @@
       "title": "AI Agent 上下文越聊越长？我给 Agent 腾出了 4 万 Token｜得物技术",
       "publisher": "得物技术",
       "published": "2026-12-16"
+    },
+    {
+      "id": "sf7dc49dcc76b",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&mid=2247698329&idx=1&sn=9344300fdf8a73ac262a97e86f2a5ffa",
+      "title": "Agent上下文管理，90%的人第一步就做反了",
+      "publisher": "腾讯云开发者",
+      "published": "2026-11-25"
     }
   ]
 }

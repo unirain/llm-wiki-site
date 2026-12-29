@@ -1,5 +1,5 @@
 {
-  "version": "3.0.16",
+  "version": "3.0.17",
   "nodes": [
     {
       "id": "check-evaluation",
@@ -185,9 +185,9 @@
     },
     {
       "id": "live-compact",
-      "title": "Live Compact 怎样在压缩对话时复用缓存？",
-      "category": "reference",
-      "tier": "peripheral",
+      "title": "长任务怎样压缩上下文并核对前缀缓存开销？",
+      "category": "topic",
+      "tier": "supporting",
       "lifecycle": "draft",
       "tags": [
         "agent-harness",
@@ -579,6 +579,42 @@
         "architecture",
         "evaluation"
       ]
+    },
+    {
+      "id": "mnn-pocket-mobile-budget",
+      "title": "MNN-Pocket-0.3B 如何衡量端侧部署开销与模型能力？",
+      "category": "reference",
+      "tier": "peripheral",
+      "lifecycle": "draft",
+      "tags": [
+        "inference",
+        "systems",
+        "benchmarks"
+      ]
+    },
+    {
+      "id": "decorl-multi-image-consistency",
+      "title": "DeCoRL 怎样检查多图合成是否保留了每个目标？",
+      "category": "reference",
+      "tier": "peripheral",
+      "lifecycle": "draft",
+      "tags": [
+        "training",
+        "evaluation",
+        "benchmarks"
+      ]
+    },
+    {
+      "id": "glyphanchor-visual-text-layout",
+      "title": "GlyphAnchor 如何在生成图像时约束字形与文字位置？",
+      "category": "reference",
+      "tier": "peripheral",
+      "lifecycle": "draft",
+      "tags": [
+        "architecture",
+        "training",
+        "benchmarks"
+      ]
     }
   ],
   "edges": [
@@ -775,6 +811,12 @@
       "reason": "小红书用固定题目、模型和日期的知识配置对照，检验包含语义路由在内的知识对生成 SQL 的影响。"
     },
     {
+      "from": "live-compact",
+      "to": "agent-interruption-recovery",
+      "type": "related_to",
+      "reason": "压缩与恢复都需要决定哪些历史细节可按位置找回。恢复还要从持久记录重建会话，核对待确认事项和外部操作。"
+    },
+    {
       "from": "agent-interruption-recovery",
       "to": "verify-outcome",
       "type": "extends",
@@ -785,6 +827,12 @@
       "to": "redtech-storage-gateway-routing",
       "type": "related_to",
       "reason": "工作流重试和迁移回源都以操作结果是否明确为前提。多云存储案例具体区分了对象不存在、超时和权限错误。"
+    },
+    {
+      "from": "agent-interruption-recovery",
+      "to": "live-compact",
+      "type": "related_to",
+      "reason": "压缩与恢复都需要决定哪些历史细节可按位置找回。恢复还要从持久记录重建会话，核对待确认事项和外部操作。"
     },
     {
       "from": "orca-local-assistant",
