@@ -1,18 +1,21 @@
 {
-  "version": "3.0.15",
+  "version": "3.0.16",
   "page": {
     "slug": "happyshrimp-local-editing",
-    "title": "快乐虾米 2.0 如何指定歌曲的局部修改？",
-    "summary": "发布说明列出局部替换歌词与调整旋律两种编辑模式。",
-    "scope": "限于阿里巴巴快乐虾米 2.0 的发布说明所描述的功能。",
-    "category": "reference",
+    "title": "局部音频编辑怎样界定修改目标和保留范围？",
+    "summary": "语音和歌曲编辑都需定义局部目标。发布材料描述了不同的定位方式及保留要求，语音编辑另有分任务评测。",
+    "scope": "限于阿里巴巴快乐虾米 2.0 的歌曲局部编辑发布说明和小红书 dots.tts.edit V1.1 的语音指令与评测。两个案例的任务和指标各自独立。",
+    "category": "topic",
     "tags": [
-      "inference"
+      "inference",
+      "evaluation",
+      "benchmarks"
     ],
     "lifecycle": "draft",
-    "tier": "peripheral",
+    "tier": "supporting",
     "open_questions": [
-      "同一首歌多次编辑后，目标区间以外的音色及配器能保持到什么程度？"
+      "对同一段录音连续执行多次编辑，未指定区的音色和时长偏差如何随轮数变化？",
+      "在保留条件固定时，词句边界定位错误和编辑内容错误各占多少失败？"
     ],
     "visibility": "public",
     "claims": [
@@ -26,12 +29,64 @@
             "locator": "精细编辑场景，歌词与旋律编辑模式段"
           }
         ]
+      },
+      {
+        "id": "happyshrimp-local-editing-2",
+        "kind": "fact",
+        "text": "小红书 dots.tts.edit 团队用与转录对应的半形式化指令，将语音编辑操作绑定到词句或边界。",
+        "evidence": [
+          {
+            "source": "s478caa7ed1d6",
+            "locator": "第 3 节，半形式化编辑指令，定位目标段"
+          }
+        ]
+      },
+      {
+        "id": "happyshrimp-local-editing-3",
+        "kind": "fact",
+        "text": "小红书团队在 2026 年 11 月报告，dots.tts.edit V1.1 在 SpeechEditBench 上的三项联合成功率依次为 94.00％、15.07％ 和 91.50％，分别对应文本、情感和韵律编辑。",
+        "evidence": [
+          {
+            "source": "s478caa7ed1d6",
+            "locator": "第 4 节，SpeechEditBench 联合成功率段"
+          }
+        ]
+      },
+      {
+        "id": "happyshrimp-local-editing-4",
+        "kind": "synthesis",
+        "text": "指定局部修改时，可同时交代修改对象和需要保留的成分。快乐虾米发布材料按歌词与旋律区分歌曲编辑，并列出音色、编曲和结构的保留目标。dots.tts.edit 则通过转录中的词句或边界定位语音操作。",
+        "evidence": [
+          {
+            "source": "s478caa7ed1d6",
+            "locator": "第 3 节，半形式化编辑指令，定位目标段"
+          },
+          {
+            "source": "sc6dc120d6401",
+            "locator": "精细编辑场景，歌词与旋律编辑模式段"
+          }
+        ]
       }
     ],
-    "links": [],
-    "related": []
+    "links": [
+      {
+        "to": "verify-outcome",
+        "type": "uses",
+        "reason": "验收局部音频编辑时，可分别核对指定片段的修改结果和受保护片段的保持情况。"
+      }
+    ],
+    "related": [
+      "verify-outcome"
+    ]
   },
   "sources": [
+    {
+      "id": "s478caa7ed1d6",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4OTc2MzczNg==&mid=2247497143&idx=1&sn=2123049e80566a1cecdf5328ee0c9cb7",
+      "title": "小红书升级发布 dots.tts.edit V1.1：复杂精确语音编辑大幅升级，综合表现领跑开源",
+      "publisher": "小红书技术REDtech",
+      "published": "2026-11-11"
+    },
     {
       "id": "sc6dc120d6401",
       "url": "https://mp.weixin.qq.com/s?__biz=MzIzOTU0NTQ0MA==&mid=2247563069&idx=1&sn=19252361b9954bc1360d604d40aef16f",

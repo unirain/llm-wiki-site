@@ -1,5 +1,5 @@
 {
-  "version": "3.0.15",
+  "version": "3.0.16",
   "nodes": [
     {
       "id": "check-evaluation",
@@ -139,12 +139,14 @@
     },
     {
       "id": "happyshrimp-local-editing",
-      "title": "快乐虾米 2.0 如何指定歌曲的局部修改？",
-      "category": "reference",
-      "tier": "peripheral",
+      "title": "局部音频编辑怎样界定修改目标和保留范围？",
+      "category": "topic",
+      "tier": "supporting",
       "lifecycle": "draft",
       "tags": [
-        "inference"
+        "inference",
+        "evaluation",
+        "benchmarks"
       ]
     },
     {
@@ -565,6 +567,18 @@
         "inference",
         "systems"
       ]
+    },
+    {
+      "id": "redstore-ssd-data-placement",
+      "title": "RedStore 如何为对象和训练文件共用 SSD 数据面？",
+      "category": "reference",
+      "tier": "peripheral",
+      "lifecycle": "draft",
+      "tags": [
+        "systems",
+        "architecture",
+        "evaluation"
+      ]
     }
   ],
   "edges": [
@@ -683,6 +697,12 @@
       "reason": "该管线通过实际操作前后的状态变化判定三维场景交互是否生效，对应任务终态验收。"
     },
     {
+      "from": "verify-outcome",
+      "to": "happyshrimp-local-editing",
+      "type": "used_by",
+      "reason": "验收局部音频编辑时，可分别核对指定片段的修改结果和受保护片段的保持情况。"
+    },
+    {
       "from": "repeat-success",
       "to": "check-evaluation",
       "type": "uses",
@@ -741,6 +761,12 @@
       "to": "verify-outcome",
       "type": "uses",
       "reason": "子任务的权限是否生效，需要通过最终操作记录独立核查。"
+    },
+    {
+      "from": "happyshrimp-local-editing",
+      "to": "verify-outcome",
+      "type": "uses",
+      "reason": "验收局部音频编辑时，可分别核对指定片段的修改结果和受保护片段的保持情况。"
     },
     {
       "from": "metric-source-routing",

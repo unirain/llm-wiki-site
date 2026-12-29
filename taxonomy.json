@@ -1,5 +1,5 @@
 {
-  "version": "3.0.15",
+  "version": "3.0.16",
   "tags": {
     "agent-harness": {
       "label": "Agent 工程脚手架",
@@ -30,7 +30,7 @@
     "architecture": {
       "label": "系统架构",
       "description": "模型与 Agent 系统的分层设计、状态流与模块边界",
-      "count": 20,
+      "count": 21,
       "pages": [
         "agent-interruption-recovery",
         "agent-task-isolation",
@@ -44,6 +44,7 @@
         "qwen4-35b-release-evidence",
         "reddb-wide-table-sharding",
         "redsql-hot-row-and-ddl",
+        "redstore-ssd-data-placement",
         "redtao-graph-query-storage",
         "redtech-storage-gateway-routing",
         "simplehc-memory-access",
@@ -57,10 +58,11 @@
     "benchmarks": {
       "label": "基准测试",
       "description": "公开评测集设计、消融对照与统计波动解读",
-      "count": 5,
+      "count": 6,
       "pages": [
         "ascend-decode-latency-tuning",
         "dfly-draft-cache-sharing",
+        "happyshrimp-local-editing",
         "isolate-gain",
         "lifearena-preferences",
         "qwen4-35b-release-evidence"
@@ -79,16 +81,18 @@
     "evaluation": {
       "label": "评估与验证",
       "description": "模型、Agent 或系统的评估流程、指标设计与可信度检验",
-      "count": 16,
+      "count": 18,
       "pages": [
         "auditagent-process-credit",
         "check-evaluation",
         "desktop-agent-feedback",
+        "happyshrimp-local-editing",
         "isolate-gain",
         "lifearena-preferences",
         "persona-vector-bias",
         "polygen-mesh-topology-release",
         "redrsi-serve-validation",
+        "redstore-ssd-data-placement",
         "repeat-success",
         "scarf-simulation",
         "shadow-validation",
@@ -227,7 +231,7 @@
     "systems": {
       "label": "底层系统与性能",
       "description": "延迟、吞吐、内存与基础设施优化",
-      "count": 17,
+      "count": 18,
       "pages": [
         "ascend-decode-latency-tuning",
         "deepseek-v4-local-compressed-attention",
@@ -241,6 +245,7 @@
         "reddb-wide-table-sharding",
         "redrsi-serve-validation",
         "redsql-hot-row-and-ddl",
+        "redstore-ssd-data-placement",
         "redtao-graph-query-storage",
         "redtech-storage-gateway-routing",
         "simplehc-memory-access",

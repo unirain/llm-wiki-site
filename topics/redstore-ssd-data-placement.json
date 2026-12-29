@@ -1,0 +1,56 @@
+{
+  "version": "3.0.16",
+  "page": {
+    "slug": "redstore-ssd-data-placement",
+    "title": "RedStore 如何为对象和训练文件共用 SSD 数据面？",
+    "summary": "小红书的对象存储和 RedFS 文件系统共享 RedStore。团队在 R6060 上对照了混合写入和按剩余寿命分组时的稳态写放大。",
+    "scope": "限于小红书存储与数据库团队 2026 年 11 月披露的 RedStore 和 RedFS 实践。写放大读数限于文中使用的同一 R6060 负载。",
+    "category": "reference",
+    "tags": [
+      "systems",
+      "architecture",
+      "evaluation"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "在剩余寿命估计偏差逐步增加时，按寿命分组的稳态写放大和尾延迟怎样变化？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "redstore-ssd-data-placement-1",
+        "kind": "fact",
+        "text": "小红书存储与数据库团队披露，ROS 对象存储和 RedFS 文件系统共用池化存储底座 RedStore。",
+        "evidence": [
+          {
+            "source": "s9b8ee7334e2b",
+            "locator": "导读，RedStore 底座与 AI 训练文件场景段"
+          }
+        ]
+      },
+      {
+        "id": "redstore-ssd-data-placement-2",
+        "kind": "fact",
+        "text": "团队报告的 R6060 同负载对照中，稳态写放大在混合放置时约为 1.78，按剩余寿命分组后约为 1.11。",
+        "evidence": [
+          {
+            "source": "s9b8ee7334e2b",
+            "locator": "第 3 节，降低 QLC SSD 的写放大，R6060 对照报告段"
+          }
+        ]
+      }
+    ],
+    "links": [],
+    "related": []
+  },
+  "sources": [
+    {
+      "id": "s9b8ee7334e2b",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4OTc2MzczNg==&mid=2247497095&idx=1&sn=c498a5620224ad5b758fbcd3b4276e22",
+      "title": "拆解小红书存储底座 04｜从对象到文件：RedStore SSD 引擎与 RedFS 的设计与实践",
+      "publisher": "小红书技术REDtech",
+      "published": "2026-11-10"
+    }
+  ]
+}

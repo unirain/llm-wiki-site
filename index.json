@@ -1,6 +1,6 @@
 {
   "schema": "wiki/index-v3",
-  "version": "3.0.15",
+  "version": "3.0.16",
   "pages": [
     {
       "slug": "check-evaluation",
@@ -16,12 +16,12 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 19,
+      "sources_count": 20,
       "html": "index.html#check-evaluation",
       "json": "topics/check-evaluation.json",
-      "added": 1,
+      "added": 3,
       "corrected": 0,
-      "revised": 1
+      "revised": 0
     },
     {
       "slug": "isolate-gain",
@@ -57,10 +57,10 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 17,
+      "sources_count": 18,
       "html": "index.html#verify-outcome",
       "json": "topics/verify-outcome.json",
-      "added": 0,
+      "added": 3,
       "corrected": 0,
       "revised": 0
     },
@@ -118,9 +118,9 @@
       "sources_count": 5,
       "html": "index.html#shadow-validation",
       "json": "topics/shadow-validation.json",
-      "added": 1,
+      "added": 0,
       "corrected": 0,
-      "revised": 1
+      "revised": 0
     },
     {
       "slug": "exfold-expert-budgets",
@@ -208,27 +208,29 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 12,
+      "sources_count": 14,
       "html": "index.html#agent-task-isolation",
       "json": "topics/agent-task-isolation.json",
-      "added": 0,
+      "added": 4,
       "corrected": 0,
-      "revised": 0
+      "revised": 1
     },
     {
       "slug": "happyshrimp-local-editing",
-      "title": "快乐虾米 2.0 如何指定歌曲的局部修改？",
-      "summary": "发布说明列出局部替换歌词与调整旋律两种编辑模式。",
-      "category": "reference",
+      "title": "局部音频编辑怎样界定修改目标和保留范围？",
+      "summary": "语音和歌曲编辑都需定义局部目标。发布材料描述了不同的定位方式及保留要求，语音编辑另有分任务评测。",
+      "category": "topic",
       "tags": [
-        "inference"
+        "inference",
+        "evaluation",
+        "benchmarks"
       ],
       "lifecycle": "draft",
-      "tier": "peripheral",
-      "sources_count": 1,
+      "tier": "supporting",
+      "sources_count": 2,
       "html": "index.html#happyshrimp-local-editing",
       "json": "topics/happyshrimp-local-editing.json",
-      "added": 0,
+      "added": 3,
       "corrected": 0,
       "revised": 0
     },
@@ -283,7 +285,7 @@
       "sources_count": 5,
       "html": "index.html#metric-source-routing",
       "json": "topics/metric-source-routing.json",
-      "added": 2,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -469,7 +471,7 @@
       "sources_count": 5,
       "html": "index.html#typed-agent-decisions",
       "json": "topics/typed-agent-decisions.json",
-      "added": 1,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -578,10 +580,10 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 11,
+      "sources_count": 12,
       "html": "index.html#agent-knowledge-maintenance",
       "json": "topics/agent-knowledge-maintenance.json",
-      "added": 1,
+      "added": 2,
       "corrected": 0,
       "revised": 1
     },
@@ -768,7 +770,7 @@
       "sources_count": 2,
       "html": "index.html#ascend-decode-latency-tuning",
       "json": "topics/ascend-decode-latency-tuning.json",
-      "added": 2,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -880,7 +882,7 @@
       "sources_count": 1,
       "html": "index.html#redtao-graph-query-storage",
       "json": "topics/redtao-graph-query-storage.json",
-      "added": 2,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -899,6 +901,25 @@
       "sources_count": 1,
       "html": "index.html#deepseek-v4-local-compressed-attention",
       "json": "topics/deepseek-v4-local-compressed-attention.json",
+      "added": 0,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "redstore-ssd-data-placement",
+      "title": "RedStore 如何为对象和训练文件共用 SSD 数据面？",
+      "summary": "小红书的对象存储和 RedFS 文件系统共享 RedStore。团队在 R6060 上对照了混合写入和按剩余寿命分组时的稳态写放大。",
+      "category": "reference",
+      "tags": [
+        "systems",
+        "architecture",
+        "evaluation"
+      ],
+      "lifecycle": "draft",
+      "tier": "peripheral",
+      "sources_count": 1,
+      "html": "index.html#redstore-ssd-data-placement",
+      "json": "topics/redstore-ssd-data-placement.json",
       "added": 2,
       "corrected": 0,
       "revised": 0

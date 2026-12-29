@@ -1,5 +1,5 @@
 {
-  "version": "3.0.15",
+  "version": "3.0.16",
   "page": {
     "slug": "reddb-wide-table-sharding",
     "title": "RedDB 宽表分片与多模底座",

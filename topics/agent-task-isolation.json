@@ -1,10 +1,10 @@
 {
-  "version": "3.0.15",
+  "version": "3.0.16",
   "page": {
     "slug": "agent-task-isolation",
     "title": "何时拆分智能体任务，怎样限制子任务的上下文与权限？",
     "summary": "以实测串行耗时作为拆分依据之一。拆分后用独立上下文和受限的运行权限约束子任务。",
-    "scope": "覆盖通用智能体架构建议、最小脚手架演示、前端需求交付、个人审阅工作流和只读代码评审事故。另含 2026 年 12 月 DeepSeek Harness 源码解析中的逐步工具约束。另含得物中间件巡检的共享任务状态设计和阿里技术对委托权限的建议。 含腾讯技术工程同期对统一调度入口的架构分析。 另含腾讯云开发者同期对无人值守业务智能体的隔离建议。",
+    "scope": "涵盖多智能体任务拆分、权限约束和共享状态设计，包括最小脚手架、前端交付、只读评审、得物中间件巡检、DeepSeek Harness 工具约束及无人值守委托。补充 2026 年 11 月 Super Agent 需求管理案例和淘天天猫技术团队的分层设计观点。",
     "category": "topic",
     "tags": [
       "agent-harness",
@@ -15,8 +15,8 @@
     "tier": "core",
     "open_questions": [
       "对同一批无强依赖的任务，计入交接与重试开销后，并行执行能节省多少时间？",
-      "子任务只需查询时，能否覆盖其所有工具调用入口并验证写操作均被拒绝？",
-      "无人值守时更换执行环境后，沙箱内部与凭证代理分别能否阻止未授权的业务写入？"
+      "无人值守时更换执行环境后，沙箱内部与凭证代理分别能否阻止未授权的业务写入？",
+      "按工作项聚合进度和通知后，需要人工即时处理的消息比例及漏报率分别是多少？"
     ],
     "visibility": "public",
     "claims": [
@@ -224,8 +224,16 @@
       {
         "id": "agent-task-isolation-16",
         "kind": "synthesis",
-        "text": "把进度跟踪交给统一调度入口属于协作设计。是否拆分执行仍可按任务依赖和已测串行时长判断。",
+        "text": "设计多智能体工作流时，先明确协作层负责的目标、进度和产物。Super Agent 的需求案例用进度档接续工作，由产物库托管结果。淘天天猫技术团队成员则建议由协同层确认目标，再交给执行层。是否进一步拆分并行执行，可按任务依赖和实测串行时长判断。",
         "evidence": [
+          {
+            "source": "s1059270b6268",
+            "locator": "第 6 节，需求池到 PRD，流程对照后的职责分工"
+          },
+          {
+            "source": "s749cef488643",
+            "locator": "协同层与执行层，对齐目标、串联任务的职责段"
+          },
           {
             "source": "s486a36912441",
             "locator": "开篇，多会话与统一入口的示意图说明"
@@ -257,6 +265,50 @@
             "locator": "第 3.3 节，业务系统无人值守场景"
           }
         ]
+      },
+      {
+        "id": "agent-task-isolation-19",
+        "kind": "fact",
+        "text": "2026 年 11 月，腾讯云开发者刊载的 Super Agent 需求管理案例将例行巡检和普通告知默认归入每日两次汇总。",
+        "evidence": [
+          {
+            "source": "s1059270b6268",
+            "locator": "第 5.1 节，分级回传，通知节奏段"
+          }
+        ]
+      },
+      {
+        "id": "agent-task-isolation-20",
+        "kind": "fact",
+        "text": "在该需求池到 PRD 的案例中，系统监看任务，进度档用于接续工作，结果文件由产物库托管。",
+        "evidence": [
+          {
+            "source": "s1059270b6268",
+            "locator": "第 6 节，需求池到 PRD，流程对照后的职责分工"
+          }
+        ]
+      },
+      {
+        "id": "agent-task-isolation-21",
+        "kind": "fact",
+        "text": "2026 年 11 月，淘天集团天猫技术团队成员提出，协同层应先统一上下文和目标，再衔接执行层的任务。",
+        "evidence": [
+          {
+            "source": "s749cef488643",
+            "locator": "协同层与执行层，对齐目标、串联任务的职责段"
+          }
+        ]
+      },
+      {
+        "id": "agent-task-isolation-22",
+        "kind": "fact",
+        "text": "在该作者提出的业务单元设计中，一个主题可关联多个需求，每个需求也可关联多个工作流。",
+        "evidence": [
+          {
+            "source": "s749cef488643",
+            "locator": "怎么组织，业务单元内主题与工作项段"
+          }
+        ]
       }
     ],
     "links": [
@@ -271,6 +323,13 @@
     ]
   },
   "sources": [
+    {
+      "id": "s1059270b6268",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&mid=2247698403&idx=1&sn=35df1f98bff0cb7152262e3ed3817acf",
+      "title": "Agent越来越能干，我反而更忙了？Super Agent的注意力解法",
+      "publisher": "腾讯云开发者",
+      "published": "2026-11-27"
+    },
     {
       "id": "s1560f2b4869a",
       "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649812397&idx=1&sn=110f8dfea0ce19e6cd93f6e36315d688",
@@ -298,6 +357,13 @@
       "title": "拆解DeepSeek Harness：给Agent发一条消息后，到底发生了什么？",
       "publisher": "腾讯云开发者",
       "published": "2026-12-09"
+    },
+    {
+      "id": "s749cef488643",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzAxNDEwNjk5OQ==&mid=2650546793&idx=1&sn=9e814b9f097ad6ebde8a9b7998835084",
+      "title": "数字员工：有关AI Native新流水线的思考",
+      "publisher": "大淘宝技术",
+      "published": "2026-11-09"
     },
     {
       "id": "s94d0fe775f6c",

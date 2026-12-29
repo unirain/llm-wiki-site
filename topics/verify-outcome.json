@@ -1,10 +1,10 @@
 {
-  "version": "3.0.15",
+  "version": "3.0.16",
   "page": {
     "slug": "verify-outcome",
     "title": "修正了内部记录，怎样确认任务真的做得更好？",
     "summary": "先区分中间状态和任务终点。跨系统验收追踪最终记录及权限，交付验收还需覆盖用户实际使用条件。",
-    "scope": "覆盖记忆纠错、研发运维、训练泛化、模拟委托、夜间任务、无障碍，以及浏览器和移动端交互任务。含淘天 2026 年双11优惠预演、TaoDesign 设计验收及长期目标的广告投放前校验。",
+    "scope": "覆盖记忆纠错、研发运维、训练泛化、模拟委托、夜间任务、无障碍，以及浏览器和移动端交互任务。含淘天 2026 年双11优惠预演、TaoDesign 设计验收及长期目标的广告投放前校验。 含腾讯 LoopForge 2026 年 11 月披露的自维护交付与待审队列限制。",
     "category": "topic",
     "tags": [
       "evaluation",
@@ -16,8 +16,8 @@
     "tier": "core",
     "open_questions": [
       "在退款已发起但尚未入账的测试中，智能体有多少次提前报告到账？",
-      "在得物门禁记录中，请求到达后有多少结果未落库或无法从原入口复跑？",
-      "在同一批设计变更中，逐条触发空态、异常态和流转路径能发现多少静态视觉检查漏掉的问题？"
+      "在同一批设计变更中，逐条触发空态、异常态和流转路径能发现多少静态视觉检查漏掉的问题？",
+      "在 LoopForge 的同一批需求中，脚本检查通过后，人工验收又发现了哪些交付缺口？"
     ],
     "visibility": "public",
     "claims": [
@@ -403,6 +403,43 @@
             "locator": "用一条多商品用例，把模型输出串起来，执行与校验段"
           }
         ]
+      },
+      {
+        "id": "verify-outcome-30",
+        "kind": "fact",
+        "text": "腾讯 LoopForge 团队于 2026 年 11 月介绍，交付流程在关键关口暂停，待人工核对证据后放行，未过关的步骤退回上游返工。",
+        "evidence": [
+          {
+            "source": "s40c032ebaa84",
+            "locator": "第 3 部分，交付 SOP，脚本与人工关口段"
+          }
+        ]
+      },
+      {
+        "id": "verify-outcome-31",
+        "kind": "fact",
+        "text": "该团队为 LoopForge 自维护的架构优化任务设置了待审上限。未合入的此类改动达到 10 个时，任务在启动沙箱前退出。",
+        "evidence": [
+          {
+            "source": "s40c032ebaa84",
+            "locator": "第 4 部分，架构守护，待审队列水位段"
+          }
+        ]
+      },
+      {
+        "id": "verify-outcome-32",
+        "kind": "synthesis",
+        "text": "验收可分别记录自动检查和人工放行。LoopForge 在关键节点等待人工核对证据，得物准入准出流程则将结果能否落库、能否回读和复跑分别核验。",
+        "evidence": [
+          {
+            "source": "s40c032ebaa84",
+            "locator": "第 3 部分，交付 SOP，脚本与人工关口段"
+          },
+          {
+            "source": "sdb66df6912cb",
+            "locator": "第5节，结果闭环，回读核验段"
+          }
+        ]
       }
     ],
     "links": [
@@ -450,6 +487,11 @@
         "to": "three-d-code-factory-validation",
         "type": "related_to",
         "reason": "该管线通过实际操作前后的状态变化判定三维场景交互是否生效，对应任务终态验收。"
+      },
+      {
+        "to": "happyshrimp-local-editing",
+        "type": "used_by",
+        "reason": "验收局部音频编辑时，可分别核对指定片段的修改结果和受保护片段的保持情况。"
       }
     ],
     "related": [
@@ -461,7 +503,8 @@
       "agent-interruption-recovery",
       "typed-agent-decisions",
       "desktop-agent-feedback",
-      "three-d-code-factory-validation"
+      "three-d-code-factory-validation",
+      "happyshrimp-local-editing"
     ]
   },
   "sources": [
@@ -533,6 +576,13 @@
       "title": "让 Agent 持续做好一件事，实操指南来了！",
       "publisher": "Datawhale",
       "published": "2026-12-13"
+    },
+    {
+      "id": "s40c032ebaa84",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649808339&idx=1&sn=2e9c890bc411b1419bc589e93718e241",
+      "title": "让AI 24小时维护自己的代码仓库：腾讯LoopForge实战指南",
+      "publisher": "腾讯技术工程",
+      "published": "2026-11-30"
     },
     {
       "id": "s6f9d5ac947d2",

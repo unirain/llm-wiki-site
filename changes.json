@@ -1,5 +1,5 @@
 {
-  "version": "3.0.15",
+  "version": "3.0.16",
   "changes": [
     {
       "version": "1.0.0",
@@ -867,59 +867,62 @@
         "agent-knowledge-maintenance-16"
       ],
       "promoted": []
+    },
+    {
+      "version": "3.0.16",
+      "date": "2026-12-29",
+      "event": "daily",
+      "sources": [
+        "s1059270b6268",
+        "s478caa7ed1d6",
+        "s40c032ebaa84",
+        "s7287e9dbde09",
+        "s749cef488643",
+        "s9b8ee7334e2b",
+        "s445a7421ce14"
+      ],
+      "pages": [
+        "agent-knowledge-maintenance",
+        "agent-task-isolation",
+        "check-evaluation",
+        "happyshrimp-local-editing",
+        "redstore-ssd-data-placement",
+        "verify-outcome"
+      ],
+      "created": [
+        "redstore-ssd-data-placement"
+      ],
+      "claims": 17,
+      "claim_ids": [
+        "agent-task-isolation-19",
+        "agent-task-isolation-20",
+        "agent-task-isolation-21",
+        "agent-task-isolation-22",
+        "happyshrimp-local-editing-2",
+        "happyshrimp-local-editing-3",
+        "happyshrimp-local-editing-4",
+        "verify-outcome-30",
+        "verify-outcome-31",
+        "verify-outcome-32",
+        "check-evaluation-41",
+        "check-evaluation-42",
+        "check-evaluation-43",
+        "redstore-ssd-data-placement-1",
+        "redstore-ssd-data-placement-2",
+        "agent-knowledge-maintenance-23",
+        "agent-knowledge-maintenance-24"
+      ],
+      "corrected": [],
+      "revised": [
+        "agent-task-isolation-16",
+        "agent-knowledge-maintenance-5"
+      ],
+      "promoted": [
+        "happyshrimp-local-editing"
+      ]
     }
   ],
   "corrections": [
-    {
-      "id": "shadow-validation-3",
-      "date": "2026-12-27",
-      "reason": "推荐案例补充了同批历史样本配对筛选与线上效果验证两种不同的对照。"
-    },
-    {
-      "id": "shadow-validation",
-      "date": "2026-12-27",
-      "reason": "随增量证据重新编译summary"
-    },
-    {
-      "id": "shadow-validation",
-      "date": "2026-12-27",
-      "reason": "随增量证据重新编译scope"
-    },
-    {
-      "id": "verify-outcome",
-      "date": "2026-12-27",
-      "reason": "随增量证据重新编译summary"
-    },
-    {
-      "id": "verify-outcome",
-      "date": "2026-12-27",
-      "reason": "随增量证据重新编译scope"
-    },
-    {
-      "id": "agent-interruption-recovery-5",
-      "date": "2026-12-27",
-      "reason": "新增调用结果未知的记录方式，并补充跨轮确认需要保留的语义状态。"
-    },
-    {
-      "id": "agent-interruption-recovery",
-      "date": "2026-12-27",
-      "reason": "随增量证据重新编译summary"
-    },
-    {
-      "id": "agent-interruption-recovery",
-      "date": "2026-12-27",
-      "reason": "随增量证据重新编译scope"
-    },
-    {
-      "id": "repeat-success-5",
-      "date": "2026-12-28",
-      "reason": "海报案例补充了两组选样方式不同的情形，需区分展示效果与逐次达标率。"
-    },
-    {
-      "id": "repeat-success",
-      "date": "2026-12-28",
-      "reason": "随增量证据重新编译scope"
-    },
     {
       "id": "check-evaluation-5",
       "date": "2026-12-28",
@@ -1267,6 +1270,56 @@
     },
     {
       "id": "metric-source-routing",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "agent-task-isolation-16",
+      "date": "2026-12-29",
+      "reason": "补入较早的需求协作设计及其实例，明确协同层与拆分执行各自解决的问题。"
+    },
+    {
+      "id": "agent-task-isolation",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "happyshrimp-local-editing",
+      "date": "2026-12-29",
+      "reason": "获得多来源佐证，由单篇参考提升为综合页"
+    },
+    {
+      "id": "happyshrimp-local-editing",
+      "date": "2026-12-29",
+      "reason": "主题升级后更新标题"
+    },
+    {
+      "id": "happyshrimp-local-editing",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译summary"
+    },
+    {
+      "id": "happyshrimp-local-editing",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "verify-outcome",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "check-evaluation",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "agent-knowledge-maintenance-5",
+      "date": "2026-12-29",
+      "reason": "用 11 月设计说明补充候选生效与新任务查证的边界，保留原有实践和 12 月的规则替换证据。"
+    },
+    {
+      "id": "agent-knowledge-maintenance",
       "date": "2026-12-29",
       "reason": "随增量证据重新编译scope"
     }
