@@ -1,0 +1,118 @@
+{
+  "version": "3.0.23",
+  "page": {
+    "slug": "prompt-example-regression",
+    "title": "怎样把提示词示例转成团队技能的回归用例？",
+    "summary": "用有区分度的边界样例说明预期，试用时再检查缺件和口径冲突。脚本检查与模型能否选对流程要分别验收。",
+    "scope": "综合 2026 年 11 月腾讯云开发者的提示写作建议与腾讯技术工程的 WorkBuddy 策划团队模板，未报告两种做法合用后的效果。",
+    "category": "topic",
+    "tags": [
+      "prompting",
+      "evaluation",
+      "agent-harness"
+    ],
+    "lifecycle": "draft",
+    "tier": "supporting",
+    "open_questions": [
+      "固定规则和模型，在未见过的冲突用例上，加入边界示例后擅选口径的比例如何变化？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "prompt-example-regression-1",
+        "kind": "fact",
+        "text": "腾讯技术工程的策划团队模板建议初学者用 WorkBuddy 的增强提示词功能起草任务描述。",
+        "evidence": [
+          {
+            "source": "s4ad946776bad",
+            "locator": "初始任务描述，增强提示词，正文第37行"
+          }
+        ]
+      },
+      {
+        "id": "prompt-example-regression-2",
+        "kind": "fact",
+        "text": "模板建议先用副本或只读材料测试正常输入、材料缺失和口径冲突，确认表现后才开放实际写入。",
+        "evidence": [
+          {
+            "source": "s4ad946776bad",
+            "locator": "初版试用，写入前验证，正文第46行"
+          }
+        ]
+      },
+      {
+        "id": "prompt-example-regression-3",
+        "kind": "fact",
+        "text": "截至发文时，该团队仅制定了模型对照评估规格，尚未执行，脚本回归结果不足以说明整体准确率提高。",
+        "evidence": [
+          {
+            "source": "s4ad946776bad",
+            "locator": "迭代效果，模型评估进度，正文第73行"
+          }
+        ]
+      },
+      {
+        "id": "prompt-example-regression-4",
+        "kind": "fact",
+        "text": "腾讯云开发者的提示写作教程建议挑选能区分不同情形的例子，尤其要覆盖边界条件。",
+        "evidence": [
+          {
+            "source": "s830b2d087279",
+            "locator": "第九节第二小节，示例多样性，正文第137行"
+          }
+        ]
+      },
+      {
+        "id": "prompt-example-regression-5",
+        "kind": "synthesis",
+        "text": "给团队技能设计样例时，可从同一份正常材料派生两类测试，分别移除关键输入、加入相互冲突的口径。把其中一部分留作回归，另测模型能否选对流程。",
+        "evidence": [
+          {
+            "source": "s830b2d087279",
+            "locator": "第九节第二小节，示例多样性，正文第137行"
+          },
+          {
+            "source": "s4ad946776bad",
+            "locator": "初版试用，写入前验证，正文第46行"
+          },
+          {
+            "source": "s4ad946776bad",
+            "locator": "迭代效果，模型评估进度，正文第73行"
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "to": "check-evaluation",
+        "type": "related_to",
+        "reason": "技能回归需要区分已展示的例子与独立验收输入，评估页说明如何核对测试依据。"
+      },
+      {
+        "to": "agent-knowledge-maintenance",
+        "type": "related_to",
+        "reason": "团队维护技能时，规则更新后可重新运行缺失和冲突用例。"
+      }
+    ],
+    "related": [
+      "check-evaluation",
+      "agent-knowledge-maintenance"
+    ]
+  },
+  "sources": [
+    {
+      "id": "s4ad946776bad",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649808051&idx=1&sn=aae2ab11cae15d4014bf7af0bb0cb118",
+      "title": "可直接喂给 WorkBuddy 的实战模板 | 零基础构建策划团队 Skill",
+      "publisher": "腾讯技术工程",
+      "published": "2026-11-05"
+    },
+    {
+      "id": "s830b2d087279",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&mid=2247698097&idx=1&sn=b892a4bb35fb1a7012f5e5141dd26879",
+      "title": "为什么AI干得总是差点意思？教你怎么把需求一次说清楚",
+      "publisher": "腾讯云开发者",
+      "published": "2026-11-06"
+    }
+  ]
+}

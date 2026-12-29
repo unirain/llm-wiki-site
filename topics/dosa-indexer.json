@@ -1,0 +1,55 @@
+{
+  "version": "3.0.23",
+  "page": {
+    "slug": "dosa-indexer",
+    "title": "DoSA 如何减少稀疏注意力索引器的全头计算？",
+    "summary": "小红书用候选分数界限筛掉无法入选的项，再对保留项精算。首词元延迟须按模型和预填充配置比较。",
+    "scope": "限小红书 2026 年 10 月的长上下文测试，列举 GLM-5.2 的首词元延迟结果。",
+    "category": "reference",
+    "tags": [
+      "inference",
+      "systems"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "固定并行度与预填充块后，输入从 128K 增至 1M 时，剪枝比例与首词元延迟各如何变化？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "dosa-indexer-1",
+        "kind": "fact",
+        "text": "小红书的 DoSA 先用分数上下界判断哪些候选已无缘前 K 名，跳过这些候选的全头精算。",
+        "evidence": [
+          {
+            "source": "s408a0a3113d6",
+            "locator": "导读，索引器，正文第2行"
+          }
+        ]
+      },
+      {
+        "id": "dosa-indexer-2",
+        "kind": "fact",
+        "text": "在 GLM-5.2 的百万词元测试中，使用八路张量并行和 32K 预填充块时，团队报告首词元延迟相对 SGLang 的加速比为 1.86 倍。",
+        "evidence": [
+          {
+            "source": "s408a0a3113d6",
+            "locator": "百万词元测试，图七说明，正文第44行"
+          }
+        ]
+      }
+    ],
+    "links": [],
+    "related": []
+  },
+  "sources": [
+    {
+      "id": "s408a0a3113d6",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4OTc2MzczNg==&mid=2247496757&idx=1&sn=42a95f2ad3ebc18eac32f7de5aae14e3",
+      "title": "提速不降智，小红书DoSA将首token延迟无损减少近一半",
+      "publisher": "小红书技术REDtech",
+      "published": "2026-10-21"
+    }
+  ]
+}

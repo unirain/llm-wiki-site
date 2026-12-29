@@ -22,14 +22,16 @@
 - [同一指标何时可以走多条取数路径？](https://unirain.github.io/llm-wiki-site/topics/metric-source-routing.json) (topic, core) [architecture, retrieval]: 先确认指标口径并筛选能满足口径的物理路径。多条实时路径并存时持续对账，查询完成后保留可回放的执行证据。
 - [长任务怎样压缩上下文并核对前缀缓存开销？](https://unirain.github.io/llm-wiki-site/topics/live-compact.json) (topic, core) [agent-harness, systems]: 压缩历史时，区分需要恢复的规则与可按位置回查的细节。评估成本时另计前缀改写带来的累计缓存未命中输入。
 - [智能体暂停或中断后，如何恢复执行并核对外部结果？](https://unirain.github.io/llm-wiki-site/topics/agent-interruption-recovery.json) (topic, core) [agent-harness, reliability, architecture]: 分别核对会话记录、等待回应的事项、执行进度和外部结果。具备检查点的流程可按记录续跑，工具结果未知时先查证再决定是否重试。
+- [后训练怎样区分样本筛选与监督方式的收益？](https://unirain.github.io/llm-wiki-site/topics/auditagent-process-credit.json) (topic, supporting) [training, reasoning, evaluation]: 先比较保留哪些样本，再固定样本比较如何分配学习信号。AuditAgent 改变奖励分配，ROSS 改变参与损失计算的词元。
 - [类型化决策怎样控制智能体的下一步？](https://unirain.github.io/llm-wiki-site/topics/typed-agent-decisions.json) (topic, core) [agent-harness, architecture, reasoning, evaluation]: 类型化决策可以筛选待深度诊断的告警、限定真机动作候选或分流客服请求。检查分类准确率时，还要核对错判是否改变下游承接方。
 - [研发团队如何维护可跨会话与执行工具复用的知识？](https://unirain.github.io/llm-wiki-site/topics/agent-knowledge-maintenance.json) (topic, core) [agent-memory, retrieval, sdlc]: 正式知识与临时会话分开维护。复核时固定证据版本，区分当前实现与已批准的目标设计。对现状知识还要定期回源检查。
 - [桌面智能体如何取得动作后的界面反馈？](https://unirain.github.io/llm-wiki-site/topics/desktop-agent-feedback.json) (topic, core) [agent-harness, tooling, evaluation]: 截图循环可在执行后等待变化的新帧。采用连续桌面视频时，观察可与动作执行重叠。界面变化之后仍需核对预期结果。
 - [统一网关怎样处理存储位置与访问边界](https://unirain.github.io/llm-wiki-site/topics/redtech-storage-gateway-routing.json) (topic, core) [architecture, systems, migration]: 小红书存储与数据库团队在 RedBaaS 中用统一后端入口连接底座，在多云存储网关中用融合访问衔接新旧存储。访问范围和回源条件随服务而定。
 - [三维网格生成如何区分顶点位置、拓扑连接与面片统计？](https://unirain.github.io/llm-wiki-site/topics/polygen-mesh-topology-release.json) (topic, supporting) [evaluation, tooling]: TaoFlowForge 分阶段生成顶点和连接关系。PolyGen 的发布样例统计四边面比例，评价几何保真度还需另测位置误差。
 - [RedStore 如何定位对象分片并安排 SSD 写入？](https://unirain.github.io/llm-wiki-site/topics/redstore-ssd-data-placement.json) (topic, supporting) [systems, architecture, evaluation]: 小红书将对象元数据、分片放置和节点内索引分层，用于逐级定位数据。团队在共用的 SSD 数据面另用剩余寿命分组控制稳态写放大。
-- [智能体如何把用户消息与后台工具结果交给对应任务？](https://unirain.github.io/llm-wiki-site/topics/qwen-code-event-runtime.json) (topic, supporting) [agent-harness, architecture]: 接收事件时先识别所属任务。对异步工具，分别记录任务启动和结果返回，核对后续处理收到的事件。
+- [智能体如何把用户消息与后台工具结果交给对应任务？](https://unirain.github.io/llm-wiki-site/topics/qwen-code-event-runtime.json) (topic, core) [agent-harness, architecture]: 先核对事件所属任务和订阅关系，再区分后台任务的启动通知与结果返回。
 - [沙箱恢复时，文件可访问和应用就绪如何区分？](https://unirain.github.io/llm-wiki-site/topics/cubesandbox-snapshot-storage.json) (topic, core) [systems, agent-harness]: 先明确快照保留哪些状态，再分别计量文件可访问和应用就绪。文件系统快照可用于冷启动，运行时状态需另查。
+- [怎样把提示词示例转成团队技能的回归用例？](https://unirain.github.io/llm-wiki-site/topics/prompt-example-regression.json) (topic, supporting) [prompting, evaluation, agent-harness]: 用有区分度的边界样例说明预期，试用时再检查缺件和口径冲突。脚本检查与模型能否选对流程要分别验收。
 
 ## Single-Source References
 
@@ -42,7 +44,6 @@
 - [OpenSearcher 怎样验证合成搜索问题的答案唯一性？](https://unirain.github.io/llm-wiki-site/topics/opensearcher-question-viability.json) (reference) [training, retrieval]: 小红书 Dots 后训练团队介绍了用结构化约束筛查合成题答案的流程。
 - [淘天压测如何选择 CPU 告警的排查对照？](https://unirain.github.io/llm-wiki-site/topics/sre-host-comparison.json) (reference) [observability, debugging]: 淘天 SRE 团队先比较高低 CPU 水位的实例，并核对承受的业务负载是否相近。
 - [systop 怎样回放间歇性性能故障？](https://unirain.github.io/llm-wiki-site/topics/systop-recorded-performance.json) (reference) [observability, debugging, systems]: systop 录制性能指标，回放时按索引跳转，将启用的事件触发日志对齐到同一时间轴。
-- [AuditAgent 怎样比较训练样本筛选与过程奖励？](https://unirain.github.io/llm-wiki-site/topics/auditagent-process-credit.json) (reference) [training, reasoning, evaluation]: 小红书审核团队报告了精筛样本的结果，并在同一精筛数据上比较终局奖励和 ASCA。
 - [Orca Bot 怎样在本地组织个人研发工作？](https://unirain.github.io/llm-wiki-site/topics/orca-local-assistant.json) (reference) [agent-harness, architecture, retrieval]: 个人案例将对话、工作区派活和待处理回执归到同一入口，正式知识与临时会话记忆分开保存。
 - [Qwen-SVG 如何在同一文件中组织动作、字幕和声音？](https://unirain.github.io/llm-wiki-site/topics/qwen-svg-multimodal-demo.json) (reference) [architecture, inference]: Qwen 团队在一个对白演示中用同一 SVG 文件保存画面、动画、字幕和音频表示，另用蝴蝶演示不同动作的关键帧分工。
 - [RedRSI-Serve 如何在推理调优中保护评测并缩短验证？](https://unirain.github.io/llm-wiki-site/topics/redrsi-serve-validation.json) (reference) [systems, inference, evaluation]: 小红书大模型基建部为可修改的推理引擎划定边界，将权重和评测框架设为只读，并报告了单轮测试时间对照。
@@ -74,3 +75,7 @@
 - [TaoMate-H3 的首段生成计时到哪一步？](https://unirain.github.io/llm-wiki-site/topics/taomate-streaming-latency.json) (reference) [inference, architecture]: 淘天直播 AIGC 团队逐段生成音视频。首段潜变量就绪后可开始解码，测量首段等待时间时要区分这个时点与用户看到首帧的时点。
 - [Hint Tuning 怎样确定数学题需要保留多少推理步骤？](https://unirain.github.io/llm-wiki-site/topics/hint-tuning-prefix.json) (reference) [reasoning, training, benchmarks]: 小红书 RAI Studio 用指令模型逐步试读推理片段，记录首次答对的位置，再用不同长度的样本训练推理模型。
 - [淘宝闪购如何检验选品权重搜索中的反馈更新？](https://unirain.github.io/llm-wiki-site/topics/storefront-weight-search.json) (reference) [evaluation, benchmarks]: 淘宝闪购店装实验让两组从相同候选出发，比较随机采样和利用评分更新采样分布的策略。留出评分只反映该次离线条件下的选品表现。
+- [DoSA 如何减少稀疏注意力索引器的全头计算？](https://unirain.github.io/llm-wiki-site/topics/dosa-indexer.json) (reference) [inference, systems]: 小红书用候选分数界限筛掉无法入选的项，再对保留项精算。首词元延迟须按模型和预填充配置比较。
+- [xMaaS 怎样衡量推理集群中已占用的算力？](https://unirain.github.io/llm-wiki-site/topics/xmaas-gpu-hours.json) (reference) [systems, inference, observability]: 按 GPU 数量和占用时间核算投入后，再观察这些时段的计算单元利用率和显存占用。
+- [淘宝直播如何测试数字人对执行环境变化的适应性？](https://unirain.github.io/llm-wiki-site/topics/livestream-hat.json) (reference) [agent-harness, training, evaluation]: 在多种执行配置下训练同一任务，再分开报告直播问答、配置变动问答和通用指令遵循成绩。
+- [腾讯混元怎样报告 Hy4 的电脑操作能力与办公评测？](https://unirain.github.io/llm-wiki-site/topics/hy-four-workbuddy.json) (reference) [evaluation, agent-harness, benchmarks]: 发布说明列出命令行与图形界面两种操作方式。WorkBuddy 评测将效果得分与任务通过率分开报告。

@@ -1,18 +1,21 @@
 {
-  "version": "3.0.22",
+  "version": "3.0.23",
   "tags": {
     "agent-harness": {
       "label": "Agent 工程脚手架",
       "description": "围绕编程与执行型 Agent 的隔离环境、可观测性与工具封装",
-      "count": 12,
+      "count": 15,
       "pages": [
         "agent-interruption-recovery",
         "agent-task-isolation",
         "check-evaluation",
         "cubesandbox-snapshot-storage",
         "desktop-agent-feedback",
+        "hy-four-workbuddy",
         "live-compact",
+        "livestream-hat",
         "orca-local-assistant",
+        "prompt-example-regression",
         "qwen-code-event-runtime",
         "tidal-scheduling",
         "typed-agent-decisions",
@@ -65,7 +68,7 @@
     "benchmarks": {
       "label": "基准测试",
       "description": "公开评测集设计、消融对照与统计波动解读",
-      "count": 11,
+      "count": 12,
       "pages": [
         "ascend-decode-latency-tuning",
         "decorl-multi-image-consistency",
@@ -73,6 +76,7 @@
         "glyphanchor-visual-text-layout",
         "happyshrimp-local-editing",
         "hint-tuning-prefix",
+        "hy-four-workbuddy",
         "isolate-gain",
         "lifearena-preferences",
         "mnn-pocket-mobile-budget",
@@ -93,17 +97,20 @@
     "evaluation": {
       "label": "评估与验证",
       "description": "模型、Agent 或系统的评估流程、指标设计与可信度检验",
-      "count": 22,
+      "count": 25,
       "pages": [
         "auditagent-process-credit",
         "check-evaluation",
         "decorl-multi-image-consistency",
         "desktop-agent-feedback",
         "happyshrimp-local-editing",
+        "hy-four-workbuddy",
         "isolate-gain",
         "lifearena-preferences",
+        "livestream-hat",
         "persona-vector-bias",
         "polygen-mesh-topology-release",
+        "prompt-example-regression",
         "redrsi-serve-validation",
         "redstore-ssd-data-placement",
         "repeat-success",
@@ -122,11 +129,12 @@
     "inference": {
       "label": "推理与采样",
       "description": "解码、概率采样、生成路径与推理阶段行为",
-      "count": 17,
+      "count": 19,
       "pages": [
         "ascend-decode-latency-tuning",
         "deepseek-v4-local-compressed-attention",
         "dfly-draft-cache-sharing",
+        "dosa-indexer",
         "exfold-expert-budgets",
         "happyshrimp-local-editing",
         "happywan-reference-editing",
@@ -140,7 +148,8 @@
         "repeat-success",
         "taomate-audio-face-restoration",
         "taomate-streaming-latency",
-        "workbuddy-confidential-inference"
+        "workbuddy-confidential-inference",
+        "xmaas-gpu-hours"
       ]
     },
     "migration": {
@@ -157,21 +166,23 @@
     "observability": {
       "label": "可观测性",
       "description": "日志、指标、追踪数据与故障回测中的证据管理",
-      "count": 5,
+      "count": 6,
       "pages": [
         "check-evaluation",
         "repeat-success",
         "sre-host-comparison",
         "systop-recorded-performance",
-        "verify-outcome"
+        "verify-outcome",
+        "xmaas-gpu-hours"
       ]
     },
     "prompting": {
       "label": "提示词与规范",
       "description": "系统指令、技能说明、约束表达与结构化输出",
-      "count": 1,
+      "count": 2,
       "pages": [
-        "chinese-expression-audit"
+        "chinese-expression-audit",
+        "prompt-example-regression"
       ]
     },
     "reasoning": {
@@ -252,12 +263,13 @@
     "systems": {
       "label": "底层系统与性能",
       "description": "延迟、吞吐、内存与基础设施优化",
-      "count": 22,
+      "count": 24,
       "pages": [
         "ascend-decode-latency-tuning",
         "cubesandbox-snapshot-storage",
         "deepseek-v4-local-compressed-attention",
         "dfly-draft-cache-sharing",
+        "dosa-indexer",
         "exfold-expert-budgets",
         "gcore-training-stack",
         "live-compact",
@@ -275,7 +287,8 @@
         "simplehc-memory-access",
         "sparsegear-pooling",
         "systop-recorded-performance",
-        "tidal-scheduling"
+        "tidal-scheduling",
+        "xmaas-gpu-hours"
       ]
     },
     "tooling": {
@@ -292,7 +305,7 @@
     "training": {
       "label": "模型训练",
       "description": "神经网络训练调试、初始化检查、过拟合与正则化",
-      "count": 13,
+      "count": 14,
       "pages": [
         "auditagent-process-credit",
         "check-evaluation",
@@ -301,6 +314,7 @@
         "glyphanchor-visual-text-layout",
         "hint-tuning-prefix",
         "isolate-gain",
+        "livestream-hat",
         "opensearcher-question-viability",
         "simplehc-memory-access",
         "sparsegear-pooling",

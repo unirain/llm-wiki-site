@@ -1,5 +1,5 @@
 {
-  "version": "3.0.22",
+  "version": "3.0.23",
   "changes": [
     {
       "version": "1.0.0",
@@ -1291,74 +1291,86 @@
       "promoted": [
         "qwen-code-event-runtime"
       ]
+    },
+    {
+      "version": "3.0.23",
+      "date": "2026-12-29",
+      "event": "daily",
+      "sources": [
+        "s408a0a3113d6",
+        "sf9ecd55820cd",
+        "s4ad946776bad",
+        "s830b2d087279",
+        "s25a441841b23",
+        "s5ce3cc1d2c3a",
+        "s83e804e149b6",
+        "saba6c9304c88",
+        "se2dbbe2442b8",
+        "s1e3b148ea9bf",
+        "s54873fd02b7d"
+      ],
+      "pages": [
+        "agent-knowledge-maintenance",
+        "agent-task-isolation",
+        "auditagent-process-credit",
+        "dosa-indexer",
+        "hy-four-workbuddy",
+        "live-compact",
+        "livestream-hat",
+        "prompt-example-regression",
+        "qwen-code-event-runtime",
+        "typed-agent-decisions",
+        "xmaas-gpu-hours"
+      ],
+      "created": [
+        "dosa-indexer",
+        "xmaas-gpu-hours",
+        "prompt-example-regression",
+        "livestream-hat",
+        "hy-four-workbuddy"
+      ],
+      "claims": 26,
+      "claim_ids": [
+        "dosa-indexer-1",
+        "dosa-indexer-2",
+        "xmaas-gpu-hours-1",
+        "xmaas-gpu-hours-2",
+        "prompt-example-regression-1",
+        "prompt-example-regression-2",
+        "prompt-example-regression-3",
+        "prompt-example-regression-4",
+        "prompt-example-regression-5",
+        "livestream-hat-1",
+        "livestream-hat-2",
+        "livestream-hat-3",
+        "livestream-hat-4",
+        "auditagent-process-credit-3",
+        "auditagent-process-credit-4",
+        "auditagent-process-credit-5",
+        "live-compact-9",
+        "live-compact-10",
+        "live-compact-11",
+        "agent-task-isolation-51",
+        "hy-four-workbuddy-1",
+        "hy-four-workbuddy-2",
+        "typed-agent-decisions-16",
+        "agent-knowledge-maintenance-28",
+        "qwen-code-event-runtime-6",
+        "qwen-code-event-runtime-7"
+      ],
+      "corrected": [],
+      "revised": [
+        "live-compact-5",
+        "agent-task-isolation-31",
+        "agent-knowledge-maintenance-27",
+        "qwen-code-event-runtime-5"
+      ],
+      "promoted": [
+        "auditagent-process-credit"
+      ]
     }
   ],
   "corrections": [
-    {
-      "id": "check-evaluation",
-      "date": "2026-12-28",
-      "reason": "随增量证据重新编译scope"
-    },
-    {
-      "id": "isolate-gain-1",
-      "date": "2026-12-29",
-      "reason": "补充检索作用于答题端的对照，区分评估器分类和最终答题两个指标。"
-    },
-    {
-      "id": "isolate-gain",
-      "date": "2026-12-29",
-      "reason": "随增量证据重新编译summary"
-    },
-    {
-      "id": "isolate-gain",
-      "date": "2026-12-29",
-      "reason": "随增量证据重新编译scope"
-    },
-    {
-      "id": "agent-knowledge-maintenance-16",
-      "date": "2026-12-29",
-      "reason": "目标图在设计获批后可能暂时领先源码，需将这段已知差异与现状知识过期分开处理。"
-    },
-    {
-      "id": "agent-knowledge-maintenance",
-      "date": "2026-12-29",
-      "reason": "随增量证据重新编译summary"
-    },
-    {
-      "id": "agent-knowledge-maintenance",
-      "date": "2026-12-29",
-      "reason": "随增量证据重新编译scope"
-    },
-    {
-      "id": "ascend-decode-latency-tuning",
-      "date": "2026-12-29",
-      "reason": "随增量证据重新编译scope"
-    },
-    {
-      "id": "check-evaluation-21",
-      "date": "2026-12-29",
-      "reason": "新增来源明确区分搜索入池与最终交付，用局部回退边界细化原判断。"
-    },
-    {
-      "id": "typed-agent-decisions",
-      "date": "2026-12-29",
-      "reason": "随增量证据重新编译scope"
-    },
-    {
-      "id": "shadow-validation-3",
-      "date": "2026-12-29",
-      "reason": "增加审批型试跑对写入状态和触发审批的隔离条件，保留原有对照选择。"
-    },
-    {
-      "id": "shadow-validation",
-      "date": "2026-12-29",
-      "reason": "随增量证据重新编译scope"
-    },
-    {
-      "id": "agent-knowledge-maintenance-16",
-      "date": "2026-12-29",
-      "reason": "将定期回源的原则细化到可逐项核验的生产 SQL 规则，并保留现状与目标设计的适用边界。"
-    },
     {
       "id": "agent-knowledge-maintenance",
       "date": "2026-12-29",
@@ -1693,6 +1705,71 @@
       "id": "qwen-code-event-runtime",
       "date": "2026-12-29",
       "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "auditagent-process-credit",
+      "date": "2026-12-29",
+      "reason": "获得多来源佐证，由单篇参考提升为综合页"
+    },
+    {
+      "id": "auditagent-process-credit",
+      "date": "2026-12-29",
+      "reason": "主题升级后更新标题"
+    },
+    {
+      "id": "auditagent-process-credit",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译summary"
+    },
+    {
+      "id": "auditagent-process-credit",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "live-compact-5",
+      "date": "2026-12-29",
+      "reason": "线上数据为相同流量提供两种吞吐口径，可防止把包含缓存命中的总量当成重新计算量。"
+    },
+    {
+      "id": "live-compact",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "agent-task-isolation-31",
+      "date": "2026-12-29",
+      "reason": "个人智能体综述进一步区分批准后可委托的动作与需人工接手的动作。"
+    },
+    {
+      "id": "agent-task-isolation",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "typed-agent-decisions",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "agent-knowledge-maintenance-27",
+      "date": "2026-12-29",
+      "reason": "补充结构化业务知识写回前的两类检查，区分技能单测与本体校验。"
+    },
+    {
+      "id": "agent-knowledge-maintenance",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "qwen-code-event-runtime-5",
+      "date": "2026-12-29",
+      "reason": "补充已有订阅可绕过逐条路由判断的条件，避免将全局路由职责理解成每条消息都必经路由。"
+    },
+    {
+      "id": "qwen-code-event-runtime",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译summary"
     }
   ]
 }

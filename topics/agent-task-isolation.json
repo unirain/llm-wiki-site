@@ -1,10 +1,10 @@
 {
-  "version": "3.0.22",
+  "version": "3.0.23",
   "page": {
     "slug": "agent-task-isolation",
     "title": "何时拆分智能体任务，怎样限制子任务的上下文与权限？",
     "summary": "拆分任务时同时划定上下文和权限。交接时区分能读到的讨论、可发送的提醒和已获委托的操作，并在业务系统核验执行条件。",
-    "scope": "涵盖多智能体分工、只读评审、前端交付、中间件巡检、DeepSeek Harness、文件整理、迁移和无人值守委托。2026 年秋季案例涉及需求管理、腾讯个人智能体与 LoopForge、天猫、支付宝、小红书数据库助理、Octop 和 Datawhale 教学示例。另含马来西亚黑客松作品及阿里巴巴公布的 Siri 外发授权设计。补充 Antigravity Swarm 和腾讯 Siboot。",
+    "scope": "涵盖多智能体分工、只读评审、前端交付、中间件巡检、DeepSeek Harness、文件整理、迁移和无人值守委托。2026 年秋季案例包括需求管理、腾讯个人智能体与 LoopForge、天猫、支付宝、小红书数据库助理、Octop、Datawhale 教学、马来西亚黑客松、Siri 外发授权、Antigravity Swarm 和腾讯 Siboot。另含阿里技术十月综述中的个人委托建议。",
     "category": "topic",
     "tags": [
       "agent-harness",
@@ -14,9 +14,9 @@
     "lifecycle": "draft",
     "tier": "core",
     "open_questions": [
+      "同一项个人委托中，哪些操作即使取得批准仍须由人亲自执行？",
       "多个话题并行时，按话题隔离和按序号增量读取分别会漏掉哪些跨话题依赖？",
-      "在节点迁移中，按依赖划分并行任务后，计入交接、脚本检查和返工的总耗时如何变化？",
-      "在相同交接记录上，补查最新排期后，误催办率和漏提醒率各是多少？"
+      "在节点迁移中，按依赖划分并行任务后，计入交接、脚本检查和返工的总耗时如何变化？"
     ],
     "visibility": "public",
     "claims": [
@@ -405,7 +405,7 @@
       {
         "id": "agent-task-isolation-31",
         "kind": "synthesis",
-        "text": "跨岗位协作要分开核验信息与授权。天猫把各端改动汇入共同方案，具体代办仍需委托和确认。LoopForge 智能代批只认当前操作人的授权，群友发言不能代替。进入审批环节后，小红书数据库助理还由业务系统核验操作权限和流程节点。",
+        "text": "委托时应区分可直接执行、须人批准和须人亲自处理的动作。跨岗位共享信息后仍要核验授权。天猫的代办需要委托和确认，LoopForge 不接受群友代为授权，小红书数据库助理还由业务系统核验操作权限和流程节点。",
         "evidence": [
           {
             "source": "sfcc3e456706b",
@@ -422,6 +422,10 @@
           {
             "source": "sfa293f5cf6f7",
             "locator": "技术实践第3节，审批操作段"
+          },
+          {
+            "source": "saba6c9304c88",
+            "locator": "第六节，个人智能体的边界，正文第55行"
           }
         ]
       },
@@ -657,6 +661,17 @@
             "locator": "第四节，多话题并行的故障复盘例"
           }
         ]
+      },
+      {
+        "id": "agent-task-isolation-51",
+        "kind": "fact",
+        "text": "阿里技术综述作者建议为个人智能体划清三类操作范围，分别允许自主执行、要求人先批准或交由人处理。",
+        "evidence": [
+          {
+            "source": "saba6c9304c88",
+            "locator": "第六节，个人智能体的边界，正文第55行"
+          }
+        ]
       }
     ],
     "links": [
@@ -789,6 +804,13 @@
       "title": "从 AI Friendly 架构到可复制的 AI 迁移能力 - 淘宝直播搜推在线架构升级实践",
       "publisher": "大淘宝技术",
       "published": "2026-10-30"
+    },
+    {
+      "id": "saba6c9304c88",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247512207&idx=1&sn=0e0559f8a74ee5a838ca4e3684272ab5",
+      "title": "Personal Agent 对比分析及未来技术发展趋势",
+      "publisher": "阿里技术",
+      "published": "2026-10-27"
     },
     {
       "id": "sb00860121163",

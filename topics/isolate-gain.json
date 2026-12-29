@@ -1,5 +1,5 @@
 {
-  "version": "3.0.22",
+  "version": "3.0.23",
   "page": {
     "slug": "isolate-gain",
     "title": "怎样判断增益来自输入或记忆？",
@@ -348,13 +348,19 @@
         "to": "metric-source-routing",
         "type": "related_to",
         "reason": "小红书用固定题目、模型和日期的知识配置对照，检验包含语义路由在内的知识对生成 SQL 的影响。"
+      },
+      {
+        "to": "auditagent-process-credit",
+        "type": "related_to",
+        "reason": "输入对照改变模型能看到的信息，ROSS 的掩码对照则保持可见内容相同，只改变损失计算范围。"
       }
     ],
     "related": [
       "check-evaluation",
       "verify-outcome",
       "repeat-success",
-      "metric-source-routing"
+      "metric-source-routing",
+      "auditagent-process-credit"
     ]
   },
   "sources": [

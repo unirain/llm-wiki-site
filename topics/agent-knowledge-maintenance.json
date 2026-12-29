@@ -1,10 +1,10 @@
 {
-  "version": "3.0.22",
+  "version": "3.0.23",
   "page": {
     "slug": "agent-knowledge-maintenance",
     "title": "研发团队如何维护可跨会话与执行工具复用的知识？",
     "summary": "正式知识与临时会话分开维护。复核时固定证据版本，区分当前实现与已批准的目标设计。对现状知识还要定期回源检查。",
-    "scope": "涵盖 2026 年 11 至 12 月得物 Akashic、淘宝直播 LiveX Wiki 与数据知识编译、淘宝行业经营分析的生产 SQL 规则抽取、腾讯视频工作台和排障、淘天交易研发跨工具协作、Octop Memory 晋升审批及混合召回、个人记忆插件、持续任务反馈、架构图维护和跨项目记忆重构。",
+    "scope": "涵盖 2026 年 11 至 12 月得物 Akashic、淘宝直播 LiveX Wiki 与数据知识编译、淘宝行业经营分析的生产 SQL 规则抽取、腾讯视频工作台和排障、淘天交易研发跨工具协作、Octop Memory 晋升审批及混合召回、个人记忆插件、持续任务反馈、架构图维护和跨项目记忆重构。另含 2026 年 9 月大淘宝商家财务团队的本体写回流程。",
     "category": "topic",
     "tags": [
       "agent-memory",
@@ -14,9 +14,9 @@
     "lifecycle": "draft",
     "tier": "core",
     "open_questions": [
+      "缺失材料或口径冲突的回归用例能拦下多少不适合写入长期知识的规则？",
       "将目标设计中尚未实现的部分显式标出后，智能体把计划功能当作现有能力的次数如何变化？",
-      "保持工单不变时，生产 SQL 改写后多少已有规则可以自动对齐，多少需要人工确认？",
-      "将同类故障留作复测，人工校准后更新的技能通过单测时，实际排障误判率如何变化？"
+      "保持工单不变时，生产 SQL 改写后多少已有规则可以自动对齐，多少需要人工确认？"
     ],
     "visibility": "public",
     "claims": [
@@ -357,7 +357,7 @@
       {
         "id": "agent-knowledge-maintenance-27",
         "kind": "synthesis",
-        "text": "把使用中发现的错误写成可复用知识时，可分开记录谁发现错误、谁有权修改、修改后怎样验证。LiveX Wiki 限定修订权限，腾讯视频排障流程还为技能更新安排单测和负责人审核。",
+        "text": "把错误反馈转为正式知识时，分别记录修订权限、验证结果和评审人。LiveX Wiki 限定修订权限，腾讯视频对排障技能做单测和负责人审核，大淘宝商家财务团队则在评审前校验本体并重跑案例。",
         "evidence": [
           {
             "source": "sd86b6becf6c5",
@@ -366,6 +366,21 @@
           {
             "source": "s92fd5b259557",
             "locator": "值班排障，错误校准，正文第271行"
+          },
+          {
+            "source": "s1e3b148ea9bf",
+            "locator": "知识写回，候选评审，正文第102行"
+          }
+        ]
+      },
+      {
+        "id": "agent-knowledge-maintenance-28",
+        "kind": "fact",
+        "text": "商家财务团队对候选知识执行本体校验和案例回归，评审通过后才纳入长期知识。",
+        "evidence": [
+          {
+            "source": "s1e3b148ea9bf",
+            "locator": "知识写回，候选评审，正文第102行"
           }
         ]
       }
@@ -375,10 +390,16 @@
         "to": "orca-local-assistant",
         "type": "related_to",
         "reason": "Orca 的个人案例分开保存正式知识与临时会话，本页关注团队如何维护可跨工具复用的正式知识。"
+      },
+      {
+        "to": "prompt-example-regression",
+        "type": "related_to",
+        "reason": "团队维护技能时，规则更新后可重新运行缺失和冲突用例。"
       }
     ],
     "related": [
-      "orca-local-assistant"
+      "orca-local-assistant",
+      "prompt-example-regression"
     ]
   },
   "sources": [
@@ -388,6 +409,13 @@
       "title": "授人以鱼不如授人以渔：我对企业级 AI 研发提效的思考与实践",
       "publisher": "大淘宝技术",
       "published": "2026-12-02"
+    },
+    {
+      "id": "s1e3b148ea9bf",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzAxNDEwNjk5OQ==&mid=2650546371&idx=1&sn=85094a67b9574656ecf143cb0bc1ce49",
+      "title": "改变世界前先认识世界 : Ontology 决策结构化实践",
+      "publisher": "大淘宝技术",
+      "published": "2026-09-28"
     },
     {
       "id": "s36ab3a71cf50",

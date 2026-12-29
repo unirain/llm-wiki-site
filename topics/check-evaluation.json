@@ -1,5 +1,5 @@
 {
-  "version": "3.0.22",
+  "version": "3.0.23",
   "page": {
     "slug": "check-evaluation",
     "title": "分数变好之前，怎样确认评估流程可信？",
@@ -906,6 +906,11 @@
         "to": "storefront-weight-search",
         "type": "related_to",
         "reason": "检查选品收益时需要核对评估集与输入条件，历史架构记录与配对对照能支持的结论不同。"
+      },
+      {
+        "to": "prompt-example-regression",
+        "type": "related_to",
+        "reason": "技能回归需要区分已展示的例子与独立验收输入，评估页说明如何核对测试依据。"
       }
     ],
     "related": [
@@ -916,7 +921,8 @@
       "redrsi-serve-validation",
       "persona-vector-bias",
       "polygen-mesh-topology-release",
-      "storefront-weight-search"
+      "storefront-weight-search",
+      "prompt-example-regression"
     ]
   },
   "sources": [

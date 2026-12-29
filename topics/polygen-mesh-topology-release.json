@@ -1,5 +1,5 @@
 {
-  "version": "3.0.22",
+  "version": "3.0.23",
   "page": {
     "slug": "polygen-mesh-topology-release",
     "title": "三维网格生成如何区分顶点位置、拓扑连接与面片统计？",

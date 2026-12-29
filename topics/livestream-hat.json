@@ -1,0 +1,78 @@
+{
+  "version": "3.0.23",
+  "page": {
+    "slug": "livestream-hat",
+    "title": "淘宝直播如何测试数字人对执行环境变化的适应性？",
+    "summary": "在多种执行配置下训练同一任务，再分开报告直播问答、配置变动问答和通用指令遵循成绩。",
+    "scope": "限淘宝直播团队 2026 年 10 月基于 Qwen3.6-35B-A3B 的 HAT 实验。问答均分与指令遵循得分分别解读。",
+    "category": "reference",
+    "tags": [
+      "agent-harness",
+      "training",
+      "evaluation"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "保持蒸馏和强化学习配置不变，仅取消监督微调中的环境变体后，变体问答均分如何变化？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "livestream-hat-1",
+        "kind": "fact",
+        "text": "淘宝直播数字人团队在监督微调阶段保留任务语义，让学生模型适应不同的执行环境配置。",
+        "evidence": [
+          {
+            "source": "s25a441841b23",
+            "locator": "监督微调，训练步骤，正文第98行"
+          }
+        ]
+      },
+      {
+        "id": "livestream-hat-2",
+        "kind": "fact",
+        "text": "团队报告，基于 Qwen3.6-35B-A3B 训练的 HAT 模型在直播问答上的平均分为 94.8。",
+        "evidence": [
+          {
+            "source": "s25a441841b23",
+            "locator": "方案概述，直播问答，正文第11行"
+          }
+        ]
+      },
+      {
+        "id": "livestream-hat-3",
+        "kind": "fact",
+        "text": "执行环境变体问答的平均分为 94.6，比直播问答低 0.2 分。",
+        "evidence": [
+          {
+            "source": "s25a441841b23",
+            "locator": "第六节主实验，变体问答，正文第166行"
+          }
+        ]
+      },
+      {
+        "id": "livestream-hat-4",
+        "kind": "fact",
+        "text": "同一实验中，HAT 在 IFEval 的提示级得分为 83.5。",
+        "evidence": [
+          {
+            "source": "s25a441841b23",
+            "locator": "方案概述，通用指令指标，正文第11行"
+          }
+        ]
+      }
+    ],
+    "links": [],
+    "related": []
+  },
+  "sources": [
+    {
+      "id": "s25a441841b23",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzAxNDEwNjk5OQ==&mid=2650546378&idx=1&sn=acbf0c13b09390b7057ed41e41e3cd52",
+      "title": "淘宝直播数字人互动Harness-Aware Training实践：让Agent Model随Harness一起进化",
+      "publisher": "大淘宝技术",
+      "published": "2026-10-09"
+    }
+  ]
+}

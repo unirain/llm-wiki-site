@@ -1,5 +1,5 @@
 {
-  "version": "3.0.22",
+  "version": "3.0.23",
   "page": {
     "slug": "deepseek-v4-local-compressed-attention",
     "title": "DeepSeek-V4-Pro 如何并用滑动窗口和压缩注意力？",

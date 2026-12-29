@@ -1,6 +1,6 @@
 {
   "schema": "wiki/index-v3",
-  "version": "3.0.22",
+  "version": "3.0.23",
   "pages": [
     {
       "slug": "check-evaluation",
@@ -19,7 +19,7 @@
       "sources_count": 30,
       "html": "index.html#check-evaluation",
       "json": "topics/check-evaluation.json",
-      "added": 5,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -60,7 +60,7 @@
       "sources_count": 25,
       "html": "index.html#verify-outcome",
       "json": "topics/verify-outcome.json",
-      "added": 4,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -208,12 +208,12 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 29,
+      "sources_count": 30,
       "html": "index.html#agent-task-isolation",
       "json": "topics/agent-task-isolation.json",
-      "added": 5,
+      "added": 1,
       "corrected": 0,
-      "revised": 0
+      "revised": 1
     },
     {
       "slug": "happyshrimp-local-editing",
@@ -300,12 +300,12 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 3,
+      "sources_count": 4,
       "html": "index.html#live-compact",
       "json": "topics/live-compact.json",
-      "added": 0,
+      "added": 3,
       "corrected": 0,
-      "revised": 0
+      "revised": 1
     },
     {
       "slug": "opensearcher-question-viability",
@@ -383,20 +383,20 @@
     },
     {
       "slug": "auditagent-process-credit",
-      "title": "AuditAgent 怎样比较训练样本筛选与过程奖励？",
-      "summary": "小红书审核团队报告了精筛样本的结果，并在同一精筛数据上比较终局奖励和 ASCA。",
-      "category": "reference",
+      "title": "后训练怎样区分样本筛选与监督方式的收益？",
+      "summary": "先比较保留哪些样本，再固定样本比较如何分配学习信号。AuditAgent 改变奖励分配，ROSS 改变参与损失计算的词元。",
+      "category": "topic",
       "tags": [
         "training",
         "reasoning",
         "evaluation"
       ],
       "lifecycle": "draft",
-      "tier": "peripheral",
-      "sources_count": 1,
+      "tier": "supporting",
+      "sources_count": 2,
       "html": "index.html#auditagent-process-credit",
       "json": "topics/auditagent-process-credit.json",
-      "added": 0,
+      "added": 3,
       "corrected": 0,
       "revised": 0
     },
@@ -469,10 +469,10 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 7,
+      "sources_count": 8,
       "html": "index.html#typed-agent-decisions",
       "json": "topics/typed-agent-decisions.json",
-      "added": 0,
+      "added": 1,
       "corrected": 0,
       "revised": 0
     },
@@ -581,12 +581,12 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 13,
+      "sources_count": 14,
       "html": "index.html#agent-knowledge-maintenance",
       "json": "topics/agent-knowledge-maintenance.json",
-      "added": 0,
+      "added": 1,
       "corrected": 0,
-      "revised": 0
+      "revised": 1
     },
     {
       "slug": "desktop-agent-feedback",
@@ -985,20 +985,20 @@
     {
       "slug": "qwen-code-event-runtime",
       "title": "智能体如何把用户消息与后台工具结果交给对应任务？",
-      "summary": "接收事件时先识别所属任务。对异步工具，分别记录任务启动和结果返回，核对后续处理收到的事件。",
+      "summary": "先核对事件所属任务和订阅关系，再区分后台任务的启动通知与结果返回。",
       "category": "topic",
       "tags": [
         "agent-harness",
         "architecture"
       ],
       "lifecycle": "draft",
-      "tier": "supporting",
-      "sources_count": 2,
+      "tier": "core",
+      "sources_count": 3,
       "html": "index.html#qwen-code-event-runtime",
       "json": "topics/qwen-code-event-runtime.json",
-      "added": 3,
+      "added": 2,
       "corrected": 0,
-      "revised": 0
+      "revised": 1
     },
     {
       "slug": "cubesandbox-snapshot-storage",
@@ -1071,7 +1071,7 @@
       "sources_count": 1,
       "html": "index.html#wmt-document-translation",
       "json": "topics/wmt-document-translation.json",
-      "added": 3,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -1089,7 +1089,7 @@
       "sources_count": 1,
       "html": "index.html#taomate-streaming-latency",
       "json": "topics/taomate-streaming-latency.json",
-      "added": 3,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -1108,7 +1108,7 @@
       "sources_count": 1,
       "html": "index.html#hint-tuning-prefix",
       "json": "topics/hint-tuning-prefix.json",
-      "added": 4,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -1126,7 +1126,101 @@
       "sources_count": 1,
       "html": "index.html#storefront-weight-search",
       "json": "topics/storefront-weight-search.json",
+      "added": 0,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "dosa-indexer",
+      "title": "DoSA 如何减少稀疏注意力索引器的全头计算？",
+      "summary": "小红书用候选分数界限筛掉无法入选的项，再对保留项精算。首词元延迟须按模型和预填充配置比较。",
+      "category": "reference",
+      "tags": [
+        "inference",
+        "systems"
+      ],
+      "lifecycle": "draft",
+      "tier": "peripheral",
+      "sources_count": 1,
+      "html": "index.html#dosa-indexer",
+      "json": "topics/dosa-indexer.json",
+      "added": 2,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "xmaas-gpu-hours",
+      "title": "xMaaS 怎样衡量推理集群中已占用的算力？",
+      "summary": "按 GPU 数量和占用时间核算投入后，再观察这些时段的计算单元利用率和显存占用。",
+      "category": "reference",
+      "tags": [
+        "systems",
+        "inference",
+        "observability"
+      ],
+      "lifecycle": "draft",
+      "tier": "peripheral",
+      "sources_count": 1,
+      "html": "index.html#xmaas-gpu-hours",
+      "json": "topics/xmaas-gpu-hours.json",
+      "added": 2,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "prompt-example-regression",
+      "title": "怎样把提示词示例转成团队技能的回归用例？",
+      "summary": "用有区分度的边界样例说明预期，试用时再检查缺件和口径冲突。脚本检查与模型能否选对流程要分别验收。",
+      "category": "topic",
+      "tags": [
+        "prompting",
+        "evaluation",
+        "agent-harness"
+      ],
+      "lifecycle": "draft",
+      "tier": "supporting",
+      "sources_count": 2,
+      "html": "index.html#prompt-example-regression",
+      "json": "topics/prompt-example-regression.json",
       "added": 5,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "livestream-hat",
+      "title": "淘宝直播如何测试数字人对执行环境变化的适应性？",
+      "summary": "在多种执行配置下训练同一任务，再分开报告直播问答、配置变动问答和通用指令遵循成绩。",
+      "category": "reference",
+      "tags": [
+        "agent-harness",
+        "training",
+        "evaluation"
+      ],
+      "lifecycle": "draft",
+      "tier": "peripheral",
+      "sources_count": 1,
+      "html": "index.html#livestream-hat",
+      "json": "topics/livestream-hat.json",
+      "added": 4,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "hy-four-workbuddy",
+      "title": "腾讯混元怎样报告 Hy4 的电脑操作能力与办公评测？",
+      "summary": "发布说明列出命令行与图形界面两种操作方式。WorkBuddy 评测将效果得分与任务通过率分开报告。",
+      "category": "reference",
+      "tags": [
+        "evaluation",
+        "agent-harness",
+        "benchmarks"
+      ],
+      "lifecycle": "draft",
+      "tier": "peripheral",
+      "sources_count": 1,
+      "html": "index.html#hy-four-workbuddy",
+      "json": "topics/hy-four-workbuddy.json",
+      "added": 2,
       "corrected": 0,
       "revised": 0
     }

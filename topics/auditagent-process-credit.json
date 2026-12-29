@@ -1,19 +1,20 @@
 {
-  "version": "3.0.22",
+  "version": "3.0.23",
   "page": {
     "slug": "auditagent-process-credit",
-    "title": "AuditAgent 怎样比较训练样本筛选与过程奖励？",
-    "summary": "小红书审核团队报告了精筛样本的结果，并在同一精筛数据上比较终局奖励和 ASCA。",
-    "scope": "限于小红书审核团队在 2026 年 12 月报告的 AuditAgent 内部评测。",
-    "category": "reference",
+    "title": "后训练怎样区分样本筛选与监督方式的收益？",
+    "summary": "先比较保留哪些样本，再固定样本比较如何分配学习信号。AuditAgent 改变奖励分配，ROSS 改变参与损失计算的词元。",
+    "scope": "小红书 2026 年 10 月 AllSpark 的 ROSS 多教师蒸馏后再学习消融，以及 12 月审核团队的 AuditAgent 内部对照。两项任务的分数不可直接比较。",
+    "category": "topic",
     "tags": [
       "training",
       "reasoning",
       "evaluation"
     ],
     "lifecycle": "draft",
-    "tier": "peripheral",
+    "tier": "supporting",
     "open_questions": [
+      "固定审核后的轨迹与上下文，在不同训练轮次重复移除掩码，均分差异有多大？",
       "固定精筛数据与训练预算后，ASCA 带来的精确标签准确率增量在各队列和多次训练之间有多大波动？"
     ],
     "visibility": "public",
@@ -39,12 +40,72 @@
             "locator": "第04节，审核状态信用分配，同一精筛数据对照段"
           }
         ]
+      },
+      {
+        "id": "auditagent-process-credit-3",
+        "kind": "fact",
+        "text": "小红书 AllSpark 的 ROSS 保留审核通过轨迹的全部上下文，仅将选中的模型输出词元计入监督损失。",
+        "evidence": [
+          {
+            "source": "s5ce3cc1d2c3a",
+            "locator": "消融实验，词元级监督，正文第87行"
+          }
+        ]
+      },
+      {
+        "id": "auditagent-process-credit-4",
+        "kind": "fact",
+        "text": "在多教师在线策略蒸馏后的再学习对照中，固定样本与上下文，完整 ROSS 的均分为 62.20%，比去掉监督掩码高 3.71 个百分点。",
+        "evidence": [
+          {
+            "source": "s5ce3cc1d2c3a",
+            "locator": "消融实验，多教师蒸馏均分，正文第94行"
+          }
+        ]
+      },
+      {
+        "id": "auditagent-process-credit-5",
+        "kind": "synthesis",
+        "text": "要单独估计学习信号的作用，可沿用筛选后的同一批样本。AuditAgent 在精筛集上比较奖励分配，ROSS 还固定上下文再切换监督掩码。直接比较筛选前与最终方案会混入样本变化。",
+        "evidence": [
+          {
+            "source": "s5ce3cc1d2c3a",
+            "locator": "消融实验，词元级监督，正文第87行"
+          },
+          {
+            "source": "s5ce3cc1d2c3a",
+            "locator": "消融实验，多教师蒸馏均分，正文第94行"
+          },
+          {
+            "source": "sa470acad2151",
+            "locator": "第03节，数据信号密度，三组精确标签准确率对照段"
+          },
+          {
+            "source": "sa470acad2151",
+            "locator": "第04节，审核状态信用分配，同一精筛数据对照段"
+          }
+        ]
       }
     ],
-    "links": [],
-    "related": []
+    "links": [
+      {
+        "to": "isolate-gain",
+        "type": "related_to",
+        "reason": "输入对照改变模型能看到的信息，ROSS 的掩码对照则保持可见内容相同，只改变损失计算范围。"
+      }
+    ],
+    "related": [
+      "isolate-gain"
+    ]
   },
   "sources": [
+    {
+      "id": "s5ce3cc1d2c3a",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4OTc2MzczNg==&mid=2247496737&idx=1&sn=cdda54428440d6c7fbf604d8336bb171",
+      "title": "训练中自己生成的 Rollout，模型还能学到什么？小红书 AllSpark 提出 ROSS",
+      "publisher": "小红书技术REDtech",
+      "published": "2026-10-20"
+    },
     {
       "id": "sa470acad2151",
       "url": "https://mp.weixin.qq.com/s?__biz=Mzg4OTc2MzczNg==&mid=2247497453&idx=1&sn=1c22be3706ad7a524c49a70ca4d58a14",

@@ -1,9 +1,9 @@
 {
-  "version": "3.0.22",
+  "version": "3.0.23",
   "page": {
     "slug": "qwen-code-event-runtime",
     "title": "智能体如何把用户消息与后台工具结果交给对应任务？",
-    "summary": "接收事件时先识别所属任务。对异步工具，分别记录任务启动和结果返回，核对后续处理收到的事件。",
+    "summary": "先核对事件所属任务和订阅关系，再区分后台任务的启动通知与结果返回。",
     "scope": "限于 2026 年 11 月 Qwen Code 1.0 预览说明和腾讯云开发者对 DeepSeek Harness 原型设计的解读，未比较两者的并发性能。",
     "category": "topic",
     "tags": [
@@ -11,8 +11,9 @@
       "architecture"
     ],
     "lifecycle": "draft",
-    "tier": "supporting",
+    "tier": "core",
     "open_questions": [
+      "多个执行者订阅同一话题后，取消其中一个订阅时，已经在途的消息会交给谁？",
       "后台任务启动后若用户切换话题，迟到的工具结果是否仍会交给原任务？",
       "同一任务收到乱序或重复的工具结果时，运行时如何核对事件归属并避免重复推进？"
     ],
@@ -65,7 +66,7 @@
       {
         "id": "qwen-code-event-runtime-5",
         "kind": "synthesis",
-        "text": "检查事件分派时可分两步。按 Qwen Code 的任务归属设计核对结果送到了哪个任务，再按 Super-agent 的异步流程检查该任务收到的是启动通知还是工具结果。",
+        "text": "检查异步事件时，先按 Qwen Code 的设计核对目标任务。对于 Super-agent 原型，未订阅的新消息查路由判断，已订阅的消息查线程与执行者的对应关系。再确认交给任务的是后台启动通知还是实际结果。",
         "evidence": [
           {
             "source": "s3e0edcc0baec",
@@ -78,6 +79,36 @@
           {
             "source": "s35f436d927fc",
             "locator": "异步工具调用，启动与结果回流段"
+          },
+          {
+            "source": "s54873fd02b7d",
+            "locator": "第四节第四小节，订阅直通，正文第101行"
+          },
+          {
+            "source": "s54873fd02b7d",
+            "locator": "第四节第四小节，多对多订阅，正文第102行"
+          }
+        ]
+      },
+      {
+        "id": "qwen-code-event-runtime-6",
+        "kind": "fact",
+        "text": "据腾讯云开发者对 DeepSeek Harness 原型的解读，已订阅线程的消息由程序直送执行者，未订阅的新消息才由路由节点判断归属。",
+        "evidence": [
+          {
+            "source": "s54873fd02b7d",
+            "locator": "第四节第四小节，订阅直通，正文第101行"
+          }
+        ]
+      },
+      {
+        "id": "qwen-code-event-runtime-7",
+        "kind": "fact",
+        "text": "该设计允许单个执行者关注多个线程，也允许多个执行者订阅同一线程。",
+        "evidence": [
+          {
+            "source": "s54873fd02b7d",
+            "locator": "第四节第四小节，多对多订阅，正文第102行"
           }
         ]
       }
@@ -107,6 +138,13 @@
       "title": "Qwen4-Max 预览版上线，Qwen Code 1.0 Preview 发布",
       "publisher": "阿里技术",
       "published": "2026-11-11"
+    },
+    {
+      "id": "s54873fd02b7d",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&mid=2247698090&idx=1&sn=9a6c8e2103fc7ac4e3019cdb1c54cff3",
+      "title": "一文拆解DeepSeek Harness新架构",
+      "publisher": "腾讯云开发者",
+      "published": "2026-11-05"
     }
   ]
 }

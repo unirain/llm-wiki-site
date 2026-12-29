@@ -1,0 +1,56 @@
+{
+  "version": "3.0.23",
+  "page": {
+    "slug": "xmaas-gpu-hours",
+    "title": "xMaaS 怎样衡量推理集群中已占用的算力？",
+    "summary": "按 GPU 数量和占用时间核算投入后，再观察这些时段的计算单元利用率和显存占用。",
+    "scope": "阿里技术 2026 年 10 月介绍的 xMaaS 六个月生产观测，比例仅针对在线 GPU 时长。",
+    "category": "reference",
+    "tags": [
+      "systems",
+      "inference",
+      "observability"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "按 GPU 型号和模型变体分组后，低计算利用率时段中有多少同时接近显存上限？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "xmaas-gpu-hours-1",
+        "kind": "fact",
+        "text": "阿里巴巴 xMaaS 研究将部署记录与硬件及服务指标对齐，用占用的卡数和时间计量资源投入。",
+        "evidence": [
+          {
+            "source": "sf9ecd55820cd",
+            "locator": "生产级集群，资源度量，正文第18行"
+          }
+        ]
+      },
+      {
+        "id": "xmaas-gpu-hours-2",
+        "kind": "fact",
+        "text": "按在线 GPU 占用时长统计，约六成时间内计算单元利用率不足 15%。研究同时观察到显存占用普遍偏高。",
+        "evidence": [
+          {
+            "source": "sf9ecd55820cd",
+            "locator": "生产级集群，在线资源消耗，正文第19行"
+          }
+        ]
+      }
+    ],
+    "links": [],
+    "related": []
+  },
+  "sources": [
+    {
+      "id": "sf9ecd55820cd",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247512288&idx=1&sn=e2bc205de8a8396fb0e743f1e757b6e6",
+      "title": "阿里巴巴 12 篇论文入选全球系统顶会 ATC 2026（内附下载）",
+      "publisher": "阿里技术",
+      "published": "2026-10-28"
+    }
+  ]
+}

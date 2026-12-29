@@ -1,5 +1,5 @@
 {
-  "version": "3.0.22",
+  "version": "3.0.23",
   "nodes": [
     {
       "id": "check-evaluation",
@@ -242,9 +242,9 @@
     },
     {
       "id": "auditagent-process-credit",
-      "title": "AuditAgent 怎样比较训练样本筛选与过程奖励？",
-      "category": "reference",
-      "tier": "peripheral",
+      "title": "后训练怎样区分样本筛选与监督方式的收益？",
+      "category": "topic",
+      "tier": "supporting",
       "lifecycle": "draft",
       "tags": [
         "training",
@@ -621,7 +621,7 @@
       "id": "qwen-code-event-runtime",
       "title": "智能体如何把用户消息与后台工具结果交给对应任务？",
       "category": "topic",
-      "tier": "supporting",
+      "tier": "core",
       "lifecycle": "draft",
       "tags": [
         "agent-harness",
@@ -708,6 +708,65 @@
         "evaluation",
         "benchmarks"
       ]
+    },
+    {
+      "id": "dosa-indexer",
+      "title": "DoSA 如何减少稀疏注意力索引器的全头计算？",
+      "category": "reference",
+      "tier": "peripheral",
+      "lifecycle": "draft",
+      "tags": [
+        "inference",
+        "systems"
+      ]
+    },
+    {
+      "id": "xmaas-gpu-hours",
+      "title": "xMaaS 怎样衡量推理集群中已占用的算力？",
+      "category": "reference",
+      "tier": "peripheral",
+      "lifecycle": "draft",
+      "tags": [
+        "systems",
+        "inference",
+        "observability"
+      ]
+    },
+    {
+      "id": "prompt-example-regression",
+      "title": "怎样把提示词示例转成团队技能的回归用例？",
+      "category": "topic",
+      "tier": "supporting",
+      "lifecycle": "draft",
+      "tags": [
+        "prompting",
+        "evaluation",
+        "agent-harness"
+      ]
+    },
+    {
+      "id": "livestream-hat",
+      "title": "淘宝直播如何测试数字人对执行环境变化的适应性？",
+      "category": "reference",
+      "tier": "peripheral",
+      "lifecycle": "draft",
+      "tags": [
+        "agent-harness",
+        "training",
+        "evaluation"
+      ]
+    },
+    {
+      "id": "hy-four-workbuddy",
+      "title": "腾讯混元怎样报告 Hy4 的电脑操作能力与办公评测？",
+      "category": "reference",
+      "tier": "peripheral",
+      "lifecycle": "draft",
+      "tags": [
+        "evaluation",
+        "agent-harness",
+        "benchmarks"
+      ]
     }
   ],
   "edges": [
@@ -760,6 +819,12 @@
       "reason": "检查选品收益时需要核对评估集与输入条件，历史架构记录与配对对照能支持的结论不同。"
     },
     {
+      "from": "check-evaluation",
+      "to": "prompt-example-regression",
+      "type": "related_to",
+      "reason": "技能回归需要区分已展示的例子与独立验收输入，评估页说明如何核对测试依据。"
+    },
+    {
       "from": "isolate-gain",
       "to": "check-evaluation",
       "type": "related_to",
@@ -782,6 +847,12 @@
       "to": "metric-source-routing",
       "type": "related_to",
       "reason": "小红书用固定题目、模型和日期的知识配置对照，检验包含语义路由在内的知识对生成 SQL 的影响。"
+    },
+    {
+      "from": "isolate-gain",
+      "to": "auditagent-process-credit",
+      "type": "related_to",
+      "reason": "输入对照改变模型能看到的信息，ROSS 的掩码对照则保持可见内容相同，只改变损失计算范围。"
     },
     {
       "from": "verify-outcome",
@@ -952,6 +1023,12 @@
       "reason": "后台结果可能在中断后到达，恢复流程需要核对哪些操作已执行，避免把任务启动当成操作完成。"
     },
     {
+      "from": "auditagent-process-credit",
+      "to": "isolate-gain",
+      "type": "related_to",
+      "reason": "输入对照改变模型能看到的信息，ROSS 的掩码对照则保持可见内容相同，只改变损失计算范围。"
+    },
+    {
       "from": "orca-local-assistant",
       "to": "agent-knowledge-maintenance",
       "type": "related_to",
@@ -980,6 +1057,12 @@
       "to": "orca-local-assistant",
       "type": "related_to",
       "reason": "Orca 的个人案例分开保存正式知识与临时会话，本页关注团队如何维护可跨工具复用的正式知识。"
+    },
+    {
+      "from": "agent-knowledge-maintenance",
+      "to": "prompt-example-regression",
+      "type": "related_to",
+      "reason": "团队维护技能时，规则更新后可重新运行缺失和冲突用例。"
     },
     {
       "from": "desktop-agent-feedback",
@@ -1058,6 +1141,18 @@
       "to": "check-evaluation",
       "type": "related_to",
       "reason": "检查选品收益时需要核对评估集与输入条件，历史架构记录与配对对照能支持的结论不同。"
+    },
+    {
+      "from": "prompt-example-regression",
+      "to": "check-evaluation",
+      "type": "related_to",
+      "reason": "技能回归需要区分已展示的例子与独立验收输入，评估页说明如何核对测试依据。"
+    },
+    {
+      "from": "prompt-example-regression",
+      "to": "agent-knowledge-maintenance",
+      "type": "related_to",
+      "reason": "团队维护技能时，规则更新后可重新运行缺失和冲突用例。"
     }
   ]
 }

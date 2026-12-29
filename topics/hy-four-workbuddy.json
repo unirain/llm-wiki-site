@@ -1,0 +1,56 @@
+{
+  "version": "3.0.23",
+  "page": {
+    "slug": "hy-four-workbuddy",
+    "title": "腾讯混元怎样报告 Hy4 的电脑操作能力与办公评测？",
+    "summary": "发布说明列出命令行与图形界面两种操作方式。WorkBuddy 评测将效果得分与任务通过率分开报告。",
+    "scope": "限腾讯混元 2026 年 11 月 4 日发布说明，正文未列出办公评测的任务总数和逐项判分规则。",
+    "category": "reference",
+    "tags": [
+      "evaluation",
+      "agent-harness",
+      "benchmarks"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "按办公场景列出任务总数、通过数和判分规则后，任务通过率能否复算？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "hy-four-workbuddy-1",
+        "kind": "fact",
+        "text": "腾讯混元在发布说明中称，Hy4 可结合命令行和图形界面操作电脑。",
+        "evidence": [
+          {
+            "source": "se2dbbe2442b8",
+            "locator": "视觉理解与电脑操作，正文第4行"
+          }
+        ]
+      },
+      {
+        "id": "hy-four-workbuddy-2",
+        "kind": "fact",
+        "text": "混元团队报告，Hy4 在 WorkBuddy 办公评测中的平均效果分为 83.18，任务通过率为 96.15%。",
+        "evidence": [
+          {
+            "source": "se2dbbe2442b8",
+            "locator": "模型与产品协同设计，办公场景，正文第8行"
+          }
+        ]
+      }
+    ],
+    "links": [],
+    "related": []
+  },
+  "sources": [
+    {
+      "id": "se2dbbe2442b8",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649808030&idx=1&sn=b1a1332f38f89c2d4cc91899900ddf33",
+      "title": "腾讯混元发布 Hy4，首次成为最强开源模型之一",
+      "publisher": "腾讯技术工程",
+      "published": "2026-11-04"
+    }
+  ]
+}
