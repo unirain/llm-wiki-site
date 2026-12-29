@@ -1,5 +1,5 @@
 {
-  "version": "3.0.36",
+  "version": "3.0.37",
   "page": {
     "slug": "decorl-multi-image-consistency",
     "title": "DeCoRL 怎样检查多图合成是否保留了每个目标？",

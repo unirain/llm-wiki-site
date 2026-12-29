@@ -1,6 +1,6 @@
 {
   "schema": "wiki/index-v3",
-  "version": "3.0.36",
+  "version": "3.0.37",
   "pages": [
     {
       "slug": "check-evaluation",
@@ -212,7 +212,7 @@
       "html": "index.html#agent-task-isolation",
       "json": "topics/agent-task-isolation.json",
       "added": 0,
-      "corrected": 0,
+      "corrected": 1,
       "revised": 0
     },
     {
@@ -1618,9 +1618,9 @@
       "sources_count": 3,
       "html": "index.html#voice-turn-timing",
       "json": "topics/voice-turn-timing.json",
-      "added": 3,
+      "added": 0,
       "corrected": 0,
-      "revised": 1
+      "revised": 0
     },
     {
       "slug": "image-animation-handoff",
