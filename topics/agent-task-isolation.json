@@ -1,10 +1,10 @@
 {
-  "version": "3.0.18",
+  "version": "3.0.19",
   "page": {
     "slug": "agent-task-isolation",
     "title": "何时拆分智能体任务，怎样限制子任务的上下文与权限？",
-    "summary": "以实测串行耗时作为拆分依据之一。拆分后用独立上下文和受限的运行权限约束子任务。",
-    "scope": "涵盖多智能体任务拆分、权限约束和共享状态设计，包括最小脚手架、前端交付、只读评审、得物中间件巡检、DeepSeek Harness 工具约束及无人值守委托。补充 2026 年 11 月 Super Agent 需求管理案例和淘天天猫技术团队的分层设计观点。 补充淘天直播搜推迁移的任务依赖和文件整理练习的工具检查。",
+    "summary": "拆分任务时同时划定上下文和权限。交接时区分能读到的讨论、可发送的提醒和已获委托的操作，并在业务系统核验执行条件。",
+    "scope": "涵盖多智能体分工、只读评审、前端交付、中间件巡检、DeepSeek Harness、文件整理、迁移依赖与无人值守委托。2026 年秋季的协作案例包括需求管理、腾讯个人智能体、天猫数字员工与小红书数据库助理。",
     "category": "topic",
     "tags": [
       "agent-harness",
@@ -15,8 +15,8 @@
     "tier": "core",
     "open_questions": [
       "在节点迁移中，按依赖划分并行任务后，计入交接、脚本检查和返工的总耗时如何变化？",
-      "无人值守时更换执行环境后，沙箱内部与凭证代理分别能否阻止未授权的业务写入？",
-      "按工作项聚合进度和通知后，需要人工即时处理的消息比例及漏报率分别是多少？"
+      "在相同交接记录上，补查最新排期后，误催办率和漏提醒率各是多少？",
+      "分别撤销代理白名单、用户权限或审批节点资格时，数据库助理是否在写入前停止？"
     ],
     "visibility": "public",
     "claims": [
@@ -335,6 +335,91 @@
             "locator": "课程实践，代码级安全拦截段"
           }
         ]
+      },
+      {
+        "id": "agent-task-isolation-25",
+        "kind": "fact",
+        "text": "腾讯技术工程 2026 年 11 月的协作随笔把跨岗位参与的前提之一归为同事按权限分享已有能力。",
+        "evidence": [
+          {
+            "source": "s6518f3618891",
+            "locator": "引子，专业能力共享段"
+          }
+        ]
+      },
+      {
+        "id": "agent-task-isolation-26",
+        "kind": "fact",
+        "text": "在腾讯团队的方案讨论中，接手人的个人智能体可在授权范围内回看原话、上下文和追加条件。",
+        "evidence": [
+          {
+            "source": "s6518f3618891",
+            "locator": "意图传递，个人智能体回读讨论段"
+          }
+        ]
+      },
+      {
+        "id": "agent-task-isolation-27",
+        "kind": "fact",
+        "text": "天猫团队在 2026 年 10 月介绍交接诊断时，要求先核对交付物和后续讨论，再判断是否需要向个人催办。",
+        "evidence": [
+          {
+            "source": "sc1381b696da2",
+            "locator": "交接诊断，等待回应段"
+          }
+        ]
+      },
+      {
+        "id": "agent-task-isolation-28",
+        "kind": "fact",
+        "text": "天猫数字员工可以整理材料并提醒待办，代为操作还需取得委托和确认。",
+        "evidence": [
+          {
+            "source": "sc1381b696da2",
+            "locator": "需求流转优化实践，执行授权段"
+          }
+        ]
+      },
+      {
+        "id": "agent-task-isolation-29",
+        "kind": "fact",
+        "text": "小红书存储数据库助理在 2026 年 11 月披露的方案中，由出口代理核查服务白名单与用户身份，并按需注入代管的凭据。",
+        "evidence": [
+          {
+            "source": "sfa293f5cf6f7",
+            "locator": "技术实践第3节，出口代理段"
+          }
+        ]
+      },
+      {
+        "id": "agent-task-isolation-30",
+        "kind": "fact",
+        "text": "该助理发起审批类操作时，业务系统另查操作权限和流程节点，任一检查失败即停止。",
+        "evidence": [
+          {
+            "source": "sfa293f5cf6f7",
+            "locator": "技术实践第3节，审批操作段"
+          }
+        ]
+      },
+      {
+        "id": "agent-task-isolation-31",
+        "kind": "synthesis",
+        "text": "跨岗位委托可分三步核验。先确定接手方能读取哪些讨论，再确认是否获准代办，最后由目标系统判断当前用户能否在该流程节点执行。",
+        "evidence": [
+          {
+            "source": "s6518f3618891",
+            "locator": "意图传递，个人智能体回读讨论段"
+          },
+          {
+            "source": "sc1381b696da2",
+            "locator": "需求流转优化实践，执行授权段"
+          },
+          {
+            "source": "sfa293f5cf6f7",
+            "locator": "技术实践第3节，审批操作段"
+          }
+        ]
       }
     ],
     "links": [
@@ -385,6 +470,13 @@
       "published": "2026-12-09"
     },
     {
+      "id": "s6518f3618891",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649808250&idx=1&sn=d12cf910f8328e1078a6cd194e540bcb",
+      "title": "我并网了，我变强了？",
+      "publisher": "腾讯技术工程",
+      "published": "2026-11-20"
+    },
+    {
       "id": "s749cef488643",
       "url": "https://mp.weixin.qq.com/s?__biz=MzAxNDEwNjk5OQ==&mid=2650546793&idx=1&sn=9e814b9f097ad6ebde8a9b7998835084",
       "title": "数字员工：有关AI Native新流水线的思考",
@@ -427,6 +519,13 @@
       "published": "2026-11-26"
     },
     {
+      "id": "sc1381b696da2",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzAxNDEwNjk5OQ==&mid=2650546616&idx=1&sn=6de3cd4134e01fc868640284f93f0eac",
+      "title": "天猫数字员工（效能篇）- 多角色场景下的 AI 研发流转效能分析",
+      "publisher": "大淘宝技术",
+      "published": "2026-10-26"
+    },
+    {
       "id": "sc398914c5038",
       "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247731930&idx=1&sn=93acdcc8ff1ffd3b87e3ebbd7a071a4c",
       "title": "我把DeepSeek、Qwen、GLM编成了一支 AI 团队，小白教程来了！",
@@ -460,6 +559,13 @@
       "title": "吴恩达开新课了！1小时上手 Agent Harness！",
       "publisher": "Datawhale",
       "published": "2026-12-08"
+    },
+    {
+      "id": "sfa293f5cf6f7",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4OTc2MzczNg==&mid=2247496958&idx=1&sn=bafda0c7a7030b5542ae6c54f26876d5",
+      "title": "拆解小红书存储底座 02｜让 AI 成为团队的一员：存储数据库助理实践",
+      "publisher": "小红书技术REDtech",
+      "published": "2026-11-03"
     }
   ]
 }

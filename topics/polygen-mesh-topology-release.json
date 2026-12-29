@@ -1,19 +1,20 @@
 {
-  "version": "3.0.18",
+  "version": "3.0.19",
   "page": {
     "slug": "polygen-mesh-topology-release",
-    "title": "腾讯混元 PolyGen 3.0 网格拓扑案例",
-    "summary": "腾讯混元 3D 发布材料比较了五组样例中的四边面比例，并展示了由多个高面数网格组成的场景。",
-    "scope": "限于腾讯技术工程 2026 年 12 月发布的 PolyGen 3.0 网格样例对照和展示场景。四边面占比为发布方报告的小样本结果。",
-    "category": "reference",
+    "title": "三维网格生成如何区分顶点位置、拓扑连接与面片统计？",
+    "summary": "TaoFlowForge 分阶段生成顶点和连接关系。PolyGen 的发布样例统计四边面比例，评价几何保真度还需另测位置误差。",
+    "scope": "限于淘天 Meta 团队 2026 年 10 月的 TaoFlowForge 方法描述和腾讯混元同年 12 月的 PolyGen 3.0 发布样例。没有同一测试集上的模型对照。",
+    "category": "topic",
     "tags": [
       "evaluation",
       "tooling"
     ],
     "lifecycle": "draft",
-    "tier": "peripheral",
+    "tier": "supporting",
     "open_questions": [
-      "在未展示的新样本上复测时，两版模型的四边面占比与关节变形误差分别如何分布？"
+      "在未展示的新样本上复测时，两版模型的四边面占比与关节变形误差分别如何分布？",
+      "固定输入和面数预算后，预测连接关系产生的非流形边占比是多少？"
     ],
     "visibility": "public",
     "claims": [
@@ -38,10 +39,55 @@
             "locator": "六万面上限，展示场景图注"
           }
         ]
+      },
+      {
+        "id": "polygen-mesh-topology-release-3",
+        "kind": "fact",
+        "text": "淘天 Meta 团队将 TaoFlowForge 的前两个生成阶段用于确定网格顶点。",
+        "evidence": [
+          {
+            "source": "s63851caca4f1",
+            "locator": "顶点与拓扑分离，三阶段设计段"
+          }
+        ]
+      },
+      {
+        "id": "polygen-mesh-topology-release-4",
+        "kind": "fact",
+        "text": "在拓扑推理阶段，TaoFlowForge 固定顶点坐标，预测连接矩阵和各顶点的法向量。",
+        "evidence": [
+          {
+            "source": "s63851caca4f1",
+            "locator": "拓扑流，一步式推理段"
+          }
+        ]
+      },
+      {
+        "id": "polygen-mesh-topology-release-5",
+        "kind": "synthesis",
+        "text": "按 TaoFlowForge 的阶段划分，顶点位置和连接关系可以分开检查。PolyGen 样例的四边面占比描述面片构成，不能单独证明顶点位置更准确。",
+        "evidence": [
+          {
+            "source": "s63851caca4f1",
+            "locator": "拓扑流，一步式推理段"
+          },
+          {
+            "source": "s26cee2f93b0a",
+            "locator": "美术级布线，五组案例的四边面比例"
+          }
+        ]
       }
     ],
-    "links": [],
-    "related": []
+    "links": [
+      {
+        "to": "check-evaluation",
+        "type": "related_to",
+        "reason": "用发布样例评价生成质量时，需先确定面片统计能回答哪些问题，并留出独立样本。"
+      }
+    ],
+    "related": [
+      "check-evaluation"
+    ]
   },
   "sources": [
     {
@@ -50,6 +96,13 @@
       "title": "Hy3D PolyGen 3.0 上线，一键直出美术级低模",
       "publisher": "腾讯技术工程",
       "published": "2026-12-09"
+    },
+    {
+      "id": "s63851caca4f1",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzAxNDEwNjk5OQ==&mid=2650546617&idx=1&sn=70b04510e22050f467b360b1e971db3d",
+      "title": "Taobao3D 拓扑生成算法开源！让高保真 3D 更轻量",
+      "publisher": "大淘宝技术",
+      "published": "2026-10-28"
     }
   ]
 }

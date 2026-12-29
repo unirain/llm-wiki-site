@@ -1,5 +1,5 @@
 {
-  "version": "3.0.18",
+  "version": "3.0.19",
   "page": {
     "slug": "protobuf-rpc-field-evolution",
     "title": "Protobuf RPC 的演示如何添加和移除可选字段？",

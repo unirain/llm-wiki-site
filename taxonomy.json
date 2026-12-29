@@ -1,5 +1,5 @@
 {
-  "version": "3.0.18",
+  "version": "3.0.19",
   "tags": {
     "agent-harness": {
       "label": "Agent 工程脚手架",
@@ -32,7 +32,7 @@
     "architecture": {
       "label": "系统架构",
       "description": "模型与 Agent 系统的分层设计、状态流与模块边界",
-      "count": 23,
+      "count": 24,
       "pages": [
         "agent-interruption-recovery",
         "agent-task-isolation",
@@ -52,6 +52,7 @@
         "redtao-graph-query-storage",
         "redtech-storage-gateway-routing",
         "simplehc-memory-access",
+        "sparsegear-pooling",
         "taomate-audio-face-restoration",
         "tencent-ad-code-retirement",
         "tsgr-sku-allocation",
@@ -88,7 +89,7 @@
     "evaluation": {
       "label": "评估与验证",
       "description": "模型、Agent 或系统的评估流程、指标设计与可信度检验",
-      "count": 19,
+      "count": 20,
       "pages": [
         "auditagent-process-credit",
         "check-evaluation",
@@ -108,6 +109,7 @@
         "tencent-ad-code-retirement",
         "three-d-code-factory-validation",
         "tsgr-sku-allocation",
+        "typed-agent-decisions",
         "verify-outcome"
       ]
     },
@@ -240,7 +242,7 @@
     "systems": {
       "label": "底层系统与性能",
       "description": "延迟、吞吐、内存与基础设施优化",
-      "count": 20,
+      "count": 21,
       "pages": [
         "ascend-decode-latency-tuning",
         "cubesandbox-snapshot-storage",
@@ -260,6 +262,7 @@
         "redtao-graph-query-storage",
         "redtech-storage-gateway-routing",
         "simplehc-memory-access",
+        "sparsegear-pooling",
         "systop-recorded-performance",
         "tidal-scheduling"
       ]
@@ -278,7 +281,7 @@
     "training": {
       "label": "模型训练",
       "description": "神经网络训练调试、初始化检查、过拟合与正则化",
-      "count": 10,
+      "count": 11,
       "pages": [
         "auditagent-process-credit",
         "check-evaluation",
@@ -288,6 +291,7 @@
         "isolate-gain",
         "opensearcher-question-viability",
         "simplehc-memory-access",
+        "sparsegear-pooling",
         "spear-search-rewriting",
         "three-d-code-factory-validation"
       ]

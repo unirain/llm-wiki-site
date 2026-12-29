@@ -1,15 +1,16 @@
 {
-  "version": "3.0.18",
+  "version": "3.0.19",
   "page": {
     "slug": "typed-agent-decisions",
     "title": "类型化决策怎样控制智能体的下一步？",
     "summary": "类型化决策可以筛选待深度诊断的告警、限定真机动作候选或分流客服请求。检查分类准确率时，还要核对错判是否改变下游承接方。",
-    "scope": "涵盖 2026 年 10 月得物测试工作流的 Jev 脚本对照和 12 月 TencentDB 告警处理、淘宝直播 Android 真机演示、规则引擎形参绑定。耗时限于得物作者报告的两套脚本运行。 另含得物资产验收工作流中的模型职责划分。 补充淘小蜜客服模型的候选打分与线上分流指标。",
+    "scope": "涵盖 2026 年 10 月得物测试工作流的 Jev 脚本对照和 12 月 TencentDB 告警处理、淘宝直播 Android 真机演示、规则引擎形参绑定。耗时限于得物作者报告的两套脚本运行。 另含得物资产验收工作流中的模型职责划分。 补充淘小蜜客服模型的候选打分与线上分流指标。 另含阿里技术 2026 年 11 月的轨迹判错对照，达标条件仅适用于该评测。",
     "category": "topic",
     "tags": [
       "agent-harness",
       "architecture",
-      "reasoning"
+      "reasoning",
+      "evaluation"
     ],
     "lifecycle": "draft",
     "tier": "core",
@@ -175,6 +176,43 @@
             "locator": "真机方案，进房演示的终态核验"
           }
         ]
+      },
+      {
+        "id": "typed-agent-decisions-13",
+        "kind": "fact",
+        "text": "阿里技术 2026 年 11 月的轨迹判错对照中，Jev 1.13、Liquid d1 和 Clef Flash 在所测阈值下均未同时达到精确率和召回率各 80％。",
+        "evidence": [
+          {
+            "source": "s8bb8778bc718",
+            "locator": "第02部分，最低可用门槛，Jev 1.13、Liquid d1 和 Clef Flash 未达标组"
+          }
+        ]
+      },
+      {
+        "id": "typed-agent-decisions-14",
+        "kind": "fact",
+        "text": "该文区分了改变二分类判定阈值和校准预测概率，调整前者不能证明后者已经准确。",
+        "evidence": [
+          {
+            "source": "s8bb8778bc718",
+            "locator": "第3.2节，分类切分点与校准"
+          }
+        ]
+      },
+      {
+        "id": "typed-agent-decisions-15",
+        "kind": "synthesis",
+        "text": "得物比较了用例打标脚本的耗时，阿里技术检查了轨迹判错的精确率与召回率。选型时应在目标任务上另测误报和漏报，不能用打标速度推断判错是否达标。",
+        "evidence": [
+          {
+            "source": "s8bb8778bc718",
+            "locator": "第02部分，最低可用门槛，Jev 1.13、Liquid d1 和 Clef Flash 未达标组"
+          },
+          {
+            "source": "s58ab9b052337",
+            "locator": "场景一，用例打标，成果验证耗时对照段"
+          }
+        ]
       }
     ],
     "links": [
@@ -216,6 +254,13 @@
       "title": "Jev 实战：为AI工作流引入轻量决策层 x10倍提速｜得物技术",
       "publisher": "得物技术",
       "published": "2026-10-28"
+    },
+    {
+      "id": "s8bb8778bc718",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247512450&idx=1&sn=65ef4a129320212fc63ac325a5e96786",
+      "title": "决策模型 Jev 可以直接上生产？用实验和公式理解 logit 调优与训练要领（长文干货）",
+      "publisher": "阿里技术",
+      "published": "2026-11-06"
     },
     {
       "id": "sda0f86017051",

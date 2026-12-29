@@ -1,0 +1,67 @@
+{
+  "version": "3.0.19",
+  "page": {
+    "slug": "sparsegear-pooling",
+    "title": "SparseGear 怎样分流特征以减少稀疏词表显存占用？",
+    "summary": "小红书把可提前汇聚且未成为瓶颈的特征交给主机处理，仅将汇聚结果传给 GPU，并在吞吐不变时比较词表显存。",
+    "scope": "限于小红书 2026 年 11 月披露的搜广推稀疏训练案例。显存读数仅计常驻的稀疏词表。",
+    "category": "reference",
+    "tags": [
+      "systems",
+      "training",
+      "architecture"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "固定批量和模型后，主机侧查询带宽降到多少时，分流会使训练吞吐下降？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "sparsegear-pooling-1",
+        "kind": "fact",
+        "text": "小红书原有的 TorchLarC 系统由远端参数服务器保存完整稀疏词表，模型计算在 GPU 上执行。",
+        "evidence": [
+          {
+            "source": "s9679894d1c90",
+            "locator": "业务背景与架构瓶颈，原系统架构图注"
+          }
+        ]
+      },
+      {
+        "id": "sparsegear-pooling-2",
+        "kind": "fact",
+        "text": "SparseGear 对未形成瓶颈的池化特征复用 CPU 工作进程查询并汇聚参数，GPU 只接收汇聚结果。",
+        "evidence": [
+          {
+            "source": "s9679894d1c90",
+            "locator": "Pooling 特征分流，未构成瓶颈的特征查询段"
+          }
+        ]
+      },
+      {
+        "id": "sparsegear-pooling-3",
+        "kind": "fact",
+        "text": "小红书报告，相比分流前，纯池化词表分流后训练吞吐持平，稀疏词表常驻的高带宽内存占用下降约 26％。",
+        "evidence": [
+          {
+            "source": "s9679894d1c90",
+            "locator": "Pooling 特征分流，业务测试结果"
+          }
+        ]
+      }
+    ],
+    "links": [],
+    "related": []
+  },
+  "sources": [
+    {
+      "id": "s9679894d1c90",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4OTc2MzczNg==&mid=2247496939&idx=1&sn=de12e5f3e5f301170425ad24eef08cce",
+      "title": "揭秘小红书自研稀疏训练引擎 SparseGear：面向搜广推模型 Scaling Up 的资源协同与 HBM-Friendly 架构",
+      "publisher": "小红书技术REDtech",
+      "published": "2026-11-02"
+    }
+  ]
+}

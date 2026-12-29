@@ -1,6 +1,6 @@
 {
   "schema": "wiki/index-v3",
-  "version": "3.0.18",
+  "version": "3.0.19",
   "pages": [
     {
       "slug": "check-evaluation",
@@ -16,12 +16,12 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 21,
+      "sources_count": 25,
       "html": "index.html#check-evaluation",
       "json": "topics/check-evaluation.json",
-      "added": 0,
+      "added": 9,
       "corrected": 0,
-      "revised": 0
+      "revised": 1
     },
     {
       "slug": "isolate-gain",
@@ -60,9 +60,9 @@
       "sources_count": 21,
       "html": "index.html#verify-outcome",
       "json": "topics/verify-outcome.json",
-      "added": 4,
+      "added": 0,
       "corrected": 0,
-      "revised": 1
+      "revised": 0
     },
     {
       "slug": "repeat-success",
@@ -118,7 +118,7 @@
       "sources_count": 6,
       "html": "index.html#shadow-validation",
       "json": "topics/shadow-validation.json",
-      "added": 2,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -199,7 +199,7 @@
     {
       "slug": "agent-task-isolation",
       "title": "何时拆分智能体任务，怎样限制子任务的上下文与权限？",
-      "summary": "以实测串行耗时作为拆分依据之一。拆分后用独立上下文和受限的运行权限约束子任务。",
+      "summary": "拆分任务时同时划定上下文和权限。交接时区分能读到的讨论、可发送的提醒和已获委托的操作，并在业务系统核验执行条件。",
       "category": "topic",
       "tags": [
         "agent-harness",
@@ -208,12 +208,12 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 16,
+      "sources_count": 19,
       "html": "index.html#agent-task-isolation",
       "json": "topics/agent-task-isolation.json",
-      "added": 2,
+      "added": 7,
       "corrected": 0,
-      "revised": 1
+      "revised": 0
     },
     {
       "slug": "happyshrimp-local-editing",
@@ -464,11 +464,12 @@
       "tags": [
         "agent-harness",
         "architecture",
-        "reasoning"
+        "reasoning",
+        "evaluation"
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 6,
+      "sources_count": 7,
       "html": "index.html#typed-agent-decisions",
       "json": "topics/typed-agent-decisions.json",
       "added": 3,
@@ -720,19 +721,19 @@
     },
     {
       "slug": "polygen-mesh-topology-release",
-      "title": "腾讯混元 PolyGen 3.0 网格拓扑案例",
-      "summary": "腾讯混元 3D 发布材料比较了五组样例中的四边面比例，并展示了由多个高面数网格组成的场景。",
-      "category": "reference",
+      "title": "三维网格生成如何区分顶点位置、拓扑连接与面片统计？",
+      "summary": "TaoFlowForge 分阶段生成顶点和连接关系。PolyGen 的发布样例统计四边面比例，评价几何保真度还需另测位置误差。",
+      "category": "topic",
       "tags": [
         "evaluation",
         "tooling"
       ],
       "lifecycle": "draft",
-      "tier": "peripheral",
-      "sources_count": 1,
+      "tier": "supporting",
+      "sources_count": 2,
       "html": "index.html#polygen-mesh-topology-release",
       "json": "topics/polygen-mesh-topology-release.json",
-      "added": 0,
+      "added": 3,
       "corrected": 0,
       "revised": 0
     },
@@ -920,7 +921,7 @@
       "sources_count": 2,
       "html": "index.html#redstore-ssd-data-placement",
       "json": "topics/redstore-ssd-data-placement.json",
-      "added": 3,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -995,25 +996,44 @@
       "sources_count": 1,
       "html": "index.html#qwen-code-event-runtime",
       "json": "topics/qwen-code-event-runtime.json",
-      "added": 2,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
     {
       "slug": "cubesandbox-snapshot-storage",
-      "title": "CubeSandbox v0.8.0 如何共享模板和冷启动沙箱？",
-      "summary": "CubeSandbox v0.8.0 的 JuiceFS 后端预览支持模板跨节点共享。只保存文件系统的快照可用于冷启动新的沙箱。",
-      "category": "reference",
+      "title": "沙箱恢复时，文件可访问和应用就绪如何区分？",
+      "summary": "先明确快照保留哪些状态，再分别计量文件可访问和应用就绪。文件系统快照可用于冷启动，运行时状态需另查。",
+      "category": "topic",
       "tags": [
         "systems",
         "agent-harness"
       ],
       "lifecycle": "draft",
-      "tier": "peripheral",
-      "sources_count": 1,
+      "tier": "supporting",
+      "sources_count": 2,
       "html": "index.html#cubesandbox-snapshot-storage",
       "json": "topics/cubesandbox-snapshot-storage.json",
-      "added": 2,
+      "added": 4,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "sparsegear-pooling",
+      "title": "SparseGear 怎样分流特征以减少稀疏词表显存占用？",
+      "summary": "小红书把可提前汇聚且未成为瓶颈的特征交给主机处理，仅将汇聚结果传给 GPU，并在吞吐不变时比较词表显存。",
+      "category": "reference",
+      "tags": [
+        "systems",
+        "training",
+        "architecture"
+      ],
+      "lifecycle": "draft",
+      "tier": "peripheral",
+      "sources_count": 1,
+      "html": "index.html#sparsegear-pooling",
+      "json": "topics/sparsegear-pooling.json",
+      "added": 3,
       "corrected": 0,
       "revised": 0
     }

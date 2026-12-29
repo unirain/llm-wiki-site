@@ -1,5 +1,5 @@
 {
-  "version": "3.0.18",
+  "version": "3.0.19",
   "nodes": [
     {
       "id": "check-evaluation",
@@ -296,7 +296,8 @@
       "tags": [
         "agent-harness",
         "architecture",
-        "reasoning"
+        "reasoning",
+        "evaluation"
       ]
     },
     {
@@ -453,9 +454,9 @@
     },
     {
       "id": "polygen-mesh-topology-release",
-      "title": "腾讯混元 PolyGen 3.0 网格拓扑案例",
-      "category": "reference",
-      "tier": "peripheral",
+      "title": "三维网格生成如何区分顶点位置、拓扑连接与面片统计？",
+      "category": "topic",
+      "tier": "supporting",
       "lifecycle": "draft",
       "tags": [
         "evaluation",
@@ -629,13 +630,25 @@
     },
     {
       "id": "cubesandbox-snapshot-storage",
-      "title": "CubeSandbox v0.8.0 如何共享模板和冷启动沙箱？",
+      "title": "沙箱恢复时，文件可访问和应用就绪如何区分？",
+      "category": "topic",
+      "tier": "supporting",
+      "lifecycle": "draft",
+      "tags": [
+        "systems",
+        "agent-harness"
+      ]
+    },
+    {
+      "id": "sparsegear-pooling",
+      "title": "SparseGear 怎样分流特征以减少稀疏词表显存占用？",
       "category": "reference",
       "tier": "peripheral",
       "lifecycle": "draft",
       "tags": [
         "systems",
-        "agent-harness"
+        "training",
+        "architecture"
       ]
     }
   ],
@@ -675,6 +688,12 @@
       "to": "persona-vector-bias",
       "type": "related_to",
       "reason": "该实验分别测量内部向量相似度和完整回答的行为变化，体现代理指标需要结合任务结果核查。"
+    },
+    {
+      "from": "check-evaluation",
+      "to": "polygen-mesh-topology-release",
+      "type": "related_to",
+      "reason": "用发布样例评价生成质量时，需先确定面片统计能回答哪些问题，并留出独立样本。"
     },
     {
       "from": "isolate-gain",
@@ -857,6 +876,12 @@
       "reason": "压缩与恢复都需要决定哪些历史细节可按位置找回。恢复还要从持久记录重建会话，核对待确认事项和外部操作。"
     },
     {
+      "from": "agent-interruption-recovery",
+      "to": "cubesandbox-snapshot-storage",
+      "type": "related_to",
+      "reason": "沙箱文件恢复后，仍需核对任务检查点与外部操作结果，才能决定从哪里续跑。"
+    },
+    {
       "from": "orca-local-assistant",
       "to": "agent-knowledge-maintenance",
       "type": "related_to",
@@ -905,6 +930,12 @@
       "reason": "RedBaaS 将 RedDB 用作后端存储之一。本页记录该底座的宽表分片机制，目标页记录应用层接入。"
     },
     {
+      "from": "polygen-mesh-topology-release",
+      "to": "check-evaluation",
+      "type": "related_to",
+      "reason": "用发布样例评价生成质量时，需先确定面片统计能回答哪些问题，并留出独立样本。"
+    },
+    {
       "from": "three-d-code-factory-validation",
       "to": "verify-outcome",
       "type": "related_to",
@@ -939,6 +970,12 @@
       "to": "reddb-wide-table-sharding",
       "type": "related_to",
       "reason": "在 ROS 读取路径中，RedDB 提供对象的逻辑分块布局与标识，RedStore 通过这些元数据继续定位分片。"
+    },
+    {
+      "from": "cubesandbox-snapshot-storage",
+      "to": "agent-interruption-recovery",
+      "type": "related_to",
+      "reason": "沙箱文件恢复后，仍需核对任务检查点与外部操作结果，才能决定从哪里续跑。"
     }
   ]
 }

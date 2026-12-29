@@ -1,19 +1,20 @@
 {
-  "version": "3.0.18",
+  "version": "3.0.19",
   "page": {
     "slug": "cubesandbox-snapshot-storage",
-    "title": "CubeSandbox v0.8.0 如何共享模板和冷启动沙箱？",
-    "summary": "CubeSandbox v0.8.0 的 JuiceFS 后端预览支持模板跨节点共享。只保存文件系统的快照可用于冷启动新的沙箱。",
-    "scope": "限于腾讯技术工程 2026 年 11 月刊载的 CubeSandbox v0.8.0 发布说明中的模板共享与文件系统快照。",
-    "category": "reference",
+    "title": "沙箱恢复时，文件可访问和应用就绪如何区分？",
+    "summary": "先明确快照保留哪些状态，再分别计量文件可访问和应用就绪。文件系统快照可用于冷启动，运行时状态需另查。",
+    "scope": "限于 2026 年 11 月的 CubeSandbox v0.8.0 模板与文件系统快照说明，以及腾讯 EROX 单工作区测试。地域数据只计挂载至可访问。",
+    "category": "topic",
     "tags": [
       "systems",
       "agent-harness"
     ],
     "lifecycle": "draft",
-    "tier": "peripheral",
+    "tier": "supporting",
     "open_questions": [
-      "在同一模板和节点规模下，JuiceFS 共享模板和逐节点分发的首启尾延迟分别是多少？"
+      "在同一模板和节点规模下，JuiceFS 共享模板和逐节点分发的首启尾延迟分别是多少？",
+      "在同一工作区和缓存状态下，从文件可访问到应用就绪还要多久？"
     ],
     "visibility": "public",
     "claims": [
@@ -38,16 +39,83 @@
             "locator": "第 5 节，仅文件系统快照，冷启动段"
           }
         ]
+      },
+      {
+        "id": "cubesandbox-snapshot-storage-3",
+        "kind": "fact",
+        "text": "腾讯 EROX 将四类只读版本统一封装为 EROFS 制品，覆盖镜像、磁盘、工作区和运行时快照。",
+        "evidence": [
+          {
+            "source": "sc7d8cee30eb9",
+            "locator": "第二节，制品格式段"
+          }
+        ]
+      },
+      {
+        "id": "cubesandbox-snapshot-storage-4",
+        "kind": "fact",
+        "text": "EROX 将恢复分为工作区可访问和应用就绪两个计时阶段。",
+        "evidence": [
+          {
+            "source": "sc7d8cee30eb9",
+            "locator": "第7.3节，测试计时范围"
+          }
+        ]
+      },
+      {
+        "id": "cubesandbox-snapshot-storage-5",
+        "kind": "fact",
+        "text": "单个 50 GB 工作区挂载至已有文件可访问，腾讯报告同地域节点耗时 320 毫秒，国外跨地域节点耗时 2049 毫秒。",
+        "evidence": [
+          {
+            "source": "sc7d8cee30eb9",
+            "locator": "第7.3节，单个50 GB工作区挂载至已有文件可访问"
+          }
+        ]
+      },
+      {
+        "id": "cubesandbox-snapshot-storage-6",
+        "kind": "synthesis",
+        "text": "CubeSandbox 的文件系统快照能用于冷启动新沙箱。评测这类恢复时可沿用 EROX 的分段计时，单凭文件可访问的时间无法判断应用何时就绪。",
+        "evidence": [
+          {
+            "source": "s76dc89392d74",
+            "locator": "第 5 节，仅文件系统快照，冷启动段"
+          },
+          {
+            "source": "sc7d8cee30eb9",
+            "locator": "第7.3节，测试计时范围"
+          },
+          {
+            "source": "sc7d8cee30eb9",
+            "locator": "第7.3节，单个50 GB工作区挂载至已有文件可访问"
+          }
+        ]
       }
     ],
-    "links": [],
-    "related": []
+    "links": [
+      {
+        "to": "agent-interruption-recovery",
+        "type": "related_to",
+        "reason": "沙箱文件恢复后，仍需核对任务检查点与外部操作结果，才能决定从哪里续跑。"
+      }
+    ],
+    "related": [
+      "agent-interruption-recovery"
+    ]
   },
   "sources": [
     {
       "id": "s76dc89392d74",
       "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649808258&idx=2&sn=5ac2a5154f7b50cbda4ca96997130515",
       "title": "CubeSandbox v0.8.0 发布：跨机流动再进化，调度可定制，运行可观测",
+      "publisher": "腾讯技术工程",
+      "published": "2026-11-23"
+    },
+    {
+      "id": "sc7d8cee30eb9",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649808258&idx=1&sn=4954a3eef1bc7617fc57abd0fafbd0c3",
+      "title": "50GB工作区秒级可访问，腾讯EROX破解Agent恢复难题",
       "publisher": "腾讯技术工程",
       "published": "2026-11-23"
     }

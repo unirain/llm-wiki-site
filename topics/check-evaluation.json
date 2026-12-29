@@ -1,10 +1,10 @@
 {
-  "version": "3.0.18",
+  "version": "3.0.19",
   "page": {
     "slug": "check-evaluation",
     "title": "分数变好之前，怎样确认评估流程可信？",
     "summary": "先用已知条件检验评估流程，再用独立证据或未见样本比较版本。用开发错例选优时，另查原先正确的任务是否退化。",
-    "scope": "涵盖训练调试、事故回放、代码与界面验收、技能路由、图像质检、智能体评测及代理性能对照。事故回放区分历史证据与可执行的缓解验证。存储案例限于 RedKV 的历史实验。 另含 2026 年 12 月披露的经营分析取数助手评测。 含得物 2026 年 9 月多视角空间图片轻量化案例。",
+    "scope": "涵盖训练调试、事故回放、代码与界面验收、技能路由、图像质检、智能体评测及代理性能对照。事故回放区分历史证据与可执行的缓解验证。存储案例限于 RedKV 的历史实验。 另含 2026 年 12 月披露的经营分析取数助手评测。 含得物 2026 年 9 月多视角空间图片轻量化案例。 补充 2026 年 11 至 12 月的候选改动筛查、对话满意度消融和代码审查建议。",
     "category": "topic",
     "tags": [
       "evaluation",
@@ -309,8 +309,12 @@
       {
         "id": "check-evaluation-21",
         "kind": "synthesis",
-        "text": "用开发样本调整智能体时，同时检查目标错例和原先通过的保护例。大淘宝业务技能工作台的候选搜索允许保留有局部回退的版本，入池只代表可以继续探索。选定候选后，再用留出的发布案例复测，或在同一批未见样本上与基线配对比较，并报告关键保护例的回退。",
+        "text": "用开发样本调优智能体时，完整评分前先检查候选文件是否夹带旧答案或个例专用信息，再同时复测目标错例与原先通过的保护例。大淘宝业务技能工作台允许局部回退的候选入池继续探索。交付前应披露回退，并用留出案例复测或在未见样本上与基线配对比较。",
         "evidence": [
+          {
+            "source": "s50dae9879007",
+            "locator": "RRSI 流程，完整评分前的合规检查"
+          },
           {
             "source": "s95448a1b76b6",
             "locator": "第 2.2 节，父子入池规则后的回退说明"
@@ -613,6 +617,109 @@
             "locator": "第三节，真实浏览器测试，先失败再补实现段"
           }
         ]
+      },
+      {
+        "id": "check-evaluation-45",
+        "kind": "fact",
+        "text": "阿里技术对 Evo² 的介绍称，系统保留版本及其分支关系，以便在其他分支尝试已有改法。",
+        "evidence": [
+          {
+            "source": "s50dae9879007",
+            "locator": "Evo² 改进模型，保存路线段"
+          }
+        ]
+      },
+      {
+        "id": "check-evaluation-46",
+        "kind": "fact",
+        "text": "同文介绍的 RRSI 在完整评分前会检查改动文件，排查旧任务答案和仅对个例有用的内容。",
+        "evidence": [
+          {
+            "source": "s50dae9879007",
+            "locator": "RRSI 流程，完整评分前的合规检查"
+          }
+        ]
+      },
+      {
+        "id": "check-evaluation-47",
+        "kind": "fact",
+        "text": "腾讯云开发者 2026 年 11 月转述的阿里对话满意度实验，对同一对话分别加上五分和一分提示，再求两次隐向量的差。",
+        "evidence": [
+          {
+            "source": "s2a8b0b780aa3",
+            "locator": "第1.3节，正负差分实验"
+          }
+        ]
+      },
+      {
+        "id": "check-evaluation-48",
+        "kind": "fact",
+        "text": "据该分享，在这套评分流程中用无监督主成分分析替换有监督偏最小二乘法后，与人工评分的一致性下降三成以上。",
+        "evidence": [
+          {
+            "source": "s2a8b0b780aa3",
+            "locator": "第1.3节，回归头消融"
+          }
+        ]
+      },
+      {
+        "id": "check-evaluation-49",
+        "kind": "fact",
+        "text": "Datawhale 于 2026 年 12 月介绍的 Addy Osmani 规划建议，在优先级之外按风险和验证难度划分任务。",
+        "evidence": [
+          {
+            "source": "sae65848e79e5",
+            "locator": "待办清单，风险和验证难度段"
+          }
+        ]
+      },
+      {
+        "id": "check-evaluation-50",
+        "kind": "fact",
+        "text": "对风险高且容易验证的改动，作者建议由智能体实现，由人审阅测试结果、影子运行记录和指标。",
+        "evidence": [
+          {
+            "source": "sae65848e79e5",
+            "locator": "待办清单，高风险易验证象限"
+          }
+        ]
+      },
+      {
+        "id": "check-evaluation-51",
+        "kind": "fact",
+        "text": "腾讯云开发者 2026 年 11 月刊载的开发者观点建议，为测试未覆盖的部分设置补充验证手段。",
+        "evidence": [
+          {
+            "source": "scb448226ded2",
+            "locator": "第02节，测试覆盖的补偿段"
+          }
+        ]
+      },
+      {
+        "id": "check-evaluation-52",
+        "kind": "fact",
+        "text": "该作者建议从类图和序列图推导测试用例。",
+        "evidence": [
+          {
+            "source": "scb448226ded2",
+            "locator": "第2.2节，建模生成用例段"
+          }
+        ]
+      },
+      {
+        "id": "check-evaluation-53",
+        "kind": "synthesis",
+        "text": "高风险且易验证的代码变更可先从设计图推导用例，再由审查者对照测试结果、影子运行和指标，分别核对预期行为和实际表现。",
+        "evidence": [
+          {
+            "source": "sae65848e79e5",
+            "locator": "待办清单，高风险易验证象限"
+          },
+          {
+            "source": "scb448226ded2",
+            "locator": "第2.2节，建模生成用例段"
+          }
+        ]
       }
     ],
     "links": [
@@ -645,6 +752,11 @@
         "to": "persona-vector-bias",
         "type": "related_to",
         "reason": "该实验分别测量内部向量相似度和完整回答的行为变化，体现代理指标需要结合任务结果核查。"
+      },
+      {
+        "to": "polygen-mesh-topology-release",
+        "type": "related_to",
+        "reason": "用发布样例评价生成质量时，需先确定面片统计能回答哪些问题，并留出独立样本。"
       }
     ],
     "related": [
@@ -653,7 +765,8 @@
       "repeat-success",
       "shadow-validation",
       "redrsi-serve-validation",
-      "persona-vector-bias"
+      "persona-vector-bias",
+      "polygen-mesh-topology-release"
     ]
   },
   "sources": [
@@ -692,6 +805,13 @@
       "published": "2026-11-11"
     },
     {
+      "id": "s2a8b0b780aa3",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&mid=2247698254&idx=1&sn=dd24e1e431864f43db656bab8737adb4",
+      "title": "当AI生成快到溢出，大Agent时代该讨论些什么？",
+      "publisher": "腾讯云开发者",
+      "published": "2026-11-19"
+    },
+    {
       "id": "s39dfca0c7b41",
       "url": "https://mp.weixin.qq.com/s?__biz=Mzg4OTc2MzczNg==&mid=2247497216&idx=1&sn=8f63447eb5378a400503a6d25cfce6a0",
       "title": "拆解小红书存储底座 08｜RedKV Proxy 性能优化实战",
@@ -704,6 +824,13 @@
       "title": "Qoder 工程实践：视频 AI 正站在 Coding Agent 曾经的十字路口",
       "publisher": "阿里技术",
       "published": "2026-12-24"
+    },
+    {
+      "id": "s50dae9879007",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247512471&idx=1&sn=cce98b31a76694181957c85cc6109efb",
+      "title": "从进化到泛化，RSI 四大前沿框架如何实现 Agent 自动调优",
+      "publisher": "阿里技术",
+      "published": "2026-11-09"
     },
     {
       "id": "s5486b1b43aaf",
@@ -774,6 +901,20 @@
       "title": "当程序员当上了三个Agent的项目经理：AI自动接力实践",
       "publisher": "腾讯云开发者",
       "published": "2026-12-24"
+    },
+    {
+      "id": "sae65848e79e5",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247731189&idx=1&sn=cc19ec9acdabadef5d9e2aa0118dcb6c",
+      "title": "这几天，硅谷这篇讲Agent的文章刷屏了！",
+      "publisher": "Datawhale",
+      "published": "2026-12-07"
+    },
+    {
+      "id": "scb448226ded2",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&mid=2247698248&idx=1&sn=231ec6d5f27becee1515974608c85cfd",
+      "title": "AI时代，代码Review还有必要吗？",
+      "publisher": "腾讯云开发者",
+      "published": "2026-11-18"
     },
     {
       "id": "sd2628db3c1a4",

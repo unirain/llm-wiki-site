@@ -1,5 +1,5 @@
 {
-  "version": "3.0.18",
+  "version": "3.0.19",
   "changes": [
     {
       "version": "1.0.0",
@@ -1023,74 +1023,78 @@
       "promoted": [
         "redstore-ssd-data-placement"
       ]
+    },
+    {
+      "version": "3.0.19",
+      "date": "2026-12-29",
+      "event": "daily",
+      "sources": [
+        "s6518f3618891",
+        "sc1381b696da2",
+        "sfa293f5cf6f7",
+        "sc7d8cee30eb9",
+        "s63851caca4f1",
+        "s8bb8778bc718",
+        "s50dae9879007",
+        "s2a8b0b780aa3",
+        "sae65848e79e5",
+        "scb448226ded2",
+        "s9679894d1c90"
+      ],
+      "pages": [
+        "agent-task-isolation",
+        "check-evaluation",
+        "cubesandbox-snapshot-storage",
+        "polygen-mesh-topology-release",
+        "sparsegear-pooling",
+        "typed-agent-decisions"
+      ],
+      "created": [
+        "sparsegear-pooling"
+      ],
+      "claims": 29,
+      "claim_ids": [
+        "agent-task-isolation-25",
+        "agent-task-isolation-26",
+        "agent-task-isolation-27",
+        "agent-task-isolation-28",
+        "agent-task-isolation-29",
+        "agent-task-isolation-30",
+        "agent-task-isolation-31",
+        "cubesandbox-snapshot-storage-3",
+        "cubesandbox-snapshot-storage-4",
+        "cubesandbox-snapshot-storage-5",
+        "cubesandbox-snapshot-storage-6",
+        "polygen-mesh-topology-release-3",
+        "polygen-mesh-topology-release-4",
+        "polygen-mesh-topology-release-5",
+        "typed-agent-decisions-13",
+        "typed-agent-decisions-14",
+        "typed-agent-decisions-15",
+        "check-evaluation-45",
+        "check-evaluation-46",
+        "check-evaluation-47",
+        "check-evaluation-48",
+        "check-evaluation-49",
+        "check-evaluation-50",
+        "check-evaluation-51",
+        "check-evaluation-52",
+        "check-evaluation-53",
+        "sparsegear-pooling-1",
+        "sparsegear-pooling-2",
+        "sparsegear-pooling-3"
+      ],
+      "corrected": [],
+      "revised": [
+        "check-evaluation-21"
+      ],
+      "promoted": [
+        "cubesandbox-snapshot-storage",
+        "polygen-mesh-topology-release"
+      ]
     }
   ],
   "corrections": [
-    {
-      "id": "isolate-gain-5",
-      "date": "2026-12-28",
-      "reason": "把同模型但运行条件不同的平台对照纳入归因边界。"
-    },
-    {
-      "id": "isolate-gain",
-      "date": "2026-12-28",
-      "reason": "随增量证据重新编译scope"
-    },
-    {
-      "id": "agent-knowledge-maintenance-5",
-      "date": "2026-12-28",
-      "reason": "补足规则变更后的版本留存，与候选复核时固定证据互补。"
-    },
-    {
-      "id": "agent-knowledge-maintenance",
-      "date": "2026-12-28",
-      "reason": "随增量证据重新编译summary"
-    },
-    {
-      "id": "agent-knowledge-maintenance",
-      "date": "2026-12-28",
-      "reason": "随增量证据重新编译scope"
-    },
-    {
-      "id": "metric-source-routing-4",
-      "date": "2026-12-28",
-      "reason": "补充语义校验之后的执行证据，区分参考查询与实际执行记录。"
-    },
-    {
-      "id": "metric-source-routing",
-      "date": "2026-12-28",
-      "reason": "随增量证据重新编译summary"
-    },
-    {
-      "id": "metric-source-routing",
-      "date": "2026-12-28",
-      "reason": "随增量证据重新编译scope"
-    },
-    {
-      "id": "agent-task-isolation-5",
-      "date": "2026-12-28",
-      "reason": "将子任务的权限建议与运行时工具集合的执行约束对应起来。"
-    },
-    {
-      "id": "agent-task-isolation",
-      "date": "2026-12-28",
-      "reason": "随增量证据重新编译scope"
-    },
-    {
-      "id": "check-evaluation-15",
-      "date": "2026-12-28",
-      "reason": "补充得物压测平台的固定工具证据做法，保留回放覆盖范围和运行态验收边界。"
-    },
-    {
-      "id": "check-evaluation",
-      "date": "2026-12-28",
-      "reason": "随增量证据重新编译scope"
-    },
-    {
-      "id": "desktop-agent-feedback-5",
-      "date": "2026-12-28",
-      "reason": "把桌面反馈取得的前提与执行后的结果验收写进同一判断。"
-    },
     {
       "id": "desktop-agent-feedback",
       "date": "2026-12-28",
@@ -1423,6 +1427,71 @@
     },
     {
       "id": "shadow-validation",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "agent-task-isolation",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译summary"
+    },
+    {
+      "id": "agent-task-isolation",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "cubesandbox-snapshot-storage",
+      "date": "2026-12-29",
+      "reason": "获得多来源佐证，由单篇参考提升为综合页"
+    },
+    {
+      "id": "cubesandbox-snapshot-storage",
+      "date": "2026-12-29",
+      "reason": "主题升级后更新标题"
+    },
+    {
+      "id": "cubesandbox-snapshot-storage",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译summary"
+    },
+    {
+      "id": "cubesandbox-snapshot-storage",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "polygen-mesh-topology-release",
+      "date": "2026-12-29",
+      "reason": "获得多来源佐证，由单篇参考提升为综合页"
+    },
+    {
+      "id": "polygen-mesh-topology-release",
+      "date": "2026-12-29",
+      "reason": "主题升级后更新标题"
+    },
+    {
+      "id": "polygen-mesh-topology-release",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译summary"
+    },
+    {
+      "id": "polygen-mesh-topology-release",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "typed-agent-decisions",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "check-evaluation-21",
+      "date": "2026-12-29",
+      "reason": "RRSI 补充了评分前检查改动文件的步骤。保留原有的入池、回归和交付验收边界。"
+    },
+    {
+      "id": "check-evaluation",
       "date": "2026-12-29",
       "reason": "随增量证据重新编译scope"
     }

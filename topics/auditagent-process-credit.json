@@ -1,5 +1,5 @@
 {
-  "version": "3.0.18",
+  "version": "3.0.19",
   "page": {
     "slug": "auditagent-process-credit",
     "title": "AuditAgent 怎样比较训练样本筛选与过程奖励？",
