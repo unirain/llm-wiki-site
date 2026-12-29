@@ -1,10 +1,10 @@
 {
-  "version": "3.0.24",
+  "version": "3.0.25",
   "page": {
     "slug": "auditagent-process-credit",
     "title": "后训练怎样区分样本筛选与监督方式的收益？",
-    "summary": "先比较保留哪些样本，再固定样本比较如何分配学习信号。AuditAgent 改变奖励分配，ROSS 改变参与损失计算的词元。",
-    "scope": "小红书 2026 年 10 月 AllSpark 的 ROSS 多教师蒸馏后再学习消融，以及 12 月审核团队的 AuditAgent 内部对照。两项任务的分数不可直接比较。",
+    "summary": "固定样本后再比较监督方式。审核任务还需检查过程评分是否覆盖规则条件，并区分评分内容和奖励权重。",
+    "scope": "小红书 2026 年 10 月的 AdaptEvo 内容审核和 ROSS 蒸馏后再学习，以及 12 月 AuditAgent 审核对照。各任务的分数不能直接横比。",
     "category": "topic",
     "tags": [
       "training",
@@ -12,8 +12,9 @@
       "evaluation"
     ],
     "lifecycle": "draft",
-    "tier": "supporting",
+    "tier": "core",
     "open_questions": [
+      "固定审核样本和评分细则，在参考判断支持较弱的子集上，自适应权重相对固定权重如何影响精确标签准确率？",
       "固定审核后的轨迹与上下文，在不同训练轮次重复移除掩码，均分差异有多大？",
       "固定精筛数据与训练预算后，ASCA 带来的精确标签准确率增量在各队列和多次训练之间有多大波动？"
     ],
@@ -66,7 +67,7 @@
       {
         "id": "auditagent-process-credit-5",
         "kind": "synthesis",
-        "text": "要单独估计学习信号的作用，可沿用筛选后的同一批样本。AuditAgent 在精筛集上比较奖励分配，ROSS 还固定上下文再切换监督掩码。直接比较筛选前与最终方案会混入样本变化。",
+        "text": "要估计监督方式的贡献，可像 AuditAgent 那样固定精筛样本再比较奖励分配，或像 ROSS 那样固定上下文再切换监督掩码。对于 AdaptEvo 这类按参考支持程度调权的审核任务，还应固定过程评分细则，否则无法区分调权收益与补查规则条件的收益。",
         "evidence": [
           {
             "source": "s5ce3cc1d2c3a",
@@ -83,6 +84,36 @@
           {
             "source": "sa470acad2151",
             "locator": "第04节，审核状态信用分配，同一精筛数据对照段"
+          },
+          {
+            "source": "s4c1abedd0d42",
+            "locator": "规则适用，过程评分遗漏，正文第22行"
+          },
+          {
+            "source": "s4c1abedd0d42",
+            "locator": "自适应训练，奖励权重，正文第35行"
+          }
+        ]
+      },
+      {
+        "id": "auditagent-process-credit-6",
+        "kind": "fact",
+        "text": "小红书团队以伤口审核为例指出，仅奖励识别伤口和引用规则，可能让漏查适用条件的轨迹得高分。",
+        "evidence": [
+          {
+            "source": "s4c1abedd0d42",
+            "locator": "规则适用，过程评分遗漏，正文第22行"
+          }
+        ]
+      },
+      {
+        "id": "auditagent-process-credit-7",
+        "kind": "fact",
+        "text": "小红书 AllSpark 与社区审核算法团队在 AdaptEvo 中对参考判断支持较弱的案例提高过程反馈比重，让取证与规则应用参与训练。",
+        "evidence": [
+          {
+            "source": "s4c1abedd0d42",
+            "locator": "自适应训练，奖励权重，正文第35行"
           }
         ]
       }
@@ -99,6 +130,13 @@
     ]
   },
   "sources": [
+    {
+      "id": "s4c1abedd0d42",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4OTc2MzczNg==&mid=2247496592&idx=1&sn=a9c7cc9979638123f3d6caf1e0b26a1c",
+      "title": "从规则匹配到情境决策——小红书提出面向复杂情境决策的 Agent 学习框架AdaptEvo",
+      "publisher": "小红书技术REDtech",
+      "published": "2026-10-13"
+    },
     {
       "id": "s5ce3cc1d2c3a",
       "url": "https://mp.weixin.qq.com/s?__biz=Mzg4OTc2MzczNg==&mid=2247496737&idx=1&sn=cdda54428440d6c7fbf604d8336bb171",

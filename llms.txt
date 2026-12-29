@@ -22,7 +22,7 @@
 - [同一指标何时可以走多条取数路径？](https://unirain.github.io/llm-wiki-site/topics/metric-source-routing.json) (topic, core) [architecture, retrieval]: 先确认指标口径并筛选能满足口径的物理路径。多条实时路径并存时持续对账，查询完成后保留可回放的执行证据。
 - [长任务怎样压缩上下文并核对前缀缓存开销？](https://unirain.github.io/llm-wiki-site/topics/live-compact.json) (topic, core) [agent-harness, systems]: 压缩历史时，区分需要恢复的规则与可按位置回查的细节。评估成本时另计前缀改写带来的累计缓存未命中输入。
 - [智能体暂停或中断后，如何恢复执行并核对外部结果？](https://unirain.github.io/llm-wiki-site/topics/agent-interruption-recovery.json) (topic, core) [agent-harness, reliability, architecture]: 分别核对会话记录、等待回应的事项、执行进度和外部结果。具备检查点的流程可按记录续跑，工具结果未知时先查证再决定是否重试。
-- [后训练怎样区分样本筛选与监督方式的收益？](https://unirain.github.io/llm-wiki-site/topics/auditagent-process-credit.json) (topic, supporting) [training, reasoning, evaluation]: 先比较保留哪些样本，再固定样本比较如何分配学习信号。AuditAgent 改变奖励分配，ROSS 改变参与损失计算的词元。
+- [后训练怎样区分样本筛选与监督方式的收益？](https://unirain.github.io/llm-wiki-site/topics/auditagent-process-credit.json) (topic, core) [training, reasoning, evaluation]: 固定样本后再比较监督方式。审核任务还需检查过程评分是否覆盖规则条件，并区分评分内容和奖励权重。
 - [个人研发助手怎样从对话进入项目工作区？](https://unirain.github.io/llm-wiki-site/topics/orca-local-assistant.json) (topic, supporting) [agent-harness, architecture, retrieval]: OpenClaw 案例记录了助手如何说明当前仓库，Orca Bot 案例还展示了向不同工作区派活和收取回执的入口。
 - [类型化决策怎样控制智能体的下一步？](https://unirain.github.io/llm-wiki-site/topics/typed-agent-decisions.json) (topic, core) [agent-harness, architecture, reasoning, evaluation]: 类型化决策可以筛选待深度诊断的告警、限定真机动作候选或分流客服请求。检查分类准确率时，还要核对错判是否改变下游承接方。
 - [研发团队如何维护可跨会话与执行工具复用的知识？](https://unirain.github.io/llm-wiki-site/topics/agent-knowledge-maintenance.json) (topic, core) [agent-memory, retrieval, sdlc]: 正式知识与临时会话分开维护。复核时固定证据版本，区分当前实现与已批准的目标设计。对现状知识还要定期回源检查。
@@ -33,7 +33,9 @@
 - [RedStore 如何定位对象分片并安排 SSD 写入？](https://unirain.github.io/llm-wiki-site/topics/redstore-ssd-data-placement.json) (topic, supporting) [systems, architecture, evaluation]: 小红书将对象元数据、分片放置和节点内索引分层，用于逐级定位数据。团队在共用的 SSD 数据面另用剩余寿命分组控制稳态写放大。
 - [智能体如何把用户消息与后台工具结果交给对应任务？](https://unirain.github.io/llm-wiki-site/topics/qwen-code-event-runtime.json) (topic, core) [agent-harness, architecture]: 先核对事件所属任务和订阅关系，再区分后台任务的启动通知与结果返回。
 - [沙箱恢复时，文件可访问和应用就绪如何区分？](https://unirain.github.io/llm-wiki-site/topics/cubesandbox-snapshot-storage.json) (topic, core) [systems, agent-harness]: 先明确快照保留哪些状态，再分别计量文件可访问和应用就绪。文件系统快照可用于冷启动，运行时状态需另查。
-- [怎样把提示词示例转成团队技能的回归用例？](https://unirain.github.io/llm-wiki-site/topics/prompt-example-regression.json) (topic, supporting) [prompting, evaluation, agent-harness]: 用有区分度的边界样例说明预期，试用时再检查缺件和口径冲突。脚本检查与模型能否选对流程要分别验收。
+- [怎样把提示词示例转成团队技能的回归用例？](https://unirain.github.io/llm-wiki-site/topics/prompt-example-regression.json) (topic, core) [prompting, evaluation, agent-harness]: 回归测试可分别改变任务输入和技能措辞。前者检验边界处理，后者逐题核对结果是否稳定。
+- [因果掩码限制可见位置，为什么各行仍能并行？](https://unirain.github.io/llm-wiki-site/topics/transformer-causal-mask.json) (concept, supporting) [architecture, inference]: 掩码排除未来位置。输入齐备时，同层较早位置的输出无需作为后续行的输入。
+- [怎样核算 AI 编程节省的交付时间？](https://unirain.github.io/llm-wiki-site/topics/coding-delivery-time.json) (topic, supporting) [sdlc, evaluation]: 按需求追踪澄清、编码、验证和返工，用独立用例守住验收标准，再比较总耗时与上线缺陷。
 
 ## Single-Source References
 
@@ -80,8 +82,10 @@
 - [淘宝直播如何测试数字人对执行环境变化的适应性？](https://unirain.github.io/llm-wiki-site/topics/livestream-hat.json) (reference) [agent-harness, training, evaluation]: 在多种执行配置下训练同一任务，再分开报告直播问答、配置变动问答和通用指令遵循成绩。
 - [腾讯混元怎样报告 Hy4 的电脑操作能力与办公评测？](https://unirain.github.io/llm-wiki-site/topics/hy-four-workbuddy.json) (reference) [evaluation, agent-harness, benchmarks]: 发布说明列出命令行与图形界面两种操作方式。WorkBuddy 评测将效果得分与任务通过率分开报告。
 - [世界杯转播如何兼顾实时增强与局部色彩保护？](https://unirain.github.io/llm-wiki-site/topics/football-video-enhancement.json) (reference) [systems, inference]: 小红书将直播和回放分开处理，按草坪、球衣和人脸分别调整色彩。
-- [因果掩码怎样限制解码器能看到的位置？](https://unirain.github.io/llm-wiki-site/topics/transformer-causal-mask.json) (reference) [architecture, inference]: 因果掩码在归一化前排除未来位置，双向编码示例允许词元参考两侧上下文。
 - [如何理解 Anthropic 在 2026 年 11 月披露的预训练延期？](https://unirain.github.io/llm-wiki-site/topics/frontier-pretraining-delay.json) (reference) [training, safety]: 据 Datawhale 转述，延期针对下一代模型的预训练，小规模内部研究仍在继续。
 - [社区报平安项目如何处理登记识别和未读提醒？](https://unirain.github.io/llm-wiki-site/topics/community-check-in.json) (reference) [reliability, evaluation]: 邻里帮调整纸表和笔迹以便识别，易挂念在全天未读时提示家属联系。
 - [MCP 文档搜索示例中，模型和宿主各自做什么？](https://unirain.github.io/llm-wiki-site/topics/mcp-host-tool-selection.json) (reference) [tooling, agent-harness]: 宿主把工具列表转换为模型可用的函数定义，模型选定工具后由宿主发起调用。
 - [Datawhale 四足机器人仿真课如何接入视觉追球？](https://unirain.github.io/llm-wiki-site/topics/pupper-visual-tracking.json) (reference) [simulation, training]: 课程安排步态策略训练，最后把语言指令与相机视觉接入追球任务。
+- [腾讯 TGR 如何选择预测单位并评估整屏推荐？](https://unirain.github.io/llm-wiki-site/topics/tgr-slate-prediction.json) (reference) [architecture, evaluation]: 先区分生成单位，再按数据集与参数量读离线结果。HiGR 的同规模对照基线是 OneRec。
+- [Vela 如何利用用户行为训练模型？](https://unirain.github.io/llm-wiki-site/topics/vela-behavior-supervision.json) (reference) [training, benchmarks]: 从匿名化历史构造任务与回答轨迹，在用户理解基准上与同规模基座比较。
+- [格造社如何安排学生 AI 项目的阶段验收？](https://unirain.github.io/llm-wiki-site/topics/gezao-project-learning.json) (reference) [sdlc]: 校企导师共同指导项目，以学期内可运行的演示为阶段目标。

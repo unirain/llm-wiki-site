@@ -1,0 +1,63 @@
+{
+  "version": "3.0.25",
+  "page": {
+    "slug": "vela-behavior-supervision",
+    "title": "Vela 如何利用用户行为训练模型？",
+    "summary": "从匿名化历史构造任务与回答轨迹，在用户理解基准上与同规模基座比较。",
+    "scope": "限于小红书 2026 年 10 月的 VelaBench 报告。分差不能单独归因到某种行为特征。",
+    "category": "reference",
+    "tags": [
+      "training",
+      "benchmarks"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "固定训练样本数和任务后，打乱行为时间顺序会改变多少用户理解得分？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "vela-behavior-supervision-1",
+        "kind": "fact",
+        "text": "小红书 AllSpark 与商业算法团队用 Vela 将匿名化行为历史整理为训练任务和回答轨迹。",
+        "evidence": [
+          {
+            "source": "s5c63bc84301a",
+            "locator": "用户行为监督，任务构造，正文第5行"
+          }
+        ]
+      },
+      {
+        "id": "vela-behavior-supervision-2",
+        "kind": "fact",
+        "text": "小红书报告，Vela 相对 Qwen3.6-35B-A3B 基座在 VelaBench 上高出 11.5 分。",
+        "evidence": [
+          {
+            "source": "s5c63bc84301a",
+            "locator": "主基准，同规模基座对照，正文第6行"
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "to": "isolate-gain",
+        "type": "related_to",
+        "reason": "要从完整训练方案的分差中分离行为历史的贡献，还需保持任务和评分方式不变并改变输入。"
+      }
+    ],
+    "related": [
+      "isolate-gain"
+    ]
+  },
+  "sources": [
+    {
+      "id": "s5c63bc84301a",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4OTc2MzczNg==&mid=2247496616&idx=1&sn=3a254fdd75c20aed85a4f24e87f092f4",
+      "title": "从海量用户行为中挖掘 LLM 智能，十项基准全线提升",
+      "publisher": "小红书技术REDtech",
+      "published": "2026-10-14"
+    }
+  ]
+}

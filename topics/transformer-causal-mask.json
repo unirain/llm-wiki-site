@@ -1,18 +1,19 @@
 {
-  "version": "3.0.24",
+  "version": "3.0.25",
   "page": {
     "slug": "transformer-causal-mask",
-    "title": "因果掩码怎样限制解码器能看到的位置？",
-    "summary": "因果掩码在归一化前排除未来位置，双向编码示例允许词元参考两侧上下文。",
-    "scope": "限于腾讯云开发者 2026 年 11 月教程中的标准注意力示例，不据此预测长对话的召回率。",
-    "category": "reference",
+    "title": "因果掩码限制可见位置，为什么各行仍能并行？",
+    "summary": "掩码排除未来位置。输入齐备时，同层较早位置的输出无需作为后续行的输入。",
+    "scope": "综合 2026 年 10 月腾讯技术工程和 11 月腾讯云开发者对标准注意力的说明。只讨论单层输入已知的情形，不推断自回归生成速度。",
+    "category": "concept",
     "tags": [
       "architecture",
       "inference"
     ],
     "lifecycle": "draft",
-    "tier": "peripheral",
+    "tier": "supporting",
     "open_questions": [
+      "在输入已齐备的同一层，逐行计算与批量计算得到的各位置输出在给定误差范围内是否一致？",
       "固定前缀并替换后缀时，因果解码器在前缀各位置的输出是否保持一致？"
     ],
     "visibility": "public",
@@ -38,12 +39,68 @@
             "locator": "第五章第二节，编码器对照，正文第85个非空段"
           }
         ]
+      },
+      {
+        "id": "transformer-causal-mask-3",
+        "kind": "fact",
+        "text": "腾讯技术工程的标准注意力示例用因果掩码在允许位置加零，在未来位置加负无穷，然后逐行归一化。",
+        "evidence": [
+          {
+            "source": "s9340d71d5002",
+            "locator": "注意力并行，因果掩码，正文第105行"
+          }
+        ]
+      },
+      {
+        "id": "transformer-causal-mask-4",
+        "kind": "fact",
+        "text": "在本层输入已经齐备时，第三个位置的注意力计算无需等待前两个位置的本层输出，各行可并行计算。",
+        "evidence": [
+          {
+            "source": "s9340d71d5002",
+            "locator": "注意力并行，输出依赖，正文第107行"
+          }
+        ]
+      },
+      {
+        "id": "transformer-causal-mask-5",
+        "kind": "synthesis",
+        "text": "当整段输入已知时，未来位置的权重为零只限制每行能读到哪些值。同层各行不依赖更早行的输出，因此仍能并行。这个条件不能直接套到下一个词元尚未生成的情形。",
+        "evidence": [
+          {
+            "source": "sec8d6e7e9d4b",
+            "locator": "第五章第二节，未来位置，正文第82个非空段"
+          },
+          {
+            "source": "s9340d71d5002",
+            "locator": "注意力并行，因果掩码，正文第105行"
+          },
+          {
+            "source": "s9340d71d5002",
+            "locator": "注意力并行，输出依赖，正文第107行"
+          }
+        ]
       }
     ],
-    "links": [],
-    "related": []
+    "links": [
+      {
+        "to": "deepseek-v4-local-compressed-attention",
+        "type": "related_to",
+        "reason": "分析解码器能访问的历史时，因果掩码限定时间方向，窗口和压缩机制进一步决定历史信息的表示方式。"
+      }
+    ],
+    "related": [
+      "deepseek-v4-local-compressed-attention"
+    ]
   },
   "sources": [
+    {
+      "id": "s9340d71d5002",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649807939&idx=1&sn=3f07a83e3ddf3f5bd3b97854077f66b1",
+      "title": "AI Infra进阶：3万字深入理解线性注意力机制",
+      "publisher": "腾讯技术工程",
+      "published": "2026-10-29"
+    },
     {
       "id": "sec8d6e7e9d4b",
       "url": "https://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&mid=2247698042&idx=1&sn=faf1cd3d844af4ec10baeae8ab2b3481",

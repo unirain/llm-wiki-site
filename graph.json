@@ -1,5 +1,5 @@
 {
-  "version": "3.0.24",
+  "version": "3.0.25",
   "nodes": [
     {
       "id": "check-evaluation",
@@ -244,7 +244,7 @@
       "id": "auditagent-process-credit",
       "title": "后训练怎样区分样本筛选与监督方式的收益？",
       "category": "topic",
-      "tier": "supporting",
+      "tier": "core",
       "lifecycle": "draft",
       "tags": [
         "training",
@@ -736,7 +736,7 @@
       "id": "prompt-example-regression",
       "title": "怎样把提示词示例转成团队技能的回归用例？",
       "category": "topic",
-      "tier": "supporting",
+      "tier": "core",
       "lifecycle": "draft",
       "tags": [
         "prompting",
@@ -781,9 +781,9 @@
     },
     {
       "id": "transformer-causal-mask",
-      "title": "因果掩码怎样限制解码器能看到的位置？",
-      "category": "reference",
-      "tier": "peripheral",
+      "title": "因果掩码限制可见位置，为什么各行仍能并行？",
+      "category": "concept",
+      "tier": "supporting",
       "lifecycle": "draft",
       "tags": [
         "architecture",
@@ -832,6 +832,49 @@
       "tags": [
         "simulation",
         "training"
+      ]
+    },
+    {
+      "id": "tgr-slate-prediction",
+      "title": "腾讯 TGR 如何选择预测单位并评估整屏推荐？",
+      "category": "reference",
+      "tier": "peripheral",
+      "lifecycle": "draft",
+      "tags": [
+        "architecture",
+        "evaluation"
+      ]
+    },
+    {
+      "id": "coding-delivery-time",
+      "title": "怎样核算 AI 编程节省的交付时间？",
+      "category": "topic",
+      "tier": "supporting",
+      "lifecycle": "draft",
+      "tags": [
+        "sdlc",
+        "evaluation"
+      ]
+    },
+    {
+      "id": "vela-behavior-supervision",
+      "title": "Vela 如何利用用户行为训练模型？",
+      "category": "reference",
+      "tier": "peripheral",
+      "lifecycle": "draft",
+      "tags": [
+        "training",
+        "benchmarks"
+      ]
+    },
+    {
+      "id": "gezao-project-learning",
+      "title": "格造社如何安排学生 AI 项目的阶段验收？",
+      "category": "reference",
+      "tier": "peripheral",
+      "lifecycle": "draft",
+      "tags": [
+        "sdlc"
       ]
     }
   ],
@@ -891,6 +934,12 @@
       "reason": "技能回归需要区分已展示的例子与独立验收输入，评估页说明如何核对测试依据。"
     },
     {
+      "from": "check-evaluation",
+      "to": "coding-delivery-time",
+      "type": "related_to",
+      "reason": "交付时间比较依赖可信的验收流程，尤其要排除代码与测试共享错误假设的情况。"
+    },
+    {
       "from": "isolate-gain",
       "to": "check-evaluation",
       "type": "related_to",
@@ -919,6 +968,12 @@
       "to": "auditagent-process-credit",
       "type": "related_to",
       "reason": "输入对照改变模型能看到的信息，ROSS 的掩码对照则保持可见内容相同，只改变损失计算范围。"
+    },
+    {
+      "from": "isolate-gain",
+      "to": "vela-behavior-supervision",
+      "type": "related_to",
+      "reason": "要从完整训练方案的分差中分离行为历史的贡献，还需保持任务和评分方式不变并改变输入。"
     },
     {
       "from": "verify-outcome",
@@ -1185,6 +1240,12 @@
       "reason": "RedDB 案例说明该底座先建设宽表再规划图能力，RedTAO 案例明确生产图存储仍用 MySQL，并将迁移到 RedDB 列为后续方向。"
     },
     {
+      "from": "deepseek-v4-local-compressed-attention",
+      "to": "transformer-causal-mask",
+      "type": "related_to",
+      "reason": "分析解码器能访问的历史时，因果掩码限定时间方向，窗口和压缩机制进一步决定历史信息的表示方式。"
+    },
+    {
       "from": "redstore-ssd-data-placement",
       "to": "reddb-wide-table-sharding",
       "type": "related_to",
@@ -1219,6 +1280,24 @@
       "to": "agent-knowledge-maintenance",
       "type": "related_to",
       "reason": "团队维护技能时，规则更新后可重新运行缺失和冲突用例。"
+    },
+    {
+      "from": "transformer-causal-mask",
+      "to": "deepseek-v4-local-compressed-attention",
+      "type": "related_to",
+      "reason": "分析解码器能访问的历史时，因果掩码限定时间方向，窗口和压缩机制进一步决定历史信息的表示方式。"
+    },
+    {
+      "from": "coding-delivery-time",
+      "to": "check-evaluation",
+      "type": "related_to",
+      "reason": "交付时间比较依赖可信的验收流程，尤其要排除代码与测试共享错误假设的情况。"
+    },
+    {
+      "from": "vela-behavior-supervision",
+      "to": "isolate-gain",
+      "type": "related_to",
+      "reason": "要从完整训练方案的分差中分离行为历史的贡献，还需保持任务和评分方式不变并改变输入。"
     }
   ]
 }

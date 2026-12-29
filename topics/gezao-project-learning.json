@@ -1,0 +1,54 @@
+{
+  "version": "3.0.25",
+  "page": {
+    "slug": "gezao-project-learning",
+    "title": "格造社如何安排学生 AI 项目的阶段验收？",
+    "summary": "校企导师共同指导项目，以学期内可运行的演示为阶段目标。",
+    "scope": "限于 2026 年 10 月启动时公布的项目式学习设想，未核实后续交付。",
+    "category": "reference",
+    "tags": [
+      "sdlc"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "首批课题中有多少在学期结束时提交了可由其他小组复现的演示？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "gezao-project-learning-1",
+        "kind": "fact",
+        "text": "清华大学无穹书院与阿里巴巴共建了学生开源俱乐部格造社。",
+        "evidence": [
+          {
+            "source": "s8a461319de3b",
+            "locator": "启动仪式，俱乐部组织，正文第5行"
+          }
+        ]
+      },
+      {
+        "id": "gezao-project-learning-2",
+        "kind": "fact",
+        "text": "合作计划由校企导师指导学生选题、开发和验证，目标是在一个学期内完成可运行的演示。",
+        "evidence": [
+          {
+            "source": "s8a461319de3b",
+            "locator": "合作设想，阶段验收，正文第6行"
+          }
+        ]
+      }
+    ],
+    "links": [],
+    "related": []
+  },
+  "sources": [
+    {
+      "id": "s8a461319de3b",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247512125&idx=1&sn=a67f42a3bf1bf5443e8558b6bd1846c7",
+      "title": "清华×阿里 AI Native人才培养计划暨格造社启动日活动举行",
+      "publisher": "阿里技术",
+      "published": "2026-10-16"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "version": "3.0.24",
+  "version": "3.0.25",
   "page": {
     "slug": "deepseek-v4-local-compressed-attention",
     "title": "DeepSeek-V4-Pro 如何并用滑动窗口和压缩注意力？",
@@ -41,8 +41,16 @@
         ]
       }
     ],
-    "links": [],
-    "related": []
+    "links": [
+      {
+        "to": "transformer-causal-mask",
+        "type": "related_to",
+        "reason": "分析解码器能访问的历史时，因果掩码限定时间方向，窗口和压缩机制进一步决定历史信息的表示方式。"
+      }
+    ],
+    "related": [
+      "transformer-causal-mask"
+    ]
   },
   "sources": [
     {

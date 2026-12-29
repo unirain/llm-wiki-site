@@ -1,10 +1,10 @@
 {
-  "version": "3.0.24",
+  "version": "3.0.25",
   "page": {
     "slug": "cubesandbox-snapshot-storage",
     "title": "沙箱恢复时，文件可访问和应用就绪如何区分？",
     "summary": "先明确快照保留哪些状态，再分别计量文件可访问和应用就绪。文件系统快照可用于冷启动，运行时状态需另查。",
-    "scope": "限于 2026 年 11 月的 CubeSandbox v0.8.0 模板与文件系统快照说明，以及腾讯 EROX 单工作区测试。地域数据只计挂载至可访问。同时区分 CubeSandbox 同节点重启和快照冷启动。",
+    "scope": "比较 2026 年 10 月阿里 OpenSandbox 的启动说明与 11 月 CubeSandbox 的快照和同节点重启、腾讯 EROX 的单工作区计时。地域对比只覆盖挂载至文件可访问。",
     "category": "topic",
     "tags": [
       "systems",
@@ -13,9 +13,9 @@
     "lifecycle": "draft",
     "tier": "core",
     "open_questions": [
+      "同一镜像下，跨主机恢复从发起请求到应用可服务的尾延迟与冷启动相差多少？",
       "在同一模板和节点规模下，JuiceFS 共享模板和逐节点分发的首启尾延迟分别是多少？",
-      "在同一工作区和缓存状态下，从文件可访问到应用就绪还要多久？",
-      "服务故障后从同节点重启到应用可接收请求，耗时分布如何？"
+      "在同一工作区和缓存状态下，从文件可访问到应用就绪还要多久？"
     ],
     "visibility": "public",
     "claims": [
@@ -77,7 +77,7 @@
       {
         "id": "cubesandbox-snapshot-storage-6",
         "kind": "synthesis",
-        "text": "评估恢复先注明快照类型。CubeSandbox 的完整快照包括内存，只有文件系统的快照可用于冷启动。计时可沿用 EROX 的划分，分别记录工作区可访问和应用启动就绪，避免用挂载耗时代替完整恢复耗时。",
+        "text": "先标明启动方式与快照内容。CubeSandbox 的完整快照含内存，文件系统快照可供冷启动。OpenSandbox 的百毫秒级启动描述不能用作跨主机恢复耗时。复测可沿用 EROX 的两个终点，分别记录文件可访问和应用就绪。",
         "evidence": [
           {
             "source": "s4af8d27ecf49",
@@ -94,6 +94,10 @@
           {
             "source": "sc7d8cee30eb9",
             "locator": "第7.3节，单个50 GB工作区挂载至已有文件可访问"
+          },
+          {
+            "source": "s61e7f0a0819b",
+            "locator": "工程问题，微虚拟机能力，正文第5行"
           }
         ]
       },
@@ -118,6 +122,28 @@
             "locator": "第4节，重启策略，正文第13行"
           }
         ]
+      },
+      {
+        "id": "cubesandbox-snapshot-storage-9",
+        "kind": "fact",
+        "text": "阿里巴巴在 2026 年 10 月介绍，OpenSandbox 通过协议约定生命周期和执行接口，允许团队接入自定义运行时。",
+        "evidence": [
+          {
+            "source": "s61e7f0a0819b",
+            "locator": "平台介绍，运行时接口，正文第4行"
+          }
+        ]
+      },
+      {
+        "id": "cubesandbox-snapshot-storage-10",
+        "kind": "fact",
+        "text": "阿里巴巴称其微虚拟机沙箱可按需创建快照并跨主机暂停和恢复。文中百毫秒级的时间指启动。",
+        "evidence": [
+          {
+            "source": "s61e7f0a0819b",
+            "locator": "工程问题，微虚拟机能力，正文第5行"
+          }
+        ]
       }
     ],
     "links": [
@@ -138,6 +164,13 @@
       "title": "CubeSandbox v0.8.0 发布：跨机流动再进化，调度可定制，运行可观测",
       "publisher": "腾讯云开发者",
       "published": "2026-11-17"
+    },
+    {
+      "id": "s61e7f0a0819b",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247512151&idx=1&sn=4141fadeb55100e34b5481d5543e28b3",
+      "title": "OpenSandbox 正式加入 AAIF，从阿里开源项目走向行业公共基础设施",
+      "publisher": "阿里技术",
+      "published": "2026-10-23"
     },
     {
       "id": "s76dc89392d74",

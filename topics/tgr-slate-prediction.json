@@ -1,0 +1,55 @@
+{
+  "version": "3.0.25",
+  "page": {
+    "slug": "tgr-slate-prediction",
+    "title": "腾讯 TGR 如何选择预测单位并评估整屏推荐？",
+    "summary": "先区分生成单位，再按数据集与参数量读离线结果。HiGR 的同规模对照基线是 OneRec。",
+    "scope": "限于腾讯 2026 年 10 月披露的生成方式和工业集对照，未以该表比较 BARGE 与 HiGR 的线上收益。",
+    "category": "reference",
+    "tags": [
+      "architecture",
+      "evaluation"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "固定候选集合、参数量和训练预算时，改变预测单位能带来多少整屏排序增益？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "tgr-slate-prediction-1",
+        "kind": "fact",
+        "text": "腾讯 TGR 在生成推荐中采用两种预测单位，BARGE 预测下一个词元，HiGR 预测下一整屏列表。",
+        "evidence": [
+          {
+            "source": "s76869cfd623a",
+            "locator": "第三章，生成目标，正文第73行"
+          }
+        ]
+      },
+      {
+        "id": "tgr-slate-prediction-2",
+        "kind": "fact",
+        "text": "腾讯报告，在工业数据集上，25M 参数的 HiGR 相比同规模 OneRec，前五位的曝光命中率和有效观看命中率分别相对提高 15.9% 和 21.3%，NDCG@5 相对提高 21.2%。",
+        "evidence": [
+          {
+            "source": "s76869cfd623a",
+            "locator": "第三章，工业数据集同规模离线对照，正文第145行"
+          }
+        ]
+      }
+    ],
+    "links": [],
+    "related": []
+  },
+  "sources": [
+    {
+      "id": "s76869cfd623a",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649807946&idx=1&sn=bddba91dc62036b312dfb28c529fb9bf",
+      "title": "腾讯TGR：以生成式范式重塑推荐系统",
+      "publisher": "腾讯技术工程",
+      "published": "2026-10-30"
+    }
+  ]
+}

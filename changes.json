@@ -1,5 +1,5 @@
 {
-  "version": "3.0.24",
+  "version": "3.0.25",
   "changes": [
     {
       "version": "1.0.0",
@@ -1442,79 +1442,78 @@
         "orca-local-assistant",
         "three-d-code-factory-validation"
       ]
+    },
+    {
+      "version": "3.0.25",
+      "date": "2026-12-29",
+      "event": "daily",
+      "sources": [
+        "s61e7f0a0819b",
+        "s76869cfd623a",
+        "s06b190061f6d",
+        "s25fdbb9e6df2",
+        "s5c63bc84301a",
+        "sc53cf70b61a9",
+        "s9340d71d5002",
+        "s4c1abedd0d42",
+        "s8a461319de3b",
+        "s1ad0b12d516a"
+      ],
+      "pages": [
+        "auditagent-process-credit",
+        "coding-delivery-time",
+        "cubesandbox-snapshot-storage",
+        "gezao-project-learning",
+        "metric-source-routing",
+        "prompt-example-regression",
+        "tgr-slate-prediction",
+        "transformer-causal-mask",
+        "vela-behavior-supervision"
+      ],
+      "created": [
+        "tgr-slate-prediction",
+        "coding-delivery-time",
+        "vela-behavior-supervision",
+        "gezao-project-learning"
+      ],
+      "claims": 22,
+      "claim_ids": [
+        "cubesandbox-snapshot-storage-9",
+        "cubesandbox-snapshot-storage-10",
+        "tgr-slate-prediction-1",
+        "tgr-slate-prediction-2",
+        "coding-delivery-time-1",
+        "coding-delivery-time-2",
+        "coding-delivery-time-3",
+        "coding-delivery-time-4",
+        "coding-delivery-time-5",
+        "vela-behavior-supervision-1",
+        "vela-behavior-supervision-2",
+        "prompt-example-regression-6",
+        "prompt-example-regression-7",
+        "transformer-causal-mask-3",
+        "transformer-causal-mask-4",
+        "transformer-causal-mask-5",
+        "auditagent-process-credit-6",
+        "auditagent-process-credit-7",
+        "gezao-project-learning-1",
+        "gezao-project-learning-2",
+        "metric-source-routing-17",
+        "metric-source-routing-18"
+      ],
+      "corrected": [],
+      "revised": [
+        "cubesandbox-snapshot-storage-6",
+        "prompt-example-regression-5",
+        "auditagent-process-credit-5",
+        "metric-source-routing-13"
+      ],
+      "promoted": [
+        "transformer-causal-mask"
+      ]
     }
   ],
   "corrections": [
-    {
-      "id": "check-evaluation",
-      "date": "2026-12-29",
-      "reason": "随增量证据重新编译scope"
-    },
-    {
-      "id": "agent-knowledge-maintenance-5",
-      "date": "2026-12-29",
-      "reason": "用 11 月设计说明补充候选生效与新任务查证的边界，保留原有实践和 12 月的规则替换证据。"
-    },
-    {
-      "id": "agent-knowledge-maintenance",
-      "date": "2026-12-29",
-      "reason": "随增量证据重新编译scope"
-    },
-    {
-      "id": "verify-outcome-32",
-      "date": "2026-12-29",
-      "reason": "新增结果页核验案例，补充人工验收时能够核对的业务证据。"
-    },
-    {
-      "id": "verify-outcome",
-      "date": "2026-12-29",
-      "reason": "随增量证据重新编译scope"
-    },
-    {
-      "id": "live-compact",
-      "date": "2026-12-29",
-      "reason": "获得多来源佐证，由单篇参考提升为综合页"
-    },
-    {
-      "id": "live-compact",
-      "date": "2026-12-29",
-      "reason": "主题升级后更新标题"
-    },
-    {
-      "id": "live-compact",
-      "date": "2026-12-29",
-      "reason": "随增量证据重新编译summary"
-    },
-    {
-      "id": "live-compact",
-      "date": "2026-12-29",
-      "reason": "随增量证据重新编译scope"
-    },
-    {
-      "id": "verify-outcome-29",
-      "date": "2026-12-29",
-      "reason": "两篇历史案例细化了视觉验收前的状态核对以及真机结果如何触发返修，保留原来的交易终态核验。"
-    },
-    {
-      "id": "verify-outcome",
-      "date": "2026-12-29",
-      "reason": "随增量证据重新编译scope"
-    },
-    {
-      "id": "typed-agent-decisions",
-      "date": "2026-12-29",
-      "reason": "随增量证据重新编译summary"
-    },
-    {
-      "id": "typed-agent-decisions",
-      "date": "2026-12-29",
-      "reason": "随增量证据重新编译scope"
-    },
-    {
-      "id": "redstore-ssd-data-placement",
-      "date": "2026-12-29",
-      "reason": "获得多来源佐证，由单篇参考提升为综合页"
-    },
     {
       "id": "redstore-ssd-data-placement",
       "date": "2026-12-29",
@@ -1842,6 +1841,76 @@
     },
     {
       "id": "three-d-code-factory-validation",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "cubesandbox-snapshot-storage-6",
+      "date": "2026-12-29",
+      "reason": "补入跨主机暂停恢复场景，区分启动量级与实际测得的挂载时间。"
+    },
+    {
+      "id": "cubesandbox-snapshot-storage",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "prompt-example-regression-5",
+      "date": "2026-12-29",
+      "reason": "原模板只改变任务材料，补入保持语义的技能改写，以区分结果稳定与任务成功。"
+    },
+    {
+      "id": "prompt-example-regression",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译summary"
+    },
+    {
+      "id": "prompt-example-regression",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "transformer-causal-mask",
+      "date": "2026-12-29",
+      "reason": "获得多来源佐证，由单篇参考提升为综合页"
+    },
+    {
+      "id": "transformer-causal-mask",
+      "date": "2026-12-29",
+      "reason": "主题升级后更新标题"
+    },
+    {
+      "id": "transformer-causal-mask",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译summary"
+    },
+    {
+      "id": "transformer-causal-mask",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "auditagent-process-credit-5",
+      "date": "2026-12-29",
+      "reason": "审核任务中评分覆盖哪些条件也会影响学习信号，需要与奖励权重分开检验。"
+    },
+    {
+      "id": "auditagent-process-credit",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译summary"
+    },
+    {
+      "id": "auditagent-process-credit",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "metric-source-routing-13",
+      "date": "2026-12-29",
+      "reason": "补充多表场景中需要先明确的关联关系，区分技术校验与业务确认。"
+    },
+    {
+      "id": "metric-source-routing",
       "date": "2026-12-29",
       "reason": "随增量证据重新编译scope"
     }

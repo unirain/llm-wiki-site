@@ -1,5 +1,5 @@
 {
-  "version": "3.0.24",
+  "version": "3.0.25",
   "tags": {
     "agent-harness": {
       "label": "Agent 工程脚手架",
@@ -37,7 +37,7 @@
     "architecture": {
       "label": "系统架构",
       "description": "模型与 Agent 系统的分层设计、状态流与模块边界",
-      "count": 26,
+      "count": 27,
       "pages": [
         "agent-interruption-recovery",
         "agent-task-isolation",
@@ -61,6 +61,7 @@
         "taomate-audio-face-restoration",
         "taomate-streaming-latency",
         "tencent-ad-code-retirement",
+        "tgr-slate-prediction",
         "transformer-causal-mask",
         "tsgr-sku-allocation",
         "typed-agent-decisions",
@@ -70,7 +71,7 @@
     "benchmarks": {
       "label": "基准测试",
       "description": "公开评测集设计、消融对照与统计波动解读",
-      "count": 12,
+      "count": 13,
       "pages": [
         "ascend-decode-latency-tuning",
         "decorl-multi-image-consistency",
@@ -83,7 +84,8 @@
         "lifearena-preferences",
         "mnn-pocket-mobile-budget",
         "qwen4-35b-release-evidence",
-        "storefront-weight-search"
+        "storefront-weight-search",
+        "vela-behavior-supervision"
       ]
     },
     "debugging": {
@@ -99,10 +101,11 @@
     "evaluation": {
       "label": "评估与验证",
       "description": "模型、Agent 或系统的评估流程、指标设计与可信度检验",
-      "count": 26,
+      "count": 28,
       "pages": [
         "auditagent-process-credit",
         "check-evaluation",
+        "coding-delivery-time",
         "community-check-in",
         "decorl-multi-image-consistency",
         "desktop-agent-feedback",
@@ -122,6 +125,7 @@
         "spear-search-rewriting",
         "storefront-weight-search",
         "tencent-ad-code-retirement",
+        "tgr-slate-prediction",
         "three-d-code-factory-validation",
         "tsgr-sku-allocation",
         "typed-agent-decisions",
@@ -241,10 +245,12 @@
     "sdlc": {
       "label": "AI 研发流程",
       "description": "AI 原生软件开发生命周期、代码审查与交付验收",
-      "count": 5,
+      "count": 7,
       "pages": [
         "agent-knowledge-maintenance",
         "chinese-expression-audit",
+        "coding-delivery-time",
+        "gezao-project-learning",
         "isolate-gain",
         "shadow-validation",
         "tencent-ad-code-retirement"
@@ -315,7 +321,7 @@
     "training": {
       "label": "模型训练",
       "description": "神经网络训练调试、初始化检查、过拟合与正则化",
-      "count": 16,
+      "count": 17,
       "pages": [
         "auditagent-process-credit",
         "check-evaluation",
@@ -332,6 +338,7 @@
         "sparsegear-pooling",
         "spear-search-rewriting",
         "three-d-code-factory-validation",
+        "vela-behavior-supervision",
         "wmt-document-translation"
       ]
     }

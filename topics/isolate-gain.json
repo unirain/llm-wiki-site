@@ -1,5 +1,5 @@
 {
-  "version": "3.0.24",
+  "version": "3.0.25",
   "page": {
     "slug": "isolate-gain",
     "title": "怎样判断增益来自输入或记忆？",
@@ -353,6 +353,11 @@
         "to": "auditagent-process-credit",
         "type": "related_to",
         "reason": "输入对照改变模型能看到的信息，ROSS 的掩码对照则保持可见内容相同，只改变损失计算范围。"
+      },
+      {
+        "to": "vela-behavior-supervision",
+        "type": "related_to",
+        "reason": "要从完整训练方案的分差中分离行为历史的贡献，还需保持任务和评分方式不变并改变输入。"
       }
     ],
     "related": [
@@ -360,7 +365,8 @@
       "verify-outcome",
       "repeat-success",
       "metric-source-routing",
-      "auditagent-process-credit"
+      "auditagent-process-credit",
+      "vela-behavior-supervision"
     ]
   },
   "sources": [

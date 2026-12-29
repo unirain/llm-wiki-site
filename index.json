@@ -1,6 +1,6 @@
 {
   "schema": "wiki/index-v3",
-  "version": "3.0.24",
+  "version": "3.0.25",
   "pages": [
     {
       "slug": "check-evaluation",
@@ -211,7 +211,7 @@
       "sources_count": 32,
       "html": "index.html#agent-task-isolation",
       "json": "topics/agent-task-isolation.json",
-      "added": 4,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -282,12 +282,12 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 7,
+      "sources_count": 8,
       "html": "index.html#metric-source-routing",
       "json": "topics/metric-source-routing.json",
-      "added": 0,
+      "added": 2,
       "corrected": 0,
-      "revised": 0
+      "revised": 1
     },
     {
       "slug": "live-compact",
@@ -384,7 +384,7 @@
     {
       "slug": "auditagent-process-credit",
       "title": "后训练怎样区分样本筛选与监督方式的收益？",
-      "summary": "先比较保留哪些样本，再固定样本比较如何分配学习信号。AuditAgent 改变奖励分配，ROSS 改变参与损失计算的词元。",
+      "summary": "固定样本后再比较监督方式。审核任务还需检查过程评分是否覆盖规则条件，并区分评分内容和奖励权重。",
       "category": "topic",
       "tags": [
         "training",
@@ -392,13 +392,13 @@
         "evaluation"
       ],
       "lifecycle": "draft",
-      "tier": "supporting",
-      "sources_count": 2,
+      "tier": "core",
+      "sources_count": 3,
       "html": "index.html#auditagent-process-credit",
       "json": "topics/auditagent-process-credit.json",
-      "added": 0,
+      "added": 2,
       "corrected": 0,
-      "revised": 0
+      "revised": 1
     },
     {
       "slug": "orca-local-assistant",
@@ -415,7 +415,7 @@
       "sources_count": 2,
       "html": "index.html#orca-local-assistant",
       "json": "topics/orca-local-assistant.json",
-      "added": 2,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -752,7 +752,7 @@
       "sources_count": 3,
       "html": "index.html#three-d-code-factory-validation",
       "json": "topics/three-d-code-factory-validation.json",
-      "added": 10,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -1011,12 +1011,12 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 3,
+      "sources_count": 4,
       "html": "index.html#cubesandbox-snapshot-storage",
       "json": "topics/cubesandbox-snapshot-storage.json",
-      "added": 0,
+      "added": 2,
       "corrected": 0,
-      "revised": 0
+      "revised": 1
     },
     {
       "slug": "sparsegear-pooling",
@@ -1170,7 +1170,7 @@
     {
       "slug": "prompt-example-regression",
       "title": "怎样把提示词示例转成团队技能的回归用例？",
-      "summary": "用有区分度的边界样例说明预期，试用时再检查缺件和口径冲突。脚本检查与模型能否选对流程要分别验收。",
+      "summary": "回归测试可分别改变任务输入和技能措辞。前者检验边界处理，后者逐题核对结果是否稳定。",
       "category": "topic",
       "tags": [
         "prompting",
@@ -1178,13 +1178,13 @@
         "agent-harness"
       ],
       "lifecycle": "draft",
-      "tier": "supporting",
-      "sources_count": 2,
+      "tier": "core",
+      "sources_count": 3,
       "html": "index.html#prompt-example-regression",
       "json": "topics/prompt-example-regression.json",
-      "added": 0,
+      "added": 2,
       "corrected": 0,
-      "revised": 0
+      "revised": 1
     },
     {
       "slug": "livestream-hat",
@@ -1238,25 +1238,25 @@
       "sources_count": 1,
       "html": "index.html#football-video-enhancement",
       "json": "topics/football-video-enhancement.json",
-      "added": 2,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
     {
       "slug": "transformer-causal-mask",
-      "title": "因果掩码怎样限制解码器能看到的位置？",
-      "summary": "因果掩码在归一化前排除未来位置，双向编码示例允许词元参考两侧上下文。",
-      "category": "reference",
+      "title": "因果掩码限制可见位置，为什么各行仍能并行？",
+      "summary": "掩码排除未来位置。输入齐备时，同层较早位置的输出无需作为后续行的输入。",
+      "category": "concept",
       "tags": [
         "architecture",
         "inference"
       ],
       "lifecycle": "draft",
-      "tier": "peripheral",
-      "sources_count": 1,
+      "tier": "supporting",
+      "sources_count": 2,
       "html": "index.html#transformer-causal-mask",
       "json": "topics/transformer-causal-mask.json",
-      "added": 2,
+      "added": 3,
       "corrected": 0,
       "revised": 0
     },
@@ -1274,7 +1274,7 @@
       "sources_count": 1,
       "html": "index.html#frontier-pretraining-delay",
       "json": "topics/frontier-pretraining-delay.json",
-      "added": 2,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -1292,7 +1292,7 @@
       "sources_count": 1,
       "html": "index.html#community-check-in",
       "json": "topics/community-check-in.json",
-      "added": 3,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -1310,7 +1310,7 @@
       "sources_count": 1,
       "html": "index.html#mcp-host-tool-selection",
       "json": "topics/mcp-host-tool-selection.json",
-      "added": 2,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -1328,6 +1328,77 @@
       "sources_count": 1,
       "html": "index.html#pupper-visual-tracking",
       "json": "topics/pupper-visual-tracking.json",
+      "added": 0,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "tgr-slate-prediction",
+      "title": "腾讯 TGR 如何选择预测单位并评估整屏推荐？",
+      "summary": "先区分生成单位，再按数据集与参数量读离线结果。HiGR 的同规模对照基线是 OneRec。",
+      "category": "reference",
+      "tags": [
+        "architecture",
+        "evaluation"
+      ],
+      "lifecycle": "draft",
+      "tier": "peripheral",
+      "sources_count": 1,
+      "html": "index.html#tgr-slate-prediction",
+      "json": "topics/tgr-slate-prediction.json",
+      "added": 2,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "coding-delivery-time",
+      "title": "怎样核算 AI 编程节省的交付时间？",
+      "summary": "按需求追踪澄清、编码、验证和返工，用独立用例守住验收标准，再比较总耗时与上线缺陷。",
+      "category": "topic",
+      "tags": [
+        "sdlc",
+        "evaluation"
+      ],
+      "lifecycle": "draft",
+      "tier": "supporting",
+      "sources_count": 2,
+      "html": "index.html#coding-delivery-time",
+      "json": "topics/coding-delivery-time.json",
+      "added": 5,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "vela-behavior-supervision",
+      "title": "Vela 如何利用用户行为训练模型？",
+      "summary": "从匿名化历史构造任务与回答轨迹，在用户理解基准上与同规模基座比较。",
+      "category": "reference",
+      "tags": [
+        "training",
+        "benchmarks"
+      ],
+      "lifecycle": "draft",
+      "tier": "peripheral",
+      "sources_count": 1,
+      "html": "index.html#vela-behavior-supervision",
+      "json": "topics/vela-behavior-supervision.json",
+      "added": 2,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "gezao-project-learning",
+      "title": "格造社如何安排学生 AI 项目的阶段验收？",
+      "summary": "校企导师共同指导项目，以学期内可运行的演示为阶段目标。",
+      "category": "reference",
+      "tags": [
+        "sdlc"
+      ],
+      "lifecycle": "draft",
+      "tier": "peripheral",
+      "sources_count": 1,
+      "html": "index.html#gezao-project-learning",
+      "json": "topics/gezao-project-learning.json",
       "added": 2,
       "corrected": 0,
       "revised": 0

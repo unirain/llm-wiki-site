@@ -1,0 +1,111 @@
+{
+  "version": "3.0.25",
+  "page": {
+    "slug": "coding-delivery-time",
+    "title": "怎样核算 AI 编程节省的交付时间？",
+    "summary": "按需求追踪澄清、编码、验证和返工，用独立用例守住验收标准，再比较总耗时与上线缺陷。",
+    "scope": "结合 2026 年 10 月嘀嗒出行的团队实践分享与腾讯云开发者刊载的研发平台建议。两文未提供统一计时实验。",
+    "category": "topic",
+    "tags": [
+      "sdlc",
+      "evaluation"
+    ],
+    "lifecycle": "draft",
+    "tier": "supporting",
+    "open_questions": [
+      "按需求复杂度分组后，编码节省的时间有多少被验证排队和返工抵消？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "coding-delivery-time-1",
+        "kind": "fact",
+        "text": "嘀嗒出行王晓波介绍，团队沿需求、提案和任务记录各阶段的角色分工。",
+        "evidence": [
+          {
+            "source": "s25fdbb9e6df2",
+            "locator": "第四章第二节，确认责任，正文第76行"
+          }
+        ]
+      },
+      {
+        "id": "coding-delivery-time-2",
+        "kind": "fact",
+        "text": "据王晓波介绍，团队记录了澄清、编码、验证、返工和确认过程，供项目结束后回查。",
+        "evidence": [
+          {
+            "source": "s25fdbb9e6df2",
+            "locator": "第五章第五节，交付统计，正文第131行"
+          }
+        ]
+      },
+      {
+        "id": "coding-delivery-time-3",
+        "kind": "fact",
+        "text": "腾讯云开发者刊载的文章建议用业务契约、历史故障和独立反例设计测试，防止从实现反推的断言重复同一错误。",
+        "evidence": [
+          {
+            "source": "s06b190061f6d",
+            "locator": "验证证据，测试来源，正文第69行"
+          }
+        ]
+      },
+      {
+        "id": "coding-delivery-time-4",
+        "kind": "fact",
+        "text": "作者建议在质量要求相同的条件下比较交付总时长、人工判断与返工成本，并跟踪上线缺陷和长期维护成本。",
+        "evidence": [
+          {
+            "source": "s06b190061f6d",
+            "locator": "平台提效，比较条件，正文第142行"
+          }
+        ]
+      },
+      {
+        "id": "coding-delivery-time-5",
+        "kind": "synthesis",
+        "text": "比较相似需求时，可按阶段记录工时和等待时间，并把返工计入交付周期。先用独立于实现的测试保持验收标准一致，再核对总时长与上线缺陷，才能判断编码提速是否延续到交付。",
+        "evidence": [
+          {
+            "source": "s25fdbb9e6df2",
+            "locator": "第五章第五节，交付统计，正文第131行"
+          },
+          {
+            "source": "s06b190061f6d",
+            "locator": "验证证据，测试来源，正文第69行"
+          },
+          {
+            "source": "s06b190061f6d",
+            "locator": "平台提效，比较条件，正文第142行"
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "to": "check-evaluation",
+        "type": "related_to",
+        "reason": "交付时间比较依赖可信的验收流程，尤其要排除代码与测试共享错误假设的情况。"
+      }
+    ],
+    "related": [
+      "check-evaluation"
+    ]
+  },
+  "sources": [
+    {
+      "id": "s06b190061f6d",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&mid=2247697984&idx=1&sn=0dc5277f1a0f966a079dc4f2cd7e3195",
+      "title": "代码秒出，验证排队？AI Coding 的隐性账单",
+      "publisher": "腾讯云开发者",
+      "published": "2026-10-30"
+    },
+    {
+      "id": "s25fdbb9e6df2",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&mid=2247697959&idx=1&sn=44329ca3f8b9c5b9f1af1c6d6de45dc1",
+      "title": "一个人用AI像开挂，团队协作就打架？问题不在工具，在组织",
+      "publisher": "腾讯云开发者",
+      "published": "2026-10-29"
+    }
+  ]
+}
