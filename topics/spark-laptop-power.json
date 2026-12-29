@@ -1,0 +1,55 @@
+{
+  "version": "3.0.33",
+  "page": {
+    "slug": "spark-laptop-power",
+    "title": "RTX Spark 笔记本运行 180B 模型时测了哪些功耗和温度指标？",
+    "summary": "这次笔记本测试分别报告了插座端的整机功率和核心峰值温度，未给出同步测量的单位输出能耗。",
+    "scope": "限 Datawhale 于2026年10月16日介绍的华硕 ProArt 创16 RTX Spark 单机测试。插座功率为整机读数，未据此推算电池续航。",
+    "category": "reference",
+    "tags": [
+      "inference",
+      "systems"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "固定模型量化方式、输入长度和输出长度后，插座端每千个输出词元消耗多少电能？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "spark-laptop-power-1",
+        "kind": "fact",
+        "text": "Datawhale 报告，在这台笔记本上持续运行 180B 模型推理时，插座功率计测得整机功率为 37 至 38 瓦。",
+        "evidence": [
+          {
+            "source": "s1a32fe3df932",
+            "locator": "第二节第三关，插座功率计，正文第13行"
+          }
+        ]
+      },
+      {
+        "id": "spark-laptop-power-2",
+        "kind": "fact",
+        "text": "作者称，连续高负载运行该模型时，核心温度峰值约为 70 摄氏度，测试过程中未观察到降频。",
+        "evidence": [
+          {
+            "source": "s1a32fe3df932",
+            "locator": "第二节第三关，温控，正文第14行"
+          }
+        ]
+      }
+    ],
+    "links": [],
+    "related": []
+  },
+  "sources": [
+    {
+      "id": "s1a32fe3df932",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247728803&idx=1&sn=f08b5c8ce4bfaf602bc29a1e788e96c2",
+      "title": "NVIDIA寄来最新RTX Spark，最全实测来了！",
+      "publisher": "Datawhale",
+      "published": "2026-10-16"
+    }
+  ]
+}

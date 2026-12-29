@@ -1,10 +1,10 @@
 {
-  "version": "3.0.32",
+  "version": "3.0.33",
   "page": {
     "slug": "coding-delivery-time",
     "title": "怎样核算 AI 编程节省的交付时间？",
     "summary": "按需求追踪澄清、编码、验证和返工，用独立用例守住验收标准，再比较总耗时与上线缺陷。",
-    "scope": "2026年10月嘀嗒出行的流程记录、腾讯云开发者刊载的验收建议和腾讯技术工程披露的 OK 平台安全中心项目统计。三者没有统一计时实验。",
+    "scope": "2026年10月嘀嗒出行的流程记录、腾讯云开发者刊载的验收建议和腾讯技术工程披露的 OK 平台安全中心项目统计。三者没有统一计时实验。补充2026年10月对 Anthropic 内部工作分配和代码比较方法的报道。",
     "category": "topic",
     "tags": [
       "sdlc",
@@ -13,6 +13,7 @@
     "lifecycle": "draft",
     "tier": "core",
     "open_questions": [
+      "按需求记录分派、设限和复核的分钟数后，人工作业时间与交付总时长如何变化？",
       "把转人工需求也跟踪至合并后，安全中心各复杂度组的交付时间中位数是多少？",
       "按需求复杂度分组后，编码节省的时间有多少被验证排队和返工抵消？"
     ],
@@ -110,6 +111,51 @@
             "locator": "技术方案评审，待确认问题，正文第99行"
           }
         ]
+      },
+      {
+        "id": "coding-delivery-time-8",
+        "kind": "fact",
+        "text": "据 Datawhale 对 Anthropic 内部报告的介绍，研究者在同一员工的同一个月内比较手写代码和 AI 生成代码的质量。",
+        "evidence": [
+          {
+            "source": "sb04796a0f2a5",
+            "locator": "第一节，代码质量比较，正文第20行"
+          }
+        ]
+      },
+      {
+        "id": "coding-delivery-time-9",
+        "kind": "fact",
+        "text": "文章描述了工程师的时间分配变化，原先用于编码的部分时间转到分派任务、限定范围和检查输出上。",
+        "evidence": [
+          {
+            "source": "sb04796a0f2a5",
+            "locator": "第二节，管理工作，正文第33行"
+          }
+        ]
+      },
+      {
+        "id": "coding-delivery-time-10",
+        "kind": "synthesis",
+        "text": "核算人工投入时，可在需求记录中单列分派、设定边界和检查结果的时间，再与等待和返工一起核对交付总时长。同人同月的代码质量比较可辅助检查质量变化，无法直接回答每项需求节省了多久。",
+        "evidence": [
+          {
+            "source": "sb04796a0f2a5",
+            "locator": "第一节，代码质量比较，正文第20行"
+          },
+          {
+            "source": "sb04796a0f2a5",
+            "locator": "第二节，管理工作，正文第33行"
+          },
+          {
+            "source": "s25fdbb9e6df2",
+            "locator": "第五章第五节，交付统计，正文第131行"
+          },
+          {
+            "source": "s06b190061f6d",
+            "locator": "平台提效，比较条件，正文第142行"
+          }
+        ]
       }
     ],
     "links": [
@@ -144,6 +190,13 @@
       "title": "别只盯着AI Coding，真正的变化发生在整个研发流程",
       "publisher": "腾讯技术工程",
       "published": "2026-10-09"
+    },
+    {
+      "id": "sb04796a0f2a5",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247728992&idx=1&sn=14a11977c9875e7c7aaf7150fdc98452",
+      "title": "Anthropic最新就业报告公开：AI时代，新人何去何从?",
+      "publisher": "Datawhale",
+      "published": "2026-10-20"
     }
   ]
 }

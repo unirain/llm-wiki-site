@@ -1,10 +1,10 @@
 {
-  "version": "3.0.32",
+  "version": "3.0.33",
   "page": {
     "slug": "agent-task-isolation",
     "title": "何时拆分智能体任务，怎样限制子任务的上下文与权限？",
     "summary": "拆分任务时同时划定上下文和权限。交接时区分能读到的讨论、可发送的提醒和已获委托的操作，并在业务系统核验执行条件。",
-    "scope": "涵盖分工、只读评审、前端交付、中间件巡检、DeepSeek Harness、文件整理、迁移和无人值守委托。案例含需求管理、腾讯个人智能体、消息分流、LoopForge、天猫、支付宝、小红书数据库助理、Octop、Datawhale 教学、马来西亚黑客松、Siri 和 Grok Bot 外发授权、Antigravity Swarm 和腾讯 Siboot、个人委托。含交付护栏及Kiki派单。",
+    "scope": "涵盖研发、迁移、巡检、个人委托和业务代办中的上下文、交接与执行授权。包含 Anthropic 企业分工建议和微软研究院 Agensh 的限时软件复现实验，未比较等预算下的架构优劣。",
     "category": "topic",
     "tags": [
       "agent-harness",
@@ -14,9 +14,9 @@
     "lifecycle": "draft",
     "tier": "core",
     "open_questions": [
+      "给定相同的总调用预算，Agensh 在文档转换任务上的隐藏测试通过率如何随人数变化？",
       "开启独立邮箱后，社媒助手面对代发请求时能否继续遵守只读规则？",
-      "同一项个人委托中，哪些操作即使取得批准仍须由人亲自执行？",
-      "根任务撤销与子任务调用工具同时发生时，执行入口能否拒绝失效任务单？"
+      "同一项个人委托中，哪些操作即使取得批准仍须由人亲自执行？"
     ],
     "visibility": "public",
     "claims": [
@@ -224,27 +224,27 @@
       {
         "id": "agent-task-isolation-16",
         "kind": "synthesis",
-        "text": "多智能体工作流先明确谁维护目标、进度与产物。Super Agent 的需求案例由进度档接续工作，产物库托管结果。淘天天猫技术团队成员建议协同层先确认目标，再交给执行层。决定是否并行时，先确认任务依赖与实测串行耗时。淘天直播搜推迁移把同层节点并行安排，下游等待上游产物通过检查。",
+        "text": "决定是否并行时，先测串行耗时，再检查每项工作能否脱离原上下文交付精简结果。淘宝直播搜推迁移按依赖安排并行，下游等上游产物通过检查。成员自行选任务时也要共享进度，Agensh 用看板、消息和仓库协调。其限时实验比较的是隐藏测试通过率，无法据此判断等成本下的收益。",
         "evidence": [
           {
             "source": "sa75f2e49b12e",
             "locator": "第 9.2 节，按依赖关系划分阶段，拓扑迁移段"
           },
           {
-            "source": "s1059270b6268",
-            "locator": "第 6 节，需求池到 PRD，流程对照后的职责分工"
-          },
-          {
-            "source": "s749cef488643",
-            "locator": "协同层与执行层，对齐目标、串联任务的职责段"
-          },
-          {
-            "source": "s486a36912441",
-            "locator": "开篇，多会话与统一入口的示意图说明"
-          },
-          {
             "source": "s1560f2b4869a",
             "locator": "第2.6节，拆不拆多个 Agent，拆分证据段"
+          },
+          {
+            "source": "sca49ff2a7e21",
+            "locator": "多智能体分工，交接条件，正文第31行"
+          },
+          {
+            "source": "s021b80ef20bb",
+            "locator": "导言，协作机制，正文第6行"
+          },
+          {
+            "source": "s021b80ef20bb",
+            "locator": "导言，文档转换复现实验，正文第4行"
           }
         ]
       },
@@ -817,6 +817,50 @@
             "locator": "派单链的撤销规则，正文第32行"
           }
         ]
+      },
+      {
+        "id": "agent-task-isolation-63",
+        "kind": "fact",
+        "text": "Datawhale 转述 Anthropic 团队的企业应用建议，可先试用一条明确的系统提示、四到五个轻量数据工具和严格的输出约束。",
+        "evidence": [
+          {
+            "source": "sca49ff2a7e21",
+            "locator": "第一节，简化企业架构，正文第10行"
+          }
+        ]
+      },
+      {
+        "id": "agent-task-isolation-64",
+        "kind": "fact",
+        "text": "该团队建议按上下文依赖划分任务，优先交出能独立处理并只需返回简短结果的工作。",
+        "evidence": [
+          {
+            "source": "sca49ff2a7e21",
+            "locator": "多智能体分工，交接条件，正文第31行"
+          }
+        ]
+      },
+      {
+        "id": "agent-task-isolation-65",
+        "kind": "fact",
+        "text": "微软研究院的 Agensh 让成员借助共享看板、消息和代码仓库自行选取工作，无需主管逐项派发。",
+        "evidence": [
+          {
+            "source": "s021b80ef20bb",
+            "locator": "导言，协作机制，正文第6行"
+          }
+        ]
+      },
+      {
+        "id": "agent-task-isolation-66",
+        "kind": "fact",
+        "text": "据2026年10月的实验介绍，在断网且限时六小时的 pandoc 行为复现任务中，1024 个智能体通过了 55.06% 的隐藏测试，单智能体通过了 33.89%。",
+        "evidence": [
+          {
+            "source": "s021b80ef20bb",
+            "locator": "导言，文档转换复现实验，正文第4行"
+          }
+        ]
       }
     ],
     "links": [
@@ -831,6 +875,13 @@
     ]
   },
   "sources": [
+    {
+      "id": "s021b80ef20bb",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247729037&idx=1&sn=35832131340811b3d7f5e1bd7011de57",
+      "title": "微软重磅发布Agensh，最新多智能体研究！",
+      "publisher": "Datawhale",
+      "published": "2026-10-21"
+    },
     {
       "id": "s1059270b6268",
       "url": "https://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&mid=2247698403&idx=1&sn=35df1f98bff0cb7152262e3ed3817acf",
@@ -1005,6 +1056,13 @@
       "title": "小红书推荐系统潮汐计算 Agent：让闲置算力持续创造业务价值",
       "publisher": "小红书技术REDtech",
       "published": "2026-12-22"
+    },
+    {
+      "id": "sca49ff2a7e21",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247729220&idx=1&sn=1510321b33cef5b10c39d58b5780f641",
+      "title": "Anthropic最新长文：请谨慎使用子智能体！",
+      "publisher": "Datawhale",
+      "published": "2026-10-26"
     },
     {
       "id": "scd4d17127dc0",

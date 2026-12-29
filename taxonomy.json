@@ -1,5 +1,5 @@
 {
-  "version": "3.0.32",
+  "version": "3.0.33",
   "tags": {
     "agent-harness": {
       "label": "Agent 工程脚手架",
@@ -78,10 +78,11 @@
     "benchmarks": {
       "label": "基准测试",
       "description": "公开评测集设计、消融对照与统计波动解读",
-      "count": 15,
+      "count": 16,
       "pages": [
         "ascend-decode-latency-tuning",
         "decorl-multi-image-consistency",
+        "deepseek-flash-task-cost",
         "dfly-draft-cache-sharing",
         "glyphanchor-visual-text-layout",
         "happyshrimp-local-editing",
@@ -110,13 +111,14 @@
     "evaluation": {
       "label": "评估与验证",
       "description": "模型、Agent 或系统的评估流程、指标设计与可信度检验",
-      "count": 36,
+      "count": 37,
       "pages": [
         "auditagent-process-credit",
         "check-evaluation",
         "coding-delivery-time",
         "community-check-in",
         "decorl-multi-image-consistency",
+        "deepseek-flash-task-cost",
         "desktop-agent-feedback",
         "gezao-project-learning",
         "happyshrimp-local-editing",
@@ -153,7 +155,7 @@
     "inference": {
       "label": "推理与采样",
       "description": "解码、概率采样、生成路径与推理阶段行为",
-      "count": 23,
+      "count": 24,
       "pages": [
         "ascend-decode-latency-tuning",
         "deepseek-v4-local-compressed-attention",
@@ -172,6 +174,7 @@
         "redrsi-serve-validation",
         "repeat-success",
         "sglang-learning-path",
+        "spark-laptop-power",
         "taomate-audio-face-restoration",
         "taomate-streaming-latency",
         "transformer-causal-mask",
@@ -307,7 +310,7 @@
     "systems": {
       "label": "底层系统与性能",
       "description": "延迟、吞吐、内存与基础设施优化",
-      "count": 29,
+      "count": 30,
       "pages": [
         "ascend-decode-latency-tuning",
         "cubesandbox-snapshot-storage",
@@ -333,6 +336,7 @@
         "redtech-storage-gateway-routing",
         "sglang-learning-path",
         "simplehc-memory-access",
+        "spark-laptop-power",
         "sparsegear-pooling",
         "systop-recorded-performance",
         "tidal-scheduling",

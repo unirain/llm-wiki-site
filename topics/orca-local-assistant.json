@@ -1,10 +1,10 @@
 {
-  "version": "3.0.32",
+  "version": "3.0.33",
   "page": {
     "slug": "orca-local-assistant",
     "title": "个人研发助手怎样从对话进入项目工作区？",
-    "summary": "OpenClaw 案例记录了助手如何说明当前仓库，Orca Bot 案例还展示了向不同工作区派活和收取回执的入口。",
-    "scope": "涵盖2026年11月腾讯技术工程的内网版对话、Datawhale 成员的飞书与本地主机实验，以及12月淘天集团成员的个人研发流程。记忆分层仅见于淘天案例。",
+    "summary": "从对话派发研发任务后，先核对工具实际访问的项目和结果回传位置。需要复现故障时，再检查代码版本、运行依赖和目标系统。",
+    "scope": "涵盖2026年11月腾讯技术工程的内网版对话、Datawhale 成员的飞书与本地主机实验，以及12月淘天集团成员的个人研发流程。记忆分层仅见于淘天案例。补充2026年10月对早期 Codex Cloud 的复盘及 Claude 崩溃排查示例。",
     "category": "topic",
     "tags": [
       "agent-harness",
@@ -14,9 +14,9 @@
     "lifecycle": "draft",
     "tier": "core",
     "open_questions": [
+      "同一故障在本地和新建沙箱中分别能否检出对应提交、加载依赖并复现？",
       "从群聊发起只读任务时，返回结果能否核实实际读取的是指定项目的文件？",
-      "为相同的历史决策查询做盲评时，分开索引比混合索引能多召回多少条正确记录？",
-      "切换同名项目时，助手报告的仓库与实际工具操作目录有多少次不一致？"
+      "为相同的历史决策查询做盲评时，分开索引比混合索引能多召回多少条正确记录？"
     ],
     "visibility": "public",
     "claims": [
@@ -56,7 +56,7 @@
       {
         "id": "orca-local-assistant-4",
         "kind": "synthesis",
-        "text": "验收聊天入口时，可先用已知文件检查本地工具能否读取，再从聊天端发起同一任务，核对实际工作区、文件内容和结果回传位置。助手自述所在仓库只能作为核查线索。",
+        "text": "先让本地工具读取已知文件，再从聊天入口重复任务，核对实际工作区、文件内容和回传位置。助手自报仓库名只能作为线索。若任务是修复崩溃，还要从报告定位对应提交，在依赖齐备的目标系统复现故障，并用外部工具验证修复。",
         "evidence": [
           {
             "source": "s2346015f252b",
@@ -73,6 +73,18 @@
           {
             "source": "sd40309adf240",
             "locator": "第五节，四种底座比较后的一体编排方案段"
+          },
+          {
+            "source": "scc61ae0ccefa",
+            "locator": "早期 Codex Cloud，环境迁移，正文第74行"
+          },
+          {
+            "source": "s3dfe531f1b1d",
+            "locator": "持续处理应用崩溃，复现准备，正文第45行"
+          },
+          {
+            "source": "s3dfe531f1b1d",
+            "locator": "独立检验，反馈工具，正文第67行"
           }
         ]
       },
@@ -97,6 +109,50 @@
             "locator": "第三节，飞书远程入口，正文第43行"
           }
         ]
+      },
+      {
+        "id": "orca-local-assistant-7",
+        "kind": "fact",
+        "text": "据 Datawhale 对2025年上线初期 Codex Cloud 的复盘，开发者当时需要手工在沙箱中配置项目凭证、环境变量和特殊依赖。",
+        "evidence": [
+          {
+            "source": "scc61ae0ccefa",
+            "locator": "早期 Codex Cloud，环境迁移，正文第74行"
+          }
+        ]
+      },
+      {
+        "id": "orca-local-assistant-8",
+        "kind": "fact",
+        "text": "复盘指出，OpenAI 内部环境标准化程度高，基础设施搭建大多可自动完成，团队因此低估了外部用户的准备工作。",
+        "evidence": [
+          {
+            "source": "scc61ae0ccefa",
+            "locator": "内部环境与外部接入差异，正文第77行"
+          }
+        ]
+      },
+      {
+        "id": "orca-local-assistant-9",
+        "kind": "fact",
+        "text": "Felix Rieseberg 以 Claude 排查应用崩溃为例，建议让助手读取崩溃报告、查到发行版本对应的提交，并能在目标操作系统中复现和验证。",
+        "evidence": [
+          {
+            "source": "s3dfe531f1b1d",
+            "locator": "持续处理应用崩溃，复现准备，正文第45行"
+          }
+        ]
+      },
+      {
+        "id": "orca-local-assistant-10",
+        "kind": "fact",
+        "text": "Rieseberg 在2026年10月建议提供模型能自行运行并迅速取得反馈的外部验证工具。",
+        "evidence": [
+          {
+            "source": "s3dfe531f1b1d",
+            "locator": "独立检验，反馈工具，正文第67行"
+          }
+        ]
       }
     ],
     "links": [
@@ -119,11 +175,25 @@
       "published": "2026-11-18"
     },
     {
+      "id": "s3dfe531f1b1d",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247729048&idx=1&sn=543b14ba5e521203d4a604448bcd3d07",
+      "title": "“大家用AI胆子还不够大！”Claude工程负责人亲授顶级用法",
+      "publisher": "Datawhale",
+      "published": "2026-10-22"
+    },
+    {
       "id": "sa61e6dde1d8e",
       "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649807992&idx=1&sn=821997daaf7926936b0b4f59fd82ceb0",
       "title": "从OpenClaw，怎么走到了Super Agent？",
       "publisher": "腾讯技术工程",
       "published": "2026-11-03"
+    },
+    {
+      "id": "scc61ae0ccefa",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247729146&idx=1&sn=78d8ad04305e0f6c5781afa6f36f82f0",
+      "title": "13个月4次推倒重来！Codex核心团队内部复盘首次公开。",
+      "publisher": "Datawhale",
+      "published": "2026-10-25"
     },
     {
       "id": "sd40309adf240",

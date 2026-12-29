@@ -1,5 +1,5 @@
 {
-  "version": "3.0.32",
+  "version": "3.0.33",
   "changes": [
     {
       "version": "1.0.0",
@@ -1932,54 +1932,72 @@
       "promoted": [
         "dfly-draft-cache-sharing"
       ]
+    },
+    {
+      "version": "3.0.33",
+      "date": "2026-12-29",
+      "event": "daily",
+      "sources": [
+        "sca49ff2a7e21",
+        "scc61ae0ccefa",
+        "s07fd43187416",
+        "sb9eb9109d24e",
+        "s3dfe531f1b1d",
+        "s021b80ef20bb",
+        "sb04796a0f2a5",
+        "s4d88ffe30bc1",
+        "sc0869203013b",
+        "s1a32fe3df932"
+      ],
+      "pages": [
+        "agent-interruption-recovery",
+        "agent-task-isolation",
+        "coding-delivery-time",
+        "deepseek-flash-task-cost",
+        "gezao-project-learning",
+        "orca-local-assistant",
+        "spark-laptop-power",
+        "training-tutorial-practice"
+      ],
+      "created": [
+        "deepseek-flash-task-cost",
+        "spark-laptop-power"
+      ],
+      "claims": 22,
+      "claim_ids": [
+        "agent-task-isolation-63",
+        "agent-task-isolation-64",
+        "agent-task-isolation-65",
+        "agent-task-isolation-66",
+        "orca-local-assistant-7",
+        "orca-local-assistant-8",
+        "orca-local-assistant-9",
+        "orca-local-assistant-10",
+        "gezao-project-learning-7",
+        "gezao-project-learning-8",
+        "training-tutorial-practice-5",
+        "training-tutorial-practice-6",
+        "coding-delivery-time-8",
+        "coding-delivery-time-9",
+        "coding-delivery-time-10",
+        "agent-interruption-recovery-17",
+        "agent-interruption-recovery-18",
+        "deepseek-flash-task-cost-1",
+        "deepseek-flash-task-cost-2",
+        "deepseek-flash-task-cost-3",
+        "spark-laptop-power-1",
+        "spark-laptop-power-2"
+      ],
+      "corrected": [],
+      "revised": [
+        "agent-task-isolation-16",
+        "orca-local-assistant-4",
+        "training-tutorial-practice-4"
+      ],
+      "promoted": []
     }
   ],
   "corrections": [
-    {
-      "id": "orca-local-assistant",
-      "date": "2026-12-29",
-      "reason": "主题升级后更新标题"
-    },
-    {
-      "id": "orca-local-assistant",
-      "date": "2026-12-29",
-      "reason": "随增量证据重新编译summary"
-    },
-    {
-      "id": "orca-local-assistant",
-      "date": "2026-12-29",
-      "reason": "随增量证据重新编译scope"
-    },
-    {
-      "id": "three-d-code-factory-validation",
-      "date": "2026-12-29",
-      "reason": "获得多来源佐证，由单篇参考提升为综合页"
-    },
-    {
-      "id": "three-d-code-factory-validation",
-      "date": "2026-12-29",
-      "reason": "主题升级后更新标题"
-    },
-    {
-      "id": "three-d-code-factory-validation",
-      "date": "2026-12-29",
-      "reason": "随增量证据重新编译summary"
-    },
-    {
-      "id": "three-d-code-factory-validation",
-      "date": "2026-12-29",
-      "reason": "随增量证据重新编译scope"
-    },
-    {
-      "id": "cubesandbox-snapshot-storage-6",
-      "date": "2026-12-29",
-      "reason": "补入跨主机暂停恢复场景，区分启动量级与实际测得的挂载时间。"
-    },
-    {
-      "id": "cubesandbox-snapshot-storage",
-      "date": "2026-12-29",
-      "reason": "随增量证据重新编译scope"
-    },
     {
       "id": "prompt-example-regression-5",
       "date": "2026-12-29",
@@ -2332,6 +2350,51 @@
     },
     {
       "id": "dfly-draft-cache-sharing",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "agent-task-isolation-16",
+      "date": "2026-12-29",
+      "reason": "补入上下文交接条件和自主选任务的案例，区分限时成绩与等成本收益。"
+    },
+    {
+      "id": "agent-task-isolation",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "orca-local-assistant-4",
+      "date": "2026-12-29",
+      "reason": "补充读文件检查之后才能验证的版本、运行依赖与故障复现条件。"
+    },
+    {
+      "id": "orca-local-assistant",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译summary"
+    },
+    {
+      "id": "orca-local-assistant",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "gezao-project-learning",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "training-tutorial-practice-4",
+      "date": "2026-12-29",
+      "reason": "把组件接通和奖励对照分成两个可分别检查的阶段，保留两套教材的来源边界。"
+    },
+    {
+      "id": "coding-delivery-time",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "agent-interruption-recovery",
       "date": "2026-12-29",
       "reason": "随增量证据重新编译scope"
     }

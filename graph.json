@@ -1,5 +1,5 @@
 {
-  "version": "3.0.32",
+  "version": "3.0.33",
   "nodes": [
     {
       "id": "check-evaluation",
@@ -1050,7 +1050,7 @@
       "id": "training-tutorial-practice",
       "title": "中文大模型训练教程怎样衔接原理、实现和对照实验？",
       "category": "topic",
-      "tier": "supporting",
+      "tier": "core",
       "lifecycle": "draft",
       "tags": [
         "training",
@@ -1087,6 +1087,28 @@
       "lifecycle": "draft",
       "tags": [
         "simulation"
+      ]
+    },
+    {
+      "id": "deepseek-flash-task-cost",
+      "title": "DeepSeek V4.1 Flash 更新时怎样比较 DeepSWE 通过率与费用？",
+      "category": "reference",
+      "tier": "peripheral",
+      "lifecycle": "draft",
+      "tags": [
+        "benchmarks",
+        "evaluation"
+      ]
+    },
+    {
+      "id": "spark-laptop-power",
+      "title": "RTX Spark 笔记本运行 180B 模型时测了哪些功耗和温度指标？",
+      "category": "reference",
+      "tier": "peripheral",
+      "lifecycle": "draft",
+      "tags": [
+        "inference",
+        "systems"
       ]
     }
   ],

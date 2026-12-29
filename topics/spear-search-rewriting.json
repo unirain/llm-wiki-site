@@ -1,5 +1,5 @@
 {
-  "version": "3.0.32",
+  "version": "3.0.33",
   "page": {
     "slug": "spear-search-rewriting",
     "title": "SPEAR 怎样把社区搜索改写接入召回训练？",

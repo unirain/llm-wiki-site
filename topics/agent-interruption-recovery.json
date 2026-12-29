@@ -1,10 +1,10 @@
 {
-  "version": "3.0.32",
+  "version": "3.0.33",
   "page": {
     "slug": "agent-interruption-recovery",
     "title": "智能体暂停或中断后，如何恢复执行并核对外部结果？",
     "summary": "分别核对会话记录、等待回应的事项、执行进度和外部结果。具备检查点的流程可按记录续跑，工具结果未知时先查证再决定是否重试。",
-    "scope": "涵盖得物 Text2SQL 人工选表、腾讯 WeClaw 发布示例、小红书投递超时、DeepSeek Harness 源码解析和多轮归属状态案例。另含小红书 Leto 服务切换时的会话重建与检查点续跑。 得物巡检材料另讨论共享看板的租约接管设计。另含 2026 年 12 月王大鹏在飞书课程答疑原型上对已完成工单的追问测试。补充 2026 年 9 月小红书推荐发布。",
+    "scope": "涵盖选表确认、发布与投递、会话重建、巡检接管、工单追问及个人助手外部动作。区分恢复执行、接管批次与核验外部结果，常驻机器不保证操作只执行一次。",
     "category": "topic",
     "tags": [
       "agent-harness",
@@ -14,9 +14,9 @@
     "lifecycle": "draft",
     "tier": "core",
     "open_questions": [
+      "邮件已送达但本地状态仍为待执行时，恢复流程能否识别这次发送并避免重发？",
       "发布单已创建但结果尚未写回时，重启后能否用原标识找到同一张单？",
-      "原候选快照过期后，恢复流程有多少次需要用户重新选表？",
-      "在原话题追问时切换发言人或撤销授权，系统是否重新判定工单范围？"
+      "原候选快照过期后，恢复流程有多少次需要用户重新选表？"
     ],
     "visibility": "public",
     "claims": [
@@ -231,6 +231,28 @@
             "locator": "第3.4节，执行语义，正文第60行"
           }
         ]
+      },
+      {
+        "id": "agent-interruption-recovery-17",
+        "kind": "fact",
+        "text": "据2026年10月的综述，Manus 当年4月推出的 Cloud Computer 提供专用常驻环境，可承载脚本、服务和定期采集。",
+        "evidence": [
+          {
+            "source": "s4d88ffe30bc1",
+            "locator": "Manus，任务环境与常驻环境，正文第90行"
+          }
+        ]
+      },
+      {
+        "id": "agent-interruption-recovery-18",
+        "kind": "fact",
+        "text": "综述建议将已提交的付款和发信记录与内部计划分开保存，以便追查外部操作。",
+        "evidence": [
+          {
+            "source": "s4d88ffe30bc1",
+            "locator": "事件触发与外部动作，正文第112行"
+          }
+        ]
       }
     ],
     "links": [
@@ -289,6 +311,13 @@
       "title": "多 Agent 架构的三次反转：从中心调度到自驱协作｜得物技术",
       "publisher": "得物技术",
       "published": "2026-11-04"
+    },
+    {
+      "id": "s4d88ffe30bc1",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247728886&idx=1&sn=2d3716f2d1a1d200edc85297ffaa2f3c",
+      "title": "这是一篇把“Personal Agent”讲明白的科普级综述！",
+      "publisher": "Datawhale",
+      "published": "2026-10-18"
     },
     {
       "id": "s7449779a3699",

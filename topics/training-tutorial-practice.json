@@ -1,5 +1,5 @@
 {
-  "version": "3.0.32",
+  "version": "3.0.33",
   "page": {
     "slug": "training-tutorial-practice",
     "title": "中文大模型训练教程怎样衔接原理、实现和对照实验？",
@@ -11,8 +11,9 @@
       "tooling"
     ],
     "lifecycle": "draft",
-    "tier": "supporting",
+    "tier": "core",
     "open_questions": [
+      "学员能否在固定数学推理题集上解释监督微调与强化学习各自使用的反馈？",
       "学员能否在固定数据和采样配置下只改奖励，并根据训练记录解释输出差异？"
     ],
     "visibility": "public",
@@ -53,7 +54,7 @@
       {
         "id": "training-tutorial-practice-4",
         "kind": "synthesis",
-        "text": "设计训练练习时，可以把原理说明和作业步骤对应起来。以策略更新为例，先让学员指出奖励在哪一步参与训练，跑通后保留日志与输出，再单独改变奖励做对照。这是结合两套教程提出的练习设计。",
+        "text": "可分两步检查训练练习。先按 Diy-LLM 的做法连接分词器、模型和优化器，完成一次小模型训练。进入强化学习练习后，可用 Agentic RL Lab 的单次策略更新检查采样、奖励与参数更新，再固定数据只改奖励，比较日志与输出。",
         "evidence": [
           {
             "source": "s5c7bf2b0b894",
@@ -66,6 +67,36 @@
           {
             "source": "sea1ab33b3aad",
             "locator": "学习指南，实验建议，正文第20行"
+          },
+          {
+            "source": "sb9eb9109d24e",
+            "locator": "学习指南第一阶段，作业一，正文第14行"
+          },
+          {
+            "source": "sb9eb9109d24e",
+            "locator": "学习指南第四阶段，作业五，正文第21行"
+          }
+        ]
+      },
+      {
+        "id": "training-tutorial-practice-5",
+        "kind": "fact",
+        "text": "Datawhale 的 Diy-LLM 教程在首组作业中要求学习者连接分词器、模型和优化器，跑完一次小模型训练。",
+        "evidence": [
+          {
+            "source": "sb9eb9109d24e",
+            "locator": "学习指南第一阶段，作业一，正文第14行"
+          }
+        ]
+      },
+      {
+        "id": "training-tutorial-practice-6",
+        "kind": "fact",
+        "text": "该教程第五组作业以数学推理为练习场景，安排监督微调与强化学习实践。",
+        "evidence": [
+          {
+            "source": "sb9eb9109d24e",
+            "locator": "学习指南第四阶段，作业五，正文第21行"
           }
         ]
       }
@@ -88,6 +119,13 @@
       "title": "刚刚 ! 斯坦福CS336中文教程发布了!",
       "publisher": "Datawhale",
       "published": "2026-10-30"
+    },
+    {
+      "id": "sb9eb9109d24e",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247729079&idx=1&sn=19afe59b23e5f5c7250a3f1dd6a44835",
+      "title": "刚刚！斯坦福CS336中文教程发布了！",
+      "publisher": "Datawhale",
+      "published": "2026-10-23"
     },
     {
       "id": "sea1ab33b3aad",

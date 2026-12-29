@@ -1,6 +1,6 @@
 {
   "schema": "wiki/index-v3",
-  "version": "3.0.32",
+  "version": "3.0.33",
   "pages": [
     {
       "slug": "check-evaluation",
@@ -98,9 +98,9 @@
       "sources_count": 3,
       "html": "index.html#scarf-simulation",
       "json": "topics/scarf-simulation.json",
-      "added": 1,
+      "added": 0,
       "corrected": 0,
-      "revised": 1
+      "revised": 0
     },
     {
       "slug": "shadow-validation",
@@ -208,12 +208,12 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 35,
+      "sources_count": 37,
       "html": "index.html#agent-task-isolation",
       "json": "topics/agent-task-isolation.json",
-      "added": 0,
+      "added": 4,
       "corrected": 0,
-      "revised": 0
+      "revised": 1
     },
     {
       "slug": "happyshrimp-local-editing",
@@ -355,10 +355,10 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 9,
+      "sources_count": 10,
       "html": "index.html#agent-interruption-recovery",
       "json": "topics/agent-interruption-recovery.json",
-      "added": 0,
+      "added": 2,
       "corrected": 0,
       "revised": 0
     },
@@ -403,7 +403,7 @@
     {
       "slug": "orca-local-assistant",
       "title": "个人研发助手怎样从对话进入项目工作区？",
-      "summary": "OpenClaw 案例记录了助手如何说明当前仓库，Orca Bot 案例还展示了向不同工作区派活和收取回执的入口。",
+      "summary": "从对话派发研发任务后，先核对工具实际访问的项目和结果回传位置。需要复现故障时，再检查代码版本、运行依赖和目标系统。",
       "category": "topic",
       "tags": [
         "agent-harness",
@@ -412,12 +412,12 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 3,
+      "sources_count": 5,
       "html": "index.html#orca-local-assistant",
       "json": "topics/orca-local-assistant.json",
-      "added": 0,
+      "added": 4,
       "corrected": 0,
-      "revised": 0
+      "revised": 1
     },
     {
       "slug": "qwen-svg-multimodal-demo",
@@ -828,7 +828,7 @@
       "sources_count": 2,
       "html": "index.html#dfly-draft-cache-sharing",
       "json": "topics/dfly-draft-cache-sharing.json",
-      "added": 6,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -996,9 +996,9 @@
       "sources_count": 5,
       "html": "index.html#qwen-code-event-runtime",
       "json": "topics/qwen-code-event-runtime.json",
-      "added": 3,
+      "added": 0,
       "corrected": 0,
-      "revised": 1
+      "revised": 0
     },
     {
       "slug": "cubesandbox-snapshot-storage",
@@ -1361,10 +1361,10 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 3,
+      "sources_count": 4,
       "html": "index.html#coding-delivery-time",
       "json": "topics/coding-delivery-time.json",
-      "added": 0,
+      "added": 3,
       "corrected": 0,
       "revised": 0
     },
@@ -1397,12 +1397,12 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 4,
+      "sources_count": 5,
       "html": "index.html#gezao-project-learning",
       "json": "topics/gezao-project-learning.json",
       "added": 2,
       "corrected": 0,
-      "revised": 1
+      "revised": 0
     },
     {
       "slug": "red-ohc-read-throughput",
@@ -1687,13 +1687,13 @@
         "tooling"
       ],
       "lifecycle": "draft",
-      "tier": "supporting",
-      "sources_count": 2,
+      "tier": "core",
+      "sources_count": 3,
       "html": "index.html#training-tutorial-practice",
       "json": "topics/training-tutorial-practice.json",
-      "added": 4,
+      "added": 2,
       "corrected": 0,
-      "revised": 0
+      "revised": 1
     },
     {
       "slug": "monkeyhub-building-constraints",
@@ -1709,7 +1709,7 @@
       "sources_count": 1,
       "html": "index.html#monkeyhub-building-constraints",
       "json": "topics/monkeyhub-building-constraints.json",
-      "added": 3,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -1727,7 +1727,7 @@
       "sources_count": 1,
       "html": "index.html#unirec-query-ablation",
       "json": "topics/unirec-query-ablation.json",
-      "added": 2,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -1744,6 +1744,42 @@
       "sources_count": 1,
       "html": "index.html#genie-interactive-preview",
       "json": "topics/genie-interactive-preview.json",
+      "added": 0,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "deepseek-flash-task-cost",
+      "title": "DeepSeek V4.1 Flash 更新时怎样比较 DeepSWE 通过率与费用？",
+      "summary": "发布材料分别给出 DeepSWE 通过率和指定框架下的平均任务费用。解读时需保留旧版档位和费用分母。",
+      "category": "reference",
+      "tags": [
+        "benchmarks",
+        "evaluation"
+      ],
+      "lifecycle": "draft",
+      "tier": "peripheral",
+      "sources_count": 1,
+      "html": "index.html#deepseek-flash-task-cost",
+      "json": "topics/deepseek-flash-task-cost.json",
+      "added": 3,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "spark-laptop-power",
+      "title": "RTX Spark 笔记本运行 180B 模型时测了哪些功耗和温度指标？",
+      "summary": "这次笔记本测试分别报告了插座端的整机功率和核心峰值温度，未给出同步测量的单位输出能耗。",
+      "category": "reference",
+      "tags": [
+        "inference",
+        "systems"
+      ],
+      "lifecycle": "draft",
+      "tier": "peripheral",
+      "sources_count": 1,
+      "html": "index.html#spark-laptop-power",
+      "json": "topics/spark-laptop-power.json",
       "added": 2,
       "corrected": 0,
       "revised": 0

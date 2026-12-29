@@ -1,0 +1,66 @@
+{
+  "version": "3.0.33",
+  "page": {
+    "slug": "deepseek-flash-task-cost",
+    "title": "DeepSeek V4.1 Flash 更新时怎样比较 DeepSWE 通过率与费用？",
+    "summary": "发布材料分别给出 DeepSWE 通过率和指定框架下的平均任务费用。解读时需保留旧版档位和费用分母。",
+    "scope": "限2026年10月17日 Datawhale 转述的 DeepSeek 发布数据，费用为该次测试的每任务平均值。",
+    "category": "reference",
+    "tags": [
+      "benchmarks",
+      "evaluation"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "固定推理档位和重试上限后，两版每个通过任务的总成本相差多少？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "deepseek-flash-task-cost-1",
+        "kind": "fact",
+        "text": "据2026年10月17日的更新报道，DeepSeek V4.1 Flash 更新到 1017 版后，DeepSWE v1.1 通过率由 74.2% 升到 77.0%。",
+        "evidence": [
+          {
+            "source": "sc0869203013b",
+            "locator": "第二节，软件工程基准，正文第20行"
+          }
+        ]
+      },
+      {
+        "id": "deepseek-flash-task-cost-2",
+        "kind": "fact",
+        "text": "在报道列举的 mini-swe-v2 框架 DeepSWE 测试中，上一版 max 档平均每项任务花费三至四元。",
+        "evidence": [
+          {
+            "source": "sc0869203013b",
+            "locator": "第二节，单任务费用，正文第21行"
+          }
+        ]
+      },
+      {
+        "id": "deepseek-flash-task-cost-3",
+        "kind": "fact",
+        "text": "同一报道给出的新版平均费用为每项任务一至二元，对应通过率为 77.0%。",
+        "evidence": [
+          {
+            "source": "sc0869203013b",
+            "locator": "第二节，单任务费用，新版测试结果，正文第21行"
+          }
+        ]
+      }
+    ],
+    "links": [],
+    "related": []
+  },
+  "sources": [
+    {
+      "id": "sc0869203013b",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247728815&idx=1&sn=237cb1c3ee80bb64709c04c621bf1ade",
+      "title": "重磅！DeepSeek刚崩完，新模型就来了！",
+      "publisher": "Datawhale",
+      "published": "2026-10-17"
+    }
+  ]
+}
