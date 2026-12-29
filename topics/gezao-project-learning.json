@@ -1,18 +1,20 @@
 {
-  "version": "3.0.29",
+  "version": "3.0.30",
   "page": {
     "slug": "gezao-project-learning",
-    "title": "格造社如何安排学生 AI 项目的阶段验收？",
-    "summary": "校企导师共同指导项目，以学期内可运行的演示为阶段目标。",
-    "scope": "限于 2026 年 10 月启动时公布的项目式学习设想，未核实后续交付。",
-    "category": "reference",
+    "title": "学生 AI 项目由谁指导，阶段成果怎样验收？",
+    "summary": "导师来源、交付物和验收指标要分别记录。格造社以可运行演示为阶段目标，哈佛 CS2680 的优化作业还要求保持任务成功率。",
+    "scope": "涵盖 2026 年 10 月格造社启动计划、11 月开源年会会前材料中的学院介绍与同期介绍的哈佛 CS2680 课程要求，未核实实际完成情况。",
+    "category": "topic",
     "tags": [
-      "sdlc"
+      "sdlc",
+      "evaluation"
     ],
     "lifecycle": "draft",
-    "tier": "peripheral",
+    "tier": "core",
     "open_questions": [
-      "首批课题中有多少在学期结束时提交了可由其他小组复现的演示？"
+      "首批课题中有多少在学期结束时提交了可由其他小组复现的演示？",
+      "学院的真实项目中，高校、社区和产业导师分别参与哪些阶段的评审，验收记录如何保存？"
     ],
     "visibility": "public",
     "claims": [
@@ -37,12 +39,64 @@
             "locator": "合作设想，阶段验收，正文第6行"
           }
         ]
+      },
+      {
+        "id": "gezao-project-learning-3",
+        "kind": "fact",
+        "text": "Datawhale 在 2026 年 11 月的年会嘉宾介绍中写道，人工智能开源生态学院以真实项目组织教学，由高校、社区和产业一线的导师指导。",
+        "evidence": [
+          {
+            "source": "s0480e72d7bc6",
+            "locator": "嘉宾介绍，徐旭初，学院教学安排，正文第86行"
+          }
+        ]
+      },
+      {
+        "id": "gezao-project-learning-4",
+        "kind": "synthesis",
+        "text": "项目计划中应分别列出导师来源、交付物和验收指标。学院介绍列出了三类导师，格造社希望学生在一学期内做出可运行的演示。若项目目标是降低智能体成本，可参照 Mads-Opt 另设任务成功率不下降的条件，仅展示一次运行无法验证这一点。",
+        "evidence": [
+          {
+            "source": "s0480e72d7bc6",
+            "locator": "嘉宾介绍，徐旭初，学院教学安排，正文第86行"
+          },
+          {
+            "source": "s8a461319de3b",
+            "locator": "合作设想，阶段验收，正文第6行"
+          },
+          {
+            "source": "s1fbb4f94118d",
+            "locator": "五个贯穿式作业，Mads-Opt，正文第20行"
+          }
+        ]
       }
     ],
-    "links": [],
-    "related": []
+    "links": [
+      {
+        "to": "sglang-learning-path",
+        "type": "related_to",
+        "reason": "Mads-Opt 用任务成功率约束成本优化，为学生项目在可运行演示之外设置验收指标提供了实例。"
+      }
+    ],
+    "related": [
+      "sglang-learning-path"
+    ]
   },
   "sources": [
+    {
+      "id": "s0480e72d7bc6",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247729956&idx=1&sn=0997afb78bc1680fb25c02bd30cbed36",
+      "title": "11.14杭州见，全球开源生态圈，半壁江山都来了！",
+      "publisher": "Datawhale",
+      "published": "2026-11-11"
+    },
+    {
+      "id": "s1fbb4f94118d",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247730054&idx=1&sn=1385686aca1672992c1f9ae333c64482",
+      "title": "哈佛最新 AI 课发布：从 Agent 一路学到 GPU！",
+      "publisher": "Datawhale",
+      "published": "2026-11-15"
+    },
     {
       "id": "s8a461319de3b",
       "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247512125&idx=1&sn=a67f42a3bf1bf5443e8558b6bd1846c7",

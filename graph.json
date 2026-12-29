@@ -1,5 +1,5 @@
 {
-  "version": "3.0.29",
+  "version": "3.0.30",
   "nodes": [
     {
       "id": "check-evaluation",
@@ -869,12 +869,13 @@
     },
     {
       "id": "gezao-project-learning",
-      "title": "格造社如何安排学生 AI 项目的阶段验收？",
-      "category": "reference",
-      "tier": "peripheral",
+      "title": "学生 AI 项目由谁指导，阶段成果怎样验收？",
+      "category": "topic",
+      "tier": "core",
       "lifecycle": "draft",
       "tags": [
-        "sdlc"
+        "sdlc",
+        "evaluation"
       ]
     },
     {
@@ -965,13 +966,14 @@
     },
     {
       "id": "sglang-learning-path",
-      "title": "如何沿一次请求学习 SGLang 推理服务？",
-      "category": "reference",
-      "tier": "peripheral",
+      "title": "如何通过引擎实现和智能体任务学习推理服务？",
+      "category": "topic",
+      "tier": "supporting",
       "lifecycle": "draft",
       "tags": [
         "inference",
-        "systems"
+        "systems",
+        "agent-harness"
       ]
     },
     {
@@ -1445,10 +1447,22 @@
       "reason": "要从完整训练方案的分差中分离行为历史的贡献，还需保持任务和评分方式不变并改变输入。"
     },
     {
+      "from": "gezao-project-learning",
+      "to": "sglang-learning-path",
+      "type": "related_to",
+      "reason": "Mads-Opt 用任务成功率约束成本优化，为学生项目在可运行演示之外设置验收指标提供了实例。"
+    },
+    {
       "from": "video-editor-rewrite",
       "to": "agent-knowledge-maintenance",
       "type": "related_to",
       "reason": "剪辑项目分时加载角色合约等材料，可与小游戏流程按阶段选择规则的做法对照。"
+    },
+    {
+      "from": "sglang-learning-path",
+      "to": "gezao-project-learning",
+      "type": "related_to",
+      "reason": "Mads-Opt 用任务成功率约束成本优化，为学生项目在可运行演示之外设置验收指标提供了实例。"
     },
     {
       "from": "spatialscout-coverage",

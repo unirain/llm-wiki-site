@@ -1,19 +1,21 @@
 {
-  "version": "3.0.29",
+  "version": "3.0.30",
   "page": {
     "slug": "sglang-learning-path",
-    "title": "如何沿一次请求学习 SGLang 推理服务？",
-    "summary": "课程先部署小模型，再从前向计算出发，逐步实现缓存和并发处理。",
-    "scope": "限2026年11月 zero-to-sglang 团队的教学安排，未提供生产负载的性能对照。",
-    "category": "reference",
+    "title": "如何通过引擎实现和智能体任务学习推理服务？",
+    "summary": "从前向计算逐步加入缓存与批处理，可以观察引擎如何处理并发。把已有智能体接入自托管服务后，还要检查任务排队和显存占用。",
+    "scope": "限于 2026 年 11 月介绍的 zero-to-sglang 教程与哈佛 CS2680 作业设计，未报告同负载下的性能对照。",
+    "category": "topic",
     "tags": [
       "inference",
-      "systems"
+      "systems",
+      "agent-harness"
     ],
     "lifecycle": "draft",
-    "tier": "peripheral",
+    "tier": "supporting",
     "open_questions": [
-      "固定输入与并发量后，加入连续批处理前后的请求等待时间如何变化？"
+      "固定输入与并发量后，加入连续批处理前后的请求等待时间如何变化？",
+      "固定模型和任务集后，分别改变批处理调度和键值缓存复用策略，峰值显存、排队时间和任务成功率各如何变化？"
     ],
     "visibility": "public",
     "claims": [
@@ -38,12 +40,79 @@
             "locator": "第二部分，迷你引擎，正文第18行"
           }
         ]
+      },
+      {
+        "id": "sglang-learning-path-3",
+        "kind": "fact",
+        "text": "据 Datawhale 2026 年 11 月的课程介绍，哈佛 CS2680 前七周从 Claude Code 的运行方式讲起，重点是智能体设计与评估。",
+        "evidence": [
+          {
+            "source": "s1fbb4f94118d",
+            "locator": "课程大纲与主线，前半程，正文第14行"
+          }
+        ]
+      },
+      {
+        "id": "sglang-learning-path-4",
+        "kind": "fact",
+        "text": "Mads-Opt 作业要求保持任务成功率，尝试减少多余词元，并将简单任务交给费用较低的小模型。",
+        "evidence": [
+          {
+            "source": "s1fbb4f94118d",
+            "locator": "五个贯穿式作业，Mads-Opt，正文第20行"
+          }
+        ]
+      },
+      {
+        "id": "sglang-learning-path-5",
+        "kind": "fact",
+        "text": "Mads-Serve 要求学生将已有智能体接到本地推理服务，调整批处理调度和键值缓存复用，以处理显存和排队问题。",
+        "evidence": [
+          {
+            "source": "s1fbb4f94118d",
+            "locator": "五个贯穿式作业，Mads-Serve，正文第21行"
+          }
+        ]
+      },
+      {
+        "id": "sglang-learning-path-6",
+        "kind": "synthesis",
+        "text": "两套练习可以分层验收。按 zero-to-sglang 的顺序逐项加入缓存、并发服务和连续批处理，再参照 Mads-Serve 接入已有智能体，分别记录显存占用和排队时间。若还要像 Mads-Opt 那样调整模型分流，应另核对任务成功率。",
+        "evidence": [
+          {
+            "source": "s800eb531d82e",
+            "locator": "第二部分，迷你引擎，正文第18行"
+          },
+          {
+            "source": "s1fbb4f94118d",
+            "locator": "五个贯穿式作业，Mads-Serve，正文第21行"
+          },
+          {
+            "source": "s1fbb4f94118d",
+            "locator": "五个贯穿式作业，Mads-Opt，正文第20行"
+          }
+        ]
       }
     ],
-    "links": [],
-    "related": []
+    "links": [
+      {
+        "to": "gezao-project-learning",
+        "type": "related_to",
+        "reason": "Mads-Opt 用任务成功率约束成本优化，为学生项目在可运行演示之外设置验收指标提供了实例。"
+      }
+    ],
+    "related": [
+      "gezao-project-learning"
+    ]
   },
   "sources": [
+    {
+      "id": "s1fbb4f94118d",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247730054&idx=1&sn=1385686aca1672992c1f9ae333c64482",
+      "title": "哈佛最新 AI 课发布：从 Agent 一路学到 GPU！",
+      "publisher": "Datawhale",
+      "published": "2026-11-15"
+    },
     {
       "id": "s800eb531d82e",
       "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247730113&idx=1&sn=33b160c7be59fb96746984b82e9b5edd",

@@ -1,5 +1,5 @@
 {
-  "version": "3.0.29",
+  "version": "3.0.30",
   "page": {
     "slug": "dosa-indexer",
     "title": "DoSA 如何减少稀疏注意力索引器的全头计算？",

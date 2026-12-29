@@ -1,6 +1,6 @@
 {
   "schema": "wiki/index-v3",
-  "version": "3.0.29",
+  "version": "3.0.30",
   "pages": [
     {
       "slug": "check-evaluation",
@@ -415,9 +415,9 @@
       "sources_count": 3,
       "html": "index.html#orca-local-assistant",
       "json": "topics/orca-local-assistant.json",
-      "added": 2,
+      "added": 0,
       "corrected": 0,
-      "revised": 1
+      "revised": 0
     },
     {
       "slug": "qwen-svg-multimodal-demo",
@@ -472,7 +472,7 @@
       "sources_count": 12,
       "html": "index.html#typed-agent-decisions",
       "json": "topics/typed-agent-decisions.json",
-      "added": 3,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -584,7 +584,7 @@
       "sources_count": 18,
       "html": "index.html#agent-knowledge-maintenance",
       "json": "topics/agent-knowledge-maintenance.json",
-      "added": 2,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -1170,7 +1170,7 @@
     {
       "slug": "prompt-example-regression",
       "title": "怎样把提示词示例转成团队技能的回归用例？",
-      "summary": "回归测试可分别改变任务输入和技能措辞。前者检验边界处理，后者逐题核对结果是否稳定。",
+      "summary": "项目里反复出现的错误可作为回归用例。先比较加载和不加载技能时的成功率，再检查同义改写后哪些任务由成功转为失败。",
       "category": "topic",
       "tags": [
         "prompting",
@@ -1179,12 +1179,12 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 4,
+      "sources_count": 5,
       "html": "index.html#prompt-example-regression",
       "json": "topics/prompt-example-regression.json",
-      "added": 0,
+      "added": 2,
       "corrected": 0,
-      "revised": 0
+      "revised": 1
     },
     {
       "slug": "livestream-hat",
@@ -1364,9 +1364,9 @@
       "sources_count": 3,
       "html": "index.html#coding-delivery-time",
       "json": "topics/coding-delivery-time.json",
-      "added": 2,
+      "added": 0,
       "corrected": 0,
-      "revised": 1
+      "revised": 0
     },
     {
       "slug": "vela-behavior-supervision",
@@ -1388,18 +1388,19 @@
     },
     {
       "slug": "gezao-project-learning",
-      "title": "格造社如何安排学生 AI 项目的阶段验收？",
-      "summary": "校企导师共同指导项目，以学期内可运行的演示为阶段目标。",
-      "category": "reference",
+      "title": "学生 AI 项目由谁指导，阶段成果怎样验收？",
+      "summary": "导师来源、交付物和验收指标要分别记录。格造社以可运行演示为阶段目标，哈佛 CS2680 的优化作业还要求保持任务成功率。",
+      "category": "topic",
       "tags": [
-        "sdlc"
+        "sdlc",
+        "evaluation"
       ],
       "lifecycle": "draft",
-      "tier": "peripheral",
-      "sources_count": 1,
+      "tier": "core",
+      "sources_count": 3,
       "html": "index.html#gezao-project-learning",
       "json": "topics/gezao-project-learning.json",
-      "added": 0,
+      "added": 2,
       "corrected": 0,
       "revised": 0
     },
@@ -1524,7 +1525,7 @@
       "sources_count": 1,
       "html": "index.html#xiaomi-robot-shift",
       "json": "topics/xiaomi-robot-shift.json",
-      "added": 2,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -1541,25 +1542,26 @@
       "sources_count": 1,
       "html": "index.html#fde-delivery-reuse",
       "json": "topics/fde-delivery-reuse.json",
-      "added": 2,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
     {
       "slug": "sglang-learning-path",
-      "title": "如何沿一次请求学习 SGLang 推理服务？",
-      "summary": "课程先部署小模型，再从前向计算出发，逐步实现缓存和并发处理。",
-      "category": "reference",
+      "title": "如何通过引擎实现和智能体任务学习推理服务？",
+      "summary": "从前向计算逐步加入缓存与批处理，可以观察引擎如何处理并发。把已有智能体接入自托管服务后，还要检查任务排队和显存占用。",
+      "category": "topic",
       "tags": [
         "inference",
-        "systems"
+        "systems",
+        "agent-harness"
       ],
       "lifecycle": "draft",
-      "tier": "peripheral",
-      "sources_count": 1,
+      "tier": "supporting",
+      "sources_count": 2,
       "html": "index.html#sglang-learning-path",
       "json": "topics/sglang-learning-path.json",
-      "added": 2,
+      "added": 4,
       "corrected": 0,
       "revised": 0
     },
@@ -1578,7 +1580,7 @@
       "sources_count": 1,
       "html": "index.html#fashionmind-memory-writes",
       "json": "topics/fashionmind-memory-writes.json",
-      "added": 2,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -1597,7 +1599,7 @@
       "sources_count": 1,
       "html": "index.html#spatialscout-coverage",
       "json": "topics/spatialscout-coverage.json",
-      "added": 2,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     }

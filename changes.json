@@ -1,5 +1,5 @@
 {
-  "version": "3.0.29",
+  "version": "3.0.30",
   "changes": [
     {
       "version": "1.0.0",
@@ -1768,64 +1768,44 @@
         "orca-local-assistant-4"
       ],
       "promoted": []
+    },
+    {
+      "version": "3.0.30",
+      "date": "2026-12-29",
+      "event": "daily",
+      "sources": [
+        "s1fbb4f94118d",
+        "s03a52da7e753",
+        "s0480e72d7bc6"
+      ],
+      "pages": [
+        "gezao-project-learning",
+        "prompt-example-regression",
+        "sglang-learning-path"
+      ],
+      "created": [],
+      "claims": 8,
+      "claim_ids": [
+        "sglang-learning-path-3",
+        "sglang-learning-path-4",
+        "sglang-learning-path-5",
+        "sglang-learning-path-6",
+        "gezao-project-learning-3",
+        "gezao-project-learning-4",
+        "prompt-example-regression-10",
+        "prompt-example-regression-11"
+      ],
+      "corrected": [],
+      "revised": [
+        "prompt-example-regression-5"
+      ],
+      "promoted": [
+        "sglang-learning-path",
+        "gezao-project-learning"
+      ]
     }
   ],
   "corrections": [
-    {
-      "id": "check-evaluation",
-      "date": "2026-12-29",
-      "reason": "随增量证据重新编译scope"
-    },
-    {
-      "id": "agent-knowledge-maintenance",
-      "date": "2026-12-29",
-      "reason": "随增量证据重新编译scope"
-    },
-    {
-      "id": "check-evaluation",
-      "date": "2026-12-29",
-      "reason": "随增量证据重新编译scope"
-    },
-    {
-      "id": "verify-outcome",
-      "date": "2026-12-29",
-      "reason": "随增量证据重新编译scope"
-    },
-    {
-      "id": "agent-task-isolation",
-      "date": "2026-12-29",
-      "reason": "随增量证据重新编译scope"
-    },
-    {
-      "id": "qwen-code-event-runtime",
-      "date": "2026-12-29",
-      "reason": "获得多来源佐证，由单篇参考提升为综合页"
-    },
-    {
-      "id": "qwen-code-event-runtime",
-      "date": "2026-12-29",
-      "reason": "主题升级后更新标题"
-    },
-    {
-      "id": "qwen-code-event-runtime",
-      "date": "2026-12-29",
-      "reason": "随增量证据重新编译summary"
-    },
-    {
-      "id": "qwen-code-event-runtime",
-      "date": "2026-12-29",
-      "reason": "随增量证据重新编译scope"
-    },
-    {
-      "id": "auditagent-process-credit",
-      "date": "2026-12-29",
-      "reason": "获得多来源佐证，由单篇参考提升为综合页"
-    },
-    {
-      "id": "auditagent-process-credit",
-      "date": "2026-12-29",
-      "reason": "主题升级后更新标题"
-    },
     {
       "id": "auditagent-process-credit",
       "date": "2026-12-29",
@@ -2168,6 +2148,61 @@
     },
     {
       "id": "orca-local-assistant",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "sglang-learning-path",
+      "date": "2026-12-29",
+      "reason": "获得多来源佐证，由单篇参考提升为综合页"
+    },
+    {
+      "id": "sglang-learning-path",
+      "date": "2026-12-29",
+      "reason": "主题升级后更新标题"
+    },
+    {
+      "id": "sglang-learning-path",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译summary"
+    },
+    {
+      "id": "sglang-learning-path",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "gezao-project-learning",
+      "date": "2026-12-29",
+      "reason": "获得多来源佐证，由单篇参考提升为综合页"
+    },
+    {
+      "id": "gezao-project-learning",
+      "date": "2026-12-29",
+      "reason": "主题升级后更新标题"
+    },
+    {
+      "id": "gezao-project-learning",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译summary"
+    },
+    {
+      "id": "gezao-project-learning",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "prompt-example-regression-5",
+      "date": "2026-12-29",
+      "reason": "访谈补充了规则候选的来源和无规则对照，便于区分技能本身的增益与措辞改变后的稳定性。"
+    },
+    {
+      "id": "prompt-example-regression",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译summary"
+    },
+    {
+      "id": "prompt-example-regression",
       "date": "2026-12-29",
       "reason": "随增量证据重新编译scope"
     }

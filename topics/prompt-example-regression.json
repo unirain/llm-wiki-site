@@ -1,10 +1,10 @@
 {
-  "version": "3.0.29",
+  "version": "3.0.30",
   "page": {
     "slug": "prompt-example-regression",
     "title": "怎样把提示词示例转成团队技能的回归用例？",
-    "summary": "回归测试可分别改变任务输入和技能措辞。前者检验边界处理，后者逐题核对结果是否稳定。",
-    "scope": "涵盖 2026 年 10 月阿里 CODA 对协同训练技能的评测及 11 月腾讯的提示建议与 WorkBuddy 策划模板。团队模板没有报告 CODA 测试结果。补充阿里技术 2026 年 10 月综述中的 SkillOpt。",
+    "summary": "项目里反复出现的错误可作为回归用例。先比较加载和不加载技能时的成功率，再检查同义改写后哪些任务由成功转为失败。",
+    "scope": "涵盖 2026 年 10 月阿里 CODA 对协同训练技能的评测及 11 月腾讯的提示建议与 WorkBuddy 策划模板。团队模板没有报告 CODA 测试结果。补充阿里技术 2026 年 10 月综述中的 SkillOpt。另含 Datawhale 于 2026 年 11 月转述的 Claude Code 访谈建议，未提供插件对照成绩。",
     "category": "topic",
     "tags": [
       "prompting",
@@ -14,9 +14,9 @@
     "lifecycle": "draft",
     "tier": "core",
     "open_questions": [
+      "固定模型和任务集，针对重复错误补入最小规则后，复发率和原本成功任务的失败率各变化多少？",
       "通过验证集筛选的技能版本，在留出任务上有多少原本成功的用例转为失败？",
-      "固定输入与模型，对同一技能做多次同义改写后，原本成功的任务中有多少转为失败？",
-      "固定规则和模型，在未见过的冲突用例上，加入边界示例后擅选口径的比例如何变化？"
+      "固定输入与模型，对同一技能做多次同义改写后，原本成功的任务中有多少转为失败？"
     ],
     "visibility": "public",
     "claims": [
@@ -67,19 +67,19 @@
       {
         "id": "prompt-example-regression-5",
         "kind": "synthesis",
-        "text": "技能回归可固定技能，改变输入以覆盖缺件和口径冲突，再固定任务，按 CODA 逐题比较改写前后的成败。对 SkillOpt 这类按验证集提分选出的版本，可另用留出任务统计成功率及由成功转为失败的题数，因为两次失败也会计入一致率。",
+        "text": "把项目中反复出现的错误编成回归用例，补入缺件和口径冲突等边界输入。固定模型和任务，先比较加载技能与不加载时的成功率，再按 CODA 逐题检查同义改写前后的成败。两次都失败也算一致，因此对 SkillOpt 这类按验证分数筛选的版本，还应在留出任务上单列由成功转为失败的题数。",
         "evidence": [
           {
-            "source": "s830b2d087279",
-            "locator": "第九节第二小节，示例多样性，正文第137行"
+            "source": "s03a52da7e753",
+            "locator": "零规则起步，复发再补，追加条件，正文第14行"
+          },
+          {
+            "source": "s03a52da7e753",
+            "locator": "零规则起步，复发再补，技能评估插件，正文第15行"
           },
           {
             "source": "s4ad946776bad",
             "locator": "初版试用，写入前验证，正文第46行"
-          },
-          {
-            "source": "s4ad946776bad",
-            "locator": "迭代效果，模型评估进度，正文第73行"
           },
           {
             "source": "sc53cf70b61a9",
@@ -134,6 +134,28 @@
             "locator": "第五节，SkillOpt 候选筛选，正文第73行"
           }
         ]
+      },
+      {
+        "id": "prompt-example-regression-10",
+        "kind": "fact",
+        "text": "据 Datawhale 2026 年 11 月转述，Thariq Shihipar 建议等同一项目反复出现同类错误后，再为它补一条尽可能简短的规则。",
+        "evidence": [
+          {
+            "source": "s03a52da7e753",
+            "locator": "零规则起步，复发再补，追加条件，正文第14行"
+          }
+        ]
+      },
+      {
+        "id": "prompt-example-regression-11",
+        "kind": "fact",
+        "text": "访谈介绍的技能评估插件比较模型加载指定规则或技能包与不加载时的表现，用于判断是否值得保留。",
+        "evidence": [
+          {
+            "source": "s03a52da7e753",
+            "locator": "零规则起步，复发再补，技能评估插件，正文第15行"
+          }
+        ]
       }
     ],
     "links": [
@@ -154,6 +176,13 @@
     ]
   },
   "sources": [
+    {
+      "id": "s03a52da7e753",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247730045&idx=1&sn=2580121ff467f292a96a18d7ea42b245",
+      "title": "重磅！Claude Code的Harness实战教程来了！",
+      "publisher": "Datawhale",
+      "published": "2026-11-13"
+    },
     {
       "id": "s4ad946776bad",
       "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649808051&idx=1&sn=aae2ab11cae15d4014bf7af0bb0cb118",
