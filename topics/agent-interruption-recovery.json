@@ -1,5 +1,5 @@
 {
-  "version": "3.0.21",
+  "version": "3.0.22",
   "page": {
     "slug": "agent-interruption-recovery",
     "title": "智能体暂停或中断后，如何恢复执行并核对外部结果？",
@@ -223,13 +223,19 @@
         "to": "cubesandbox-snapshot-storage",
         "type": "related_to",
         "reason": "沙箱文件恢复后，仍需核对任务检查点与外部操作结果，才能决定从哪里续跑。"
+      },
+      {
+        "to": "qwen-code-event-runtime",
+        "type": "related_to",
+        "reason": "后台结果可能在中断后到达，恢复流程需要核对哪些操作已执行，避免把任务启动当成操作完成。"
       }
     ],
     "related": [
       "verify-outcome",
       "redtech-storage-gateway-routing",
       "live-compact",
-      "cubesandbox-snapshot-storage"
+      "cubesandbox-snapshot-storage",
+      "qwen-code-event-runtime"
     ]
   },
   "sources": [

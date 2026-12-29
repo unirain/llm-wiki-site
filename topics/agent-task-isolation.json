@@ -1,10 +1,10 @@
 {
-  "version": "3.0.21",
+  "version": "3.0.22",
   "page": {
     "slug": "agent-task-isolation",
     "title": "何时拆分智能体任务，怎样限制子任务的上下文与权限？",
     "summary": "拆分任务时同时划定上下文和权限。交接时区分能读到的讨论、可发送的提醒和已获委托的操作，并在业务系统核验执行条件。",
-    "scope": "涵盖多智能体分工、只读评审、前端交付、中间件巡检、DeepSeek Harness、文件整理、迁移和无人值守委托。2026 年秋季案例涉及需求管理、腾讯个人智能体与 LoopForge、天猫、支付宝、小红书数据库助理、Octop 和 Datawhale 教学示例。另含马来西亚黑客松作品及阿里巴巴公布的 Siri 外发授权设计。",
+    "scope": "涵盖多智能体分工、只读评审、前端交付、中间件巡检、DeepSeek Harness、文件整理、迁移和无人值守委托。2026 年秋季案例涉及需求管理、腾讯个人智能体与 LoopForge、天猫、支付宝、小红书数据库助理、Octop 和 Datawhale 教学示例。另含马来西亚黑客松作品及阿里巴巴公布的 Siri 外发授权设计。补充 Antigravity Swarm 和腾讯 Siboot。",
     "category": "topic",
     "tags": [
       "agent-harness",
@@ -14,9 +14,9 @@
     "lifecycle": "draft",
     "tier": "core",
     "open_questions": [
+      "多个话题并行时，按话题隔离和按序号增量读取分别会漏掉哪些跨话题依赖？",
       "在节点迁移中，按依赖划分并行任务后，计入交接、脚本检查和返工的总耗时如何变化？",
-      "在相同交接记录上，补查最新排期后，误催办率和漏提醒率各是多少？",
-      "撤回同意后重试相同的外发任务，哪些请求会再次进入确认流程？"
+      "在相同交接记录上，补查最新排期后，误催办率和漏提醒率各是多少？"
     ],
     "visibility": "public",
     "claims": [
@@ -598,6 +598,65 @@
             "locator": "第02节，学生经营项目 Lembur，正文第21行"
           }
         ]
+      },
+      {
+        "id": "agent-task-isolation-46",
+        "kind": "fact",
+        "text": "Datawhale 在 2026 年 12 月介绍，Antigravity Swarm 的成员在同一实时看板上协调规划、编码和测试。",
+        "evidence": [
+          {
+            "source": "s61686fb74cd4",
+            "locator": "开篇，十一月公告回顾"
+          }
+        ]
+      },
+      {
+        "id": "agent-task-isolation-47",
+        "kind": "fact",
+        "text": "据作者对桌面版 2.35.2 和命令行版 1.5.6 的静态分析，看板增量读取以各成员上次读到的序号为界。",
+        "evidence": [
+          {
+            "source": "s61686fb74cd4",
+            "locator": "通信层，看板缓存与消息序号段"
+          }
+        ]
+      },
+      {
+        "id": "agent-task-isolation-48",
+        "kind": "fact",
+        "text": "腾讯 Siboot 团队在 2026 年 11 月介绍，群内集中保存对话、智能体操作、产出文件和运行任务。",
+        "evidence": [
+          {
+            "source": "s7bc1ece3d107",
+            "locator": "第四节，群内共享空间段"
+          }
+        ]
+      },
+      {
+        "id": "agent-task-isolation-49",
+        "kind": "fact",
+        "text": "在团队的示例中，故障复盘与告警策略、季度规划分成不同话题，负责复盘的智能体只读取复盘讨论。",
+        "evidence": [
+          {
+            "source": "s7bc1ece3d107",
+            "locator": "第四节，多话题并行的故障复盘例"
+          }
+        ]
+      },
+      {
+        "id": "agent-task-isolation-50",
+        "kind": "synthesis",
+        "text": "可以从两个维度限制共享记录进入上下文的范围。Siboot 的复盘示例按话题选取相关讨论，Swarm 的看板按成员已读序号选取新增消息。只记录读取进度仍无法判断消息是否与当前任务有关。",
+        "evidence": [
+          {
+            "source": "s61686fb74cd4",
+            "locator": "通信层，看板缓存与消息序号段"
+          },
+          {
+            "source": "s7bc1ece3d107",
+            "locator": "第四节，多话题并行的故障复盘例"
+          }
+        ]
       }
     ],
     "links": [
@@ -676,6 +735,13 @@
       "published": "2026-12-09"
     },
     {
+      "id": "s61686fb74cd4",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247731028&idx=1&sn=aa9d50f99d2edbb8cb74f74db4bf4f49",
+      "title": "Google悄悄大改了多智能体架构！",
+      "publisher": "Datawhale",
+      "published": "2026-12-02"
+    },
+    {
       "id": "s6518f3618891",
       "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649808250&idx=1&sn=d12cf910f8328e1078a6cd194e540bcb",
       "title": "我并网了，我变强了？",
@@ -688,6 +754,13 @@
       "title": "数字员工：有关AI Native新流水线的思考",
       "publisher": "大淘宝技术",
       "published": "2026-11-09"
+    },
+    {
+      "id": "s7bc1ece3d107",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649808052&idx=1&sn=b3d44a9aff307ff725a3300d14efe314",
+      "title": "多Agent协作的下一场竞争，不在模型，而在上下文",
+      "publisher": "腾讯技术工程",
+      "published": "2026-11-06"
     },
     {
       "id": "s816026342238",

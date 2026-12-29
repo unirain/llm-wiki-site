@@ -1,5 +1,5 @@
 {
-  "version": "3.0.21",
+  "version": "3.0.22",
   "changes": [
     {
       "version": "1.0.0",
@@ -1217,44 +1217,83 @@
         "redtech-storage-gateway-routing-5"
       ],
       "promoted": []
+    },
+    {
+      "version": "3.0.22",
+      "date": "2026-12-29",
+      "event": "daily",
+      "sources": [
+        "s38847777babb",
+        "s00300a1137bf",
+        "s124b795a96e1",
+        "sd36701628370",
+        "s61686fb74cd4",
+        "s7bc1ece3d107",
+        "s35f436d927fc",
+        "s55782a0fb566",
+        "s2990eeb12043",
+        "scc546e8a29a7",
+        "sa007e69d31f9"
+      ],
+      "pages": [
+        "agent-task-isolation",
+        "check-evaluation",
+        "hint-tuning-prefix",
+        "qwen-code-event-runtime",
+        "storefront-weight-search",
+        "taomate-streaming-latency",
+        "verify-outcome",
+        "wmt-document-translation"
+      ],
+      "created": [
+        "wmt-document-translation",
+        "taomate-streaming-latency",
+        "hint-tuning-prefix",
+        "storefront-weight-search"
+      ],
+      "claims": 32,
+      "claim_ids": [
+        "check-evaluation-61",
+        "check-evaluation-62",
+        "check-evaluation-63",
+        "check-evaluation-64",
+        "check-evaluation-65",
+        "verify-outcome-42",
+        "verify-outcome-43",
+        "verify-outcome-44",
+        "verify-outcome-45",
+        "agent-task-isolation-46",
+        "agent-task-isolation-47",
+        "agent-task-isolation-48",
+        "agent-task-isolation-49",
+        "agent-task-isolation-50",
+        "qwen-code-event-runtime-3",
+        "qwen-code-event-runtime-4",
+        "qwen-code-event-runtime-5",
+        "wmt-document-translation-1",
+        "wmt-document-translation-2",
+        "wmt-document-translation-3",
+        "taomate-streaming-latency-1",
+        "taomate-streaming-latency-2",
+        "taomate-streaming-latency-3",
+        "hint-tuning-prefix-1",
+        "hint-tuning-prefix-2",
+        "hint-tuning-prefix-3",
+        "hint-tuning-prefix-4",
+        "storefront-weight-search-1",
+        "storefront-weight-search-2",
+        "storefront-weight-search-3",
+        "storefront-weight-search-4",
+        "storefront-weight-search-5"
+      ],
+      "corrected": [],
+      "revised": [],
+      "promoted": [
+        "qwen-code-event-runtime"
+      ]
     }
   ],
   "corrections": [
-    {
-      "id": "shadow-validation-3",
-      "date": "2026-12-28",
-      "reason": "补入淘特在线权益案例中两种对照各自回答的问题，保留既有影子验证的适用条件。"
-    },
-    {
-      "id": "shadow-validation",
-      "date": "2026-12-28",
-      "reason": "随增量证据重新编译summary"
-    },
-    {
-      "id": "shadow-validation",
-      "date": "2026-12-28",
-      "reason": "随增量证据重新编译scope"
-    },
-    {
-      "id": "agent-task-isolation-5",
-      "date": "2026-12-28",
-      "reason": "将无人值守业务系统的环境隔离纳入既有委托权限判断。"
-    },
-    {
-      "id": "agent-task-isolation",
-      "date": "2026-12-28",
-      "reason": "随增量证据重新编译scope"
-    },
-    {
-      "id": "agent-knowledge-maintenance",
-      "date": "2026-12-28",
-      "reason": "随增量证据重新编译scope"
-    },
-    {
-      "id": "check-evaluation-1",
-      "date": "2026-12-28",
-      "reason": "补充经营取数案例中的独立答案来源与结构不合规输出的计分边界。"
-    },
     {
       "id": "check-evaluation",
       "date": "2026-12-28",
@@ -1617,6 +1656,41 @@
     },
     {
       "id": "agent-knowledge-maintenance",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "check-evaluation",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "verify-outcome",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "agent-task-isolation",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "qwen-code-event-runtime",
+      "date": "2026-12-29",
+      "reason": "获得多来源佐证，由单篇参考提升为综合页"
+    },
+    {
+      "id": "qwen-code-event-runtime",
+      "date": "2026-12-29",
+      "reason": "主题升级后更新标题"
+    },
+    {
+      "id": "qwen-code-event-runtime",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译summary"
+    },
+    {
+      "id": "qwen-code-event-runtime",
       "date": "2026-12-29",
       "reason": "随增量证据重新编译scope"
     }

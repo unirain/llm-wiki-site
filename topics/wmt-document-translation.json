@@ -1,0 +1,67 @@
+{
+  "version": "3.0.22",
+  "page": {
+    "slug": "wmt-document-translation",
+    "title": "WMT26 文档翻译怎样兼顾指令遵循与译文质量？",
+    "summary": "阿里 MaaS 与 Qwen 团队分别尝试训练翻译模型和组合多个候选。前者跟踪两项平均分，后者根据候选能否满足约束决定是否改写。",
+    "scope": "限于 2026 年 10 月团队披露的 Lumen 累积消融和 Wayfinder 文档处理流程。消融均分与赛事分语向评分口径不同。",
+    "category": "reference",
+    "tags": [
+      "training",
+      "evaluation",
+      "agent-harness"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "固定候选集时，相比直接采用排名第一的译文，受约束改写减少了多少格式错误，又引入多少语义错误？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "wmt-document-translation-1",
+        "kind": "fact",
+        "text": "团队报告，14B Lumen 在 Online M²PO 之后加入在线策略蒸馏，指令遵循均分由 4.13 升至 4.38，翻译质量均分由 4.55 升至 4.67。",
+        "evidence": [
+          {
+            "source": "s55782a0fb566",
+            "locator": "OPD 小节，14B 学生模型累积消融"
+          }
+        ]
+      },
+      {
+        "id": "wmt-document-translation-2",
+        "kind": "fact",
+        "text": "Wayfinder 遇到合格的候选译文就直接采用。若多份候选互有优势且改进目标明确，则选一份作底稿，在约束下修改。",
+        "evidence": [
+          {
+            "source": "s55782a0fb566",
+            "locator": "Wayfinder 任务挑战，文档级决策段"
+          }
+        ]
+      },
+      {
+        "id": "wmt-document-translation-3",
+        "kind": "fact",
+        "text": "据参赛团队对 WMT26 评测的报告，Wayfinder 在 23 个翻译方向中有 17 个进入第一梯队。",
+        "evidence": [
+          {
+            "source": "s55782a0fb566",
+            "locator": "Wayfinder 结果段，分语向统计"
+          }
+        ]
+      }
+    ],
+    "links": [],
+    "related": []
+  },
+  "sources": [
+    {
+      "id": "s55782a0fb566",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247512313&idx=1&sn=d8564332f58af0201a766cc017da8529",
+      "title": "从模型优化到智能体协同：阿里 MaaS 团队的 WMT26 技术实践",
+      "publisher": "阿里技术",
+      "published": "2026-10-30"
+    }
+  ]
+}

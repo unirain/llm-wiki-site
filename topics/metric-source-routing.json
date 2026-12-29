@@ -1,5 +1,5 @@
 {
-  "version": "3.0.21",
+  "version": "3.0.22",
   "page": {
     "slug": "metric-source-routing",
     "title": "同一指标何时可以走多条取数路径？",

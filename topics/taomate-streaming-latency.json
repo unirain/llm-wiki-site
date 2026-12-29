@@ -1,0 +1,66 @@
+{
+  "version": "3.0.22",
+  "page": {
+    "slug": "taomate-streaming-latency",
+    "title": "TaoMate-H3 的首段生成计时到哪一步？",
+    "summary": "淘天直播 AIGC 团队逐段生成音视频。首段潜变量就绪后可开始解码，测量首段等待时间时要区分这个时点与用户看到首帧的时点。",
+    "scope": "限于 2026 年 10 月团队对原版 MiniMax H3 和 TaoMate-H3 的十秒样例测试，未报告从请求到播放的端到端耗时。",
+    "category": "reference",
+    "tags": [
+      "inference",
+      "architecture"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "相同硬件与分辨率下，加入解码、传输和播放器缓冲后，首帧可见的时间缩短了多少？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "taomate-streaming-latency-1",
+        "kind": "fact",
+        "text": "TaoMate-H3 将段落切成小片段，每片用三步联合去噪生成音视频，并更新历史键值缓存。",
+        "evidence": [
+          {
+            "source": "s2990eeb12043",
+            "locator": "联合流式生成，小片段处理段"
+          }
+        ]
+      },
+      {
+        "id": "taomate-streaming-latency-2",
+        "kind": "fact",
+        "text": "团队在同一台配备八张 96 GB H20 的机器上比较原版 MiniMax H3 和 TaoMate-H3，均生成 480 × 864 的十秒视频。",
+        "evidence": [
+          {
+            "source": "s2990eeb12043",
+            "locator": "性能表现，硬件与输出规格段"
+          }
+        ]
+      },
+      {
+        "id": "taomate-streaming-latency-3",
+        "kind": "fact",
+        "text": "相对原版，TaoMate-H3 将首段可交给 VAE 解码的等待时间从 170.052 秒缩短至 6.148 秒，团队报告该环节加速 27.66 倍。",
+        "evidence": [
+          {
+            "source": "s2990eeb12043",
+            "locator": "性能表现，首段潜变量计时段"
+          }
+        ]
+      }
+    ],
+    "links": [],
+    "related": []
+  },
+  "sources": [
+    {
+      "id": "s2990eeb12043",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzAxNDEwNjk5OQ==&mid=2650546392&idx=1&sn=0ff5f3328fdd7643f56dfeb03f2774bb",
+      "title": "淘宝TaoMate-H3开源：三步生成「分钟级」音视频连续创作",
+      "publisher": "大淘宝技术",
+      "published": "2026-10-14"
+    }
+  ]
+}

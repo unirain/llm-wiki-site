@@ -1,0 +1,78 @@
+{
+  "version": "3.0.22",
+  "page": {
+    "slug": "hint-tuning-prefix",
+    "title": "Hint Tuning 怎样确定数学题需要保留多少推理步骤？",
+    "summary": "小红书 RAI Studio 用指令模型逐步试读推理片段，记录首次答对的位置，再用不同长度的样本训练推理模型。",
+    "scope": "限于 2026 年 10 月报告的数学题训练与五个数学基准，7B 方法对照和单模型单基准结果分开解读。",
+    "category": "reference",
+    "tags": [
+      "reasoning",
+      "training",
+      "benchmarks"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "固定题目和推理轨迹，重复探测时首次答对的片段位置变化多大？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "hint-tuning-prefix-1",
+        "kind": "fact",
+        "text": "研究团队先让指令模型只看题目，再逐段增加推理前缀。由模型对照标准答案判分，首次答对时所用的片段数作为该题的最小有效提示长度。",
+        "evidence": [
+          {
+            "source": "scc546e8a29a7",
+            "locator": "第 2.2 节，第三步探测"
+          }
+        ]
+      },
+      {
+        "id": "hint-tuning-prefix-2",
+        "kind": "fact",
+        "text": "在文中列出的 7B 模型对照中，团队报告 Hint Tuning 在五个数学基准上平均准确率与原模型相当，平均输出最短。",
+        "evidence": [
+          {
+            "source": "scc546e8a29a7",
+            "locator": "第 3.3 节，7B 模型五个数学基准对比"
+          }
+        ]
+      },
+      {
+        "id": "hint-tuning-prefix-3",
+        "kind": "fact",
+        "text": "单看 R1-Distill-32B 在 MATH500 上的结果，团队报告训练后输出 token 数减少 47%，准确率提高 1.1 个百分点。",
+        "evidence": [
+          {
+            "source": "scc546e8a29a7",
+            "locator": "第 3.2 节，分基准结果"
+          }
+        ]
+      },
+      {
+        "id": "hint-tuning-prefix-4",
+        "kind": "fact",
+        "text": "团队报告，用 1000 条样本进行一次监督微调后，数学基准上的推理 token 数平均减少 31.5%，准确率大致持平。该数值是总体结果。",
+        "evidence": [
+          {
+            "source": "scc546e8a29a7",
+            "locator": "导读，训练数据与数学基准总体结果"
+          }
+        ]
+      }
+    ],
+    "links": [],
+    "related": []
+  },
+  "sources": [
+    {
+      "id": "scc546e8a29a7",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4OTc2MzczNg==&mid=2247496829&idx=1&sn=7f270d1782d622da489efed974b2550b",
+      "title": "小红书 NeurIPS 2026｜用推理模型自己的思维链作 hint，1000 条数据教会模型“少想”",
+      "publisher": "小红书技术REDtech",
+      "published": "2026-10-22"
+    }
+  ]
+}

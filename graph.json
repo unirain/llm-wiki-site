@@ -1,5 +1,5 @@
 {
-  "version": "3.0.21",
+  "version": "3.0.22",
   "nodes": [
     {
       "id": "check-evaluation",
@@ -619,9 +619,9 @@
     },
     {
       "id": "qwen-code-event-runtime",
-      "title": "Qwen Code 1.0 预览版怎样把事件交给任务？",
-      "category": "reference",
-      "tier": "peripheral",
+      "title": "智能体如何把用户消息与后台工具结果交给对应任务？",
+      "category": "topic",
+      "tier": "supporting",
       "lifecycle": "draft",
       "tags": [
         "agent-harness",
@@ -661,6 +661,52 @@
         "migration",
         "systems",
         "reliability"
+      ]
+    },
+    {
+      "id": "wmt-document-translation",
+      "title": "WMT26 文档翻译怎样兼顾指令遵循与译文质量？",
+      "category": "reference",
+      "tier": "peripheral",
+      "lifecycle": "draft",
+      "tags": [
+        "training",
+        "evaluation",
+        "agent-harness"
+      ]
+    },
+    {
+      "id": "taomate-streaming-latency",
+      "title": "TaoMate-H3 的首段生成计时到哪一步？",
+      "category": "reference",
+      "tier": "peripheral",
+      "lifecycle": "draft",
+      "tags": [
+        "inference",
+        "architecture"
+      ]
+    },
+    {
+      "id": "hint-tuning-prefix",
+      "title": "Hint Tuning 怎样确定数学题需要保留多少推理步骤？",
+      "category": "reference",
+      "tier": "peripheral",
+      "lifecycle": "draft",
+      "tags": [
+        "reasoning",
+        "training",
+        "benchmarks"
+      ]
+    },
+    {
+      "id": "storefront-weight-search",
+      "title": "淘宝闪购如何检验选品权重搜索中的反馈更新？",
+      "category": "reference",
+      "tier": "peripheral",
+      "lifecycle": "draft",
+      "tags": [
+        "evaluation",
+        "benchmarks"
       ]
     }
   ],
@@ -706,6 +752,12 @@
       "to": "polygen-mesh-topology-release",
       "type": "related_to",
       "reason": "用发布样例评价生成质量时，需先确定面片统计能回答哪些问题，并留出独立样本。"
+    },
+    {
+      "from": "check-evaluation",
+      "to": "storefront-weight-search",
+      "type": "related_to",
+      "reason": "检查选品收益时需要核对评估集与输入条件，历史架构记录与配对对照能支持的结论不同。"
     },
     {
       "from": "isolate-gain",
@@ -894,6 +946,12 @@
       "reason": "沙箱文件恢复后，仍需核对任务检查点与外部操作结果，才能决定从哪里续跑。"
     },
     {
+      "from": "agent-interruption-recovery",
+      "to": "qwen-code-event-runtime",
+      "type": "related_to",
+      "reason": "后台结果可能在中断后到达，恢复流程需要核对哪些操作已执行，避免把任务启动当成操作完成。"
+    },
+    {
       "from": "orca-local-assistant",
       "to": "agent-knowledge-maintenance",
       "type": "related_to",
@@ -984,10 +1042,22 @@
       "reason": "在 ROS 读取路径中，RedDB 提供对象的逻辑分块布局与标识，RedStore 通过这些元数据继续定位分片。"
     },
     {
+      "from": "qwen-code-event-runtime",
+      "to": "agent-interruption-recovery",
+      "type": "related_to",
+      "reason": "后台结果可能在中断后到达，恢复流程需要核对哪些操作已执行，避免把任务启动当成操作完成。"
+    },
+    {
       "from": "cubesandbox-snapshot-storage",
       "to": "agent-interruption-recovery",
       "type": "related_to",
       "reason": "沙箱文件恢复后，仍需核对任务检查点与外部操作结果，才能决定从哪里续跑。"
+    },
+    {
+      "from": "storefront-weight-search",
+      "to": "check-evaluation",
+      "type": "related_to",
+      "reason": "检查选品收益时需要核对评估集与输入条件，历史架构记录与配对对照能支持的结论不同。"
     }
   ]
 }

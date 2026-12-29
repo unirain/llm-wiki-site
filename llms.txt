@@ -28,6 +28,7 @@
 - [统一网关怎样处理存储位置与访问边界](https://unirain.github.io/llm-wiki-site/topics/redtech-storage-gateway-routing.json) (topic, core) [architecture, systems, migration]: 小红书存储与数据库团队在 RedBaaS 中用统一后端入口连接底座，在多云存储网关中用融合访问衔接新旧存储。访问范围和回源条件随服务而定。
 - [三维网格生成如何区分顶点位置、拓扑连接与面片统计？](https://unirain.github.io/llm-wiki-site/topics/polygen-mesh-topology-release.json) (topic, supporting) [evaluation, tooling]: TaoFlowForge 分阶段生成顶点和连接关系。PolyGen 的发布样例统计四边面比例，评价几何保真度还需另测位置误差。
 - [RedStore 如何定位对象分片并安排 SSD 写入？](https://unirain.github.io/llm-wiki-site/topics/redstore-ssd-data-placement.json) (topic, supporting) [systems, architecture, evaluation]: 小红书将对象元数据、分片放置和节点内索引分层，用于逐级定位数据。团队在共用的 SSD 数据面另用剩余寿命分组控制稳态写放大。
+- [智能体如何把用户消息与后台工具结果交给对应任务？](https://unirain.github.io/llm-wiki-site/topics/qwen-code-event-runtime.json) (topic, supporting) [agent-harness, architecture]: 接收事件时先识别所属任务。对异步工具，分别记录任务启动和结果返回，核对后续处理收到的事件。
 - [沙箱恢复时，文件可访问和应用就绪如何区分？](https://unirain.github.io/llm-wiki-site/topics/cubesandbox-snapshot-storage.json) (topic, core) [systems, agent-harness]: 先明确快照保留哪些状态，再分别计量文件可访问和应用就绪。文件系统快照可用于冷启动，运行时状态需另查。
 
 ## Single-Source References
@@ -67,6 +68,9 @@
 - [MNN-Pocket-0.3B 如何衡量端侧部署开销与模型能力？](https://unirain.github.io/llm-wiki-site/topics/mnn-pocket-mobile-budget.json) (reference) [inference, systems, benchmarks]: 淘宝 MNN 团队分别报告部署文件体积、设备运行内存增量和任务评测均分。
 - [DeCoRL 怎样检查多图合成是否保留了每个目标？](https://unirain.github.io/llm-wiki-site/topics/decorl-multi-image-consistency.json) (reference) [training, evaluation, benchmarks]: 小红书智创 AIGC 团队按参考目标分别评价合成一致性，并将缺失目标计入惩罚。
 - [GlyphAnchor 如何在生成图像时约束字形与文字位置？](https://unirain.github.io/llm-wiki-site/topics/glyphanchor-visual-text-layout.json) (reference) [architecture, training, benchmarks]: GlyphAnchor 按目标文本框为字形图块分配位置，并在富文本任务中分别评估词级准确性和短语命中。
-- [Qwen Code 1.0 预览版怎样把事件交给任务？](https://unirain.github.io/llm-wiki-site/topics/qwen-code-event-runtime.json) (reference) [agent-harness, architecture]: 千问团队的发布说明描述了一个可嵌入产品的智能体运行基础，用户请求、工具结果和系统反馈都可进入对应任务。
 - [SparseGear 怎样分流特征以减少稀疏词表显存占用？](https://unirain.github.io/llm-wiki-site/topics/sparsegear-pooling.json) (reference) [systems, training, architecture]: 小红书把可提前汇聚且未成为瓶颈的特征交给主机处理，仅将汇聚结果传给 GPU，并在吞吐不变时比较词表显存。
 - [RedDTS 如何识别跨区同步回环？](https://unirain.github.io/llm-wiki-site/topics/reddts-loop-prevention.json) (reference) [migration, systems, reliability]: 数据逐跳记录途经的逻辑分区。下一目标已在路径中时，RedDTS 丢弃该条回流数据。
+- [WMT26 文档翻译怎样兼顾指令遵循与译文质量？](https://unirain.github.io/llm-wiki-site/topics/wmt-document-translation.json) (reference) [training, evaluation, agent-harness]: 阿里 MaaS 与 Qwen 团队分别尝试训练翻译模型和组合多个候选。前者跟踪两项平均分，后者根据候选能否满足约束决定是否改写。
+- [TaoMate-H3 的首段生成计时到哪一步？](https://unirain.github.io/llm-wiki-site/topics/taomate-streaming-latency.json) (reference) [inference, architecture]: 淘天直播 AIGC 团队逐段生成音视频。首段潜变量就绪后可开始解码，测量首段等待时间时要区分这个时点与用户看到首帧的时点。
+- [Hint Tuning 怎样确定数学题需要保留多少推理步骤？](https://unirain.github.io/llm-wiki-site/topics/hint-tuning-prefix.json) (reference) [reasoning, training, benchmarks]: 小红书 RAI Studio 用指令模型逐步试读推理片段，记录首次答对的位置，再用不同长度的样本训练推理模型。
+- [淘宝闪购如何检验选品权重搜索中的反馈更新？](https://unirain.github.io/llm-wiki-site/topics/storefront-weight-search.json) (reference) [evaluation, benchmarks]: 淘宝闪购店装实验让两组从相同候选出发，比较随机采样和利用评分更新采样分布的策略。留出评分只反映该次离线条件下的选品表现。

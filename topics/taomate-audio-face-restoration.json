@@ -1,5 +1,5 @@
 {
-  "version": "3.0.21",
+  "version": "3.0.22",
   "page": {
     "slug": "taomate-audio-face-restoration",
     "title": "TaoMate-FVSR 怎样把人脸修复和重配音放入同一次推理？",

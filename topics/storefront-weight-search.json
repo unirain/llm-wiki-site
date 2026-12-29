@@ -1,0 +1,96 @@
+{
+  "version": "3.0.22",
+  "page": {
+    "slug": "storefront-weight-search",
+    "title": "淘宝闪购如何检验选品权重搜索中的反馈更新？",
+    "summary": "淘宝闪购店装实验让两组从相同候选出发，比较随机采样和利用评分更新采样分布的策略。留出评分只反映该次离线条件下的选品表现。",
+    "scope": "限于 2026 年 10 月店装选品报告，区分历史架构记录和固定评估器下的优化器对照。未以预测评分推断线上交易增益。",
+    "category": "reference",
+    "tags": [
+      "evaluation",
+      "benchmarks"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "补齐同日期店铺历史并换成真实挂品后，按相同种子配对的留出评分差是否仍为正？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "storefront-weight-search-1",
+        "kind": "fact",
+        "text": "团队未完整记录各历史测点的评估集口径，因此不据此估算更换模型架构的净收益。",
+        "evidence": [
+          {
+            "source": "sa007e69d31f9",
+            "locator": "第 3.3.3 节，图 3-4 说明"
+          }
+        ]
+      },
+      {
+        "id": "storefront-weight-search-2",
+        "kind": "fact",
+        "text": "随机组一直从初始分布抽取权重。CMA-ES 组则用每批候选的评分调整下一轮的权重采样分布。",
+        "evidence": [
+          {
+            "source": "sa007e69d31f9",
+            "locator": "第 7.1.2 节，权重采样器对照设计"
+          }
+        ]
+      },
+      {
+        "id": "storefront-weight-search-3",
+        "kind": "fact",
+        "text": "团队用四个品类和十个配对种子比较随机搜索与 CMA-ES。每个种子下每种方法每个品类评价 201 次，共 16080 次搜索评价，另留出 400 家店做最终评价。",
+        "evidence": [
+          {
+            "source": "sa007e69d31f9",
+            "locator": "第 7.1.2 节，搜索预算与留出店铺"
+          }
+        ]
+      },
+      {
+        "id": "storefront-weight-search-4",
+        "kind": "fact",
+        "text": "按种子内四品类等权平均后配对，随机组与 CMA-ES 组的留出评分平均增量分别为 0.010593 和 0.014150，后者高出 0.003557。",
+        "evidence": [
+          {
+            "source": "sa007e69d31f9",
+            "locator": "第 7.1.2 节，四品类等权配对统计"
+          }
+        ]
+      },
+      {
+        "id": "storefront-weight-search-5",
+        "kind": "fact",
+        "text": "这次对照用共同初始策略生成固定挂品，旧快照还缺少店铺历史字段，真实线上挂品条件下的效果仍待验证。",
+        "evidence": [
+          {
+            "source": "sa007e69d31f9",
+            "locator": "第 7.1.2 节，实验输入限制"
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "to": "check-evaluation",
+        "type": "related_to",
+        "reason": "检查选品收益时需要核对评估集与输入条件，历史架构记录与配对对照能支持的结论不同。"
+      }
+    ],
+    "related": [
+      "check-evaluation"
+    ]
+  },
+  "sources": [
+    {
+      "id": "sa007e69d31f9",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247512312&idx=1&sn=21231fab634b576f13b966e8a5f44cbd",
+      "title": "基于 RSI 架构的淘宝闪购店铺装修选品 Agent 实践",
+      "publisher": "阿里技术",
+      "published": "2026-10-29"
+    }
+  ]
+}

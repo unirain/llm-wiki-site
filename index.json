@@ -1,6 +1,6 @@
 {
   "schema": "wiki/index-v3",
-  "version": "3.0.21",
+  "version": "3.0.22",
   "pages": [
     {
       "slug": "check-evaluation",
@@ -16,7 +16,7 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 28,
+      "sources_count": 30,
       "html": "index.html#check-evaluation",
       "json": "topics/check-evaluation.json",
       "added": 5,
@@ -40,7 +40,7 @@
       "sources_count": 12,
       "html": "index.html#isolate-gain",
       "json": "topics/isolate-gain.json",
-      "added": 5,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -57,10 +57,10 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 23,
+      "sources_count": 25,
       "html": "index.html#verify-outcome",
       "json": "topics/verify-outcome.json",
-      "added": 0,
+      "added": 4,
       "corrected": 0,
       "revised": 0
     },
@@ -208,7 +208,7 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 27,
+      "sources_count": 29,
       "html": "index.html#agent-task-isolation",
       "json": "topics/agent-task-isolation.json",
       "added": 5,
@@ -285,7 +285,7 @@
       "sources_count": 7,
       "html": "index.html#metric-source-routing",
       "json": "topics/metric-source-routing.json",
-      "added": 3,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -303,7 +303,7 @@
       "sources_count": 3,
       "html": "index.html#live-compact",
       "json": "topics/live-compact.json",
-      "added": 3,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -358,7 +358,7 @@
       "sources_count": 8,
       "html": "index.html#agent-interruption-recovery",
       "json": "topics/agent-interruption-recovery.json",
-      "added": 2,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -584,7 +584,7 @@
       "sources_count": 13,
       "html": "index.html#agent-knowledge-maintenance",
       "json": "topics/agent-knowledge-maintenance.json",
-      "added": 3,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -697,9 +697,9 @@
       "sources_count": 3,
       "html": "index.html#redtech-storage-gateway-routing",
       "json": "topics/redtech-storage-gateway-routing.json",
-      "added": 2,
+      "added": 0,
       "corrected": 0,
-      "revised": 1
+      "revised": 0
     },
     {
       "slug": "model-cold-start-phase-timing",
@@ -984,19 +984,19 @@
     },
     {
       "slug": "qwen-code-event-runtime",
-      "title": "Qwen Code 1.0 预览版怎样把事件交给任务？",
-      "summary": "千问团队的发布说明描述了一个可嵌入产品的智能体运行基础，用户请求、工具结果和系统反馈都可进入对应任务。",
-      "category": "reference",
+      "title": "智能体如何把用户消息与后台工具结果交给对应任务？",
+      "summary": "接收事件时先识别所属任务。对异步工具，分别记录任务启动和结果返回，核对后续处理收到的事件。",
+      "category": "topic",
       "tags": [
         "agent-harness",
         "architecture"
       ],
       "lifecycle": "draft",
-      "tier": "peripheral",
-      "sources_count": 1,
+      "tier": "supporting",
+      "sources_count": 2,
       "html": "index.html#qwen-code-event-runtime",
       "json": "topics/qwen-code-event-runtime.json",
-      "added": 0,
+      "added": 3,
       "corrected": 0,
       "revised": 0
     },
@@ -1053,6 +1053,80 @@
       "html": "index.html#reddts-loop-prevention",
       "json": "topics/reddts-loop-prevention.json",
       "added": 0,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "wmt-document-translation",
+      "title": "WMT26 文档翻译怎样兼顾指令遵循与译文质量？",
+      "summary": "阿里 MaaS 与 Qwen 团队分别尝试训练翻译模型和组合多个候选。前者跟踪两项平均分，后者根据候选能否满足约束决定是否改写。",
+      "category": "reference",
+      "tags": [
+        "training",
+        "evaluation",
+        "agent-harness"
+      ],
+      "lifecycle": "draft",
+      "tier": "peripheral",
+      "sources_count": 1,
+      "html": "index.html#wmt-document-translation",
+      "json": "topics/wmt-document-translation.json",
+      "added": 3,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "taomate-streaming-latency",
+      "title": "TaoMate-H3 的首段生成计时到哪一步？",
+      "summary": "淘天直播 AIGC 团队逐段生成音视频。首段潜变量就绪后可开始解码，测量首段等待时间时要区分这个时点与用户看到首帧的时点。",
+      "category": "reference",
+      "tags": [
+        "inference",
+        "architecture"
+      ],
+      "lifecycle": "draft",
+      "tier": "peripheral",
+      "sources_count": 1,
+      "html": "index.html#taomate-streaming-latency",
+      "json": "topics/taomate-streaming-latency.json",
+      "added": 3,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "hint-tuning-prefix",
+      "title": "Hint Tuning 怎样确定数学题需要保留多少推理步骤？",
+      "summary": "小红书 RAI Studio 用指令模型逐步试读推理片段，记录首次答对的位置，再用不同长度的样本训练推理模型。",
+      "category": "reference",
+      "tags": [
+        "reasoning",
+        "training",
+        "benchmarks"
+      ],
+      "lifecycle": "draft",
+      "tier": "peripheral",
+      "sources_count": 1,
+      "html": "index.html#hint-tuning-prefix",
+      "json": "topics/hint-tuning-prefix.json",
+      "added": 4,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "storefront-weight-search",
+      "title": "淘宝闪购如何检验选品权重搜索中的反馈更新？",
+      "summary": "淘宝闪购店装实验让两组从相同候选出发，比较随机采样和利用评分更新采样分布的策略。留出评分只反映该次离线条件下的选品表现。",
+      "category": "reference",
+      "tags": [
+        "evaluation",
+        "benchmarks"
+      ],
+      "lifecycle": "draft",
+      "tier": "peripheral",
+      "sources_count": 1,
+      "html": "index.html#storefront-weight-search",
+      "json": "topics/storefront-weight-search.json",
+      "added": 5,
       "corrected": 0,
       "revised": 0
     }

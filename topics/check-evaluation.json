@@ -1,10 +1,10 @@
 {
-  "version": "3.0.21",
+  "version": "3.0.22",
   "page": {
     "slug": "check-evaluation",
     "title": "分数变好之前，怎样确认评估流程可信？",
     "summary": "先用已知条件检验评估流程，再用独立证据或未见样本比较版本。用开发错例选优时，另查原先正确的任务是否退化。",
-    "scope": "涵盖训练调试、事故回放、代码与界面验收、技能路由、图像质检、智能体评测、代理性能及 RedKV 历史实验。2026 年秋冬案例还涉及经营取数、图片轻量化、候选筛查、满意度消融、代码审查、插件回归、Harbor 判分与输入法打标。",
+    "scope": "涵盖训练调试、事故回放、代码与界面验收、技能路由、图像质检、智能体评测、代理性能及 RedKV 历史实验。2026 年秋冬案例还涉及经营取数、图片轻量化、候选筛查、满意度消融、代码审查、插件回归、Harbor 判分与输入法打标。补充小红书推荐回放和淘宝购物助手购后评测。",
     "category": "topic",
     "tags": [
       "evaluation",
@@ -16,9 +16,9 @@
     "lifecycle": "draft",
     "tier": "core",
     "open_questions": [
+      "同一批购后请求固定输入重评后，哪些人机分歧来自解析错误，哪些来自评分规则？",
       "把相同数量的暂存文件与项目文件分别交给插件时，误拦截率和漏拦截率各是多少？",
-      "将结构不合规的输出计入端到端失败后，经营分析取数助手在未见真实提问上的完整回答正确率是多少？",
-      "在同一批输入法候选上把格式丢弃计作失败后，四个提示词版本的排序是否改变？"
+      "将结构不合规的输出计入端到端失败后，经营分析取数助手在未见真实提问上的完整回答正确率是多少？"
     ],
     "visibility": "public",
     "claims": [
@@ -801,6 +801,69 @@
             "locator": "经验总结，有效记录核对，正文第107行"
           }
         ]
+      },
+      {
+        "id": "check-evaluation-61",
+        "kind": "fact",
+        "text": "小红书推荐团队在 2026 年 10 月介绍，回放时用保存的输入和原配置追溯当时的判分条件。",
+        "evidence": [
+          {
+            "source": "s38847777babb",
+            "locator": "让评测结果可比较、可回放，配置对照段"
+          }
+        ]
+      },
+      {
+        "id": "check-evaluation-62",
+        "kind": "fact",
+        "text": "团队比较实验组与对照组时还检查有效样本量、低分请求和分数分布，分别看单篇内容和整刷推荐。",
+        "evidence": [
+          {
+            "source": "s38847777babb",
+            "locator": "从请求级判断到实验级诊断，均值与样本结构段"
+          }
+        ]
+      },
+      {
+        "id": "check-evaluation-63",
+        "kind": "fact",
+        "text": "淘宝购物助手团队在 2026 年 10 月介绍，购后评测先抽样核对模型与人工判分，分析差异并调整提示或评分标准，再重评和抽样。",
+        "evidence": [
+          {
+            "source": "s00300a1137bf",
+            "locator": "整体方案，迭代与协作分工段"
+          }
+        ]
+      },
+      {
+        "id": "check-evaluation-64",
+        "kind": "fact",
+        "text": "团队把卡片截断丢失信息、字段映射改变原意列为评测输入问题。",
+        "evidence": [
+          {
+            "source": "s00300a1137bf",
+            "locator": "失败归因，数据层问题段"
+          }
+        ]
+      },
+      {
+        "id": "check-evaluation-65",
+        "kind": "synthesis",
+        "text": "线上判分出现分歧时，先对照原始记录检查裁剪和字段映射。确认输入完整后，保留原配置作为对照，在同一快照上比较评分规则改动，再抽样核对人机分歧。",
+        "evidence": [
+          {
+            "source": "s38847777babb",
+            "locator": "让评测结果可比较、可回放，配置对照段"
+          },
+          {
+            "source": "s00300a1137bf",
+            "locator": "整体方案，迭代与协作分工段"
+          },
+          {
+            "source": "s00300a1137bf",
+            "locator": "失败归因，数据层问题段"
+          }
+        ]
       }
     ],
     "links": [
@@ -838,6 +901,11 @@
         "to": "polygen-mesh-topology-release",
         "type": "related_to",
         "reason": "用发布样例评价生成质量时，需先确定面片统计能回答哪些问题，并留出独立样本。"
+      },
+      {
+        "to": "storefront-weight-search",
+        "type": "related_to",
+        "reason": "检查选品收益时需要核对评估集与输入条件，历史架构记录与配对对照能支持的结论不同。"
       }
     ],
     "related": [
@@ -847,7 +915,8 @@
       "shadow-validation",
       "redrsi-serve-validation",
       "persona-vector-bias",
-      "polygen-mesh-topology-release"
+      "polygen-mesh-topology-release",
+      "storefront-weight-search"
     ]
   },
   "sources": [
@@ -870,6 +939,13 @@
       "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast/",
       "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
       "publisher": "OpenAI"
+    },
+    {
+      "id": "s00300a1137bf",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzAxNDEwNjk5OQ==&mid=2650546388&idx=1&sn=9ccd19e3c6a8ee97a5ec6a963d2eb105",
+      "title": "淘宝AI购物助手在线评测落地实践",
+      "publisher": "大淘宝技术",
+      "published": "2026-10-12"
     },
     {
       "id": "s112a31aa2108",
@@ -905,6 +981,13 @@
       "title": "Agentic RL最难搞的环境合成，保姆教程来了！",
       "publisher": "Datawhale",
       "published": "2026-12-04"
+    },
+    {
+      "id": "s38847777babb",
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg4OTc2MzczNg==&mid=2247496841&idx=1&sn=e7a446da5bdd24269e4cd2472e090fc7",
+      "title": "小红书推荐系统评测 Agent：上下文驱动的 LLM-as-Judge 实践",
+      "publisher": "小红书技术REDtech",
+      "published": "2026-10-23"
     },
     {
       "id": "s39dfca0c7b41",

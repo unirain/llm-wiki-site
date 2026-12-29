@@ -1,10 +1,10 @@
 {
-  "version": "3.0.21",
+  "version": "3.0.22",
   "tags": {
     "agent-harness": {
       "label": "Agent 工程脚手架",
       "description": "围绕编程与执行型 Agent 的隔离环境、可观测性与工具封装",
-      "count": 11,
+      "count": 12,
       "pages": [
         "agent-interruption-recovery",
         "agent-task-isolation",
@@ -16,7 +16,8 @@
         "qwen-code-event-runtime",
         "tidal-scheduling",
         "typed-agent-decisions",
-        "verify-outcome"
+        "verify-outcome",
+        "wmt-document-translation"
       ]
     },
     "agent-memory": {
@@ -32,7 +33,7 @@
     "architecture": {
       "label": "系统架构",
       "description": "模型与 Agent 系统的分层设计、状态流与模块边界",
-      "count": 24,
+      "count": 25,
       "pages": [
         "agent-interruption-recovery",
         "agent-task-isolation",
@@ -54,6 +55,7 @@
         "simplehc-memory-access",
         "sparsegear-pooling",
         "taomate-audio-face-restoration",
+        "taomate-streaming-latency",
         "tencent-ad-code-retirement",
         "tsgr-sku-allocation",
         "typed-agent-decisions",
@@ -63,17 +65,19 @@
     "benchmarks": {
       "label": "基准测试",
       "description": "公开评测集设计、消融对照与统计波动解读",
-      "count": 9,
+      "count": 11,
       "pages": [
         "ascend-decode-latency-tuning",
         "decorl-multi-image-consistency",
         "dfly-draft-cache-sharing",
         "glyphanchor-visual-text-layout",
         "happyshrimp-local-editing",
+        "hint-tuning-prefix",
         "isolate-gain",
         "lifearena-preferences",
         "mnn-pocket-mobile-budget",
-        "qwen4-35b-release-evidence"
+        "qwen4-35b-release-evidence",
+        "storefront-weight-search"
       ]
     },
     "debugging": {
@@ -89,7 +93,7 @@
     "evaluation": {
       "label": "评估与验证",
       "description": "模型、Agent 或系统的评估流程、指标设计与可信度检验",
-      "count": 20,
+      "count": 22,
       "pages": [
         "auditagent-process-credit",
         "check-evaluation",
@@ -106,17 +110,19 @@
         "scarf-simulation",
         "shadow-validation",
         "spear-search-rewriting",
+        "storefront-weight-search",
         "tencent-ad-code-retirement",
         "three-d-code-factory-validation",
         "tsgr-sku-allocation",
         "typed-agent-decisions",
-        "verify-outcome"
+        "verify-outcome",
+        "wmt-document-translation"
       ]
     },
     "inference": {
       "label": "推理与采样",
       "description": "解码、概率采样、生成路径与推理阶段行为",
-      "count": 16,
+      "count": 17,
       "pages": [
         "ascend-decode-latency-tuning",
         "deepseek-v4-local-compressed-attention",
@@ -133,6 +139,7 @@
         "redrsi-serve-validation",
         "repeat-success",
         "taomate-audio-face-restoration",
+        "taomate-streaming-latency",
         "workbuddy-confidential-inference"
       ]
     },
@@ -170,9 +177,10 @@
     "reasoning": {
       "label": "推理与规划",
       "description": "多步推理、计划验证、工具链编排与错误恢复",
-      "count": 2,
+      "count": 3,
       "pages": [
         "auditagent-process-credit",
+        "hint-tuning-prefix",
         "typed-agent-decisions"
       ]
     },
@@ -284,19 +292,21 @@
     "training": {
       "label": "模型训练",
       "description": "神经网络训练调试、初始化检查、过拟合与正则化",
-      "count": 11,
+      "count": 13,
       "pages": [
         "auditagent-process-credit",
         "check-evaluation",
         "decorl-multi-image-consistency",
         "gcore-training-stack",
         "glyphanchor-visual-text-layout",
+        "hint-tuning-prefix",
         "isolate-gain",
         "opensearcher-question-viability",
         "simplehc-memory-access",
         "sparsegear-pooling",
         "spear-search-rewriting",
-        "three-d-code-factory-validation"
+        "three-d-code-factory-validation",
+        "wmt-document-translation"
       ]
     }
   }
