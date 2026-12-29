@@ -1,0 +1,92 @@
+{
+  "version": "3.0.28",
+  "page": {
+    "slug": "video-editor-rewrite",
+    "title": "内部视频剪辑工具重写时，如何保留旧功能并验收新实现？",
+    "summary": "团队从旧系统提取功能要求，在新实现之前先按设计文档编写契约测试。",
+    "scope": "腾讯技术工程和腾讯云开发者在 2026 年 10 月 16 日刊载的同一内部视频在线剪辑项目。两篇报道只计一个案例，测试数量不能证明新旧功能完全一致。",
+    "category": "reference",
+    "tags": [
+      "migration",
+      "sdlc"
+    ],
+    "lifecycle": "draft",
+    "tier": "supporting",
+    "open_questions": [
+      "抽取旧版多轨剪辑与字幕任务回放时，有多少行为差异未被契约测试发现？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "video-editor-rewrite-1",
+        "kind": "fact",
+        "text": "内部视频在线剪辑团队把旧系统用作产品功能说明，采用 Harness 重新实现代码。",
+        "evidence": [
+          {
+            "source": "s73988a0fcca3",
+            "locator": "重构方案取舍，正文第11行"
+          }
+        ]
+      },
+      {
+        "id": "video-editor-rewrite-2",
+        "kind": "fact",
+        "text": "团队报告截至 2026 年 8 月底，重构版约有 12 万行代码、15 万行文档和 6000 多个测试用例。",
+        "evidence": [
+          {
+            "source": "s73988a0fcca3",
+            "locator": "试用版与八月底规模，正文第12行"
+          }
+        ]
+      },
+      {
+        "id": "video-editor-rewrite-3",
+        "kind": "fact",
+        "text": "同一项目的开发流程要求先依据设计文档写契约测试，再实现功能。",
+        "evidence": [
+          {
+            "source": "sec28616bcfb3",
+            "locator": "开发阶段的契约测试，正文第47行"
+          }
+        ]
+      },
+      {
+        "id": "video-editor-rewrite-4",
+        "kind": "fact",
+        "text": "团队把角色合约等工作流材料分成三档，在不同时间加载。",
+        "evidence": [
+          {
+            "source": "sec28616bcfb3",
+            "locator": "工作流资产加载，正文第86行"
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "to": "agent-knowledge-maintenance",
+        "type": "related_to",
+        "reason": "剪辑项目分时加载角色合约等材料，可与小游戏流程按阶段选择规则的做法对照。"
+      }
+    ],
+    "related": [
+      "agent-knowledge-maintenance"
+    ]
+  },
+  "sources": [
+    {
+      "id": "s73988a0fcca3",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649804394&idx=1&sn=e5c46efb358d97b9f327f49175a8da53",
+      "title": "3 个月用Harness重构90万行旧项目：实战经验与踩坑总结",
+      "publisher": "腾讯技术工程",
+      "published": "2026-10-16"
+    },
+    {
+      "id": "sec28616bcfb3",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&mid=2247697780&idx=1&sn=e176f24449d27876dae786fb234773d6",
+      "title": "3个月用Harness重写90万行旧代码：踩过的坑都在这",
+      "publisher": "腾讯云开发者",
+      "published": "2026-10-16"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "version": "3.0.27",
+  "version": "3.0.28",
   "nodes": [
     {
       "id": "check-evaluation",
@@ -816,7 +816,7 @@
       "id": "mcp-host-tool-selection",
       "title": "MCP 调用中谁选工具，谁执行，谁决定后端？",
       "category": "topic",
-      "tier": "supporting",
+      "tier": "core",
       "lifecycle": "draft",
       "tags": [
         "tooling",
@@ -919,6 +919,27 @@
         "simulation",
         "training",
         "evaluation"
+      ]
+    },
+    {
+      "id": "video-editor-rewrite",
+      "title": "内部视频剪辑工具重写时，如何保留旧功能并验收新实现？",
+      "category": "reference",
+      "tier": "supporting",
+      "lifecycle": "draft",
+      "tags": [
+        "migration",
+        "sdlc"
+      ]
+    },
+    {
+      "id": "linger-personal-wiki",
+      "title": "Linger 如何把邮件和后续对话整理成个人知识？",
+      "category": "reference",
+      "tier": "peripheral",
+      "lifecycle": "draft",
+      "tags": [
+        "agent-memory"
       ]
     }
   ],
@@ -1236,6 +1257,12 @@
       "reason": "团队维护技能时，规则更新后可重新运行缺失和冲突用例。"
     },
     {
+      "from": "agent-knowledge-maintenance",
+      "to": "video-editor-rewrite",
+      "type": "related_to",
+      "reason": "剪辑项目分时加载角色合约等材料，可与小游戏流程按阶段选择规则的做法对照。"
+    },
+    {
       "from": "desktop-agent-feedback",
       "to": "verify-outcome",
       "type": "uses",
@@ -1354,6 +1381,12 @@
       "to": "isolate-gain",
       "type": "related_to",
       "reason": "要从完整训练方案的分差中分离行为历史的贡献，还需保持任务和评分方式不变并改变输入。"
+    },
+    {
+      "from": "video-editor-rewrite",
+      "to": "agent-knowledge-maintenance",
+      "type": "related_to",
+      "reason": "剪辑项目分时加载角色合约等材料，可与小游戏流程按阶段选择规则的做法对照。"
     }
   ]
 }

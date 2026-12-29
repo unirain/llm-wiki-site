@@ -1,10 +1,10 @@
 {
-  "version": "3.0.27",
+  "version": "3.0.28",
   "page": {
     "slug": "agent-task-isolation",
     "title": "何时拆分智能体任务，怎样限制子任务的上下文与权限？",
     "summary": "拆分任务时同时划定上下文和权限。交接时区分能读到的讨论、可发送的提醒和已获委托的操作，并在业务系统核验执行条件。",
-    "scope": "涵盖多智能体分工、只读评审、前端交付、中间件巡检、DeepSeek Harness、文件整理、迁移和无人值守委托。2026 年秋季案例包括需求管理、腾讯个人智能体、消息分流与 LoopForge、天猫、支付宝、小红书数据库助理、Octop、Datawhale 教学、马来西亚黑客松、Siri 和 Grok Bot 外发授权、Antigravity Swarm 和腾讯 Siboot。含个人委托建议。",
+    "scope": "涵盖分工、只读评审、前端交付、中间件巡检、DeepSeek Harness、文件整理、迁移和无人值守委托。案例含需求管理、腾讯个人智能体、消息分流、LoopForge、天猫、支付宝、小红书数据库助理、Octop、Datawhale 教学、马来西亚黑客松、Siri 和 Grok Bot 外发授权、Antigravity Swarm 和腾讯 Siboot、个人委托。含交付护栏及Kiki派单。",
     "category": "topic",
     "tags": [
       "agent-harness",
@@ -16,7 +16,7 @@
     "open_questions": [
       "开启独立邮箱后，社媒助手面对代发请求时能否继续遵守只读规则？",
       "同一项个人委托中，哪些操作即使取得批准仍须由人亲自执行？",
-      "多个话题并行时，按话题隔离和按序号增量读取分别会漏掉哪些跨话题依赖？"
+      "根任务撤销与子任务调用工具同时发生时，执行入口能否拒绝失效任务单？"
     ],
     "visibility": "public",
     "claims": [
@@ -758,6 +758,65 @@
             "locator": "第三节，社媒助手规则，正文第56行"
           }
         ]
+      },
+      {
+        "id": "agent-task-isolation-58",
+        "kind": "fact",
+        "text": "腾讯云开发者刊载的交付方案在操作前隔离并授权，执行中限制循环并设置熔断，操作后再做准入检查和审计。",
+        "evidence": [
+          {
+            "source": "s95e847fe0582",
+            "locator": "交付流程的安全时序，正文第3行"
+          }
+        ]
+      },
+      {
+        "id": "agent-task-isolation-59",
+        "kind": "fact",
+        "text": "该方案在工具调用前按显式白名单判定权限，拒绝清单以外的请求。",
+        "evidence": [
+          {
+            "source": "s95e847fe0582",
+            "locator": "执行编排层的授权判定，正文第80行"
+          }
+        ]
+      },
+      {
+        "id": "agent-task-isolation-60",
+        "kind": "fact",
+        "text": "Datawhale 用 UTXO 解释 Kiki 一次性派单的设计思路，每笔输出只能使用一次，并保留来源。",
+        "evidence": [
+          {
+            "source": "sf73df95f9b76",
+            "locator": "共享表与输出模型对照，正文第26行"
+          }
+        ]
+      },
+      {
+        "id": "agent-task-isolation-61",
+        "kind": "fact",
+        "text": "据 2026 年 11 月对 Kiki 的介绍，根任务单进入终止状态后，由它派生的子单也随即失效。",
+        "evidence": [
+          {
+            "source": "sf73df95f9b76",
+            "locator": "派单链的撤销规则，正文第32行"
+          }
+        ]
+      },
+      {
+        "id": "agent-task-isolation-62",
+        "kind": "synthesis",
+        "text": "带派单链的工具执行器可分别核验动作范围和委托是否仍有效。即使工具在允许清单内，根任务撤销后也应重新检查子单状态。",
+        "evidence": [
+          {
+            "source": "s95e847fe0582",
+            "locator": "执行编排层的授权判定，正文第80行"
+          },
+          {
+            "source": "sf73df95f9b76",
+            "locator": "派单链的撤销规则，正文第32行"
+          }
+        ]
       }
     ],
     "links": [
@@ -878,6 +937,13 @@
       "published": "2026-12-23"
     },
     {
+      "id": "s95e847fe0582",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&mid=2247697793&idx=1&sn=f5b75921777d81554b97cee8c6214a1b",
+      "title": "AI工程化防翻车指南",
+      "publisher": "腾讯云开发者",
+      "published": "2026-10-20"
+    },
+    {
       "id": "sa61e6dde1d8e",
       "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649807992&idx=1&sn=821997daaf7926936b0b4f59fd82ceb0",
       "title": "从OpenClaw，怎么走到了Super Agent？",
@@ -974,6 +1040,13 @@
       "title": "Personal Agent 落地思考：主动性从哪来，又卡在哪？",
       "publisher": "阿里技术",
       "published": "2026-10-26"
+    },
+    {
+      "id": "sf73df95f9b76",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247730382&idx=1&sn=6badd1f2faa2dec5d2eac37c272f388d",
+      "title": "拿比特币模型做 RSI，这思路太绝了！",
+      "publisher": "Datawhale",
+      "published": "2026-11-20"
     },
     {
       "id": "sf756fbf02ee7",

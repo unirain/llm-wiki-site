@@ -35,7 +35,7 @@
 - [沙箱恢复时，文件可访问和应用就绪如何区分？](https://unirain.github.io/llm-wiki-site/topics/cubesandbox-snapshot-storage.json) (topic, core) [systems, agent-harness]: 先明确快照保留哪些状态，再分别计量文件可访问和应用就绪。文件系统快照可用于冷启动，运行时状态需另查。
 - [怎样把提示词示例转成团队技能的回归用例？](https://unirain.github.io/llm-wiki-site/topics/prompt-example-regression.json) (topic, core) [prompting, evaluation, agent-harness]: 回归测试可分别改变任务输入和技能措辞。前者检验边界处理，后者逐题核对结果是否稳定。
 - [因果掩码限制可见位置，为什么各行仍能并行？](https://unirain.github.io/llm-wiki-site/topics/transformer-causal-mask.json) (concept, core) [architecture, inference]: 掩码排除未来位置。输入齐备时，同层较早位置的输出无需作为后续行的输入。
-- [MCP 调用中谁选工具，谁执行，谁决定后端？](https://unirain.github.io/llm-wiki-site/topics/mcp-host-tool-selection.json) (topic, supporting) [tooling, agent-harness]: 模型可选择工具，宿主负责发起调用。接入多个后端时，还要核对后端由谁选择、会话内是否允许切换。
+- [MCP 调用中谁选工具，谁执行，谁决定后端？](https://unirain.github.io/llm-wiki-site/topics/mcp-host-tool-selection.json) (topic, core) [tooling, agent-harness]: 模型可选择工具，宿主负责发起调用。接入多个后端时，还要核对后端由谁选择、会话内是否允许切换。
 - [怎样核算 AI 编程节省的交付时间？](https://unirain.github.io/llm-wiki-site/topics/coding-delivery-time.json) (topic, supporting) [sdlc, evaluation]: 按需求追踪澄清、编码、验证和返工，用独立用例守住验收标准，再比较总耗时与上线缺陷。
 
 ## Single-Source References
@@ -93,3 +93,5 @@
 - [小红书世界杯直播如何在高峰期保护进房流程？](https://unirain.github.io/llm-wiki-site/topics/live-room-overload.json) (reference) [reliability, systems]: 对进房请求做裁剪，对高频互动限流，长连接单条消息出错时隔离影响。
 - [《龙舟》如何在不同分镜间复用角色声音和造型？](https://unirain.github.io/llm-wiki-site/topics/workrally-character-assets.json) (reference) [tooling]: 创作者把语音样本与角色一起保存，也把变形后的龙作为独立角色管理。
 - [RoboFlywheel 如何追踪具身数据配方并安排验证？](https://unirain.github.io/llm-wiki-site/topics/roboflywheel-recipe.json) (reference) [simulation, training, evaluation]: 把数据处理、训练权重和评测连在同一份记录中，替换其中的变量做对照。仿真承担前期检查，最终仍要上真机。
+- [内部视频剪辑工具重写时，如何保留旧功能并验收新实现？](https://unirain.github.io/llm-wiki-site/topics/video-editor-rewrite.json) (reference) [migration, sdlc]: 团队从旧系统提取功能要求，在新实现之前先按设计文档编写契约测试。
+- [Linger 如何把邮件和后续对话整理成个人知识？](https://unirain.github.io/llm-wiki-site/topics/linger-personal-wiki.json) (reference) [agent-memory]: 连接邮箱后，Linger 可整理客户与项目背景，并用后续对话更新记录。选择本地模型时，模型运行和个人知识存储都在用户电脑上。

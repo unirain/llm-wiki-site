@@ -1,20 +1,21 @@
 {
-  "version": "3.0.27",
+  "version": "3.0.28",
   "page": {
     "slug": "mcp-host-tool-selection",
     "title": "MCP 调用中谁选工具，谁执行，谁决定后端？",
     "summary": "模型可选择工具，宿主负责发起调用。接入多个后端时，还要核对后端由谁选择、会话内是否允许切换。",
-    "scope": "比较腾讯云开发者在 2026 年 10 月介绍的 REA 适配层与 11 月的 MCP 教程。会话绑定和结果字段仅限该案例。",
+    "scope": "比较腾讯云开发者在 2026 年 10 月介绍的 REA 适配层与 11 月的 MCP 教程。会话绑定和结果字段仅限该案例。另含腾讯技术工程 2026 年 10 月对 REA 的解读和整车企业旧系统接入方案。",
     "category": "topic",
     "tags": [
       "tooling",
       "agent-harness"
     ],
     "lifecycle": "draft",
-    "tier": "supporting",
+    "tier": "core",
     "open_questions": [
       "同一会话中后端不可用时，宿主能否明确区分调用失败和正常空结果？",
-      "当服务端撤回已列出的工具时，宿主会在何时刷新模型可见的工具清单？"
+      "当服务端撤回已列出的工具时，宿主会在何时刷新模型可见的工具清单？",
+      "在相同登录态下，经 MCP 和直接通过客户端请求同一受限操作，权限判定是否一致？"
     ],
     "visibility": "public",
     "claims": [
@@ -65,8 +66,16 @@
       {
         "id": "mcp-host-tool-selection-5",
         "kind": "synthesis",
-        "text": "排查调用失败时可分开核对模型选中的工具和宿主发出的请求。若采用 REA 这类适配层，还要确认会话绑定的引擎，不能假设失败后已有其他引擎接手。",
+        "text": "排查 MCP 调用时，先核对模型选择与宿主实际请求，再检查服务背后的实现。REA 的统一接口下仍需核对会话绑定的引擎，失败时不会自动切换。沿用 PLM 客户端会话的接入方式还需核对登录身份和权限。",
         "evidence": [
+          {
+            "source": "s4e4c2d650cf2",
+            "locator": "第四章桥接层，正文第40行"
+          },
+          {
+            "source": "sc7a72fef293c",
+            "locator": "欧洲商用车企的产品生命周期管理系统，正文第58行"
+          },
           {
             "source": "s4ba89c14214c",
             "locator": "第一章，工具选定后的调用，正文第24个非空段"
@@ -74,6 +83,50 @@
           {
             "source": "s73a0aecbc573",
             "locator": "第4.1节，适配层，正文第52行"
+          }
+        ]
+      },
+      {
+        "id": "mcp-host-tool-selection-6",
+        "kind": "fact",
+        "text": "腾讯技术工程介绍的 REA 桥接层向上层提供统一的 MCP 接口，适配不同供应商的工具。",
+        "evidence": [
+          {
+            "source": "s4e4c2d650cf2",
+            "locator": "第四章桥接层，正文第40行"
+          }
+        ]
+      },
+      {
+        "id": "mcp-host-tool-selection-7",
+        "kind": "fact",
+        "text": "文章以函数分析为例，说明可复核的结果应列出地址、调用方、伪代码和结论的置信边界。",
+        "evidence": [
+          {
+            "source": "s4e4c2d650cf2",
+            "locator": "第四章结果契约示例，正文第55行"
+          }
+        ]
+      },
+      {
+        "id": "mcp-host-tool-selection-8",
+        "kind": "fact",
+        "text": "对于缺少 API 但已有运维脚本的系统，作者建议先提供结构化的命令行接口，再由 MCP 服务封装。",
+        "evidence": [
+          {
+            "source": "sc7a72fef293c",
+            "locator": "旧系统接入的第二条路径，正文第39行"
+          }
+        ]
+      },
+      {
+        "id": "mcp-host-tool-selection-9",
+        "kind": "fact",
+        "text": "文中的欧洲商用车企业通过本地服务把 PLM 客户端接口接到 MCP，沿用客户端的会话与权限。",
+        "evidence": [
+          {
+            "source": "sc7a72fef293c",
+            "locator": "欧洲商用车企的产品生命周期管理系统，正文第58行"
           }
         ]
       }
@@ -98,11 +151,25 @@
       "published": "2026-11-03"
     },
     {
+      "id": "s4e4c2d650cf2",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649804299&idx=1&sn=e1808d10ae74ddad4c3b38a9e77d2c54",
+      "title": "把逆向工程交给 Agent：一文拆解爆火的 REA 技术原理",
+      "publisher": "腾讯技术工程",
+      "published": "2026-10-15"
+    },
+    {
       "id": "s73a0aecbc573",
       "url": "https://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&mid=2247697904&idx=1&sn=d593ff48cba425ac128c5c665fdc5827",
       "title": "33万star、超过Ghidra三倍：REA为什么一夜爆火",
       "publisher": "腾讯云开发者",
       "published": "2026-10-27"
+    },
+    {
+      "id": "sc7a72fef293c",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649804252&idx=1&sn=073e0806e5a950fae374c9e5f7a2a8b6",
+      "title": "Agent、MCP、Skill、Cli、Model 一次讲透：老系统接入 AI 的概念地图与三条路径",
+      "publisher": "腾讯技术工程",
+      "published": "2026-10-12"
     }
   ]
 }

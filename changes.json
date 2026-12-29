@@ -1,5 +1,5 @@
 {
-  "version": "3.0.27",
+  "version": "3.0.28",
   "changes": [
     {
       "version": "1.0.0",
@@ -1646,44 +1646,69 @@
         "qwen-code-event-runtime-5"
       ],
       "promoted": []
+    },
+    {
+      "version": "3.0.28",
+      "date": "2026-12-29",
+      "event": "daily",
+      "sources": [
+        "s1404bdd138ad",
+        "s73988a0fcca3",
+        "sec28616bcfb3",
+        "s95e847fe0582",
+        "sf73df95f9b76",
+        "s4e4c2d650cf2",
+        "sc7a72fef293c",
+        "s043be2ae9f18",
+        "s51c707c25eee",
+        "s6c4c3076f2fc"
+      ],
+      "pages": [
+        "agent-knowledge-maintenance",
+        "agent-task-isolation",
+        "linger-personal-wiki",
+        "mcp-host-tool-selection",
+        "transformer-causal-mask",
+        "typed-agent-decisions",
+        "video-editor-rewrite"
+      ],
+      "created": [
+        "video-editor-rewrite",
+        "linger-personal-wiki"
+      ],
+      "claims": 21,
+      "claim_ids": [
+        "agent-knowledge-maintenance-34",
+        "agent-knowledge-maintenance-35",
+        "video-editor-rewrite-1",
+        "video-editor-rewrite-2",
+        "video-editor-rewrite-3",
+        "video-editor-rewrite-4",
+        "agent-task-isolation-58",
+        "agent-task-isolation-59",
+        "agent-task-isolation-60",
+        "agent-task-isolation-61",
+        "agent-task-isolation-62",
+        "mcp-host-tool-selection-6",
+        "mcp-host-tool-selection-7",
+        "mcp-host-tool-selection-8",
+        "mcp-host-tool-selection-9",
+        "linger-personal-wiki-1",
+        "linger-personal-wiki-2",
+        "transformer-causal-mask-8",
+        "transformer-causal-mask-9",
+        "typed-agent-decisions-25",
+        "typed-agent-decisions-26"
+      ],
+      "corrected": [],
+      "revised": [
+        "agent-knowledge-maintenance-33",
+        "mcp-host-tool-selection-5"
+      ],
+      "promoted": []
     }
   ],
   "corrections": [
-    {
-      "id": "agent-task-isolation",
-      "date": "2026-12-29",
-      "reason": "随增量证据重新编译scope"
-    },
-    {
-      "id": "check-evaluation",
-      "date": "2026-12-29",
-      "reason": "随增量证据重新编译scope"
-    },
-    {
-      "id": "metric-source-routing",
-      "date": "2026-12-29",
-      "reason": "随增量证据重新编译scope"
-    },
-    {
-      "id": "cubesandbox-snapshot-storage-6",
-      "date": "2026-12-29",
-      "reason": "同版发布说明补足完整快照的状态范围，便于区分恢复起点。"
-    },
-    {
-      "id": "cubesandbox-snapshot-storage",
-      "date": "2026-12-29",
-      "reason": "随增量证据重新编译scope"
-    },
-    {
-      "id": "redtech-storage-gateway-routing-5",
-      "date": "2026-12-29",
-      "reason": "10 月架构回顾给出网关覆盖的存储类型，可把常规接入范围与 11 月披露的迁移期行为分开说明。"
-    },
-    {
-      "id": "redtech-storage-gateway-routing",
-      "date": "2026-12-29",
-      "reason": "随增量证据重新编译scope"
-    },
     {
       "id": "agent-interruption-recovery",
       "date": "2026-12-29",
@@ -2046,6 +2071,41 @@
     },
     {
       "id": "check-evaluation",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "agent-knowledge-maintenance-33",
+      "date": "2026-12-29",
+      "reason": "补充固定阶段流程中的读取条件，区分执行规则和需要跨阶段保存的产物。"
+    },
+    {
+      "id": "agent-knowledge-maintenance",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "agent-task-isolation",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "mcp-host-tool-selection-5",
+      "date": "2026-12-29",
+      "reason": "补充统一接口背后的会话依赖，区分引擎选择与业务授权两种排查条件。"
+    },
+    {
+      "id": "mcp-host-tool-selection",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "transformer-causal-mask",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "typed-agent-decisions",
       "date": "2026-12-29",
       "reason": "随增量证据重新编译scope"
     }

@@ -1,0 +1,54 @@
+{
+  "version": "3.0.28",
+  "page": {
+    "slug": "linger-personal-wiki",
+    "title": "Linger 如何把邮件和后续对话整理成个人知识？",
+    "summary": "连接邮箱后，Linger 可整理客户与项目背景，并用后续对话更新记录。选择本地模型时，模型运行和个人知识存储都在用户电脑上。",
+    "scope": "限 2026 年 11 月 Datawhale 对 Simplex AI 团队产品设计的介绍。未验证所有网络请求或记忆更新准确率。",
+    "category": "reference",
+    "tags": [
+      "agent-memory"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "项目交付日期改变后，后续对话更新能否保留旧日期的来源并正确标记新日期？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "linger-personal-wiki-1",
+        "kind": "fact",
+        "text": "据报道，Simplex AI 的 Linger 在用户选择本地模型时，在本机推理并保存知识库、记忆、会话与文件。",
+        "evidence": [
+          {
+            "source": "s043be2ae9f18",
+            "locator": "本地模型和记忆，正文第18行"
+          }
+        ]
+      },
+      {
+        "id": "linger-personal-wiki-2",
+        "kind": "fact",
+        "text": "在连接邮箱的示例中，Linger 从邮件中提取客户、联系人和项目信息，定期利用新对话更新这些记录。",
+        "evidence": [
+          {
+            "source": "s043be2ae9f18",
+            "locator": "客户项目背景的更新，正文第32行"
+          }
+        ]
+      }
+    ],
+    "links": [],
+    "related": []
+  },
+  "sources": [
+    {
+      "id": "s043be2ae9f18",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247730415&idx=1&sn=e287af5af98ce88912039e244ceee78a",
+      "title": "重磅！前DeepSeek核心成员创业项目开源！",
+      "publisher": "Datawhale",
+      "published": "2026-11-21"
+    }
+  ]
+}

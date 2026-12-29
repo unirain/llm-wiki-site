@@ -1,10 +1,10 @@
 {
-  "version": "3.0.27",
+  "version": "3.0.28",
   "page": {
     "slug": "agent-knowledge-maintenance",
     "title": "研发团队如何维护可跨会话与执行工具复用的知识？",
     "summary": "正式知识与临时会话分开维护。复核时固定证据版本，区分当前实现与已批准的目标设计。对现状知识还要定期回源检查。",
-    "scope": "2026年10至12月得物 Akashic、淘宝直播 LiveX Wiki 与数据知识编译、淘宝行业经营分析的生产 SQL 规则抽取、腾讯视频工作台和排障、淘天交易研发跨工具协作、Octop Memory 晋升审批及混合召回、个人记忆插件和多端交接、持续任务反馈、架构图维护和跨项目记忆重构。9月含大淘宝财务本体写回。同期含阿里稳定性前端规范和绘图技能。",
+    "scope": "2026年10至12月得物 Akashic、淘宝直播 LiveX Wiki 与数据知识编译、淘宝行业经营分析的生产 SQL 规则抽取、腾讯视频工作台和排障、淘天交易研发跨工具协作、Octop Memory 晋升审批及混合召回、个人记忆插件和多端交接、持续任务反馈、架构图维护和跨项目记忆重构。9月含大淘宝财务本体写回。同期含阿里稳定性前端规范和绘图技能。10月含小游戏阶段规则。",
     "category": "topic",
     "tags": [
       "agent-memory",
@@ -16,7 +16,7 @@
     "open_questions": [
       "在不同技术栈复用前端规范时，按项目加载补充规则能减少多少误用？",
       "切换设备后，仅凭近期记录能找回多少未决事项，哪些还需重读原始材料？",
-      "缺失材料或口径冲突的回归用例能拦下多少不适合写入长期知识的规则？"
+      "同一项目中按阶段加载规则后，跨阶段约束漏检次数如何变化？"
     ],
     "visibility": "public",
     "claims": [
@@ -431,8 +431,16 @@
       {
         "id": "agent-knowledge-maintenance-33",
         "kind": "synthesis",
-        "text": "跨项目维护前端知识时，可将得物按任务与实现分层的思路用于规则加载。通用层保留如何选择规范的说明，项目实现限制由对应项目维护，任务匹配后再读取。",
+        "text": "组织研发知识时，可按得物的做法区分任务知识与实现约束，再根据工作方式选择加载时机。阿里稳定性前端按场景读取项目规则，小游戏团队按流水线阶段读取规则，并另存交接文档和进度。",
         "evidence": [
+          {
+            "source": "s1404bdd138ad",
+            "locator": "多仓库流水线的阶段交接，正文第17行"
+          },
+          {
+            "source": "s1404bdd138ad",
+            "locator": "阶段规则片段，正文第18行"
+          },
           {
             "source": "saf8b356ce038",
             "locator": "前端技能五维结构，补充能力，正文非空段第60段"
@@ -440,6 +448,28 @@
           {
             "source": "s8ca4cb1e9005",
             "locator": "第三节，知识库结构，分层原则段"
+          }
+        ]
+      },
+      {
+        "id": "agent-knowledge-maintenance-34",
+        "kind": "fact",
+        "text": "微信小游戏团队的 x-flow 用固定编号的文档交接各阶段产物，另用状态文件记录需求进度。",
+        "evidence": [
+          {
+            "source": "s1404bdd138ad",
+            "locator": "多仓库流水线的阶段交接，正文第17行"
+          }
+        ]
+      },
+      {
+        "id": "agent-knowledge-maintenance-35",
+        "kind": "fact",
+        "text": "团队把流程规则拆成 17 份，进入对应阶段时才读取该阶段的规则。",
+        "evidence": [
+          {
+            "source": "s1404bdd138ad",
+            "locator": "阶段规则片段，正文第18行"
           }
         ]
       }
@@ -454,14 +484,27 @@
         "to": "prompt-example-regression",
         "type": "related_to",
         "reason": "团队维护技能时，规则更新后可重新运行缺失和冲突用例。"
+      },
+      {
+        "to": "video-editor-rewrite",
+        "type": "related_to",
+        "reason": "剪辑项目分时加载角色合约等材料，可与小游戏流程按阶段选择规则的做法对照。"
       }
     ],
     "related": [
       "orca-local-assistant",
-      "prompt-example-regression"
+      "prompt-example-regression",
+      "video-editor-rewrite"
     ]
   },
   "sources": [
+    {
+      "id": "s1404bdd138ad",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&mid=2247697801&idx=1&sn=3a7b94e654b48a3d06627ebd265ab14e",
+      "title": "给AI写了800行规则，它反而更不听话了",
+      "publisher": "腾讯云开发者",
+      "published": "2026-10-21"
+    },
     {
       "id": "s1c209eb5e725",
       "url": "https://mp.weixin.qq.com/s?__biz=MzAxNDEwNjk5OQ==&mid=2650547253&idx=1&sn=75a351da622c1621a8690c1e486aeab7",

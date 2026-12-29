@@ -1,5 +1,5 @@
 {
-  "version": "3.0.27",
+  "version": "3.0.28",
   "page": {
     "slug": "auditagent-process-credit",
     "title": "后训练怎样区分样本筛选与监督方式的收益？",

@@ -1,6 +1,6 @@
 {
   "schema": "wiki/index-v3",
-  "version": "3.0.27",
+  "version": "3.0.28",
   "pages": [
     {
       "slug": "check-evaluation",
@@ -19,7 +19,7 @@
       "sources_count": 34,
       "html": "index.html#check-evaluation",
       "json": "topics/check-evaluation.json",
-      "added": 2,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -208,10 +208,10 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 33,
+      "sources_count": 35,
       "html": "index.html#agent-task-isolation",
       "json": "topics/agent-task-isolation.json",
-      "added": 0,
+      "added": 5,
       "corrected": 0,
       "revised": 0
     },
@@ -285,9 +285,9 @@
       "sources_count": 9,
       "html": "index.html#metric-source-routing",
       "json": "topics/metric-source-routing.json",
-      "added": 2,
+      "added": 0,
       "corrected": 0,
-      "revised": 1
+      "revised": 0
     },
     {
       "slug": "live-compact",
@@ -469,10 +469,10 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 10,
+      "sources_count": 11,
       "html": "index.html#typed-agent-decisions",
       "json": "topics/typed-agent-decisions.json",
-      "added": 8,
+      "added": 2,
       "corrected": 0,
       "revised": 0
     },
@@ -581,12 +581,12 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 16,
+      "sources_count": 17,
       "html": "index.html#agent-knowledge-maintenance",
       "json": "topics/agent-knowledge-maintenance.json",
-      "added": 3,
+      "added": 2,
       "corrected": 0,
-      "revised": 0
+      "revised": 1
     },
     {
       "slug": "desktop-agent-feedback",
@@ -996,9 +996,9 @@
       "sources_count": 4,
       "html": "index.html#qwen-code-event-runtime",
       "json": "topics/qwen-code-event-runtime.json",
-      "added": 2,
+      "added": 0,
       "corrected": 0,
-      "revised": 1
+      "revised": 0
     },
     {
       "slug": "cubesandbox-snapshot-storage",
@@ -1253,10 +1253,10 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 3,
+      "sources_count": 4,
       "html": "index.html#transformer-causal-mask",
       "json": "topics/transformer-causal-mask.json",
-      "added": 0,
+      "added": 2,
       "corrected": 0,
       "revised": 0
     },
@@ -1306,13 +1306,13 @@
         "agent-harness"
       ],
       "lifecycle": "draft",
-      "tier": "supporting",
-      "sources_count": 2,
+      "tier": "core",
+      "sources_count": 4,
       "html": "index.html#mcp-host-tool-selection",
       "json": "topics/mcp-host-tool-selection.json",
-      "added": 0,
+      "added": 4,
       "corrected": 0,
-      "revised": 0
+      "revised": 1
     },
     {
       "slug": "pupper-visual-tracking",
@@ -1435,7 +1435,7 @@
       "sources_count": 1,
       "html": "index.html#live-room-overload",
       "json": "topics/live-room-overload.json",
-      "added": 3,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -1452,7 +1452,7 @@
       "sources_count": 1,
       "html": "index.html#workrally-character-assets",
       "json": "topics/workrally-character-assets.json",
-      "added": 3,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -1471,6 +1471,41 @@
       "sources_count": 1,
       "html": "index.html#roboflywheel-recipe",
       "json": "topics/roboflywheel-recipe.json",
+      "added": 0,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "video-editor-rewrite",
+      "title": "内部视频剪辑工具重写时，如何保留旧功能并验收新实现？",
+      "summary": "团队从旧系统提取功能要求，在新实现之前先按设计文档编写契约测试。",
+      "category": "reference",
+      "tags": [
+        "migration",
+        "sdlc"
+      ],
+      "lifecycle": "draft",
+      "tier": "supporting",
+      "sources_count": 2,
+      "html": "index.html#video-editor-rewrite",
+      "json": "topics/video-editor-rewrite.json",
+      "added": 4,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "linger-personal-wiki",
+      "title": "Linger 如何把邮件和后续对话整理成个人知识？",
+      "summary": "连接邮箱后，Linger 可整理客户与项目背景，并用后续对话更新记录。选择本地模型时，模型运行和个人知识存储都在用户电脑上。",
+      "category": "reference",
+      "tags": [
+        "agent-memory"
+      ],
+      "lifecycle": "draft",
+      "tier": "peripheral",
+      "sources_count": 1,
+      "html": "index.html#linger-personal-wiki",
+      "json": "topics/linger-personal-wiki.json",
       "added": 2,
       "corrected": 0,
       "revised": 0

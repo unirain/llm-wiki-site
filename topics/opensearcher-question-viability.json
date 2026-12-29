@@ -1,5 +1,5 @@
 {
-  "version": "3.0.27",
+  "version": "3.0.28",
   "page": {
     "slug": "opensearcher-question-viability",
     "title": "OpenSearcher 怎样验证合成搜索问题的答案唯一性？",
