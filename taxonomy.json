@@ -1,5 +1,5 @@
 {
-  "version": "3.0.28",
+  "version": "3.0.29",
   "tags": {
     "agent-harness": {
       "label": "Agent 工程脚手架",
@@ -27,9 +27,10 @@
     "agent-memory": {
       "label": "Agent 记忆",
       "description": "跨会话记忆、离线整理、经验复用与记忆增益对照",
-      "count": 4,
+      "count": 5,
       "pages": [
         "agent-knowledge-maintenance",
+        "fashionmind-memory-writes",
         "isolate-gain",
         "linger-personal-wiki",
         "verify-outcome"
@@ -38,12 +39,13 @@
     "architecture": {
       "label": "系统架构",
       "description": "模型与 Agent 系统的分层设计、状态流与模块边界",
-      "count": 27,
+      "count": 28,
       "pages": [
         "agent-interruption-recovery",
         "agent-task-isolation",
         "community-topic-tracking",
         "deepseek-v4-local-compressed-attention",
+        "fashionmind-memory-writes",
         "gcore-training-stack",
         "glyphanchor-visual-text-layout",
         "metric-source-routing",
@@ -72,7 +74,7 @@
     "benchmarks": {
       "label": "基准测试",
       "description": "公开评测集设计、消融对照与统计波动解读",
-      "count": 14,
+      "count": 15,
       "pages": [
         "ascend-decode-latency-tuning",
         "decorl-multi-image-consistency",
@@ -86,6 +88,7 @@
         "mnn-pocket-mobile-budget",
         "qwen4-35b-release-evidence",
         "red-ohc-read-throughput",
+        "spatialscout-coverage",
         "storefront-weight-search",
         "vela-behavior-supervision"
       ]
@@ -103,7 +106,7 @@
     "evaluation": {
       "label": "评估与验证",
       "description": "模型、Agent 或系统的评估流程、指标设计与可信度检验",
-      "count": 29,
+      "count": 31,
       "pages": [
         "auditagent-process-credit",
         "check-evaluation",
@@ -125,6 +128,7 @@
         "roboflywheel-recipe",
         "scarf-simulation",
         "shadow-validation",
+        "spatialscout-coverage",
         "spear-search-rewriting",
         "storefront-weight-search",
         "tencent-ad-code-retirement",
@@ -133,13 +137,14 @@
         "tsgr-sku-allocation",
         "typed-agent-decisions",
         "verify-outcome",
-        "wmt-document-translation"
+        "wmt-document-translation",
+        "xiaomi-robot-shift"
       ]
     },
     "inference": {
       "label": "推理与采样",
       "description": "解码、概率采样、生成路径与推理阶段行为",
-      "count": 21,
+      "count": 22,
       "pages": [
         "ascend-decode-latency-tuning",
         "deepseek-v4-local-compressed-attention",
@@ -157,6 +162,7 @@
         "qwen4-35b-release-evidence",
         "redrsi-serve-validation",
         "repeat-success",
+        "sglang-learning-path",
         "taomate-audio-face-restoration",
         "taomate-streaming-latency",
         "transformer-causal-mask",
@@ -225,10 +231,11 @@
     "retrieval": {
       "label": "检索与知识库",
       "description": "知识编译、索引、上下文打包与多跳检索",
-      "count": 7,
+      "count": 8,
       "pages": [
         "agent-knowledge-maintenance",
         "community-topic-tracking",
+        "fashionmind-memory-writes",
         "metric-source-routing",
         "opensearcher-question-viability",
         "orca-local-assistant",
@@ -250,11 +257,12 @@
     "sdlc": {
       "label": "AI 研发流程",
       "description": "AI 原生软件开发生命周期、代码审查与交付验收",
-      "count": 8,
+      "count": 9,
       "pages": [
         "agent-knowledge-maintenance",
         "chinese-expression-audit",
         "coding-delivery-time",
+        "fde-delivery-reuse",
         "gezao-project-learning",
         "isolate-gain",
         "shadow-validation",
@@ -273,18 +281,19 @@
     "simulation": {
       "label": "物理与世界模拟",
       "description": "AI 驱动的物理模拟、动画生成与连续过程约束",
-      "count": 4,
+      "count": 5,
       "pages": [
         "pupper-visual-tracking",
         "roboflywheel-recipe",
         "scarf-simulation",
+        "spatialscout-coverage",
         "three-d-code-factory-validation"
       ]
     },
     "systems": {
       "label": "底层系统与性能",
       "description": "延迟、吞吐、内存与基础设施优化",
-      "count": 27,
+      "count": 29,
       "pages": [
         "ascend-decode-latency-tuning",
         "cubesandbox-snapshot-storage",
@@ -308,10 +317,12 @@
         "redstore-ssd-data-placement",
         "redtao-graph-query-storage",
         "redtech-storage-gateway-routing",
+        "sglang-learning-path",
         "simplehc-memory-access",
         "sparsegear-pooling",
         "systop-recorded-performance",
         "tidal-scheduling",
+        "xiaomi-robot-shift",
         "xmaas-gpu-hours"
       ]
     },

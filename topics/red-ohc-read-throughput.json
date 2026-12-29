@@ -1,5 +1,5 @@
 {
-  "version": "3.0.28",
+  "version": "3.0.29",
   "page": {
     "slug": "red-ohc-read-throughput",
     "title": "RED OHC 的读路径如何设计，吞吐倍数以什么为基线？",

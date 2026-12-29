@@ -1,0 +1,54 @@
+{
+  "version": "3.0.29",
+  "page": {
+    "slug": "fde-delivery-reuse",
+    "title": "如何检验驻场交付经验能否用于下一位客户？",
+    "summary": "文章建议跟踪现场解法如何进入产品，再比较同类客户的交付成本。",
+    "scope": "限腾讯云开发者2026年10月刊载的 FDE 作者观点，文中没有配对项目的成本测量。",
+    "category": "reference",
+    "tags": [
+      "sdlc"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "在需求范围和验收条件相近的连续项目中，哪些产品改动减少了二次实施工时？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "fde-delivery-reuse-1",
+        "kind": "fact",
+        "text": "作者主张 FDE 在现场解决客户问题后，把可复用的解法纳入产品。",
+        "evidence": [
+          {
+            "source": "sf054677af4ef",
+            "locator": "第二节，驻场与产品改进，正文第12行"
+          }
+        ]
+      },
+      {
+        "id": "fde-delivery-reuse-2",
+        "kind": "fact",
+        "text": "作者建议比较相邻两次同类客户的交付成本，借此判断经验是否得到复用。",
+        "evidence": [
+          {
+            "source": "sf054677af4ef",
+            "locator": "第四节第三小节，交付成本，正文第45行"
+          }
+        ]
+      }
+    ],
+    "links": [],
+    "related": []
+  },
+  "sources": [
+    {
+      "id": "sf054677af4ef",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&mid=2247697704&idx=1&sn=1413ad7edf8f58e0fb7ad1441506ff2f",
+      "title": "年薪百万的FDE，我认识的人里一个都没拿到",
+      "publisher": "腾讯云开发者",
+      "published": "2026-10-13"
+    }
+  ]
+}

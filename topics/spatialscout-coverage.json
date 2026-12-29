@@ -1,0 +1,64 @@
+{
+  "version": "3.0.29",
+  "page": {
+    "slug": "spatialscout-coverage",
+    "title": "SpatialScout 怎样区分目标遗漏和三维定位误差？",
+    "summary": "全目标均值计入遗漏损失，已提交目标均值反映已给出坐标的定位质量。两项应配对报告。",
+    "scope": "限2026年11月北京大学与天津大学团队披露的室内仿真建图评测。交并比反映位置重叠程度，不能解释为任务成功率。",
+    "category": "reference",
+    "tags": [
+      "benchmarks",
+      "evaluation",
+      "simulation"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "在相同交互预算下，增加目标提交数后，原先已提交目标的平均交并比是否下降？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "spatialscout-coverage-1",
+        "kind": "fact",
+        "text": "SpatialScout 计算全目标平均交并比时给漏报物体记零分，另对已提交物体计算均值，用来检查位置估计质量。",
+        "evidence": [
+          {
+            "source": "sdbc7fa151336",
+            "locator": "第三节，计分分母，正文第19行"
+          }
+        ]
+      },
+      {
+        "id": "spatialscout-coverage-2",
+        "kind": "fact",
+        "text": "团队报告 Claude Opus 5.5 在该实验中的全目标平均三维交并比为41.71%。",
+        "evidence": [
+          {
+            "source": "sdbc7fa151336",
+            "locator": "第四节，主实验结果，正文第23行"
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "to": "check-evaluation",
+        "type": "extends",
+        "reason": "把评估中的样本保留问题具体化到建图任务，分别计算漏报记零和只看已提交目标的均值。"
+      }
+    ],
+    "related": [
+      "check-evaluation"
+    ]
+  },
+  "sources": [
+    {
+      "id": "sdbc7fa151336",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247730067&idx=1&sn=2df63b527a2e85ca4800399a549d6f3f",
+      "title": "给大模型装上摄像头，北大重磅开源：3D空间智能基准来了！",
+      "publisher": "Datawhale",
+      "published": "2026-11-15"
+    }
+  ]
+}

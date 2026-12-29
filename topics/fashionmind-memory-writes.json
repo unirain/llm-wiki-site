@@ -1,0 +1,56 @@
+{
+  "version": "3.0.29",
+  "page": {
+    "slug": "fashionmind-memory-writes",
+    "title": "FashionMind 怎样分别写入明确指令和风格偏好？",
+    "summary": "确定的事实在当前回合同步保存，偏好在后台归纳，新会话分别读取两类信息。",
+    "scope": "限2026年11月 Datawhale 转述的 Google Cloud Tech 穿搭助手示范，不推断语音延迟的实际改善。",
+    "category": "reference",
+    "tags": [
+      "agent-memory",
+      "retrieval",
+      "architecture"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "用户刚修改心愿单就重开会话时，条目可见要多久，后台偏好提炼是否已经完成？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "fashionmind-memory-writes-1",
+        "kind": "fact",
+        "text": "FashionMind 启动新会话时，并行读取关系库中的日程与心愿单，以及语义记忆中的穿衣禁忌和偏好。",
+        "evidence": [
+          {
+            "source": "sb2ef36098102",
+            "locator": "新会话，双路读取，正文第36行"
+          }
+        ]
+      },
+      {
+        "id": "fashionmind-memory-writes-2",
+        "kind": "fact",
+        "text": "该示范把确定事实的同步写入留在实时交互中，将需要模型归纳的偏好交给后台异步提炼。",
+        "evidence": [
+          {
+            "source": "sb2ef36098102",
+            "locator": "写入路径，实时与后台任务，正文第44行"
+          }
+        ]
+      }
+    ],
+    "links": [],
+    "related": []
+  },
+  "sources": [
+    {
+      "id": "sb2ef36098102",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247730088&idx=1&sn=79de49328253a9c46d4302241451ddf6",
+      "title": "谷歌放出Agent记忆教程，代码已开源！",
+      "publisher": "Datawhale",
+      "published": "2026-11-16"
+    }
+  ]
+}

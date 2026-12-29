@@ -1,5 +1,5 @@
 {
-  "version": "3.0.28",
+  "version": "3.0.29",
   "changes": [
     {
       "version": "1.0.0",
@@ -1706,39 +1706,71 @@
         "mcp-host-tool-selection-5"
       ],
       "promoted": []
+    },
+    {
+      "version": "3.0.29",
+      "date": "2026-12-29",
+      "event": "daily",
+      "sources": [
+        "sd5053d8bb084",
+        "s732bffda78c7",
+        "s212c1e269d10",
+        "s2346015f252b",
+        "se8bf3b60f84d",
+        "sf054677af4ef",
+        "s800eb531d82e",
+        "sb2ef36098102",
+        "sdbc7fa151336"
+      ],
+      "pages": [
+        "agent-knowledge-maintenance",
+        "coding-delivery-time",
+        "fashionmind-memory-writes",
+        "fde-delivery-reuse",
+        "orca-local-assistant",
+        "sglang-learning-path",
+        "spatialscout-coverage",
+        "typed-agent-decisions",
+        "xiaomi-robot-shift"
+      ],
+      "created": [
+        "xiaomi-robot-shift",
+        "fde-delivery-reuse",
+        "sglang-learning-path",
+        "fashionmind-memory-writes",
+        "spatialscout-coverage"
+      ],
+      "claims": 19,
+      "claim_ids": [
+        "typed-agent-decisions-27",
+        "typed-agent-decisions-28",
+        "typed-agent-decisions-29",
+        "coding-delivery-time-6",
+        "coding-delivery-time-7",
+        "agent-knowledge-maintenance-36",
+        "agent-knowledge-maintenance-37",
+        "orca-local-assistant-5",
+        "orca-local-assistant-6",
+        "xiaomi-robot-shift-1",
+        "xiaomi-robot-shift-2",
+        "fde-delivery-reuse-1",
+        "fde-delivery-reuse-2",
+        "sglang-learning-path-1",
+        "sglang-learning-path-2",
+        "fashionmind-memory-writes-1",
+        "fashionmind-memory-writes-2",
+        "spatialscout-coverage-1",
+        "spatialscout-coverage-2"
+      ],
+      "corrected": [],
+      "revised": [
+        "coding-delivery-time-5",
+        "orca-local-assistant-4"
+      ],
+      "promoted": []
     }
   ],
   "corrections": [
-    {
-      "id": "agent-interruption-recovery",
-      "date": "2026-12-29",
-      "reason": "随增量证据重新编译scope"
-    },
-    {
-      "id": "metric-source-routing",
-      "date": "2026-12-29",
-      "reason": "随增量证据重新编译scope"
-    },
-    {
-      "id": "isolate-gain",
-      "date": "2026-12-29",
-      "reason": "随增量证据重新编译scope"
-    },
-    {
-      "id": "live-compact",
-      "date": "2026-12-29",
-      "reason": "随增量证据重新编译summary"
-    },
-    {
-      "id": "live-compact",
-      "date": "2026-12-29",
-      "reason": "随增量证据重新编译scope"
-    },
-    {
-      "id": "agent-task-isolation",
-      "date": "2026-12-29",
-      "reason": "随增量证据重新编译scope"
-    },
     {
       "id": "check-evaluation",
       "date": "2026-12-29",
@@ -2106,6 +2138,36 @@
     },
     {
       "id": "typed-agent-decisions",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "typed-agent-decisions",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "coding-delivery-time-5",
+      "date": "2026-12-29",
+      "reason": "安全中心按提交需求统计自动完成比例，方案评审还需用户参与。比较总时长时要交代人工环节及样本去向。"
+    },
+    {
+      "id": "coding-delivery-time",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "agent-knowledge-maintenance",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "orca-local-assistant-4",
+      "date": "2026-12-29",
+      "reason": "飞书案例提供了本地工具调用和群聊回传两个可分别验证的步骤。"
+    },
+    {
+      "id": "orca-local-assistant",
       "date": "2026-12-29",
       "reason": "随增量证据重新编译scope"
     }

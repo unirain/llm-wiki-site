@@ -1,0 +1,55 @@
+{
+  "version": "3.0.29",
+  "page": {
+    "slug": "xiaomi-robot-shift",
+    "title": "小米总装机器人试用中的八小时如何计时？",
+    "summary": "整班时间包含中途充电。评估工位产能还需核对实际作业时长和合格件数。",
+    "scope": "限2026年11月 Datawhale 对峰会发言和小米试用视频的转述，不能外推到其他工位。",
+    "category": "reference",
+    "tags": [
+      "systems",
+      "evaluation"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "扣除充电与等待后，每班完成多少件合格排序，人工介入多少次？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "xiaomi-robot-shift-1",
+        "kind": "fact",
+        "text": "据 Datawhale 转述，小米展示的工位任务是让机器人在汽车总装车间给中控台侧盖板排序。",
+        "evidence": [
+          {
+            "source": "se8bf3b60f84d",
+            "locator": "工厂试用，工位任务，正文第25行"
+          }
+        ]
+      },
+      {
+        "id": "xiaomi-robot-shift-2",
+        "kind": "fact",
+        "text": "报道将雷军所说的八小时解释为一个完整班次，其中包括两次充电。",
+        "evidence": [
+          {
+            "source": "se8bf3b60f84d",
+            "locator": "工厂试用，班次计时，正文第25行"
+          }
+        ]
+      }
+    ],
+    "links": [],
+    "related": []
+  },
+  "sources": [
+    {
+      "id": "se8bf3b60f84d",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247730326&idx=1&sn=07803538f14397a63beeb1e7a53b6563",
+      "title": "盯完两天 APEC，大佬们聊的 AI 重点都在这篇了。",
+      "publisher": "Datawhale",
+      "published": "2026-11-19"
+    }
+  ]
+}

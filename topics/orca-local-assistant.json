@@ -1,10 +1,10 @@
 {
-  "version": "3.0.28",
+  "version": "3.0.29",
   "page": {
     "slug": "orca-local-assistant",
     "title": "个人研发助手怎样从对话进入项目工作区？",
     "summary": "OpenClaw 案例记录了助手如何说明当前仓库，Orca Bot 案例还展示了向不同工作区派活和收取回执的入口。",
-    "scope": "比较 2026 年 11 月腾讯技术工程的内网版对话记录与 12 月淘天集团成员的本地研发工作流。记忆分层仅见于后者。",
+    "scope": "涵盖2026年11月腾讯技术工程的内网版对话、Datawhale 成员的飞书与本地主机实验，以及12月淘天集团成员的个人研发流程。记忆分层仅见于淘天案例。",
     "category": "topic",
     "tags": [
       "agent-harness",
@@ -12,8 +12,9 @@
       "retrieval"
     ],
     "lifecycle": "draft",
-    "tier": "supporting",
+    "tier": "core",
     "open_questions": [
+      "从群聊发起只读任务时，返回结果能否核实实际读取的是指定项目的文件？",
       "为相同的历史决策查询做盲评时，分开索引比混合索引能多召回多少条正确记录？",
       "切换同名项目时，助手报告的仓库与实际工具操作目录有多少次不一致？"
     ],
@@ -55,8 +56,16 @@
       {
         "id": "orca-local-assistant-4",
         "kind": "synthesis",
-        "text": "验收聊天入口与项目工作区的衔接时，可分别核对助手识别的仓库、任务实际派往的工作区和返回的待办。仅有仓库自述无法验证后两步。",
+        "text": "验收聊天入口时，可先用已知文件检查本地工具能否读取，再从聊天端发起同一任务，核对实际工作区、文件内容和结果回传位置。助手自述所在仓库只能作为核查线索。",
         "evidence": [
+          {
+            "source": "s2346015f252b",
+            "locator": "第三节，模型接入检查，正文第37行"
+          },
+          {
+            "source": "s2346015f252b",
+            "locator": "第三节，飞书远程入口，正文第43行"
+          },
           {
             "source": "sa61e6dde1d8e",
             "locator": "内网版使用记录，项目问答，正文第15个非空段"
@@ -64,6 +73,28 @@
           {
             "source": "sd40309adf240",
             "locator": "第五节，四种底座比较后的一体编排方案段"
+          }
+        ]
+      },
+      {
+        "id": "orca-local-assistant-5",
+        "kind": "fact",
+        "text": "Datawhale 成员筱可在2026年11月的本地 Codex 接入教程中建议，连接聊天入口前先用简单的读文件任务验证工具调用。",
+        "evidence": [
+          {
+            "source": "s2346015f252b",
+            "locator": "第三节，模型接入检查，正文第37行"
+          }
+        ]
+      },
+      {
+        "id": "orca-local-assistant-6",
+        "kind": "fact",
+        "text": "在筱可的演示中，手机飞书消息触发本地主机执行任务，结果回到群聊。",
+        "evidence": [
+          {
+            "source": "s2346015f252b",
+            "locator": "第三节，飞书远程入口，正文第43行"
           }
         ]
       }
@@ -80,6 +111,13 @@
     ]
   },
   "sources": [
+    {
+      "id": "s2346015f252b",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247730219&idx=1&sn=a48d6a3f43e2d93e7d370dfedeef214d",
+      "title": "我用英伟达 RTX Spark 打造24小时工作的 AI Agent，实战来了！",
+      "publisher": "Datawhale",
+      "published": "2026-11-18"
+    },
     {
       "id": "sa61e6dde1d8e",
       "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649807992&idx=1&sn=821997daaf7926936b0b4f59fd82ceb0",

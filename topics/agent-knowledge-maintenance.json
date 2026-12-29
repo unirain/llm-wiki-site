@@ -1,10 +1,10 @@
 {
-  "version": "3.0.28",
+  "version": "3.0.29",
   "page": {
     "slug": "agent-knowledge-maintenance",
     "title": "研发团队如何维护可跨会话与执行工具复用的知识？",
     "summary": "正式知识与临时会话分开维护。复核时固定证据版本，区分当前实现与已批准的目标设计。对现状知识还要定期回源检查。",
-    "scope": "2026年10至12月得物 Akashic、淘宝直播 LiveX Wiki 与数据知识编译、淘宝行业经营分析的生产 SQL 规则抽取、腾讯视频工作台和排障、淘天交易研发跨工具协作、Octop Memory 晋升审批及混合召回、个人记忆插件和多端交接、持续任务反馈、架构图维护和跨项目记忆重构。9月含大淘宝财务本体写回。同期含阿里稳定性前端规范和绘图技能。10月含小游戏阶段规则。",
+    "scope": "2026年9至12月研发知识维护，包括得物 Akashic、淘宝直播 LiveX Wiki 与数据编译、淘宝经营分析生产 SQL、商家财务本体、腾讯视频工作台与排障、淘天交易跨工具协作、Octop Memory 审批与召回、个人记忆和多端交接、任务反馈、架构图、跨项目重构、阿里稳定性前端规范与绘图、小游戏阶段规则和 TencentDB 桌面端授权。",
     "category": "topic",
     "tags": [
       "agent-memory",
@@ -14,9 +14,9 @@
     "lifecycle": "draft",
     "tier": "core",
     "open_questions": [
+      "同一开发者切换桌面端与命令行后，撤销共享的团队资产还会出现在新会话中吗？",
       "在不同技术栈复用前端规范时，按项目加载补充规则能减少多少误用？",
-      "切换设备后，仅凭近期记录能找回多少未决事项，哪些还需重读原始材料？",
-      "同一项目中按阶段加载规则后，跨阶段约束漏检次数如何变化？"
+      "切换设备后，仅凭近期记录能找回多少未决事项，哪些还需重读原始材料？"
     ],
     "visibility": "public",
     "claims": [
@@ -472,6 +472,28 @@
             "locator": "阶段规则片段，正文第18行"
           }
         ]
+      },
+      {
+        "id": "agent-knowledge-maintenance-36",
+        "kind": "fact",
+        "text": "据2026年10月 TencentDB Agent Memory 接入说明，开发者可在 DeepSeek Harness 桌面会话中关联授权范围内的既有资产。",
+        "evidence": [
+          {
+            "source": "s212c1e269d10",
+            "locator": "桌面接入说明，会话授权，正文第3行"
+          }
+        ]
+      },
+      {
+        "id": "agent-knowledge-maintenance-37",
+        "kind": "fact",
+        "text": "开发者可在 Memory Hub 管理团队资产的归属、版本和可见范围，并指定使用资产的智能体。",
+        "evidence": [
+          {
+            "source": "s212c1e269d10",
+            "locator": "第一节，团队管理，正文第6行"
+          }
+        ]
       }
     ],
     "links": [
@@ -518,6 +540,13 @@
       "title": "改变世界前先认识世界 : Ontology 决策结构化实践",
       "publisher": "大淘宝技术",
       "published": "2026-09-28"
+    },
+    {
+      "id": "s212c1e269d10",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&mid=2247697748&idx=2&sn=495dd47abef8cc6482b7612ae0bc0d23",
+      "title": "TencentDB Agent Memory 新增DeepSeek Harness 桌面端接入支持",
+      "publisher": "腾讯云开发者",
+      "published": "2026-10-14"
     },
     {
       "id": "s2b7630c6bb9d",

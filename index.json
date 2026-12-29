@@ -1,6 +1,6 @@
 {
   "schema": "wiki/index-v3",
-  "version": "3.0.28",
+  "version": "3.0.29",
   "pages": [
     {
       "slug": "check-evaluation",
@@ -211,7 +211,7 @@
       "sources_count": 35,
       "html": "index.html#agent-task-isolation",
       "json": "topics/agent-task-isolation.json",
-      "added": 5,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -411,13 +411,13 @@
         "retrieval"
       ],
       "lifecycle": "draft",
-      "tier": "supporting",
-      "sources_count": 2,
+      "tier": "core",
+      "sources_count": 3,
       "html": "index.html#orca-local-assistant",
       "json": "topics/orca-local-assistant.json",
-      "added": 0,
+      "added": 2,
       "corrected": 0,
-      "revised": 0
+      "revised": 1
     },
     {
       "slug": "qwen-svg-multimodal-demo",
@@ -469,10 +469,10 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 11,
+      "sources_count": 12,
       "html": "index.html#typed-agent-decisions",
       "json": "topics/typed-agent-decisions.json",
-      "added": 2,
+      "added": 3,
       "corrected": 0,
       "revised": 0
     },
@@ -581,12 +581,12 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 17,
+      "sources_count": 18,
       "html": "index.html#agent-knowledge-maintenance",
       "json": "topics/agent-knowledge-maintenance.json",
       "added": 2,
       "corrected": 0,
-      "revised": 1
+      "revised": 0
     },
     {
       "slug": "desktop-agent-feedback",
@@ -1256,7 +1256,7 @@
       "sources_count": 4,
       "html": "index.html#transformer-causal-mask",
       "json": "topics/transformer-causal-mask.json",
-      "added": 2,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -1310,9 +1310,9 @@
       "sources_count": 4,
       "html": "index.html#mcp-host-tool-selection",
       "json": "topics/mcp-host-tool-selection.json",
-      "added": 4,
+      "added": 0,
       "corrected": 0,
-      "revised": 1
+      "revised": 0
     },
     {
       "slug": "pupper-visual-tracking",
@@ -1360,13 +1360,13 @@
         "evaluation"
       ],
       "lifecycle": "draft",
-      "tier": "supporting",
-      "sources_count": 2,
+      "tier": "core",
+      "sources_count": 3,
       "html": "index.html#coding-delivery-time",
       "json": "topics/coding-delivery-time.json",
-      "added": 0,
+      "added": 2,
       "corrected": 0,
-      "revised": 0
+      "revised": 1
     },
     {
       "slug": "vela-behavior-supervision",
@@ -1489,7 +1489,7 @@
       "sources_count": 2,
       "html": "index.html#video-editor-rewrite",
       "json": "topics/video-editor-rewrite.json",
-      "added": 4,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -1506,6 +1506,97 @@
       "sources_count": 1,
       "html": "index.html#linger-personal-wiki",
       "json": "topics/linger-personal-wiki.json",
+      "added": 0,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "xiaomi-robot-shift",
+      "title": "小米总装机器人试用中的八小时如何计时？",
+      "summary": "整班时间包含中途充电。评估工位产能还需核对实际作业时长和合格件数。",
+      "category": "reference",
+      "tags": [
+        "systems",
+        "evaluation"
+      ],
+      "lifecycle": "draft",
+      "tier": "peripheral",
+      "sources_count": 1,
+      "html": "index.html#xiaomi-robot-shift",
+      "json": "topics/xiaomi-robot-shift.json",
+      "added": 2,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "fde-delivery-reuse",
+      "title": "如何检验驻场交付经验能否用于下一位客户？",
+      "summary": "文章建议跟踪现场解法如何进入产品，再比较同类客户的交付成本。",
+      "category": "reference",
+      "tags": [
+        "sdlc"
+      ],
+      "lifecycle": "draft",
+      "tier": "peripheral",
+      "sources_count": 1,
+      "html": "index.html#fde-delivery-reuse",
+      "json": "topics/fde-delivery-reuse.json",
+      "added": 2,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "sglang-learning-path",
+      "title": "如何沿一次请求学习 SGLang 推理服务？",
+      "summary": "课程先部署小模型，再从前向计算出发，逐步实现缓存和并发处理。",
+      "category": "reference",
+      "tags": [
+        "inference",
+        "systems"
+      ],
+      "lifecycle": "draft",
+      "tier": "peripheral",
+      "sources_count": 1,
+      "html": "index.html#sglang-learning-path",
+      "json": "topics/sglang-learning-path.json",
+      "added": 2,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "fashionmind-memory-writes",
+      "title": "FashionMind 怎样分别写入明确指令和风格偏好？",
+      "summary": "确定的事实在当前回合同步保存，偏好在后台归纳，新会话分别读取两类信息。",
+      "category": "reference",
+      "tags": [
+        "agent-memory",
+        "retrieval",
+        "architecture"
+      ],
+      "lifecycle": "draft",
+      "tier": "peripheral",
+      "sources_count": 1,
+      "html": "index.html#fashionmind-memory-writes",
+      "json": "topics/fashionmind-memory-writes.json",
+      "added": 2,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "spatialscout-coverage",
+      "title": "SpatialScout 怎样区分目标遗漏和三维定位误差？",
+      "summary": "全目标均值计入遗漏损失，已提交目标均值反映已给出坐标的定位质量。两项应配对报告。",
+      "category": "reference",
+      "tags": [
+        "benchmarks",
+        "evaluation",
+        "simulation"
+      ],
+      "lifecycle": "draft",
+      "tier": "peripheral",
+      "sources_count": 1,
+      "html": "index.html#spatialscout-coverage",
+      "json": "topics/spatialscout-coverage.json",
       "added": 2,
       "corrected": 0,
       "revised": 0

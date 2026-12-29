@@ -1,18 +1,19 @@
 {
-  "version": "3.0.28",
+  "version": "3.0.29",
   "page": {
     "slug": "coding-delivery-time",
     "title": "怎样核算 AI 编程节省的交付时间？",
     "summary": "按需求追踪澄清、编码、验证和返工，用独立用例守住验收标准，再比较总耗时与上线缺陷。",
-    "scope": "结合 2026 年 10 月嘀嗒出行的团队实践分享与腾讯云开发者刊载的研发平台建议。两文未提供统一计时实验。",
+    "scope": "2026年10月嘀嗒出行的流程记录、腾讯云开发者刊载的验收建议和腾讯技术工程披露的 OK 平台安全中心项目统计。三者没有统一计时实验。",
     "category": "topic",
     "tags": [
       "sdlc",
       "evaluation"
     ],
     "lifecycle": "draft",
-    "tier": "supporting",
+    "tier": "core",
     "open_questions": [
+      "把转人工需求也跟踪至合并后，安全中心各复杂度组的交付时间中位数是多少？",
       "按需求复杂度分组后，编码节省的时间有多少被验证排队和返工抵消？"
     ],
     "visibility": "public",
@@ -64,8 +65,16 @@
       {
         "id": "coding-delivery-time-5",
         "kind": "synthesis",
-        "text": "比较相似需求时，可按阶段记录工时和等待时间，并把返工计入交付周期。先用独立于实现的测试保持验收标准一致，再核对总时长与上线缺陷，才能判断编码提速是否延续到交付。",
+        "text": "比较交付时间时，先按复杂度分组，分别跟踪自动完成和转人工的需求。用独立用例统一验收标准，把澄清、人工确认、等待和返工计入总时长，再查上线缺陷。OK 平台的68%衡量自动完成的需求占比，不能据此计算节时幅度。",
         "evidence": [
+          {
+            "source": "s732bffda78c7",
+            "locator": "平台运营数据，安全中心，正文第56行"
+          },
+          {
+            "source": "s732bffda78c7",
+            "locator": "技术方案评审，待确认问题，正文第99行"
+          },
           {
             "source": "s25fdbb9e6df2",
             "locator": "第五章第五节，交付统计，正文第131行"
@@ -77,6 +86,28 @@
           {
             "source": "s06b190061f6d",
             "locator": "平台提效，比较条件，正文第142行"
+          }
+        ]
+      },
+      {
+        "id": "coding-delivery-time-6",
+        "kind": "fact",
+        "text": "腾讯技术工程披露，2026年4至6月 OK 平台安全中心项目提交的254条需求中，AI 端到端完成172条，约占68%。",
+        "evidence": [
+          {
+            "source": "s732bffda78c7",
+            "locator": "平台运营数据，安全中心，正文第56行"
+          }
+        ]
+      },
+      {
+        "id": "coding-delivery-time-7",
+        "kind": "fact",
+        "text": "OK 平台在技术方案评审中收集用户对待确认问题的逐项答复，再启动下一轮评审。",
+        "evidence": [
+          {
+            "source": "s732bffda78c7",
+            "locator": "技术方案评审，待确认问题，正文第99行"
           }
         ]
       }
@@ -106,6 +137,13 @@
       "title": "一个人用AI像开挂，团队协作就打架？问题不在工具，在组织",
       "publisher": "腾讯云开发者",
       "published": "2026-10-29"
+    },
+    {
+      "id": "s732bffda78c7",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649804241&idx=1&sn=9938f93cb8517ac9dafb033f20535936",
+      "title": "别只盯着AI Coding，真正的变化发生在整个研发流程",
+      "publisher": "腾讯技术工程",
+      "published": "2026-10-09"
     }
   ]
 }

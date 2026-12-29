@@ -1,0 +1,55 @@
+{
+  "version": "3.0.29",
+  "page": {
+    "slug": "sglang-learning-path",
+    "title": "如何沿一次请求学习 SGLang 推理服务？",
+    "summary": "课程先部署小模型，再从前向计算出发，逐步实现缓存和并发处理。",
+    "scope": "限2026年11月 zero-to-sglang 团队的教学安排，未提供生产负载的性能对照。",
+    "category": "reference",
+    "tags": [
+      "inference",
+      "systems"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "固定输入与并发量后，加入连续批处理前后的请求等待时间如何变化？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "sglang-learning-path-1",
+        "kind": "fact",
+        "text": "zero-to-sglang 团队安排学员先在自己的 GPU 上用 SGLang 部署 Qwen3-0.6B。",
+        "evidence": [
+          {
+            "source": "s800eb531d82e",
+            "locator": "开课准备，首次部署，正文第14行"
+          }
+        ]
+      },
+      {
+        "id": "sglang-learning-path-2",
+        "kind": "fact",
+        "text": "在迷你引擎练习中，学员从前向计算和文本生成开始，依次加入键值缓存、并发请求服务和连续批处理。",
+        "evidence": [
+          {
+            "source": "s800eb531d82e",
+            "locator": "第二部分，迷你引擎，正文第18行"
+          }
+        ]
+      }
+    ],
+    "links": [],
+    "related": []
+  },
+  "sources": [
+    {
+      "id": "s800eb531d82e",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247730113&idx=1&sn=33b160c7be59fb96746984b82e9b5edd",
+      "title": "刚刚！首个SGLang中文教程项目来了！",
+      "publisher": "Datawhale",
+      "published": "2026-11-17"
+    }
+  ]
+}
