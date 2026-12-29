@@ -1,5 +1,5 @@
 {
-  "version": "3.0.34",
+  "version": "3.0.35",
   "page": {
     "slug": "cubesandbox-snapshot-storage",
     "title": "沙箱恢复时，文件可访问和应用就绪如何区分？",

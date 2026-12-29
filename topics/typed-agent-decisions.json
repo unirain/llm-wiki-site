@@ -1,10 +1,10 @@
 {
-  "version": "3.0.34",
+  "version": "3.0.35",
   "page": {
     "slug": "typed-agent-decisions",
     "title": "类型化决策怎样控制智能体的下一步？",
     "summary": "类型化决策可以筛选待深度诊断的告警、限定真机动作候选或分流客服请求。检查分类准确率时，还要核对错判是否改变下游承接方。",
-    "scope": "2026年9至12月大淘宝商家财务取证、得物测试与资产验收、TencentDB 告警、淘宝直播真机操作、规则引擎形参绑定和淘小蜜分流。耗时限得物 Jev 对照，判错门槛限阿里技术11月轨迹评测。10月案例含邮件风险、Jev 问题依赖、营地助手与腾讯广告商品数据生产根因处置。",
+    "scope": "2026年9至12月大淘宝商家财务取证、得物测试与资产验收、TencentDB 告警、淘宝直播真机操作、规则引擎形参绑定和淘小蜜分流。耗时限得物 Jev 对照，判错门槛限阿里技术11月轨迹评测。10月案例含邮件风险、Jev 问题依赖、营地助手与腾讯广告商品数据生产根因处置。补充2026年10月 Datawhale 的 Jev 教程与 Jev-Omni 校准数据。",
     "category": "topic",
     "tags": [
       "agent-harness",
@@ -15,9 +15,9 @@
     "lifecycle": "draft",
     "tier": "core",
     "open_questions": [
+      "按输入模态分别设定自动路由门槛后，在相同人工复核量下能减少多少误放行？",
       "邮件判断加入依赖前题答案的追问后，分次请求与预先列举分支的耗时和误报率各是多少？",
-      "两篇10月文章所述的 Laya 是否使用相同版本的编码器和检查点？固定底座后，微调前后高置信错判各有多少？",
-      "在同一批财务工单上，补齐证据槽前后，误入处理路径的次数有何差异？"
+      "两篇10月文章所述的 Laya 是否使用相同版本的编码器和检查点？固定底座后，微调前后高置信错判各有多少？"
     ],
     "visibility": "public",
     "claims": [
@@ -313,8 +313,20 @@
       {
         "id": "typed-agent-decisions-24",
         "kind": "synthesis",
-        "text": "邮件风险合成分数和规则绑定中的候选置信度用途不同。设自动放行阈值时，应在目标任务上另查高分错判，不能直接借用其他任务的阈值。营地助手案例说明高置信也可能选错标签。",
+        "text": "程序用概率决定是否自动执行时，先区分邮件筛查的加权风险分和规则绑定的候选置信度。Jev-Omni 的基准校准误差描述整组预测，无法给出具体业务的放行门槛。营地助手仍有高置信错判，定阈值前应在目标任务上统计误放行和复核量。",
         "evidence": [
+          {
+            "source": "s0d234947e601",
+            "locator": "第一节，校准表现，正文第15行"
+          },
+          {
+            "source": "s0d234947e601",
+            "locator": "第二节，返回结果与路由，正文第54行"
+          },
+          {
+            "source": "sb8c9bd261473",
+            "locator": "基础原语，执行分工，正文第12行"
+          },
           {
             "source": "s08f5c48c4129",
             "locator": "第3.4节，错误置信度，正文非空段第47段"
@@ -391,6 +403,50 @@
             "locator": "第六节，拆分问题的邮件示例，正文非空段第45段"
           }
         ]
+      },
+      {
+        "id": "typed-agent-decisions-30",
+        "kind": "fact",
+        "text": "Datawhale 2026年10月4日的教程报告，Jev-Omni 在 DecisionBench Medium 上的预期校准误差为 0.04。",
+        "evidence": [
+          {
+            "source": "s0d234947e601",
+            "locator": "第一节，校准表现，正文第15行"
+          }
+        ]
+      },
+      {
+        "id": "typed-agent-decisions-31",
+        "kind": "fact",
+        "text": "该教程建议只在置信度达标时自动分流，其余请求交给大模型复判或人工审核。",
+        "evidence": [
+          {
+            "source": "s0d234947e601",
+            "locator": "第二节，返回结果与路由，正文第54行"
+          }
+        ]
+      },
+      {
+        "id": "typed-agent-decisions-32",
+        "kind": "fact",
+        "text": "Datawhale 2026年10月2日的 Jev 教程把输出候选概率交给模型，把校验和执行留给业务程序。",
+        "evidence": [
+          {
+            "source": "sb8c9bd261473",
+            "locator": "基础原语，执行分工，正文第12行"
+          }
+        ]
+      },
+      {
+        "id": "typed-agent-decisions-33",
+        "kind": "fact",
+        "text": "教程用 Laya 演示本地推理服务，示例不生成输出词元。",
+        "evidence": [
+          {
+            "source": "sb8c9bd261473",
+            "locator": "实战配方，本地推理，正文第17行"
+          }
+        ]
       }
     ],
     "links": [
@@ -424,6 +480,13 @@
       "title": "Jev开源平替Laya实测：33毫秒完成判断，微调才是正确打开方式？",
       "publisher": "腾讯云开发者",
       "published": "2026-10-22"
+    },
+    {
+      "id": "s0d234947e601",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247728083&idx=1&sn=1351205301973913b84e6da99c34d8bd",
+      "title": "给Jev装上眼睛！多模态Jev部署教程发布！",
+      "publisher": "Datawhale",
+      "published": "2026-10-04"
     },
     {
       "id": "s0f69a7a360c7",
@@ -466,6 +529,13 @@
       "title": "决策模型 Jev 可以直接上生产？用实验和公式理解 logit 调优与训练要领（长文干货）",
       "publisher": "阿里技术",
       "published": "2026-11-06"
+    },
+    {
+      "id": "sb8c9bd261473",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247728021&idx=1&sn=d7e93a3e3e4b092ab1cb57ab1ea23cea",
+      "title": "刚刚！Jev中文教程项目发布了",
+      "publisher": "Datawhale",
+      "published": "2026-10-02"
     },
     {
       "id": "sd5053d8bb084",

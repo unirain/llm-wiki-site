@@ -1,5 +1,5 @@
 {
-  "version": "3.0.34",
+  "version": "3.0.35",
   "nodes": [
     {
       "id": "check-evaluation",
@@ -1120,6 +1120,47 @@
       "tags": [
         "inference",
         "evaluation"
+      ]
+    },
+    {
+      "id": "icecube-neutrino-direction",
+      "title": "冰立方怎样从探测记录中估计中微子来向？",
+      "category": "reference",
+      "tier": "peripheral",
+      "lifecycle": "draft",
+      "tags": [
+        "inference"
+      ]
+    },
+    {
+      "id": "muse-device-interfaces",
+      "title": "Muse 如何接入开发板和已有家电？",
+      "category": "reference",
+      "tier": "peripheral",
+      "lifecycle": "draft",
+      "tags": [
+        "architecture",
+        "tooling"
+      ]
+    },
+    {
+      "id": "voluntary-ai-audit",
+      "title": "科技企业自愿安全协议如何安排内外部审查？",
+      "category": "reference",
+      "tier": "peripheral",
+      "lifecycle": "draft",
+      "tags": [
+        "safety"
+      ]
+    },
+    {
+      "id": "world-labs-scene-views",
+      "title": "World Labs 的场景生成和新视角预测各交付什么？",
+      "category": "reference",
+      "tier": "peripheral",
+      "lifecycle": "draft",
+      "tags": [
+        "inference"
       ]
     }
   ],

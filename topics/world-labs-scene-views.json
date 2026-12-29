@@ -1,0 +1,54 @@
+{
+  "version": "3.0.35",
+  "page": {
+    "slug": "world-labs-scene-views",
+    "title": "World Labs 的场景生成和新视角预测各交付什么？",
+    "summary": "Marble 生成可编辑的三维场景，Atlas 研究从单张图像推断其他角度的画面。",
+    "scope": "限于 Datawhale 2026年9月30日对 World Labs 两项工作的介绍，未比较几何精度。",
+    "category": "reference",
+    "tags": [
+      "inference"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "给定同一初始视角和相机轨迹，预测画面与实拍画面中可见物体的重投影误差有多大？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "world-labs-scene-views-1",
+        "kind": "fact",
+        "text": "据报道，World Labs 的 Marble 接受文本、图片或视频，输出可编辑和导出的三维场景。",
+        "evidence": [
+          {
+            "source": "s94177db089e1",
+            "locator": "第二节，Marble 输入输出，正文第23行"
+          }
+        ]
+      },
+      {
+        "id": "world-labs-scene-views-2",
+        "kind": "fact",
+        "text": "报道将 Atlas 的新视角预测任务描述为根据单张二维图像推断从另一角度看到的场景。",
+        "evidence": [
+          {
+            "source": "s94177db089e1",
+            "locator": "第二节，Atlas 的研究任务，正文第24行"
+          }
+        ]
+      }
+    ],
+    "links": [],
+    "related": []
+  },
+  "sources": [
+    {
+      "id": "s94177db089e1",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247727975&idx=1&sn=08172bce7192cc5c53639d996126b8a6",
+      "title": "李飞飞加入AMD，出任首席科学家！",
+      "publisher": "Datawhale",
+      "published": "2026-09-30"
+    }
+  ]
+}

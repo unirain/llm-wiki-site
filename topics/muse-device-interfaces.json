@@ -1,0 +1,55 @@
+{
+  "version": "3.0.35",
+  "page": {
+    "slug": "muse-device-interfaces",
+    "title": "Muse 如何接入开发板和已有家电？",
+    "summary": "开发板按运行环境选用固件或开发套件，现有电视与音响可通过局域网配件接入。",
+    "scope": "据 Datawhale 2026年10月3日对 Meta Muse Gadgets 的介绍，未验证具体设备兼容性。",
+    "category": "reference",
+    "tags": [
+      "architecture",
+      "tooling"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "断开外网后，局域网内的电视和音响还可执行哪些控制动作？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "muse-device-interfaces-1",
+        "kind": "fact",
+        "text": "Meta 为 Muse Gadgets 的微控制器提供 ESP32 固件，为单板计算机提供 Linux 开发套件。",
+        "evidence": [
+          {
+            "source": "sb6fb89ea813b",
+            "locator": "第一节，开发接口，正文第10行"
+          }
+        ]
+      },
+      {
+        "id": "muse-device-interfaces-2",
+        "kind": "fact",
+        "text": "按产品介绍，Muse Home Link 接入家庭局域网后可连接已有电视和音响。",
+        "evidence": [
+          {
+            "source": "sb6fb89ea813b",
+            "locator": "第一节，家庭配件，正文第14行"
+          }
+        ]
+      }
+    ],
+    "links": [],
+    "related": []
+  },
+  "sources": [
+    {
+      "id": "sb6fb89ea813b",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247728071&idx=1&sn=b0cd757a574c246ee57b405788b06e12",
+      "title": "刚刚，Muse迎来了一次大更新！",
+      "publisher": "Datawhale",
+      "published": "2026-10-03"
+    }
+  ]
+}

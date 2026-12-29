@@ -1,5 +1,5 @@
 {
-  "version": "3.0.34",
+  "version": "3.0.35",
   "tags": {
     "agent-harness": {
       "label": "Agent 工程脚手架",
@@ -41,7 +41,7 @@
     "architecture": {
       "label": "系统架构",
       "description": "模型与 Agent 系统的分层设计、状态流与模块边界",
-      "count": 30,
+      "count": 31,
       "pages": [
         "agent-interruption-recovery",
         "agent-task-isolation",
@@ -51,6 +51,7 @@
         "gcore-training-stack",
         "glyphanchor-visual-text-layout",
         "metric-source-routing",
+        "muse-device-interfaces",
         "nebula-distributed-pic",
         "orca-local-assistant",
         "qwen-code-event-runtime",
@@ -156,7 +157,7 @@
     "inference": {
       "label": "推理与采样",
       "description": "解码、概率采样、生成路径与推理阶段行为",
-      "count": 25,
+      "count": 27,
       "pages": [
         "ascend-decode-latency-tuning",
         "deepseek-v4-local-compressed-attention",
@@ -166,6 +167,7 @@
         "football-video-enhancement",
         "happyshrimp-local-editing",
         "happywan-reference-editing",
+        "icecube-neutrino-direction",
         "mnn-pocket-mobile-budget",
         "model-cold-start-phase-timing",
         "multilingual-generation-cost",
@@ -182,6 +184,7 @@
         "transformer-causal-mask",
         "voice-turn-timing",
         "workbuddy-confidential-inference",
+        "world-labs-scene-views",
         "xmaas-gpu-hours"
       ]
     },
@@ -262,12 +265,13 @@
     "safety": {
       "label": "安全与边界",
       "description": "沙箱隔离、权限最小化、防注入与输出审计",
-      "count": 5,
+      "count": 6,
       "pages": [
         "agent-task-isolation",
         "frontier-pretraining-delay",
         "persona-vector-bias",
         "siri-qwen-consent",
+        "voluntary-ai-audit",
         "workbuddy-confidential-inference"
       ]
     },
@@ -349,7 +353,7 @@
     "tooling": {
       "label": "工具与协议",
       "description": "函数调用、外部接口、浏览器/终端工具集成",
-      "count": 10,
+      "count": 11,
       "pages": [
         "chinese-expression-audit",
         "desktop-agent-feedback",
@@ -357,6 +361,7 @@
         "image-animation-handoff",
         "mcp-host-tool-selection",
         "monkeyhub-building-constraints",
+        "muse-device-interfaces",
         "polygen-mesh-topology-release",
         "siri-qwen-consent",
         "training-tutorial-practice",

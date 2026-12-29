@@ -1,0 +1,54 @@
+{
+  "version": "3.0.35",
+  "page": {
+    "slug": "voluntary-ai-audit",
+    "title": "科技企业自愿安全协议如何安排内外部审查？",
+    "summary": "报道将企业内部风险审查、外部评估和董事会审阅列为不同环节。",
+    "scope": "限于 Datawhale 2026年10月1日对美国科技企业安全协议及会后发言的转述，未核验协议执行情况。",
+    "category": "reference",
+    "tags": [
+      "safety"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "哪些签署方披露了外部审计的覆盖范围和董事会审阅后的整改记录？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "voluntary-ai-audit-1",
+        "kind": "fact",
+        "text": "据报道，多家科技企业负责人签署的自愿性 AI 安全协议涉及企业内外两类审查。",
+        "evidence": [
+          {
+            "source": "s31898b6d1677",
+            "locator": "第一节，协议性质，正文第8行"
+          }
+        ]
+      },
+      {
+        "id": "voluntary-ai-audit-2",
+        "kind": "fact",
+        "text": "据文中转述，扎克伯格称企业将开展内部风险审查并引入外部审计与评估，由各自董事会独立审阅审计报告。",
+        "evidence": [
+          {
+            "source": "s31898b6d1677",
+            "locator": "第一节，会后发言，正文第9行"
+          }
+        ]
+      }
+    ],
+    "links": [],
+    "related": []
+  },
+  "sources": [
+    {
+      "id": "s31898b6d1677",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247727993&idx=1&sn=86b2de41c3b2261e0785f902e7146400",
+      "title": "突发！特朗普签署行政令：美国政府全面禁用“AI”！",
+      "publisher": "Datawhale",
+      "published": "2026-10-01"
+    }
+  ]
+}

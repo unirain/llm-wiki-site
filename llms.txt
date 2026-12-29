@@ -111,3 +111,7 @@
 - [DeepSeek V4.1 Flash 更新时怎样比较 DeepSWE 通过率与费用？](https://unirain.github.io/llm-wiki-site/topics/deepseek-flash-task-cost.json) (reference) [benchmarks, evaluation]: 发布材料分别给出 DeepSWE 通过率和指定框架下的平均任务费用。解读时需保留旧版档位和费用分母。
 - [RTX Spark 笔记本运行 180B 模型时测了哪些功耗和温度指标？](https://unirain.github.io/llm-wiki-site/topics/spark-laptop-power.json) (reference) [inference, systems]: 这次笔记本测试分别报告了插座端的整机功率和核心峰值温度，未给出同步测量的单位输出能耗。
 - [同一份文本的多语言生成费用怎样换算成劳动时间？](https://unirain.github.io/llm-wiki-site/topics/multilingual-generation-cost.json) (reference) [inference, evaluation]: 比较生成费用时保留币种和文本版本。估算支付负担时，还要记录当地平均时薪。
+- [冰立方怎样从探测记录中估计中微子来向？](https://unirain.github.io/llm-wiki-site/topics/icecube-neutrino-direction.json) (reference) [inference]: 冰立方合作组用神经网络筛选事例，并估算能量和方向。
+- [Muse 如何接入开发板和已有家电？](https://unirain.github.io/llm-wiki-site/topics/muse-device-interfaces.json) (reference) [architecture, tooling]: 开发板按运行环境选用固件或开发套件，现有电视与音响可通过局域网配件接入。
+- [科技企业自愿安全协议如何安排内外部审查？](https://unirain.github.io/llm-wiki-site/topics/voluntary-ai-audit.json) (reference) [safety]: 报道将企业内部风险审查、外部评估和董事会审阅列为不同环节。
+- [World Labs 的场景生成和新视角预测各交付什么？](https://unirain.github.io/llm-wiki-site/topics/world-labs-scene-views.json) (reference) [inference]: Marble 生成可编辑的三维场景，Atlas 研究从单张图像推断其他角度的画面。

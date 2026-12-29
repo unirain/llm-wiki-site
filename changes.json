@@ -1,5 +1,5 @@
 {
-  "version": "3.0.34",
+  "version": "3.0.35",
   "changes": [
     {
       "version": "1.0.0",
@@ -2055,39 +2055,75 @@
         "coding-delivery-time-10"
       ],
       "promoted": []
+    },
+    {
+      "version": "3.0.35",
+      "date": "2026-12-29",
+      "event": "daily",
+      "sources": [
+        "s2b578574a69f",
+        "s0d234947e601",
+        "sb8c9bd261473",
+        "sb6fb89ea813b",
+        "s76db587b1fcd",
+        "s31898b6d1677",
+        "s94177db089e1",
+        "s8245ee729a7c",
+        "s04275fba6256",
+        "s3b3fae9a83d8"
+      ],
+      "pages": [
+        "agent-knowledge-maintenance",
+        "check-evaluation",
+        "gezao-project-learning",
+        "icecube-neutrino-direction",
+        "muse-device-interfaces",
+        "orca-local-assistant",
+        "typed-agent-decisions",
+        "voluntary-ai-audit",
+        "world-labs-scene-views"
+      ],
+      "created": [
+        "icecube-neutrino-direction",
+        "muse-device-interfaces",
+        "voluntary-ai-audit",
+        "world-labs-scene-views"
+      ],
+      "claims": 24,
+      "claim_ids": [
+        "icecube-neutrino-direction-1",
+        "icecube-neutrino-direction-2",
+        "typed-agent-decisions-30",
+        "typed-agent-decisions-31",
+        "typed-agent-decisions-32",
+        "typed-agent-decisions-33",
+        "muse-device-interfaces-1",
+        "muse-device-interfaces-2",
+        "gezao-project-learning-10",
+        "gezao-project-learning-11",
+        "gezao-project-learning-12",
+        "voluntary-ai-audit-1",
+        "voluntary-ai-audit-2",
+        "world-labs-scene-views-1",
+        "world-labs-scene-views-2",
+        "orca-local-assistant-13",
+        "orca-local-assistant-14",
+        "orca-local-assistant-15",
+        "check-evaluation-84",
+        "check-evaluation-85",
+        "check-evaluation-86",
+        "agent-knowledge-maintenance-38",
+        "agent-knowledge-maintenance-39",
+        "agent-knowledge-maintenance-40"
+      ],
+      "corrected": [],
+      "revised": [
+        "typed-agent-decisions-24"
+      ],
+      "promoted": []
     }
   ],
   "corrections": [
-    {
-      "id": "auditagent-process-credit-5",
-      "date": "2026-12-29",
-      "reason": "审核任务中评分覆盖哪些条件也会影响学习信号，需要与奖励权重分开检验。"
-    },
-    {
-      "id": "auditagent-process-credit",
-      "date": "2026-12-29",
-      "reason": "随增量证据重新编译summary"
-    },
-    {
-      "id": "auditagent-process-credit",
-      "date": "2026-12-29",
-      "reason": "随增量证据重新编译scope"
-    },
-    {
-      "id": "metric-source-routing-13",
-      "date": "2026-12-29",
-      "reason": "补充多表场景中需要先明确的关联关系，区分技术校验与业务确认。"
-    },
-    {
-      "id": "metric-source-routing",
-      "date": "2026-12-29",
-      "reason": "随增量证据重新编译scope"
-    },
-    {
-      "id": "check-evaluation",
-      "date": "2026-12-29",
-      "reason": "随增量证据重新编译scope"
-    },
     {
       "id": "transformer-causal-mask",
       "date": "2026-12-29",
@@ -2455,6 +2491,36 @@
     },
     {
       "id": "gezao-project-learning",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "typed-agent-decisions-24",
+      "date": "2026-12-29",
+      "reason": "补入校准指标与程序分流的关系，区分基准总体表现和目标任务高分区间的错误。"
+    },
+    {
+      "id": "typed-agent-decisions",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "gezao-project-learning",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "orca-local-assistant",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "check-evaluation",
+      "date": "2026-12-29",
+      "reason": "随增量证据重新编译scope"
+    },
+    {
+      "id": "agent-knowledge-maintenance",
       "date": "2026-12-29",
       "reason": "随增量证据重新编译scope"
     }

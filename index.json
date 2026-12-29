@@ -1,6 +1,6 @@
 {
   "schema": "wiki/index-v3",
-  "version": "3.0.34",
+  "version": "3.0.35",
   "pages": [
     {
       "slug": "check-evaluation",
@@ -16,10 +16,10 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 37,
+      "sources_count": 38,
       "html": "index.html#check-evaluation",
       "json": "topics/check-evaluation.json",
-      "added": 6,
+      "added": 3,
       "corrected": 0,
       "revised": 0
     },
@@ -211,7 +211,7 @@
       "sources_count": 40,
       "html": "index.html#agent-task-isolation",
       "json": "topics/agent-task-isolation.json",
-      "added": 8,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -412,10 +412,10 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 6,
+      "sources_count": 7,
       "html": "index.html#orca-local-assistant",
       "json": "topics/orca-local-assistant.json",
-      "added": 2,
+      "added": 3,
       "corrected": 0,
       "revised": 0
     },
@@ -469,12 +469,12 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 12,
+      "sources_count": 14,
       "html": "index.html#typed-agent-decisions",
       "json": "topics/typed-agent-decisions.json",
-      "added": 0,
+      "added": 4,
       "corrected": 0,
-      "revised": 0
+      "revised": 1
     },
     {
       "slug": "persona-vector-bias",
@@ -581,10 +581,10 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 18,
+      "sources_count": 19,
       "html": "index.html#agent-knowledge-maintenance",
       "json": "topics/agent-knowledge-maintenance.json",
-      "added": 0,
+      "added": 3,
       "corrected": 0,
       "revised": 0
     },
@@ -1182,7 +1182,7 @@
       "sources_count": 7,
       "html": "index.html#prompt-example-regression",
       "json": "topics/prompt-example-regression.json",
-      "added": 3,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -1364,9 +1364,9 @@
       "sources_count": 5,
       "html": "index.html#coding-delivery-time",
       "json": "topics/coding-delivery-time.json",
-      "added": 1,
+      "added": 0,
       "corrected": 0,
-      "revised": 1
+      "revised": 0
     },
     {
       "slug": "vela-behavior-supervision",
@@ -1397,10 +1397,10 @@
       ],
       "lifecycle": "draft",
       "tier": "core",
-      "sources_count": 6,
+      "sources_count": 7,
       "html": "index.html#gezao-project-learning",
       "json": "topics/gezao-project-learning.json",
-      "added": 1,
+      "added": 3,
       "corrected": 0,
       "revised": 0
     },
@@ -1798,6 +1798,75 @@
       "sources_count": 1,
       "html": "index.html#multilingual-generation-cost",
       "json": "topics/multilingual-generation-cost.json",
+      "added": 0,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "icecube-neutrino-direction",
+      "title": "冰立方怎样从探测记录中估计中微子来向？",
+      "summary": "冰立方合作组用神经网络筛选事例，并估算能量和方向。",
+      "category": "reference",
+      "tags": [
+        "inference"
+      ],
+      "lifecycle": "draft",
+      "tier": "peripheral",
+      "sources_count": 1,
+      "html": "index.html#icecube-neutrino-direction",
+      "json": "topics/icecube-neutrino-direction.json",
+      "added": 2,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "muse-device-interfaces",
+      "title": "Muse 如何接入开发板和已有家电？",
+      "summary": "开发板按运行环境选用固件或开发套件，现有电视与音响可通过局域网配件接入。",
+      "category": "reference",
+      "tags": [
+        "architecture",
+        "tooling"
+      ],
+      "lifecycle": "draft",
+      "tier": "peripheral",
+      "sources_count": 1,
+      "html": "index.html#muse-device-interfaces",
+      "json": "topics/muse-device-interfaces.json",
+      "added": 2,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "voluntary-ai-audit",
+      "title": "科技企业自愿安全协议如何安排内外部审查？",
+      "summary": "报道将企业内部风险审查、外部评估和董事会审阅列为不同环节。",
+      "category": "reference",
+      "tags": [
+        "safety"
+      ],
+      "lifecycle": "draft",
+      "tier": "peripheral",
+      "sources_count": 1,
+      "html": "index.html#voluntary-ai-audit",
+      "json": "topics/voluntary-ai-audit.json",
+      "added": 2,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "world-labs-scene-views",
+      "title": "World Labs 的场景生成和新视角预测各交付什么？",
+      "summary": "Marble 生成可编辑的三维场景，Atlas 研究从单张图像推断其他角度的画面。",
+      "category": "reference",
+      "tags": [
+        "inference"
+      ],
+      "lifecycle": "draft",
+      "tier": "peripheral",
+      "sources_count": 1,
+      "html": "index.html#world-labs-scene-views",
+      "json": "topics/world-labs-scene-views.json",
       "added": 2,
       "corrected": 0,
       "revised": 0

@@ -1,0 +1,54 @@
+{
+  "version": "3.0.35",
+  "page": {
+    "slug": "icecube-neutrino-direction",
+    "title": "冰立方怎样从探测记录中估计中微子来向？",
+    "summary": "冰立方合作组用神经网络筛选事例，并估算能量和方向。",
+    "scope": "限于 Datawhale 2026年10月6日对冰立方分析任务的介绍，未给出角度误差或筛选效率。",
+    "category": "reference",
+    "tags": [
+      "inference"
+    ],
+    "lifecycle": "draft",
+    "tier": "peripheral",
+    "open_questions": [
+      "按能量分组后，筛选保留率和方向重建的中位角误差各是多少？"
+    ],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "icecube-neutrino-direction-1",
+        "kind": "fact",
+        "text": "据报道，冰立方每天记录超过一亿个大气粒子，待识别的中微子信号混在这些记录中。",
+        "evidence": [
+          {
+            "source": "s2b578574a69f",
+            "locator": "冰立方负责人，背景信号，正文第15行"
+          }
+        ]
+      },
+      {
+        "id": "icecube-neutrino-direction-2",
+        "kind": "fact",
+        "text": "冰立方合作组把神经网络用于筛选信号和识别事例，也用它估计中微子的能量与入射方向。",
+        "evidence": [
+          {
+            "source": "s2b578574a69f",
+            "locator": "冰立方负责人，数据分析，正文第16行"
+          }
+        ]
+      }
+    ],
+    "links": [],
+    "related": []
+  },
+  "sources": [
+    {
+      "id": "s2b578574a69f",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247728103&idx=1&sn=3597d0c8447abc7caa071557f383ad42",
+      "title": "刚刚，2026年诺贝尔物理学奖，颁给了“冰立方”！",
+      "publisher": "Datawhale",
+      "published": "2026-10-06"
+    }
+  ]
+}

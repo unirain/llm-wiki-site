@@ -1,10 +1,10 @@
 {
-  "version": "3.0.34",
+  "version": "3.0.35",
   "page": {
     "slug": "agent-knowledge-maintenance",
     "title": "研发团队如何维护可跨会话与执行工具复用的知识？",
     "summary": "正式知识与临时会话分开维护。复核时固定证据版本，区分当前实现与已批准的目标设计。对现状知识还要定期回源检查。",
-    "scope": "2026年9至12月研发知识维护，包括得物 Akashic、淘宝直播 LiveX Wiki 与数据编译、淘宝经营分析生产 SQL、商家财务本体、腾讯视频工作台与排障、淘天交易跨工具协作、Octop Memory 审批与召回、个人记忆和多端交接、任务反馈、架构图、跨项目重构、阿里稳定性前端规范与绘图、小游戏阶段规则和 TencentDB 桌面端授权。",
+    "scope": "2026年9至12月研发知识维护，包括得物 Akashic、淘宝直播 LiveX Wiki 与数据编译、淘宝经营分析生产 SQL、商家财务本体、腾讯视频工作台与排障、淘天交易跨工具协作、Octop Memory 审批与召回、个人记忆和多端交接、任务反馈、架构图、跨项目重构、阿里稳定性前端规范与绘图、小游戏阶段规则和 TencentDB 桌面端授权及 GBrain 外部来源信任保护。",
     "category": "topic",
     "tags": [
       "agent-memory",
@@ -14,9 +14,9 @@
     "lifecycle": "draft",
     "tier": "core",
     "open_questions": [
+      "在相同的外部材料中，分别启用来源标记和人工审批后，有多少错误陈述进入正式记忆？",
       "同一开发者切换桌面端与命令行后，撤销共享的团队资产还会出现在新会话中吗？",
-      "在不同技术栈复用前端规范时，按项目加载补充规则能减少多少误用？",
-      "切换设备后，仅凭近期记录能找回多少未决事项，哪些还需重读原始材料？"
+      "在不同技术栈复用前端规范时，按项目加载补充规则能减少多少误用？"
     ],
     "visibility": "public",
     "claims": [
@@ -494,6 +494,47 @@
             "locator": "第一节，团队管理，正文第6行"
           }
         ]
+      },
+      {
+        "id": "agent-knowledge-maintenance-38",
+        "kind": "fact",
+        "text": "据 Datawhale 2026年12月26日介绍，GBrain 给外部导入页加上来源信任标记，以区分外部说法和用户结论。",
+        "evidence": [
+          {
+            "source": "s3b3fae9a83d8",
+            "locator": "第二节第三小节，来源标记，正文第26行"
+          }
+        ]
+      },
+      {
+        "id": "agent-knowledge-maintenance-39",
+        "kind": "fact",
+        "text": "据该文转述，GBrain 官方在600次混入虚假信息的测试中报告，启用默认信任保护后模型误信比例从23.3%降至7.3%。",
+        "evidence": [
+          {
+            "source": "s3b3fae9a83d8",
+            "locator": "第二节第三小节，默认保护对照，正文第27行"
+          }
+        ]
+      },
+      {
+        "id": "agent-knowledge-maintenance-40",
+        "kind": "synthesis",
+        "text": "跨会话复用外部信息时，可分两步检查。先像 GBrain 那样标明说法来自何处，再如个人记忆插件那样核实候选是否获准写入。模型误信率不能直接衡量错误内容进入正式记忆的比例。",
+        "evidence": [
+          {
+            "source": "s3b3fae9a83d8",
+            "locator": "第二节第三小节，来源标记，正文第26行"
+          },
+          {
+            "source": "s3b3fae9a83d8",
+            "locator": "第二节第三小节，默认保护对照，正文第27行"
+          },
+          {
+            "source": "s57da10db8fdc",
+            "locator": "第 4 节，决策四，自动抽取候选与人工审批"
+          }
+        ]
       }
     ],
     "links": [
@@ -561,6 +602,13 @@
       "title": "让 Agent 持续做好一件事，实操指南来了！",
       "publisher": "Datawhale",
       "published": "2026-12-13"
+    },
+    {
+      "id": "s3b3fae9a83d8",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247732008&idx=1&sn=ffc4871f4c25309d678751ab97326cd5",
+      "title": "GitHub狂揽3.4万星！硅谷顶级 AI 知识库方案升级了",
+      "publisher": "Datawhale",
+      "published": "2026-12-26"
     },
     {
       "id": "s445a7421ce14",
