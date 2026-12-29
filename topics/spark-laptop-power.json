@@ -1,5 +1,5 @@
 {
-  "version": "3.0.38",
+  "version": "3.0.39",
   "page": {
     "slug": "spark-laptop-power",
     "title": "RTX Spark 笔记本运行 180B 模型时测了哪些功耗和温度指标？",

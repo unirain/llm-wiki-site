@@ -1,5 +1,5 @@
 {
-  "version": "3.0.38",
+  "version": "3.0.39",
   "page": {
     "slug": "glyphanchor-visual-text-layout",
     "title": "GlyphAnchor 如何在生成图像时约束字形与文字位置？",

@@ -1,5 +1,5 @@
 {
-  "version": "3.0.38",
+  "version": "3.0.39",
   "changes": [
     {
       "version": "1.0.0",
@@ -2178,29 +2178,37 @@
       ],
       "revised": [],
       "promoted": []
+    },
+    {
+      "version": "3.0.39",
+      "date": "2026-12-30",
+      "event": "daily",
+      "sources": [
+        "s65121b66cbda"
+      ],
+      "pages": [
+        "nebula-distributed-pic"
+      ],
+      "created": [],
+      "claims": 8,
+      "claim_ids": [
+        "nebula-distributed-pic-3",
+        "nebula-distributed-pic-4",
+        "nebula-distributed-pic-5",
+        "nebula-distributed-pic-6",
+        "nebula-distributed-pic-7",
+        "nebula-distributed-pic-8",
+        "nebula-distributed-pic-9",
+        "nebula-distributed-pic-10"
+      ],
+      "corrected": [],
+      "revised": [],
+      "promoted": [
+        "nebula-distributed-pic"
+      ]
     }
   ],
   "corrections": [
-    {
-      "id": "mcp-host-tool-selection",
-      "date": "2026-12-29",
-      "reason": "随增量证据重新编译scope"
-    },
-    {
-      "id": "agent-interruption-recovery-5",
-      "date": "2026-12-29",
-      "reason": "小红书的发布案例补充了至少一次执行下如何跟踪未确认动作。"
-    },
-    {
-      "id": "agent-interruption-recovery",
-      "date": "2026-12-29",
-      "reason": "随增量证据重新编译scope"
-    },
-    {
-      "id": "agent-task-isolation-45",
-      "date": "2026-12-29",
-      "reason": "社媒案例补充了即使配有通信工具，某类动作也可始终由人负责的边界。"
-    },
     {
       "id": "agent-task-isolation",
       "date": "2026-12-29",
@@ -2582,6 +2590,26 @@
       "date": "2026-12-30",
       "source": "s95448a1b76b6",
       "reason": "旧句把全量评测扩大到每个子候选。入池规则明确排除内容完全重复的版本，全量指进入评测的版本覆盖全部黄金用例。"
+    },
+    {
+      "id": "nebula-distributed-pic",
+      "date": "2026-12-30",
+      "reason": "获得多来源佐证，由单篇参考提升为综合页"
+    },
+    {
+      "id": "nebula-distributed-pic",
+      "date": "2026-12-30",
+      "reason": "主题升级后更新标题"
+    },
+    {
+      "id": "nebula-distributed-pic",
+      "date": "2026-12-30",
+      "reason": "随增量证据重新编译summary"
+    },
+    {
+      "id": "nebula-distributed-pic",
+      "date": "2026-12-30",
+      "reason": "随增量证据重新编译scope"
     }
   ]
 }

@@ -27,6 +27,7 @@
 - [类型化决策怎样控制智能体的下一步？](https://unirain.github.io/llm-wiki-site/topics/typed-agent-decisions.json) (topic, core) [agent-harness, architecture, reasoning, evaluation]: 类型化决策可以筛选待深度诊断的告警、限定真机动作候选或分流客服请求。检查分类准确率时，还要核对错判是否改变下游承接方。
 - [研发团队如何维护可跨会话与执行工具复用的知识？](https://unirain.github.io/llm-wiki-site/topics/agent-knowledge-maintenance.json) (topic, core) [agent-memory, retrieval, sdlc]: 正式知识与临时会话分开维护。复核时固定证据版本，区分当前实现与已批准的目标设计。对现状知识还要定期回源检查。
 - [桌面智能体如何取得动作后的界面反馈？](https://unirain.github.io/llm-wiki-site/topics/desktop-agent-feedback.json) (topic, core) [agent-harness, tooling, evaluation]: 截图循环可在执行后等待变化的新帧。采用连续桌面视频时，观察可与动作执行重叠。界面变化之后仍需核对预期结果。
+- [前缀中断后，哪些缓存还能复用？](https://unirain.github.io/llm-wiki-site/topics/nebula-distributed-pic.json) (topic, supporting) [inference, systems, architecture]: UltraCache 示例中，缺页后的命中页无法接续前缀。Nebula 还会在前缀之外匹配可独立复用的片段。比较复用率前，先确认分母是全部输入还是前缀未命中的部分。
 - [统一网关怎样处理存储位置与访问边界](https://unirain.github.io/llm-wiki-site/topics/redtech-storage-gateway-routing.json) (topic, core) [architecture, systems, migration]: 小红书存储与数据库团队在 RedBaaS 中用统一后端入口连接底座，在多云存储网关中用融合访问衔接新旧存储。访问范围和回源条件随服务而定。
 - [三维网格生成如何区分顶点位置、拓扑连接与面片统计？](https://unirain.github.io/llm-wiki-site/topics/polygen-mesh-topology-release.json) (topic, supporting) [evaluation, tooling]: TaoFlowForge 分阶段生成顶点和连接关系。PolyGen 的发布样例统计四边面比例，评价几何保真度还需另测位置误差。
 - [合成训练任务时，如何让环境、要求和验收标准一致？](https://unirain.github.io/llm-wiki-site/topics/three-d-code-factory-validation.json) (topic, core) [simulation, training, evaluation]: 先让任务与评分共享设计依据，再通过执行验证可达性。复查高分轨迹时还要检查是否绕过了预设挑战。
@@ -66,7 +67,6 @@
 - [腾讯广告素材库如何给代码下线改动设评审门槛？](https://unirain.github.io/llm-wiki-site/topics/tencent-ad-code-retirement.json) (reference) [sdlc, architecture, evaluation]: 团队用工程健康度跟踪治理进度，按变更行核对证据，证据缺失则转人工确认。
 - [Protobuf RPC 的演示如何添加和移除可选字段？](https://unirain.github.io/llm-wiki-site/topics/protobuf-rpc-field-evolution.json) (reference) [systems, migration]: 在演示的二进制协议中，旧版可跳过未知字段。移除字段后可保留原编号和名称，由编译器阻止复用。
 - [微信 GCore 怎样组织后训练流程和变长样本？](https://unirain.github.io/llm-wiki-site/topics/gcore-training-stack.json) (reference) [training, architecture, systems]: GCore 将训练运行时、计算引擎和设备分层。变长训练片段按长度确定上下文并行分组，再在组内按词元预算打包。
-- [Nebula 怎样复用未命中前缀缓存的片段？](https://unirain.github.io/llm-wiki-site/topics/nebula-distributed-pic.json) (reference) [inference, systems, architecture]: Nebula 对前缀未覆盖的可复用片段做位置无关匹配。项目团队按原先未命中前缀缓存的词元计算回收率。
 - [7B 模型服务冷启动的分段计时](https://unirain.github.io/llm-wiki-site/topics/model-cold-start-phase-timing.json) (reference) [systems, inference]: 阿里技术刊载的 7B 模型服务案例报告了从启动准备到首次回答的分段计时。该组组合优化将完整流程耗时从 43.12 秒降到 11.74 秒。
 - [得物昇腾 910C 推理解码延迟优化](https://unirain.github.io/llm-wiki-site/topics/ascend-decode-latency-tuning.json) (reference) [inference, systems, benchmarks]: 得物在单并发测试中逐项叠加优化，并在另一组非投机解码对照中比较优化前后的昇腾 910C 与 H20。
 - [RedSQL 的热点行更新与 DDL 锁等待](https://unirain.github.io/llm-wiki-site/topics/redsql-hot-row-and-ddl.json) (reference) [systems, architecture, reliability]: 小红书关系型数据库团队用事务合并处理热点行更新，并通过间歇性重试缓解表结构变更期间的请求堆积。

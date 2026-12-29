@@ -1,6 +1,6 @@
 {
   "schema": "wiki/index-v3",
-  "version": "3.0.38",
+  "version": "3.0.39",
   "pages": [
     {
       "slug": "check-evaluation",
@@ -20,7 +20,7 @@
       "html": "index.html#check-evaluation",
       "json": "topics/check-evaluation.json",
       "added": 0,
-      "corrected": 1,
+      "corrected": 0,
       "revised": 0
     },
     {
@@ -665,20 +665,20 @@
     },
     {
       "slug": "nebula-distributed-pic",
-      "title": "Nebula 怎样复用未命中前缀缓存的片段？",
-      "summary": "Nebula 对前缀未覆盖的可复用片段做位置无关匹配。项目团队按原先未命中前缀缓存的词元计算回收率。",
-      "category": "reference",
+      "title": "前缀中断后，哪些缓存还能复用？",
+      "summary": "UltraCache 示例中，缺页后的命中页无法接续前缀。Nebula 还会在前缀之外匹配可独立复用的片段。比较复用率前，先确认分母是全部输入还是前缀未命中的部分。",
+      "category": "topic",
       "tags": [
         "inference",
         "systems",
         "architecture"
       ],
       "lifecycle": "draft",
-      "tier": "peripheral",
-      "sources_count": 1,
+      "tier": "supporting",
+      "sources_count": 2,
       "html": "index.html#nebula-distributed-pic",
       "json": "topics/nebula-distributed-pic.json",
-      "added": 0,
+      "added": 8,
       "corrected": 0,
       "revised": 0
     },

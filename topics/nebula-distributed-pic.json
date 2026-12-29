@@ -1,19 +1,20 @@
 {
-  "version": "3.0.38",
+  "version": "3.0.39",
   "page": {
     "slug": "nebula-distributed-pic",
-    "title": "Nebula 怎样复用未命中前缀缓存的片段？",
-    "summary": "Nebula 对前缀未覆盖的可复用片段做位置无关匹配。项目团队按原先未命中前缀缓存的词元计算回收率。",
-    "scope": "限于小红书大模型基建部与上海交通大学、北京大学合作的 Nebula 系统，采用 2026 年 12 月技术材料报告的四组工作负载结果。",
-    "category": "reference",
+    "title": "前缀中断后，哪些缓存还能复用？",
+    "summary": "UltraCache 示例中，缺页后的命中页无法接续前缀。Nebula 还会在前缀之外匹配可独立复用的片段。比较复用率前，先确认分母是全部输入还是前缀未命中的部分。",
+    "scope": "限于小红书与上海交通大学、北京大学合作的 Nebula 四组负载，以及腾讯 UltraCache 团队描述的连续前缀读路径和第一组推理服务连续十五小时的线上统计。",
+    "category": "topic",
     "tags": [
       "inference",
       "systems",
       "architecture"
     ],
     "lifecycle": "draft",
-    "tier": "peripheral",
+    "tier": "supporting",
     "open_questions": [
+      "固定输入和缺页位置后，开启位置无关匹配能多复用多少词元，首词元时延如何变化？",
       "在片段复用率相同的情况下，跨节点带宽降低到什么水平时，远端复用的首词元延迟收益消失？"
     ],
     "visibility": "public",
@@ -39,12 +40,131 @@
             "locator": "第 3.2 节，前缀缓存基线，回收率定义及结果段"
           }
         ]
+      },
+      {
+        "id": "nebula-distributed-pic-3",
+        "kind": "fact",
+        "text": "腾讯 UltraCache 的主节点管理成员，客户端按键算出目标节点并直接访问，各节点维护自己的索引。",
+        "evidence": [
+          {
+            "source": "s65121b66cbda",
+            "locator": "第1节背景，新增推理机分担索引压力段"
+          }
+        ]
+      },
+      {
+        "id": "nebula-distributed-pic-4",
+        "kind": "fact",
+        "text": "UltraCache 的缓存节点随对应推理机上线而入池，随其下线而退出。",
+        "evidence": [
+          {
+            "source": "s65121b66cbda",
+            "locator": "第1节背景，同机部署与节点进退段"
+          }
+        ]
+      },
+      {
+        "id": "nebula-distributed-pic-5",
+        "kind": "fact",
+        "text": "在 UltraCache 的四页示例中，第三页缺失，即使查到第四页，也不能把它接到前两页之后复用。",
+        "evidence": [
+          {
+            "source": "s65121b66cbda",
+            "locator": "第4.1节内存淘汰，前缀中间页缺失示例"
+          }
+        ]
+      },
+      {
+        "id": "nebula-distributed-pic-6",
+        "kind": "fact",
+        "text": "在 UltraCache 描述的读路径中，引擎复用连续命中的部分，从第一处缺页开始重算余下内容。",
+        "evidence": [
+          {
+            "source": "s65121b66cbda",
+            "locator": "第5节故障处理与弹性扩缩容，首段"
+          }
+        ]
+      },
+      {
+        "id": "nebula-distributed-pic-7",
+        "kind": "fact",
+        "text": "腾讯 UltraCache 团队报告，第一组线上服务在连续十五小时内处理了 34.66 亿个输入词元，其中 15.69 亿个复用了 UltraCache 的键值缓存，占 45.26%。",
+        "evidence": [
+          {
+            "source": "s65121b66cbda",
+            "locator": "第6.1节推理服务的前缀复用，连续十五小时统计"
+          }
+        ]
+      },
+      {
+        "id": "nebula-distributed-pic-8",
+        "kind": "fact",
+        "text": "该服务每次复用同一前缀都会计数，本机和远端的 UltraCache 命中都计入复用量。",
+        "evidence": [
+          {
+            "source": "s65121b66cbda",
+            "locator": "第6.1节图9说明，复用计数范围"
+          }
+        ]
+      },
+      {
+        "id": "nebula-distributed-pic-9",
+        "kind": "synthesis",
+        "text": "统计可省去的计算时，先数从开头连续命中的词元。对 Nebula 这类另做位置无关匹配的系统，再单列前缀之外实际复用的片段。仅查到缺页之后的缓存对象，无法证明引擎跳过了相应计算。",
+        "evidence": [
+          {
+            "source": "s65121b66cbda",
+            "locator": "第4.1节内存淘汰，前缀中间页缺失示例"
+          },
+          {
+            "source": "s65121b66cbda",
+            "locator": "第5节故障处理与弹性扩缩容，首段"
+          },
+          {
+            "source": "s9028c94b3b9c",
+            "locator": "第 2 节，围绕 PIC 片段统一管理集群资源，请求匹配段"
+          }
+        ]
+      },
+      {
+        "id": "nebula-distributed-pic-10",
+        "kind": "synthesis",
+        "text": "Nebula 的 76.1% 衡量原本前缀未命中的词元中有多少被回收，UltraCache 的 45.26% 衡量全部输入中有多少复用了该缓存。两者不能直接排名。若要比较，可在同一负载下分别报告连续前缀和额外片段占全部输入的比例。",
+        "evidence": [
+          {
+            "source": "s65121b66cbda",
+            "locator": "第6.1节推理服务的前缀复用，连续十五小时统计"
+          },
+          {
+            "source": "s65121b66cbda",
+            "locator": "第6.1节图9说明，复用计数范围"
+          },
+          {
+            "source": "s9028c94b3b9c",
+            "locator": "第 3.2 节，前缀缓存基线，回收率定义及结果段"
+          }
+        ]
       }
     ],
-    "links": [],
-    "related": []
+    "links": [
+      {
+        "to": "live-compact",
+        "type": "related_to",
+        "reason": "长任务压缩会改写历史前缀。估算改写后需要重算的输入量时，要核对引擎能否复用前缀之外的片段。"
+      }
+    ],
+    "related": [
+      "live-compact"
+    ]
   },
   "sources": [
+    {
+      "id": "s65121b66cbda",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649812481&idx=1&sn=35a790428648a30ce26a1753589f6406",
+      "title": "UltraCache：高性能 KV Cache 架构实践",
+      "publisher": "腾讯技术工程",
+      "published": "2026-12-29"
+    },
     {
       "id": "s9028c94b3b9c",
       "url": "https://mp.weixin.qq.com/s?__biz=Mzg4OTc2MzczNg==&mid=2247497296&idx=1&sn=9eadfba445533f35e3156b215bbdc2f4",

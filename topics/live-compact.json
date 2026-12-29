@@ -1,5 +1,5 @@
 {
-  "version": "3.0.38",
+  "version": "3.0.39",
   "page": {
     "slug": "live-compact",
     "title": "长任务怎样压缩上下文并核对前缀缓存开销？",
@@ -166,10 +166,16 @@
         "to": "agent-interruption-recovery",
         "type": "related_to",
         "reason": "压缩与恢复都需要决定哪些历史细节可按位置找回。恢复还要从持久记录重建会话，核对待确认事项和外部操作。"
+      },
+      {
+        "to": "nebula-distributed-pic",
+        "type": "related_to",
+        "reason": "长任务压缩会改写历史前缀。估算改写后需要重算的输入量时，要核对引擎能否复用前缀之外的片段。"
       }
     ],
     "related": [
-      "agent-interruption-recovery"
+      "agent-interruption-recovery",
+      "nebula-distributed-pic"
     ]
   },
   "sources": [

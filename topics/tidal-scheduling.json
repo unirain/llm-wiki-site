@@ -1,5 +1,5 @@
 {
-  "version": "3.0.38",
+  "version": "3.0.39",
   "page": {
     "slug": "tidal-scheduling",
     "title": "小红书推荐系统如何用夜间余量安排召回任务？",

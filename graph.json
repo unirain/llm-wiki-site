@@ -1,5 +1,5 @@
 {
-  "version": "3.0.38",
+  "version": "3.0.39",
   "nodes": [
     {
       "id": "check-evaluation",
@@ -419,9 +419,9 @@
     },
     {
       "id": "nebula-distributed-pic",
-      "title": "Nebula 怎样复用未命中前缀缓存的片段？",
-      "category": "reference",
-      "tier": "peripheral",
+      "title": "前缀中断后，哪些缓存还能复用？",
+      "category": "topic",
+      "tier": "supporting",
       "lifecycle": "draft",
       "tags": [
         "inference",
@@ -1424,6 +1424,12 @@
       "reason": "压缩与恢复都需要决定哪些历史细节可按位置找回。恢复还要从持久记录重建会话，核对待确认事项和外部操作。"
     },
     {
+      "from": "live-compact",
+      "to": "nebula-distributed-pic",
+      "type": "related_to",
+      "reason": "长任务压缩会改写历史前缀。估算改写后需要重算的输入量时，要核对引擎能否复用前缀之外的片段。"
+    },
+    {
       "from": "agent-interruption-recovery",
       "to": "verify-outcome",
       "type": "extends",
@@ -1518,6 +1524,12 @@
       "to": "verify-outcome",
       "type": "uses",
       "reason": "动作后的新界面提供核查依据，任务是否完成还取决于事先定义的终态。"
+    },
+    {
+      "from": "nebula-distributed-pic",
+      "to": "live-compact",
+      "type": "related_to",
+      "reason": "长任务压缩会改写历史前缀。估算改写后需要重算的输入量时，要核对引擎能否复用前缀之外的片段。"
     },
     {
       "from": "redtech-storage-gateway-routing",

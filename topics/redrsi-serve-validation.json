@@ -1,5 +1,5 @@
 {
-  "version": "3.0.38",
+  "version": "3.0.39",
   "page": {
     "slug": "redrsi-serve-validation",
     "title": "RedRSI-Serve 如何在推理调优中保护评测并缩短验证？",
