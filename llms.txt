@@ -115,3 +115,13 @@
 - [Muse 如何接入开发板和已有家电？](https://unirain.github.io/llm-wiki-site/topics/muse-device-interfaces.json) (reference) [architecture, tooling]: 开发板按运行环境选用固件或开发套件，现有电视与音响可通过局域网配件接入。
 - [科技企业自愿安全协议如何安排内外部审查？](https://unirain.github.io/llm-wiki-site/topics/voluntary-ai-audit.json) (reference) [safety]: 报道将企业内部风险审查、外部评估和董事会审阅列为不同环节。
 - [World Labs 的场景生成和新视角预测各交付什么？](https://unirain.github.io/llm-wiki-site/topics/world-labs-scene-views.json) (reference) [inference]: Marble 生成可编辑的三维场景，Atlas 研究从单张图像推断其他角度的画面。
+
+## 专题文章
+
+[专题索引](https://unirain.github.io/llm-wiki-site/lessons/index.json)
+
+- [Agent 记忆，何时该相信上次的经验？](https://unirain.github.io/llm-wiki-site/lessons/agent-memory.json)
+- [分数提高了，Agent 真的变好了吗？](https://unirain.github.io/llm-wiki-site/lessons/agent-evaluation.json)
+- [长任务中断后，怎样安全地接着做？](https://unirain.github.io/llm-wiki-site/lessons/resumable-agents.json)
+- [谁来选工具，谁有权执行？](https://unirain.github.io/llm-wiki-site/lessons/tool-boundaries.json)
+- [推理缓存命中，为什么请求还在等？](https://unirain.github.io/llm-wiki-site/lessons/inference-cache.json)
