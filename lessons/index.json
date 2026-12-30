@@ -5,51 +5,61 @@
       "slug": "agent-memory",
       "title": "Agent 记忆，何时该相信上次的经验？",
       "category": "记忆与知识",
-      "minutes": 5,
+      "minutes": 13,
       "updated": "2026-12-30",
       "version": "3.0.39",
       "summary": "当智能体要跨会话或跨仓库重用研发经验时，可以用记忆缩小查证范围。是否采纳一条记忆，取决于它的适用条件、当前仓库的配置和实际运行反馈。",
-      "sources": 7
+      "figures": 6,
+      "cover": "figures/agent-memory-approval.png",
+      "sources": 9
     },
     {
       "slug": "agent-evaluation",
       "title": "分数提高了，Agent 真的变好了吗？",
       "category": "评估与验证",
-      "minutes": 6,
+      "minutes": 13,
       "updated": "2026-12-30",
       "version": "3.0.39",
       "summary": "当审查助手的离线分数上升时，先用同一批任务查清评分口径、失败样本和运行波动，再决定是否进入影子验证。扩大上线范围需要更进一步的证据，确认审查者确实更容易发现并处理应修的问题。",
-      "sources": 8
+      "figures": 6,
+      "cover": "figures/agent-evaluation-scorer.png",
+      "sources": 10
     },
     {
       "slug": "resumable-agents",
       "title": "长任务中断后，怎样安全地接着做？",
       "category": "任务编排",
-      "minutes": 5,
+      "minutes": 12,
       "updated": "2026-12-30",
       "version": "3.0.39",
       "summary": "当长任务在工具调用发出后中断，先恢复对话与任务进度，再按原动作标识核对外部结果。用户的补充回答要与原问题对应，并在执行受影响的步骤前纳入任务状态。",
-      "sources": 7
+      "figures": 5,
+      "cover": "figures/resumable-agents-task.png",
+      "sources": 10
     },
     {
       "slug": "tool-boundaries",
       "title": "谁来选工具，谁有权执行？",
       "category": "工具与权限",
-      "minutes": 5,
+      "minutes": 13,
       "updated": "2026-12-30",
       "version": "3.0.39",
       "summary": "当一个助手既能查数据又能改变业务状态时，先把模型的候选选择、宿主的调用决定和后端的写入授权分开。查询走独立的只读通道，写入则按具体对象和变更内容取得确认，由后端复核后执行。",
-      "sources": 7
+      "figures": 5,
+      "cover": "figures/tool-boundaries-scope.png",
+      "sources": 9
     },
     {
       "slug": "inference-cache",
       "title": "推理缓存命中，为什么请求还在等？",
       "category": "推理工程",
-      "minutes": 6,
+      "minutes": 15,
       "updated": "2026-12-30",
       "version": "3.0.39",
       "summary": "当长请求显示缓存命中却仍然等得久，先按首词元前后拆开计时，再核对命中的输入究竟省了哪段计算。比较优化效果时，把词元复用比例、输入吞吐和解码时延分别放回各自的基线和样本中。",
-      "sources": 7
+      "figures": 6,
+      "cover": "figures/inference-cache-first-token.png",
+      "sources": 9
     }
   ]
 }
