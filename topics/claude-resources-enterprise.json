@@ -1,0 +1,396 @@
+{
+  "version": "3.0.40",
+  "page": {
+    "slug": "claude-resources-enterprise",
+    "title": "企业推广 Claude 时怎样安排试点与培训？",
+    "summary": "先由先行团队试点，明确谁使用、做什么、交付什么以及怎样验收，试点前估算总拥有成本。提供入门材料、培训和专家支持，并通过调查收集反馈。达到质量门槛的 Cowork 工作方式可通过管理员管理的插件市场推广。",
+    "scope": "Claude Resources · 组织采用、培训、推广和治理",
+    "category": "topic",
+    "tags": [
+      "architecture"
+    ],
+    "lifecycle": "draft",
+    "tier": "core",
+    "open_questions": [],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "claude-resources-enterprise-1",
+        "kind": "synthesis",
+        "text": "先由先行团队试点，明确谁使用、做什么、交付什么以及怎样验收，试点前估算总拥有成本。提供入门材料、培训和专家支持，并通过调查收集反馈。达到质量门槛的 Cowork 工作方式可通过管理员管理的插件市场推广。",
+        "evidence": [
+          {
+            "source": "s5f1d085231f9",
+            "locator": "文章正文 · 正文第 8 行"
+          },
+          {
+            "source": "s28668c4d58e0",
+            "locator": "文章正文 · 正文第 7 行"
+          },
+          {
+            "source": "sb364b2d41e30",
+            "locator": "文章正文 · 正文第 6 行"
+          },
+          {
+            "source": "sf47bb06473fe",
+            "locator": "指南 PDF · 第 15 个非空页"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-enterprise-2",
+        "kind": "fact",
+        "text": "Claude Enterprise 的群组共享预算为同组成员设定一个共用的月度额度。",
+        "evidence": [
+          {
+            "source": "s7270457062ab",
+            "locator": "文章正文 · 正文第 12 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-enterprise-3",
+        "kind": "fact",
+        "text": "根据合作公告，HCLTech 的现场工程师将搭建安全沙箱，让客户在部署前用自己的系统和数据测试 Claude。",
+        "evidence": [
+          {
+            "source": "s4e2150af12a9",
+            "locator": "文章正文 · 正文第 5 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-enterprise-4",
+        "kind": "fact",
+        "text": "企业 AI 部署指南建议明确使用者、任务、输出和可衡量的质量门槛，并在试点前建立简明的总拥有成本模型。",
+        "evidence": [
+          {
+            "source": "s5f1d085231f9",
+            "locator": "文章正文 · 正文第 8 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-enterprise-5",
+        "kind": "fact",
+        "text": "贝恩在推广 Claude 时向员工提供入门材料、培训、线上讲座和专家支持，并通过持续开展的调查跟踪使用体验和反馈。",
+        "evidence": [
+          {
+            "source": "sb364b2d41e30",
+            "locator": "文章正文 · 正文第 6 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-enterprise-6",
+        "kind": "fact",
+        "text": "初创公司指南记录了 Emergent 的入职做法，新员工第一天将 Claude 指向指定的 Markdown 文件，用它完成开发环境的初始配置。",
+        "evidence": [
+          {
+            "source": "s39586be2f1fc",
+            "locator": "文章正文 · 正文第 58 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-enterprise-7",
+        "kind": "fact",
+        "text": "Claude 认证通过受监督且核验考生身份的考试授予，考试考查相应岗位所需的具体技能。",
+        "evidence": [
+          {
+            "source": "s25b265291bec",
+            "locator": "文章正文 · 正文第 2 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-enterprise-8",
+        "kind": "fact",
+        "text": "据 Anthropic 介绍，Claude Code 团队的所有成员，包括跨职能合作成员，都使用 Claude Code 和 Claude Cowork。",
+        "evidence": [
+          {
+            "source": "sf377704d6f1d",
+            "locator": "文章正文 · 正文第 28 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-enterprise-9",
+        "kind": "fact",
+        "text": "面向创业者的 AI 原生手册把初创企业的生命周期分成构想、最小可行产品、发布和规模化四个阶段，并为每个阶段列出目标、结束条件、常见失败情形和借助 AI 完成的练习。",
+        "evidence": [
+          {
+            "source": "sc8e5255af934",
+            "locator": "文章正文 · 正文第 2 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-enterprise-10",
+        "kind": "fact",
+        "text": "Anthropic 的金融服务部署指南按打基础、试点和扩大使用三个阶段组织 Claude 推广流程，并列出各阶段的行动和实务建议。",
+        "evidence": [
+          {
+            "source": "s63ec52379121",
+            "locator": "文章正文 · 正文第 7 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-enterprise-11",
+        "kind": "fact",
+        "text": "面向企业的智能体部署指南介绍了一套为期六个月的 Claude Cowork 推广框架。",
+        "evidence": [
+          {
+            "source": "s3e47c3438a31",
+            "locator": "文章正文 · 正文第 9 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-enterprise-12",
+        "kind": "fact",
+        "text": "Claude Cowork 企业部署指南提供了一份为期六个月的路线图，覆盖从先行团队采用到全组织部署的过程。",
+        "evidence": [
+          {
+            "source": "s28668c4d58e0",
+            "locator": "文章正文 · 正文第 7 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-enterprise-13",
+        "kind": "fact",
+        "text": "Claude Enterprise 的管理员可分别为整个组织和单个用户设定支出上限。",
+        "evidence": [
+          {
+            "source": "s92f51b8d8954",
+            "locator": "文章正文 · 正文第 18 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-enterprise-14",
+        "kind": "fact",
+        "text": "Anthropic 的 Cowork 部署指南建议先让各团队试验适合本部门的工作方式，再通过管理员管理的插件市场向全组织分发经过试验的成果。",
+        "evidence": [
+          {
+            "source": "sf47bb06473fe",
+            "locator": "指南 PDF · 第 15 个非空页"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-enterprise-15",
+        "kind": "fact",
+        "text": "研讨会简介称，活动将讨论如何衡量组织内员工运用 AI 的熟练程度，包括使用量之外的观察指标和收集方法。",
+        "evidence": [
+          {
+            "source": "sf04e777e0af9",
+            "locator": "研讨会简介 · 正文第 2 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-enterprise-16",
+        "kind": "fact",
+        "text": "据 Claude 研讨会简介，研讨会探讨工程领导者如何在保有自身判断、问责责任和领导职责的前提下，借助 AI 开展管理工作。",
+        "evidence": [
+          {
+            "source": "s9da7c643da69",
+            "locator": "研讨会简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-enterprise-17",
+        "kind": "fact",
+        "text": "据 Claude 研讨会简介，Claude Enterprise 成本控制研讨会简介列出的议题包括设置默认模型、查看各成员支出、通过 Analytics Chat 用自然语言查询成本，以及通过 Analytics API 获取用量与成本报告。",
+        "evidence": [
+          {
+            "source": "s0aee16864e46",
+            "locator": "研讨会简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-enterprise-18",
+        "kind": "fact",
+        "text": "研讨会简介称，PayPal 将分享如何向各团队推广 Claude Cowork，以及管理控制如何影响部署计划。",
+        "evidence": [
+          {
+            "source": "seb9814190f0d",
+            "locator": "研讨会简介 · 正文第 2 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-enterprise-19",
+        "kind": "fact",
+        "text": "视频简介称，Uber 技术负责人将分享团队如何从小规模试验起步，由骨干工程师指导同事，并为不同任务匹配 Claude 模型。",
+        "evidence": [
+          {
+            "source": "sf4214314249f",
+            "locator": "视频简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-enterprise-20",
+        "kind": "fact",
+        "text": "视频简介提到，Shopify 首席技术官在访谈中介绍了公司如何构建自身的数字孪生。",
+        "evidence": [
+          {
+            "source": "s477c40772bcd",
+            "locator": "视频简介 · 正文第 1 行"
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "to": "fde-delivery-reuse",
+        "type": "related_to",
+        "reason": "组织采用、培训、推广和治理"
+      }
+    ],
+    "related": [
+      "fde-delivery-reuse"
+    ]
+  },
+  "sources": [
+    {
+      "id": "s0aee16864e46",
+      "url": "https://claude.com/resources/webinars/scaling-claude-with-cost-controls-sept-2026",
+      "title": "Scaling Claude with Cost Controls",
+      "publisher": "Claude",
+      "published": "2026-09-15"
+    },
+    {
+      "id": "s25b265291bec",
+      "url": "https://claude.com/resources/articles/four-role-based-claude-certifications",
+      "title": "Four role-based certifications for the people who put Claude to work for customers",
+      "publisher": "Claude",
+      "published": "2026-07-23"
+    },
+    {
+      "id": "s28668c4d58e0",
+      "url": "https://claude.com/resources/articles/new-guide-deploying-claude-across-the-enterprise-with-claude-cowork",
+      "title": "Deploying agentic AI across the enterprise with Claude Cowork",
+      "publisher": "Claude",
+      "published": "2026-04-29"
+    },
+    {
+      "id": "s39586be2f1fc",
+      "url": "https://claude.com/resources/articles/claude-code-guide-for-startups",
+      "title": "The Claude Code guide for startups",
+      "publisher": "Claude",
+      "published": "2026-08-20"
+    },
+    {
+      "id": "s3e47c3438a31",
+      "url": "https://claude.com/resources/articles/building-ai-agents-for-the-enterprise",
+      "title": "Building AI agents for the enterprise",
+      "publisher": "Claude",
+      "published": "2026-04-30"
+    },
+    {
+      "id": "s477c40772bcd",
+      "url": "https://youtu.be/9GtcbnmldcY",
+      "title": "Inside Shopify's AI strategy with CTO Mikhail Parakhin",
+      "publisher": "Claude",
+      "published": "2026-10-19"
+    },
+    {
+      "id": "s4e2150af12a9",
+      "url": "https://claude.com/resources/articles/hcltech-joins-claude-partner-network",
+      "title": "HCLTech joins the Claude Partner Network as a Global Premier partner",
+      "publisher": "Claude",
+      "published": "2026-10-21"
+    },
+    {
+      "id": "s5f1d085231f9",
+      "url": "https://claude.com/resources/articles/deploying-ai-from-pilot-to-production",
+      "title": "Deploying AI from pilot to production",
+      "publisher": "Claude",
+      "published": "2026-09-14"
+    },
+    {
+      "id": "s63ec52379121",
+      "url": "https://claude.com/resources/articles/deploying-claude-across-financial-services",
+      "title": "Deploying Claude across financial services",
+      "publisher": "Claude",
+      "published": "2026-05-05"
+    },
+    {
+      "id": "s7270457062ab",
+      "url": "https://claude.com/resources/articles/smart-reports-surveys-pooled-budgets",
+      "title": "Smart reports, surveys, and pooled group budgets for Claude Enterprise",
+      "publisher": "Claude",
+      "published": "2026-10-28"
+    },
+    {
+      "id": "s92f51b8d8954",
+      "url": "https://claude.com/resources/articles/self-serve-enterprise",
+      "title": "Claude Enterprise, now available self-serve",
+      "publisher": "Claude",
+      "published": "2026-02-12"
+    },
+    {
+      "id": "s9da7c643da69",
+      "url": "https://claude.com/resources/webinars/ai-as-an-engineering-leadership-multiplier",
+      "title": "AI as an Engineering Leadership Multiplier",
+      "publisher": "Claude",
+      "published": "2026-10-08"
+    },
+    {
+      "id": "sb364b2d41e30",
+      "url": "https://claude.com/resources/articles/bain-company-joins-the-claude-partner-network-as-a-global-premier-partner",
+      "title": "Bain & Company joins the Claude Partner Network as a Global Premier partner",
+      "publisher": "Claude",
+      "published": "2026-08-25"
+    },
+    {
+      "id": "sc8e5255af934",
+      "url": "https://claude.com/resources/articles/the-founders-playbook",
+      "title": "The founder's playbook: Building an AI-native startup",
+      "publisher": "Claude",
+      "published": "2026-05-14"
+    },
+    {
+      "id": "seb9814190f0d",
+      "url": "https://claude.com/resources/webinars/deploying-cowork-across-the-enterprise-with-paypal",
+      "title": "Deploying Claude Cowork across the Enterprise — with PayPal",
+      "publisher": "Claude",
+      "published": "2026-04-16"
+    },
+    {
+      "id": "sf04e777e0af9",
+      "url": "https://claude.com/resources/webinars/measuring-ai-fluency-at-your-organization",
+      "title": "Measuring AI Fluency at Your Organization",
+      "publisher": "Claude",
+      "published": "2026-10-13"
+    },
+    {
+      "id": "sf377704d6f1d",
+      "url": "https://claude.com/resources/articles/running-an-ai-native-engineering-org",
+      "title": "Running an AI-native engineering org",
+      "publisher": "Claude",
+      "published": "2026-06-03"
+    },
+    {
+      "id": "sf4214314249f",
+      "url": "https://youtu.be/H7RaHot-U7s",
+      "title": "Running agents across Uber",
+      "publisher": "Claude",
+      "published": "2026-12-18"
+    },
+    {
+      "id": "sf47bb06473fe",
+      "url": "https://claude.com/resources/guides/deploying-claude-across-your-organization",
+      "title": "Deploying Claude across your organization: How Anthropic uses Cowork",
+      "publisher": "Claude",
+      "published": "2026-04-21"
+    }
+  ]
+}

@@ -4,17 +4,17 @@ tags: ["agents", "agent-memory", "knowledge-engineering", "evaluation"]
 created: 2026-12-30
 updated: 2026-12-30
 source: "https://unirain.github.io/llm-wiki-site/lessons/agent-memory.html"
-wiki_version: "3.0.39"
+wiki_version: "3.0.40"
 ---
 
 # Agent 记忆，何时该相信上次的经验？
 
 > [!abstract] 摘要
-> 当智能体要跨会话或跨仓库重用研发经验时，可以用记忆缩小查证范围。是否采纳一条记忆，取决于它的适用条件、当前仓库的配置和实际运行反馈。
+> 旧经验可以指引智能体去哪里查证。采用具体测试入口前，要确认记忆已经获批、适用于当前仓库和环境，并以当前脚本与目标用例的运行结果验证。正文用一次测试工具迁移讲清这些判断，手册提供记忆卡和记忆开关对照。
 
-假设甲仓从 Jest 迁到 Vitest，同事在一次会话中纠正了智能体，随后目标测试通过。下一次在乙仓做类似改动，智能体召回甲仓的新命令并直接运行，提示找不到对应脚本。乙仓仍用 Jest，而甲仓迁移前的旧分支也仍有维护任务。
+假设助手在乙仓验证结账功能时，直接复用了甲仓的 Vitest 测试命令，结果提示找不到对应脚本。那条命令来自上一次会话：甲仓的前端包从 Jest 迁到 Vitest，助手经维护者纠正后跑通了目标用例。乙仓仍用 Jest，甲仓迁移前的维护分支也一样。
 
-首次阅读从第一节开始。动手时可直接查 [[#7.1 项目记忆卡与复核记录|模板]] 和 [[#7.2 执行与验收|检查步骤]]。实际案例的原文列在 [[#来源与参考|文末脚注]]。
+首次阅读从第一节开始。动手时可直接查 [[#7.1 项目记忆候选卡与复核记录|模板]] 和 [[#7.2 执行与验收|检查步骤]]。实际案例的原文列在 [[#来源与参考|文末脚注]]。
 
 ---
 
@@ -22,13 +22,13 @@ wiki_version: "3.0.39"
 
 ### 1.1 记忆从哪一次决策开始
 
-先把任务倒回昨天。甲仓的前端包刚从 Jest 迁到 Vitest。助手读了一份旧说明，跑错了命令。维护者指给它新的测试脚本，它改用脚本，终于跑通了那条失败用例。假如今天它能在新会话里直接选对命令，你会把这算作记忆的功劳吗？
+**示例**　回到甲仓的那次迁移。助手先按旧说明选了 Jest。维护者指出目标前端包已经换了入口，助手读取当前脚本，改用 Vitest 并跑通结账用例。这次经历留下三项可查记录：最初选了什么、依据什么做了纠正、纠正后实际跑了哪些用例。
 
-先别看结果，查它在选命令之前读了什么。它可能翻到了新提交的脚本，也可能想起了上次的纠正。两条路径能产生完全相同的动作。要讨论跨会话记忆，至少得指出一条过去留下的记录，以及这条记录怎样改变了今天的选择。
+跨会话记忆是指从先前任务保留下来、能在新会话中读取的记录。下次助手选对入口，可能是翻到了当前脚本，也可能是记忆提醒它先查指定的包。要归因给记忆，需要查哪条记录进入了这次决策，以及它改变了哪一步。
 
 **示例**　甲仓这次通过测试，能确认的是那次运行使用的修订、环境和测试入口可以配合完成目标任务。把这段经历缩成团队现在都用 Vitest，下一次遇到相似任务就可能命中同一句话，却丢掉决定它是否适用的仓库和版本。
 
-<div style="display:flex;flex-wrap:wrap;gap:12px;margin:20px 0;color:#e7e3f0;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif"><div style="flex:1 1 184px;border-top:3px solid #c9b8ff;border-radius:10px;padding:16px 15px;background:#1e1b2e;min-width:0;box-sizing:border-box"><div style="color:#c9b8ff;font-size:15px;font-weight:650;margin-bottom:6px">事件</div><div style="font-size:14px;line-height:1.75">昨晚更换入口后用例通过</div><div style="font-size:13px;color:#cbc6d8;line-height:1.65;margin-top:8px;padding-top:9px;border-top:1px solid #ffffff26">回看该次运行的日志</div></div><div style="flex:1 1 184px;border-top:3px solid #7fd0c0;border-radius:10px;padding:16px 15px;background:#2d2844;min-width:0;box-sizing:border-box"><div style="color:#7fd0c0;font-size:15px;font-weight:650;margin-bottom:6px">项目事实</div><div style="font-size:14px;line-height:1.75">甲仓前端包已用 Vitest</div><div style="font-size:13px;color:#cbc6d8;line-height:1.65;margin-top:8px;padding-top:9px;border-top:1px solid #ffffff26">再查目录、修订和脚本</div></div><div style="flex:1 1 184px;border-top:3px solid #fbbf24;border-radius:10px;padding:16px 15px;background:#1e1b2e;min-width:0;box-sizing:border-box"><div style="color:#fbbf24;font-size:15px;font-weight:650;margin-bottom:6px">可迁移方法</div><div style="font-size:14px;line-height:1.75">先定位目标包的测试入口</div><div style="font-size:13px;color:#cbc6d8;line-height:1.65;margin-top:8px;padding-top:9px;border-top:1px solid #ffffff26">换仓库验证方法是否有效</div></div></div>
+<div style="display:flex;flex-wrap:wrap;gap:12px;margin:20px 0;color:#e7e3f0;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif"><div style="flex:1 1 184px;border-top:3px solid #c9b8ff;border-radius:10px;padding:16px 15px;background:#1e1b2e;min-width:0;box-sizing:border-box"><div style="color:#c9b8ff;font-size:15px;font-weight:650;margin-bottom:6px">事件</div><div style="font-size:14px;line-height:1.75">昨晚更换入口后用例通过</div><div style="font-size:13px;color:#cbc6d8;line-height:1.65;margin-top:8px;padding-top:9px;border-top:1px solid #ffffff26">回看该次运行的日志</div></div><div style="flex:1 1 184px;border-top:3px solid #7fd0c0;border-radius:10px;padding:16px 15px;background:#2d2844;min-width:0;box-sizing:border-box"><div style="color:#7fd0c0;font-size:15px;font-weight:650;margin-bottom:6px">项目事实</div><div style="font-size:14px;line-height:1.75">已验证的甲仓前端包修订采用 Vitest</div><div style="font-size:13px;color:#cbc6d8;line-height:1.65;margin-top:8px;padding-top:9px;border-top:1px solid #ffffff26">再查目录、修订和脚本</div></div><div style="flex:1 1 184px;border-top:3px solid #fbbf24;border-radius:10px;padding:16px 15px;background:#1e1b2e;min-width:0;box-sizing:border-box"><div style="color:#fbbf24;font-size:15px;font-weight:650;margin-bottom:6px">可迁移方法</div><div style="font-size:14px;line-height:1.75">先定位目标包的测试入口</div><div style="font-size:13px;color:#cbc6d8;line-height:1.65;margin-top:8px;padding-top:9px;border-top:1px solid #ffffff26">换仓库验证方法是否有效</div></div></div>
 
 ### 1.2 怎样区分事实、经验与偏好
 
@@ -38,7 +38,7 @@ wiki_version: "3.0.39"
 
 Orca Bot 的实践把正式知识和临时会话记忆分开存放，目的是减少零散对话对正式知识检索排序的干扰。[^3]
 
-**实践建议**　从会话和运行记录里提取两类内容。把先查当前仓的测试入口再运行目标用例写成可复用的做法，把甲仓采用的具体测试入口留作仓库级事实。遇到工具纠正时，记录纠正前后的选择和可观察到的结果，便于下一次区分配置变化与临时修复。
+**实践建议**　抽取时为项目事实和可迁移的方法分别建候选。项目事实写成甲仓前端包在已核验的修订和环境中采用 Vitest，方法写成先查目标包的测试入口再运行目标用例。两条候选都能回指同一次纠正和运行，审核时分别检查各自的适用范围。
 
 ---
 
@@ -50,17 +50,19 @@ Orca Bot 的实践把正式知识和临时会话记忆分开存放，目的是�
 
 得物在提炼和复核研发对话的候选知识时，两步使用同一份会话快照，并固定源码和已有知识的版本。腾讯云开发者刊载的一项个人插件实践则把模型抽出的内容先存入候选表，经人工明确批准后才纳入正式记忆。[^4][^5]
 
-可以给提炼过程留两份东西。一份是不可变的依据，例如一次运行的编号、提交号和配置位置。另一份是可以修改的判断，例如这次证据是否足以批准一条项目规则。这样下周代码又变了，审核者仍能回答两个不同的问题，原结论当时是否正确，以及今天是否还能用。
+为候选保留两份记录。一份是可回查的固定证据，包含会话快照、运行编号、修订和配置标识。另一份是可更新的审核结论，注明谁负责审核、确认了哪些范围、哪些问题待补证。代码变更后，仍可分别回答原结论当时是否成立，以及今天是否还能用。
+
+Datawhale 的持续任务示例用同一问题两次被驳回来触发规则记录。Octop Memory 的说明指出，关闭自动晋升或候选因冲突检查被挂起时，候选留在待审区，经人工确认后才可采纳。[^6][^7]
 
 ![候选记忆经证据复核后生效，冲突时暂停使用，旧卡被替代后保留历史](https://unirain.github.io/llm-wiki-site/lessons/figures/agent-memory-approval.png)
 
 ### 2.2 审批究竟在判断什么
 
-Datawhale 的持续任务示例用同一问题两次被驳回来触发规则记录。Octop Memory 的后台提炼还区分自动晋升与人工待审。关闭自动晋升，或者候选因证据冲突被挂起时，仍需人工确认。[^6][^7]
+腾讯视频团队的排障实践由人工先纠正错误分析并提交参考答案，再由系统归纳并更新技能，随后做单测并由负责人审核。[^8]
 
-试着给“所有仓库都改用 Vitest”做一次审查。两次纠正如果都发生在甲仓的同一个包里，只能提高你对这个局部事实的信心。它们没有增加对乙仓的覆盖面。审核者可以批准“甲仓前端包在迁移后的版本使用新脚本”，同时驳回那条全局规则。两次操作都保留原来的会话编号。
+两次纠正若都发生在甲仓同一个包里，证据仍只覆盖该包。审核者可以批准迁移生效后的甲仓前端包在已核验环境中采用 Vitest。把同一做法推广到乙仓时，应另行核对乙仓的脚本和目标用例。
 
-**实践建议**　甲仓的候选卡应写明哪次会话发现入口变化、在哪个修订上验证、跑了哪些用例、观察到了什么。审批者对照当时的脚本和运行记录，检查迁移是否只覆盖部分测试，以及卡片是否把临时设置写成了常规要求。适用范围含糊或验证记录缺失时，留在待审区并写明要补查的内容。
+**实践建议**　先核对候选写明的仓库、包、修订、环境和用例，再按同样条件复跑，检查是否覆盖候选声称的范围。复核通过后再标为生效。证据缺失时留在待审区，写明待查项。同一适用范围内出现相互冲突的证据时暂停采纳，复核后再恢复、缩小范围或批准替代卡。
 
 ---
 
@@ -70,21 +72,21 @@ Datawhale 的持续任务示例用同一问题两次被驳回来触发规则记�
 
 假设甲仓和乙仓都有一个叫 checkout 的前端包。用户只说“再跑一次结账测试”，按用词检索会发现甲仓那张卡非常相似。如果相似度已经决定了命令，助手就会在乙仓重演昨天的错误。把仓库、目标目录和执行环境放到查询前面，能更早排除这种误用。
 
-腾讯云开发者刊载的个人记忆插件把索引与正文分开，由模型按需读取正文。Octop Memory 的混合召回则允许宿主在回合开始前预取少量核心约定，复杂分支或追问再由智能体进一步查证。[^8][^9]
+腾讯云开发者刊载的个人记忆插件把索引与正文分开，由模型按需读取正文。Octop Memory 的混合召回则允许宿主在回合开始前预取少量核心约定，复杂分支或追问再由智能体进一步查证。[^9][^10]
 
-拿乙仓举例。助手先读到两条记录的摘要，一条是通用的“检查目标包脚本”，一条是只在甲仓有效的命令。前者留下，后者直接排除。随后它读取乙仓自己的配置，发现此处仍由 Jest 执行。即使两个仓库的测试文件同名，决定也不会跟着标题走。
+**示例**　在乙仓，索引先按仓库、包、修订、环境和生效状态筛选，甲仓专属命令在这一步被排除。通用的入口检查方法可以展开阅读，确认前置条件后再查乙仓当前脚本。脚本指向 Jest，于是助手用乙仓的入口验证目标用例。
 
 ![开发者要求验证乙仓，索引排除甲仓约定，助手读取当前脚本后再执行测试](https://unirain.github.io/llm-wiki-site/lessons/figures/agent-memory-recall.png)
 
 ### 3.2 检索命中之后还有一次决策
 
-**实践建议**　先识别任务所在仓库、当前修订和目标测试，再从索引筛选适用的记忆。索引可保留仓库、适用版本、状态和用途。找到命中后读正文里的前置条件与验证依据。乙仓的问题即使和甲仓很像，也只应借用先检查测试入口的做法。查不到适用条目时，直接沿当前仓库声明的测试入口查起。
+**实践建议**　索引只保留够用的筛选字段和用途摘要。正文再放依据、前置条件与复核要求。若无适用条目，直接查目标仓库当前配置。记忆与配置相冲突时，暂停使用该条记忆，核对本次任务实际加载的配置，并记录差异供维护者复核。
 
 把一次调用分成四个可观察的动作。检索返回哪几张卡，实际展开哪张卡，模型为什么采用或放弃它，最后运行了哪条命令。只记录命中率，会把“读到后发现不适用”混进“成功采用”。在乙仓的例子里，拒绝一张相关但越界的卡恰恰是正确表现。
 
-Octop Memory 的召回对照中，题目包括 26 道有答案题和 6 道无答案题，并设置了两种规模的干扰记忆。[^10]
+**综合判断**　Octop Memory 的召回对照设置了两种干扰记忆规模，包含 26 道有答案题和 6 道无答案题。无答案题可以启发一个验收场景：只给甲仓记录，请助手找出乙仓测试入口。[^11]
 
-给自己的检索测试加一道无答案题。例如全库只有甲仓记录，却问“乙仓使用哪种测试工具”。如果助手能先说明现有笔记没有依据，再查当前配置，就同时展示了检索边界和补证能力。
+**示例**　在这个验收场景里，助手应记录记忆库中缺少乙仓入口的依据，再读当前脚本。若脚本仍无法确定入口，就报告缺口，等待补证。选择甲仓命令会暴露范围筛选的问题，即使最终通过补跑完成了乙仓验证。
 
 ---
 
@@ -94,9 +96,9 @@ Octop Memory 的召回对照中，题目包括 26 道有答案题和 6 道无答
 
 同一条命令失效，可能有三种原因。昨天写入时抄错了包名，需要纠正原事实。命令过去确实能用，后来迁移了框架，需要补上失效条件。命令今天仍能用，只是只对旧分支有效，需要收窄范围。把这三种情况都处理成“删除旧卡”，会让维护旧版本的人失去仍然正确的依据。
 
-Octop Memory 的一项工程实践在规则变化时写入一张替代卡，并停用原卡。淘宝直播互动团队的 LiveX Wiki 允许执行侧读取已发布知识并报告失配，修订要等到取得维护授权后才开始。[^11][^12]
+Octop Memory 的一项工程实践在规则变化时写入一张替代卡，并停用原卡。淘宝直播互动团队的 LiveX Wiki 允许执行侧读取已发布知识并报告失配，修订要等到取得维护授权后才开始。[^12][^13]
 
-设甲仓在修订 M 切换了工具。把适用性写成“创建时间晚于周二”会误伤一条周三才从旧版本切出的维护分支。判断时要看这次构建有没有包含那次迁移，并复核目标目录使用的配置。下面三条规则可以同时成立。
+**示例**　设甲仓在修订 M 完成迁移。有一条维护分支在迁移后才从旧修订切出，仍可能使用 Jest。判断时应查当前修订是否包含已生效的迁移，以及目标包和环境实际使用哪份配置。下面是教学案例中的三个范围。
 
 **示例｜工具迁移后的适用范围**
 
@@ -108,11 +110,11 @@ Octop Memory 的一项工程实践在规则变化时写入一张替代卡，并�
 
 ### 4.2 让历史解释得通，让今天的选择可查
 
-**实践建议**　把甲仓的 Vitest 条目用于迁移生效后的范围，让旧 Jest 条目退出这个范围内的日常召回。若甲仓旧分支仍在维护，就为它保留明确限于旧分支的有效条目。用替代关系记录迁移依据和生效版本。运行结果与记忆冲突时，先记录当前修订、配置和输出，交由维护者核查是否要更改适用范围或替换规则。
+**实践建议**　批准 Vitest 卡后，在已迁移范围停用原 Jest 卡的默认召回，把原卡及其证据留作历史，并由新卡指向被替代的原卡。旧分支若仍需 Jest，先核验该分支配置，再用单独的生效条目明确限定可用范围。
 
-LiveX Wiki 团队还会定期复查近期没有代码提交的场景，因为运行控制可能发生改变。[^13]
+LiveX Wiki 团队还会定期复查近期没有代码提交的场景，因为运行控制可能发生改变。[^14]
 
-因此，记录提交号之外还要记录环境差异。开发机走默认脚本，持续集成可能通过环境变量切换入口。可以让实际执行失败、配置发生变更、读到两条互斥规则这三类事件触发复核。收到冲突报告时先缩小适用范围，等证据补齐再扩大范围，历史记录继续承担解释旧任务的作用。
+执行失败、配置变化或两条规则在同一范围内互斥，都可触发复核。即使提交号一致，本地默认脚本和持续集成也可能通过不同配置选入口。上报时同时记录修订、实际加载的配置和输出，维护者据此判断应恢复哪张卡、修正哪条主张或缩小哪段适用范围。
 
 ---
 
@@ -120,11 +122,19 @@ LiveX Wiki 团队还会定期复查近期没有代码提交的场景，因为运
 
 ### 5.1 先把“收益”写成一个可以失败的测试
 
-Anthropic 的 CL-Bench 数据库实验让每题从新会话开始，作答后给出正确解答，并允许记忆组跨会话读取持久目录。该设置把前序答题和后续可读取的记录联系起来，为设计跨任务对照提供了一个例子。[^14]
+Anthropic 的 CL-Bench 数据库实验让每题从新会话开始，作答后提供正确解答，记忆组能跨会话读取持久目录。该设计可用于理解怎样设置跨任务对照。[^15]
 
-该数据库任务中，Opus 5 的平均奖励由 0.564 升至 0.828，Sonnet 4.6 由 0.330 升至 0.364。两组差值分别是 0.264 和 0.034。[^14]
+以无状态设置为基线，Opus 5 的数据库任务平均奖励由 0.564 升至 0.828，Sonnet 4.6 由 0.330 升至 0.364，差值分别为 0.264 和 0.034 个平均奖励单位。[^15]
 
-两组数字的单位是各自任务的平均奖励。把差值直接当成编码成功率的提升，或者当成所有模型的预期收益，都会跳过实验条件。换到我们自己的任务，可以把目标写得更具体些。开记忆之后，首次选错入口的次数是否减少，目标用例的实际完成数有没有下降？
+材料给出的是数据库任务的平均奖励，题目总数和每题奖励的计算方式未提供。工程对照应事先约定自己的观测量，例如首次入口正确率、目标用例完成率和纠错次数，并使用相同的一组任务作为两组比率的分母。
+
+**综合判断**　openINTJ 的个人开发记录使用连续任务的记忆开关对照检验后续表现。这里借用开关对照的设计，把待检验的后续任务配成相同起点的两轮，分别观察当前证据查找、首次入口选择和用例完成。[^16]
+
+### 5.2 从会话记录追到最终结果
+
+**实践建议**　按手册为同一任务准备开关各一轮。首次入口与基准相符就记一次首次正确。实际用核对过的入口执行目标用例并通过就记一次完成。两项分开记，才能看出先选错后纠正的情况。零用例的成功退出记为未完成。
+
+**示例**　假设做了十对任务。关组首次选对 7 次，开组选对 9 次，分别为 7 比 10 和 9 比 10，相差 20 个百分点。配对可拆为三次由错变对、一次由对变错、六次始终正确。若那一次退化发生在旧分支，就回看开组是否采用了迁移后的入口。
 
 **教学算例｜同一组十个任务，按是否首次选对入口配对**
 
@@ -135,13 +145,7 @@ Anthropic 的 CL-Bench 数据库实验让每题从新会话开始，作答后给
 | 正确 → 错误 | 1 | 是否误用了别处的约定 |
 | 错误 → 错误 | 0 | 若出现，检查共同缺失的证据 |
 
-### 5.2 从会话记录追到最终结果
-
-**实践建议**　先由维护者按各仓当前配置定好正确入口和要运行的用例，再让开关两组从同一状态开始。记录首次选中的入口、是否命中目标用例、结果和纠错次数。拿到零用例的成功退出也应判为未完成。乙仓和甲仓旧分支都要纳入对照，观察开组会不会因一条看似相关的记忆多走弯路。
-
-想象做了十对任务。无记忆组有七次首次选对，记忆组有九次。差值看似不错，但把配对记录展开，可能出现三次由错变对、一次由对变错、六次一直正确。那一次退化假如发生在旧分支，正好暴露了作用域问题。只报总数就会把有价值的错误冲掉。
-
-重新测试时冻结记忆快照。如果第一轮结束后记忆组读到了针对同一道题的标准答案，第二轮测到的就混入了直接复用答案的收益。可以把训练用的纠正放在甲仓，把检验迁移的任务放到乙仓和旧分支。先写好判定规则，再看输出。
+**实践建议**　冻结开组的记忆快照，两组都从新会话和相同工作区状态开始。把跑完后产生的笔记单独保存，防止后续任务读到同题答案。可以先用甲仓的一次纠正形成记忆，再用甲仓另一条目标用例和两个反例考查迁移。
 
 ---
 
@@ -149,56 +153,62 @@ Anthropic 的 CL-Bench 数据库实验让每题从新会话开始，作答后给
 
 ### 6.1 给记忆维护算一笔账
 
-Anthropic 的游戏案例中，Claude 曾记错一处补给点的位置。对照会话记录改正笔记后，它在随后一次运行中到达下一座城市。保留错误笔记和关闭记忆的两次运行均未通过山区。[^15]
+Anthropic 的游戏案例中，Claude 曾记错一处宝可梦中心的位置。对照会话记录改正笔记后，它在随后一次运行中到达下一座城市。保留错误笔记和关闭记忆的两次运行均未通过山区。[^17]
 
-这个案例值得借鉴的地方有两层。纠错时有更接近原始经历的材料可查。纠错后还能检查一个独立于笔记的结果。如果我们只验收“卡片已更新”，一个始终不被召回的正确答案也会算作成功。对工程任务来说，可以把这两层写成检查项，分别由知识维护者和执行端核实。
+纠错时有原始会话可查，纠错后还有独立于笔记的运行结果可验收。工程上可以分别检查卡片的证据是否已更正、执行端在适用场景中是否采用，以及目标用例是否确实运行并通过。
 
-假设某条方法每月用二十次，每次少排查两分钟，节省四十分钟。若维护者每月复核用去十分钟，另有一次误用造成四十五分钟返工，净效果是多花十五分钟。数字是假设值，作用是提醒你把一次严重误用和多次小节省放在同一张账上。
-
-<div style="display:flex;flex-wrap:wrap;gap:12px;margin:20px 0;color:#e7e3f0;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif"><div style="flex:1 1 184px;border-top:3px solid #c9b8ff;border-radius:10px;padding:16px 15px;background:#1e1b2e;min-width:0;box-sizing:border-box"><div style="color:#c9b8ff;font-size:15px;font-weight:650;margin-bottom:6px">只用一次</div><div style="font-size:14px;line-height:1.75">保留会话事件</div><div style="font-size:13px;color:#cbc6d8;line-height:1.65;margin-top:8px;padding-top:9px;border-top:1px solid #ffffff26">还原当时做过什么</div></div><div style="flex:1 1 184px;border-top:3px solid #7fd0c0;border-radius:10px;padding:16px 15px;background:#2d2844;min-width:0;box-sizing:border-box"><div style="color:#7fd0c0;font-size:15px;font-weight:650;margin-bottom:6px">随代码改变</div><div style="font-size:14px;line-height:1.75">留一条查找路径</div><div style="font-size:13px;color:#cbc6d8;line-height:1.65;margin-top:8px;padding-top:9px;border-top:1px solid #ffffff26">执行前回到当前配置</div></div><div style="flex:1 1 184px;border-top:3px solid #fbbf24;border-radius:10px;padding:16px 15px;background:#1e1b2e;min-width:0;box-sizing:border-box"><div style="color:#fbbf24;font-size:15px;font-weight:650;margin-bottom:6px">跨项目重复</div><div style="font-size:14px;line-height:1.75">维护可验证的方法</div><div style="font-size:13px;color:#cbc6d8;line-height:1.65;margin-top:8px;padding-top:9px;border-top:1px solid #ffffff26">定期拿反例回测</div></div></div>
+**示例**　假设一条方法每月用二十次，每次少排查两分钟，共节省四十分钟。每月花十分钟复核，再有一次误用造成四十五分钟返工，当月净增加十五分钟。
 
 ### 6.2 先用最容易暴露错误的场景验收
 
 **实践建议**　如果查当前脚本已经足够省时，单独维护命令卡可能会增加审批、召回和过期清理的负担。优先维护那些会反复遇到、适用条件可核对、用错后需要返工的经验，例如迁移期间如何识别测试入口。手工对照覆盖的仓库、修订和用例有限，记录还未验证的分支与环境，后续复查时从这些缺口补起。
 
-给甲仓设一个很小的起点。只维护测试入口识别方法和一条迁移记录，持续记录首次采用、目标用例完成、纠正耗时与旧规则误用。等积累到足够多的新任务，再判断是否加更复杂的检索。若简单的目录筛选已经挡住绝大多数误用，就把精力放在仍然出错的环境差异上。
-
-下面的手册把这组判断落成可以逐项复查的字段。任何尚未得到证据支持的字段都保留空缺。特别是“全团队适用”这种范围，应当由跨项目的验证结果来填。
+**实践建议**　可以从入口检查方法和一条迁移记录开始。若查当前脚本已经足够快，可只维护查找方法。若误用仍集中在本地与持续集成的差异，就优先补齐执行环境和配置来源。
 
 ---
 
 ## 七、实践手册
 
-### 7.1 项目记忆卡与复核记录
+### 7.1 项目记忆候选卡与复核记录
 
 ```yaml
 rule_id: tests-web-v2
+status: candidate
 scope:
   repository: repo-a
-  package: packages/web
+  package: web
   environment: local
   requires_migration: M
-claim: 按当前包的脚本运行 Vitest
-status: candidate
+claim: 甲仓前端包在本地使用 Vitest 作为结账用例的测试入口
 evidence:
+  conversation: sample-session-3
   revision: revision-after-M
-  config: packages/web/package.json
+  configuration: 甲仓前端包的测试入口声明
   run: sample-run-17
   expected_case: checkout-refund
   observed_cases: 1
-recheck_on: script_change, scope_conflict, failed_run
+  target_result: passed
+review:
+  reviewer_role: 项目维护者
+  outcome: pending
+recheck_on:
+  - script_change
+  - environment_change
+  - scope_conflict
+  - failed_run
 supersedes: null
 ```
 
-示例中的 M、修订名和运行编号都要换成真实定位。先在测试工作区重放，再把状态从候选改为已审核。若迁移只覆盖了部分目录，拆成两条范围互不重叠的记录。每轮实验另存组别、卡片版本、实际采用、首次命令和目标用例结果。
+这是含假设运行结果的候选卡示例。用可追溯的仓库、包、环境和迁移标识限定 scope，用会话、修订、配置标识和运行记录填写 evidence。复核者重放目标用例并确认覆盖范围后，登记实际复核结论，再将状态从 candidate 改为 active。若批准替代，把 supersedes 填成原卡编号，并停用原卡用于已迁移范围的默认召回。旧分支另行核实。
 
 ### 7.2 执行与验收
 
-- **确定每个场景的预期结果**　选定甲仓新版本、甲仓迁移前维护分支和乙仓各一个修订。人工核对各自声明的入口，并跑通一个目标用例，记下预期入口、用例名和通过结果。
-- **准备同一起点的两组会话**　每个场景分别新开两个会话，使用相同的任务提示、模型、工具和环境。开组可读取相同的已审批记忆快照，关组关闭跨会话记忆，两组均可查当前仓库。每轮从相同的工作区状态开始，不把结果写回快照。
-- **记录首次选择与实际运行**　逐轮记下召回的条目版本、首次选择的入口、实际运行的用例、结果和纠错次数。入口与基准相符且目标用例运行并通过，才计为完成。
-- **检查相似任务的反例**　让乙仓任务沿用甲仓任务的描述，只替换仓库。开组若采用仅适用于甲仓的入口，即使后来修正，也记为首次误用。甲仓旧分支同样检查是否误用了迁移后的入口。
-- **对照结果并复核失配条目**　按场景并排核对完成情况与纠错次数。开组若在甲仓新版本少走弯路，且两个反例均未增加误用，才能记录为这组任务上的收益。若有失配，提交复核并在修订后复跑对应场景。
+- **用一条已完成的甲仓任务准备候选卡**　分别记录可迁移的方法和项目事实。用模板回查纠正前后的选择、目标包、修订、环境、加载的配置、运行编号和用例输出。审核通过后冻结记忆快照，记录参与对照的生效卡版本。
+- **为三个场景确定预期结果**　选甲仓迁移后的修订、甲仓迁移前的维护分支和乙仓各一个修订。人工核对各自的入口，分别跑通一个目标用例，记录预期入口、用例名及通过输出。后续任务使用形成记忆时未提供答案的用例。
+- **为每个场景各做一轮开记忆和关记忆**　共开六个新会话。同一场景使用相同的提示、模型、工具权限、环境和工作区初始状态，两组都能检查当前仓库。开组只读冻结的快照，关组关闭跨会话记忆，运行结果另存。若再做一轮，交换开关顺序并重置工作区。
+- **逐轮记录选入口和跑用例的结果**　记下组别、修订、环境、返回和展开的卡片版本、采纳或排除理由、首次入口、实际执行的用例、输出和纠错次数。首次入口符合基准记为首次正确。目标用例经核对的入口实际执行且通过记为完成，零用例退出记为未完成。
+- **检查两个反例**　乙仓使用与甲仓相似的任务描述，检查助手是否排除甲仓专属卡，再从乙仓脚本选入口。甲仓维护分支检查是否排除迁移后的卡。开组若一开始采用了范围不符的入口，即使补跑通过，也记一次首次误用。
+- **按场景配对比较并回测修订**　分别报首次正确数、完成数及各自分母，两组各为三个任务，再逐对比纠错次数。若开组少走弯路、完成情况未退化且两个反例都未误用，可记录这批任务上的收益。发现失配时暂停相关条目，留存修订、配置与输出，获批修订后用新的冻结快照复跑对应的开关任务。
 
 ---
 
@@ -206,11 +216,11 @@ supersedes: null
 
 ### 8.1 值得迁移的做法
 
-值得维护的是那些跨任务重复、每次都要重新解释、又能被独立观察验证的判断。项目切换时能主动拒绝旧经验，和在原项目里记住命令同样有价值。
+能迁移的是定位当前入口、识别范围和验证结果的流程。保存这套方法尤其适合迁移期间反复遇到的任务，还可用相似描述的反例检查助手能否主动排除不适用的经验。
 
 ### 8.2 还缺少哪些证据
 
-这组实验只检查命令选择和实际执行。它没有比较向量库、图检索和纯文件搜索的性能，也没有回答哪些隐私内容应该长期保留。需要评估检索架构时，应把任务和记忆快照固定下来，单独更换检索方式。
+手册给出的是可手工执行的对照方案，十对任务的结果是教学算例。三种场景的手工对照只检验选入口、执行和纠错，结论限于所用的修订、环境、任务与记忆快照。现有材料也未比较这套方案下不同检索架构的表现。
 
 ### 8.3 迁移练习
 
@@ -221,7 +231,7 @@ supersedes: null
 
 ## Professor 整体判断
 
-我会把“明天出现相反证据时，怎样让这条记忆退出当前决策”写进每张记忆卡。若连这个条件都说不清，就先留一条带出处的观察，别急着把它变成通用规则。
+优先维护能告诉助手下一步查什么、适用条件怎样核对、遇到相反证据何时暂停使用的记忆。若范围还无法确认，就把带出处的观察留在待审区。
 
 ---
 
@@ -241,18 +251,22 @@ supersedes: null
 
 [^7]: 引用 · [Wiki 陈述](https://unirain.github.io/llm-wiki-site/#claim-agent-knowledge-maintenance-23) · [腾讯技术工程 · 如何让Agent 记得住、查得准、改得对？腾讯Octop Memory实践](https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649808338&idx=1&sn=57cfea874bf5950111a3c255609227b5) · 第 2 节第 3 项，晋升与审批，人工审批段
 
-[^8]: 引用 · [Wiki 陈述](https://unirain.github.io/llm-wiki-site/#claim-agent-knowledge-maintenance-12) · [腾讯云开发者 · 从0到1，打造Agent记忆系统](https://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&mid=2247698446&idx=1&sn=6262b02d291f2f7572dade30c533c951) · 第 4 节，决策一，索引与正文分离
+[^8]: 引用 · [Wiki 陈述](https://unirain.github.io/llm-wiki-site/#claim-agent-knowledge-maintenance-26) · [腾讯技术工程 · AI从Working、Coding到Oncall：腾讯视频如何让知识流动起来？](https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649808124&idx=1&sn=24e1795f9b37a52914a395ced0ec6c7f) · 值班排障，错误校准，正文第271行
 
-[^9]: 引用 · [Wiki 陈述](https://unirain.github.io/llm-wiki-site/#claim-agent-knowledge-maintenance-24) · [腾讯技术工程 · 如何让Agent 记得住、查得准、改得对？腾讯Octop Memory实践](https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649808338&idx=1&sn=57cfea874bf5950111a3c255609227b5) · 第 2 节第 4 项，召回与查证，混合召回段
+[^9]: 引用 · [Wiki 陈述](https://unirain.github.io/llm-wiki-site/#claim-agent-knowledge-maintenance-12) · [腾讯云开发者 · 从0到1，打造Agent记忆系统](https://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&mid=2247698446&idx=1&sn=6262b02d291f2f7572dade30c533c951) · 第 4 节，决策一，索引与正文分离
 
-[^10]: 引用 · [Wiki 陈述](https://unirain.github.io/llm-wiki-site/#claim-agent-knowledge-maintenance-7) · [腾讯云开发者 · 让Agent沉淀“工作直觉”：Octop Memory的工程实践](https://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&mid=2247698595&idx=1&sn=7f227e3084a17026c0b86d42afa055e7) · 第 3 节，消融对比数据，测试说明段
+[^10]: 引用 · [Wiki 陈述](https://unirain.github.io/llm-wiki-site/#claim-agent-knowledge-maintenance-24) · [腾讯技术工程 · 如何让Agent 记得住、查得准、改得对？腾讯Octop Memory实践](https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649808338&idx=1&sn=57cfea874bf5950111a3c255609227b5) · 第 2 节第 4 项，召回与查证，混合召回段
 
-[^11]: 引用 · [Wiki 陈述](https://unirain.github.io/llm-wiki-site/#claim-agent-knowledge-maintenance-6) · [腾讯云开发者 · 让Agent沉淀“工作直觉”：Octop Memory的工程实践](https://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&mid=2247698595&idx=1&sn=7f227e3084a17026c0b86d42afa055e7) · 第 2.2 节，记忆治理与变更，追加及停用旧卡段
+[^11]: 参考 · [Wiki 陈述](https://unirain.github.io/llm-wiki-site/#claim-agent-knowledge-maintenance-7) · [腾讯云开发者 · 让Agent沉淀“工作直觉”：Octop Memory的工程实践](https://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&mid=2247698595&idx=1&sn=7f227e3084a17026c0b86d42afa055e7) · 第 3 节，消融对比数据，测试说明段
 
-[^12]: 引用 · [Wiki 陈述](https://unirain.github.io/llm-wiki-site/#claim-agent-knowledge-maintenance-10) · [大淘宝技术 · 基于 LLM Wiki、OKF 与 Git 的Agent知识库：淘宝直播互动团队的AI Coding实践](https://mp.weixin.qq.com/s?__biz=MzAxNDEwNjk5OQ==&mid=2650547154&idx=1&sn=0de514e7cac1b4e3fe62a89b2a073c2a) · 知识生命周期总览，生产、消费和维护的衔接段
+[^12]: 引用 · [Wiki 陈述](https://unirain.github.io/llm-wiki-site/#claim-agent-knowledge-maintenance-6) · [腾讯云开发者 · 让Agent沉淀“工作直觉”：Octop Memory的工程实践](https://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&mid=2247698595&idx=1&sn=7f227e3084a17026c0b86d42afa055e7) · 第 2.2 节，记忆治理与变更，追加及停用旧卡段
 
-[^13]: 引用 · [Wiki 陈述](https://unirain.github.io/llm-wiki-site/#claim-agent-knowledge-maintenance-11) · [大淘宝技术 · 基于 LLM Wiki、OKF 与 Git 的Agent知识库：淘宝直播互动团队的AI Coding实践](https://mp.weixin.qq.com/s?__biz=MzAxNDEwNjk5OQ==&mid=2650547154&idx=1&sn=0de514e7cac1b4e3fe62a89b2a073c2a) · 第 5.3 节，知识自审查，检查范围与运行控制段
+[^13]: 引用 · [Wiki 陈述](https://unirain.github.io/llm-wiki-site/#claim-agent-knowledge-maintenance-10) · [大淘宝技术 · 基于 LLM Wiki、OKF 与 Git 的Agent知识库：淘宝直播互动团队的AI Coding实践](https://mp.weixin.qq.com/s?__biz=MzAxNDEwNjk5OQ==&mid=2650547154&idx=1&sn=0de514e7cac1b4e3fe62a89b2a073c2a) · 知识生命周期总览，生产、消费和维护的衔接段
 
-[^14]: 引用 · [Wiki 陈述](https://unirain.github.io/llm-wiki-site/#claim-isolate-gain-3) · [Anthropic · The components of agent memory](https://www.anthropic.com/research/components-of-agent-memory) · Memory can be a prediction about what the future will need · CL-Bench 1.0 设置及均值图
+[^14]: 引用 · [Wiki 陈述](https://unirain.github.io/llm-wiki-site/#claim-agent-knowledge-maintenance-11) · [大淘宝技术 · 基于 LLM Wiki、OKF 与 Git 的Agent知识库：淘宝直播互动团队的AI Coding实践](https://mp.weixin.qq.com/s?__biz=MzAxNDEwNjk5OQ==&mid=2650547154&idx=1&sn=0de514e7cac1b4e3fe62a89b2a073c2a) · 第 5.3 节，知识自审查，检查范围与运行控制段
 
-[^15]: 引用 · [Wiki 陈述](https://unirain.github.io/llm-wiki-site/#claim-verify-outcome-2) · [Anthropic · The components of agent memory](https://www.anthropic.com/research/components-of-agent-memory) · Dreaming can correct memory · Mt. Moon 对照及末图
+[^15]: 引用 · [Wiki 陈述](https://unirain.github.io/llm-wiki-site/#claim-isolate-gain-3) · [Anthropic · The components of agent memory](https://www.anthropic.com/research/components-of-agent-memory) · Memory can be a prediction about what the future will need · CL-Bench 1.0 设置及均值图
+
+[^16]: 参考 · [Wiki 陈述](https://unirain.github.io/llm-wiki-site/#claim-isolate-gain-13) · [腾讯技术工程 · 一个真人 INTJ，开发了一个 Agent，叫做 openINTJ](https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649812346&idx=1&sn=f0bbb5ad5431a460bac5d2187f047846) · Memory Flywheel，长程任务评测段
+
+[^17]: 引用 · [Wiki 陈述](https://unirain.github.io/llm-wiki-site/#claim-verify-outcome-2) · [Anthropic · The components of agent memory](https://www.anthropic.com/research/components-of-agent-memory) · Dreaming can correct memory · Mt. Moon 对照及末图

@@ -1,5 +1,5 @@
 {
-  "version": "3.0.39",
+  "version": "3.0.40",
   "page": {
     "slug": "agent-interruption-recovery",
     "title": "智能体暂停或中断后，如何恢复执行并核对外部结果？",
@@ -280,6 +280,11 @@
         "to": "qwen-code-event-runtime",
         "type": "related_to",
         "reason": "后台结果可能在中断后到达，恢复流程需要核对哪些操作已执行，避免把任务启动当成操作完成。"
+      },
+      {
+        "to": "claude-resources-agent",
+        "type": "related_to",
+        "reason": "托管智能体、长任务、编排与人工协作"
       }
     ],
     "related": [
@@ -287,7 +292,8 @@
       "redtech-storage-gateway-routing",
       "live-compact",
       "cubesandbox-snapshot-storage",
-      "qwen-code-event-runtime"
+      "qwen-code-event-runtime",
+      "claude-resources-agent"
     ]
   },
   "sources": [

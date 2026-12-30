@@ -1,5 +1,5 @@
 {
-  "version": "3.0.39",
+  "version": "3.0.40",
   "page": {
     "slug": "fde-delivery-reuse",
     "title": "如何检验驻场交付经验能否用于下一位客户？",
@@ -10,7 +10,7 @@
       "sdlc"
     ],
     "lifecycle": "draft",
-    "tier": "peripheral",
+    "tier": "supporting",
     "open_questions": [
       "在需求范围和验收条件相近的连续项目中，哪些产品改动减少了二次实施工时？"
     ],
@@ -39,8 +39,34 @@
         ]
       }
     ],
-    "links": [],
-    "related": []
+    "links": [
+      {
+        "to": "claude-resources-business",
+        "type": "related_to",
+        "reason": "业务团队的资料收集、准备和交接"
+      },
+      {
+        "to": "claude-resources-sector",
+        "type": "related_to",
+        "reason": "法律、政务、制造、零售与其他专业领域的公开案例"
+      },
+      {
+        "to": "claude-resources-customers",
+        "type": "related_to",
+        "reason": "客户实践、团队工作方式与落地范围"
+      },
+      {
+        "to": "claude-resources-enterprise",
+        "type": "related_to",
+        "reason": "组织采用、培训、推广和治理"
+      }
+    ],
+    "related": [
+      "claude-resources-business",
+      "claude-resources-sector",
+      "claude-resources-customers",
+      "claude-resources-enterprise"
+    ]
   },
   "sources": [
     {

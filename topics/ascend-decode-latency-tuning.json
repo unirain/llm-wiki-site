@@ -1,5 +1,5 @@
 {
-  "version": "3.0.39",
+  "version": "3.0.40",
   "page": {
     "slug": "ascend-decode-latency-tuning",
     "title": "得物昇腾 910C 推理解码延迟优化",

@@ -1,5 +1,5 @@
 {
-  "version": "3.0.39",
+  "version": "3.0.40",
   "page": {
     "slug": "desktop-agent-feedback",
     "title": "桌面智能体如何取得动作后的界面反馈？",
@@ -118,10 +118,22 @@
         "to": "verify-outcome",
         "type": "uses",
         "reason": "动作后的新界面提供核查依据，任务是否完成还取决于事先定义的终态。"
+      },
+      {
+        "to": "claude-resources-office",
+        "type": "related_to",
+        "reason": "办公应用集成、文档编辑与资料整理"
+      },
+      {
+        "to": "claude-resources-cowork",
+        "type": "related_to",
+        "reason": "桌面助手、个人工作流和定时任务"
       }
     ],
     "related": [
-      "verify-outcome"
+      "verify-outcome",
+      "claude-resources-office",
+      "claude-resources-cowork"
     ]
   },
   "sources": [

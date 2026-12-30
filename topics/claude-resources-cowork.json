@@ -1,0 +1,428 @@
+{
+  "version": "3.0.40",
+  "page": {
+    "slug": "claude-resources-cowork",
+    "title": "Cowork 如何处理文件、日程与重复任务？",
+    "summary": "可在 Claude 桌面应用中让 Cowork 读写本地文件并使用已连接的应用，交付后可沿引用核对文件和消息。对于每周简报一类重复工作，可先明确要查看的邮箱或频道与所需输出，再设为定时任务。定时任务可以在用户没有设备在线时运行。",
+    "scope": "Claude Resources · 桌面助手、个人工作流和定时任务",
+    "category": "topic",
+    "tags": [
+      "tooling"
+    ],
+    "lifecycle": "draft",
+    "tier": "core",
+    "open_questions": [],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "claude-resources-cowork-1",
+        "kind": "synthesis",
+        "text": "可在 Claude 桌面应用中让 Cowork 读写本地文件并使用已连接的应用，交付后可沿引用核对文件和消息。对于每周简报一类重复工作，可先明确要查看的邮箱或频道与所需输出，再设为定时任务。定时任务可以在用户没有设备在线时运行。",
+        "evidence": [
+          {
+            "source": "s48bf5fc8ca9e",
+            "locator": "文章正文 · 正文第 2 行"
+          },
+          {
+            "source": "s587c8423c749",
+            "locator": "文章正文 · 正文第 36 行"
+          },
+          {
+            "source": "sec0b72f2bf5c",
+            "locator": "文章正文 · 正文第 9 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-cowork-2",
+        "kind": "fact",
+        "text": "Claude Enterprise 的 Cowork 任务在云端运行，用户合上笔记本电脑后任务仍会继续，也可以在网页端、桌面端或移动端接续处理。",
+        "evidence": [
+          {
+            "source": "s970f67a75a07",
+            "locator": "文章正文 · 正文第 5 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-cowork-3",
+        "kind": "fact",
+        "text": "Cowork 与聊天整合后，Claude 可在任意对话中使用 Cowork 和 Design 功能，并沿用已有的上下文、技能和连接器。",
+        "evidence": [
+          {
+            "source": "sc8cbec2f2549",
+            "locator": "文章正文 · 正文第 3 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-cowork-4",
+        "kind": "fact",
+        "text": "Claude for Small Business 插件可以按用户选定的时间表运行各个工作流。",
+        "evidence": [
+          {
+            "source": "se0e2d5ce9e91",
+            "locator": "文章正文 · 正文第 17 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-cowork-5",
+        "kind": "fact",
+        "text": "当任务需要访问网站时，Claude Cowork 会在侧栏打开浏览器，Claude 可以在其中浏览和读取网页、点击及输入。",
+        "evidence": [
+          {
+            "source": "s2ffdfecb06b4",
+            "locator": "文章正文 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-cowork-6",
+        "kind": "fact",
+        "text": "Chrome 侧栏与 Claude 的桌面端、网页端和移动端共用同一 Claude Cowork 会话，以支持耗时较长的多步骤工作。",
+        "evidence": [
+          {
+            "source": "scbda4564d170",
+            "locator": "文章正文 · 正文第 4 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-cowork-7",
+        "kind": "fact",
+        "text": "在 Claude Cowork 中，Claude Fable 5 工作时，对话旁的面板会显示它计划执行的步骤、正在读写的文件以及使用的工具和技能。",
+        "evidence": [
+          {
+            "source": "s009e9ac5f4ba",
+            "locator": "文章正文 · 正文第 36 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-cowork-8",
+        "kind": "fact",
+        "text": "Anthropic 的 Claude Cowork 使用情况分析采集了 2026 年 5 月 11 日至 31 日的数据，样本包含来自 60 多万个组织的 120 万次会话。",
+        "evidence": [
+          {
+            "source": "s67f824835272",
+            "locator": "文章正文 · 正文第 24 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-cowork-9",
+        "kind": "fact",
+        "text": "Claude Cowork 的定时任务可以在用户没有任何设备在线时运行。",
+        "evidence": [
+          {
+            "source": "sec0b72f2bf5c",
+            "locator": "文章正文 · 正文第 9 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-cowork-10",
+        "kind": "fact",
+        "text": "Claude Cowork 在 Claude 桌面应用中读写本地文件并使用已连接的应用，完成多步任务后可在交付成果中引用所依据的文件和消息。",
+        "evidence": [
+          {
+            "source": "s48bf5fc8ca9e",
+            "locator": "文章正文 · 正文第 2 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-cowork-11",
+        "kind": "fact",
+        "text": "文章作者将 Claude Cowork 连接到自己的 Slack 和 Gmail，让它查看未读邮件和指定频道，把信息分类并生成简报。",
+        "evidence": [
+          {
+            "source": "s587c8423c749",
+            "locator": "文章正文 · 正文第 36 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-cowork-12",
+        "kind": "fact",
+        "text": "Claude Cowork 支持在云端运行任务，用户可在网页端、桌面端或移动端发起任务并查看进度。",
+        "evidence": [
+          {
+            "source": "s8c3ca9134d52",
+            "locator": "文章正文 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-cowork-13",
+        "kind": "fact",
+        "text": "在比较供应商提案的示例中，Claude Cowork 生成一份每行对应一个方案、每列对应一项评估标准的电子表格，并附上书面理由。",
+        "evidence": [
+          {
+            "source": "s84725ccfd930",
+            "locator": "指南 PDF · 第 16 个非空页"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-cowork-14",
+        "kind": "fact",
+        "text": "研讨会简介预告将现场演示如何创建定时任务，并介绍 Claude 如何在用户离开时处理重复工作。",
+        "evidence": [
+          {
+            "source": "s46ada2f1a268",
+            "locator": "研讨会简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-cowork-15",
+        "kind": "fact",
+        "text": "网络研讨会简介安排参与者跟随演示，用 Cowork 从头搭建个人每周简报工作流，随后进行问答。",
+        "evidence": [
+          {
+            "source": "s2f7196f0bb94",
+            "locator": "研讨会简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-cowork-16",
+        "kind": "fact",
+        "text": "工作坊简介称，课程会从设置 Cowork 讲到完成一项交付，并介绍如何从现有工具、浏览器和文档中收集任务上下文。",
+        "evidence": [
+          {
+            "source": "s71cc100d2c8d",
+            "locator": "研讨会简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-cowork-17",
+        "kind": "fact",
+        "text": "据 Claude 研讨会简介，活动将演示 Anthropic 销售团队如何用 Cowork 从 Salesforce 和 BigQuery 提取数据，并按管理层惯用的格式生成周五预测。",
+        "evidence": [
+          {
+            "source": "sde321fcb3d5e",
+            "locator": "研讨会简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-cowork-18",
+        "kind": "fact",
+        "text": "这场入门研讨会将介绍如何从个人待办清单中挑选适合交给 Claude Cowork 的下一项任务。",
+        "evidence": [
+          {
+            "source": "s6ec18ddec56d",
+            "locator": "研讨会简介 · 正文第 2 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-cowork-19",
+        "kind": "fact",
+        "text": "这场 Cowork 研讨会计划现场演示多步骤工作流，并介绍团队如何在工作中使用智能体。",
+        "evidence": [
+          {
+            "source": "s18cf3509b591",
+            "locator": "研讨会简介 · 正文第 2 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-cowork-20",
+        "kind": "fact",
+        "text": "视频简介介绍了 Claude 将聊天与 Cowork 整合到同一体验中的变化。",
+        "evidence": [
+          {
+            "source": "sfb9b20e468fa",
+            "locator": "视频简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-cowork-21",
+        "kind": "fact",
+        "text": "视频简介称，Claude Cowork 可在用户已登录的 Chrome 页面上读取内容、点击、输入文字和填写表单。",
+        "evidence": [
+          {
+            "source": "s687b79dc2236",
+            "locator": "视频简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-cowork-22",
+        "kind": "fact",
+        "text": "视频简介以 Cowork 为例，展示从桌面端开始任务、再用手机查看进展的跨设备场景。",
+        "evidence": [
+          {
+            "source": "s2b6407d79980",
+            "locator": "视频发布页简介 · 原始说明文字"
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "to": "desktop-agent-feedback",
+        "type": "related_to",
+        "reason": "桌面助手、个人工作流和定时任务"
+      }
+    ],
+    "related": [
+      "desktop-agent-feedback"
+    ]
+  },
+  "sources": [
+    {
+      "id": "s009e9ac5f4ba",
+      "url": "https://claude.com/resources/articles/working-with-claude-fable-5-in-claude-cowork",
+      "title": "Working with Claude Fable 5 in Claude Cowork",
+      "publisher": "Claude",
+      "published": "2026-07-16"
+    },
+    {
+      "id": "s18cf3509b591",
+      "url": "https://claude.com/resources/webinars/future-of-ai-at-work-introducing-cowork",
+      "title": "The Future of AI at Work: Introducing Cowork",
+      "publisher": "Claude",
+      "published": "2026-01-30"
+    },
+    {
+      "id": "s2b6407d79980",
+      "url": "https://youtu.be/XNbc2HhL7J4",
+      "title": "Claude Cowork: coming to mobile and web",
+      "publisher": "Claude",
+      "published": "2026-07-07"
+    },
+    {
+      "id": "s2f7196f0bb94",
+      "url": "https://claude.com/resources/webinars/recurring-building-your-first-workflow-with-cowork",
+      "title": "Building your first workflow with Cowork",
+      "publisher": "Claude",
+      "published": "2026-12-16"
+    },
+    {
+      "id": "s2ffdfecb06b4",
+      "url": "https://claude.com/resources/articles/cowork-built-in-browser",
+      "title": "Claude gets its own browser in Cowork",
+      "publisher": "Claude",
+      "published": "2026-08-26"
+    },
+    {
+      "id": "s46ada2f1a268",
+      "url": "https://claude.com/resources/webinars/scheduled-tasks-hand-claude-the-work-you-repeat",
+      "title": "Scheduled tasks: hand Claude the work you repeat every week",
+      "publisher": "Claude",
+      "published": "2026-12-22"
+    },
+    {
+      "id": "s48bf5fc8ca9e",
+      "url": "https://claude.com/resources/articles/the-claude-cowork-product-guide",
+      "title": "The Claude Cowork product guide",
+      "publisher": "Claude",
+      "published": "2026-06-05"
+    },
+    {
+      "id": "s587c8423c749",
+      "url": "https://claude.com/resources/articles/best-practices-for-getting-started-with-claude-cowork",
+      "title": "Best practices for getting started with Claude Cowork",
+      "publisher": "Claude",
+      "published": "2026-06-03"
+    },
+    {
+      "id": "s67f824835272",
+      "url": "https://claude.com/resources/articles/how-people-are-using-claude-cowork",
+      "title": "How people are using Claude Cowork",
+      "publisher": "Claude",
+      "published": "2026-07-07"
+    },
+    {
+      "id": "s687b79dc2236",
+      "url": "https://youtu.be/C-5wF6tkQ2Q",
+      "title": "Claude Cowork is now your Chrome side panel",
+      "publisher": "Claude",
+      "published": "2026-08-12"
+    },
+    {
+      "id": "s6ec18ddec56d",
+      "url": "https://claude.com/resources/webinars/claude-cowork-in-an-hour-where-do-i-start",
+      "title": "Claude Cowork in an Hour: Where do I start?",
+      "publisher": "Claude",
+      "published": "2026-04-01"
+    },
+    {
+      "id": "s71cc100d2c8d",
+      "url": "https://claude.com/resources/webinars/cowork-workshop-foundations",
+      "title": "Cowork Workshop: Foundations",
+      "publisher": "Claude",
+      "published": "2026-06-09"
+    },
+    {
+      "id": "s84725ccfd930",
+      "url": "https://claude.com/resources/guides/claude-cowork-product-guide",
+      "title": "Claude Cowork product guide",
+      "publisher": "Claude",
+      "published": "2026-06-01"
+    },
+    {
+      "id": "s8c3ca9134d52",
+      "url": "https://claude.com/resources/articles/dispatch-and-computer-use",
+      "title": "Put Claude to work on your computer",
+      "publisher": "Claude",
+      "published": "2026-03-23"
+    },
+    {
+      "id": "s970f67a75a07",
+      "url": "https://claude.com/resources/articles/unified-claude-enterprise",
+      "title": "Claude Cowork and chat come together for Enterprise",
+      "publisher": "Claude",
+      "published": "2026-10-23"
+    },
+    {
+      "id": "sc8cbec2f2549",
+      "url": "https://claude.com/resources/articles/cowork-is-now-claude",
+      "title": "Claude Cowork and chat are now one Claude",
+      "publisher": "Claude",
+      "published": "2026-09-16"
+    },
+    {
+      "id": "scbda4564d170",
+      "url": "https://claude.com/resources/articles/cowork-chrome-side-panel",
+      "title": "The Claude in Chrome side panel is now Claude Cowork",
+      "publisher": "Claude",
+      "published": "2026-08-12"
+    },
+    {
+      "id": "sde321fcb3d5e",
+      "url": "https://claude.com/resources/webinars/how-anthropics-sales-leader-runs-his-week-with-claude",
+      "title": "How Anthropic’s sales team run their week with Cowork",
+      "publisher": "Claude",
+      "published": "2026-05-26"
+    },
+    {
+      "id": "se0e2d5ce9e91",
+      "url": "https://claude.com/resources/articles/claude-for-small-business-launches-new-workflows-integrations-and-training-programs",
+      "title": "Claude for Small Business launches new workflows, integrations, and training programs",
+      "publisher": "Claude",
+      "published": "2026-09-15"
+    },
+    {
+      "id": "sec0b72f2bf5c",
+      "url": "https://claude.com/resources/articles/cowork-web-mobile",
+      "title": "Claude Cowork is coming to mobile and web",
+      "publisher": "Claude",
+      "published": "2026-07-07"
+    },
+    {
+      "id": "sfb9b20e468fa",
+      "url": "https://youtu.be/qMUf-jwSpMo",
+      "title": "Claude Cowork and chat are now one Claude",
+      "publisher": "Claude",
+      "published": "2026-09-16"
+    }
+  ]
+}

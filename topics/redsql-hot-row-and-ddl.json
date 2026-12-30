@@ -1,5 +1,5 @@
 {
-  "version": "3.0.39",
+  "version": "3.0.40",
   "page": {
     "slug": "redsql-hot-row-and-ddl",
     "title": "RedSQL 的热点行更新与 DDL 锁等待",

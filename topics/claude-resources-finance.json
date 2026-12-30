@@ -1,0 +1,374 @@
+{
+  "version": "3.0.40",
+  "page": {
+    "slug": "claude-resources-finance",
+    "title": "金融机构如何将 Claude 用于研究和运营？",
+    "summary": "金融机构可用 Claude 从财报电话会议文字稿提取信息并起草研究笔记，也可用智能体跨系统调查运营中的财务差异。研究产出可参照 Kepler 的做法，在表格中保留每个数字到申报原文具体条目的追溯路径。摩根士丹利案例的首月处理量只能说明该流程处理了多少差异。",
+    "scope": "Claude Resources · 金融行业案例和应用范围，不构成投资建议",
+    "category": "topic",
+    "tags": [
+      "tooling"
+    ],
+    "lifecycle": "draft",
+    "tier": "core",
+    "open_questions": [],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "claude-resources-finance-1",
+        "kind": "synthesis",
+        "text": "金融机构可用 Claude 从财报电话会议文字稿提取信息并起草研究笔记，也可用智能体跨系统调查运营中的财务差异。研究产出可参照 Kepler 的做法，在表格中保留每个数字到申报原文具体条目的追溯路径。摩根士丹利案例的首月处理量只能说明该流程处理了多少差异。",
+        "evidence": [
+          {
+            "source": "saadbf4bd7754",
+            "locator": "文章正文 · 正文第 14 行"
+          },
+          {
+            "source": "s09d3ebbba61f",
+            "locator": "文章正文 · 正文第 1 行"
+          },
+          {
+            "source": "sdfa11e5e4ef2",
+            "locator": "文章正文 · 正文第 23 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-finance-2",
+        "kind": "fact",
+        "text": "摩根士丹利用于调查财务差异的智能体在启用首月跨多个系统处理了 18,000 项差异，以追查成因。",
+        "evidence": [
+          {
+            "source": "s09d3ebbba61f",
+            "locator": "文章正文 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-finance-3",
+        "kind": "fact",
+        "text": "企业主可通过 Claude 中的 QuickBooks 插件处理交易分类、账户对账和账单管理，并在保存更改前审核和批准。",
+        "evidence": [
+          {
+            "source": "sab9cd625da72",
+            "locator": "文章正文 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-finance-4",
+        "kind": "fact",
+        "text": "摩根大通的基础设施和运营团队使用 Claude Code 进行监控、告警和根因分析。",
+        "evidence": [
+          {
+            "source": "sefcd29611b50",
+            "locator": "文章正文 · 正文第 3 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-finance-5",
+        "kind": "fact",
+        "text": "Claude 的个人财务功能对连接账户采用只读访问，无法划转、管理或投资用户资金。",
+        "evidence": [
+          {
+            "source": "s259ab2eb05b0",
+            "locator": "文章正文 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-finance-6",
+        "kind": "fact",
+        "text": "Claude for Financial Advisors 的会前准备技能可将已连接系统中的客户持仓、近期账户活动和过往会议的待办事项整合为一份简报，供顾问审阅。",
+        "evidence": [
+          {
+            "source": "s65ec4e9c8cac",
+            "locator": "文章正文 · 正文第 41 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-finance-7",
+        "kind": "fact",
+        "text": "T. Rowe Price 的开发人员使用 Claude Code 构建和改进供投资与运营团队使用的工具。",
+        "evidence": [
+          {
+            "source": "s94255daaa1fb",
+            "locator": "文章正文 · 正文第 7 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-finance-8",
+        "kind": "fact",
+        "text": "Millennium 与 Anthropic 正在共同开发数字风险分析助手，计划让它在 Millennium 风险经理的监督下协助分析不同资产类别的风险敞口。",
+        "evidence": [
+          {
+            "source": "se390cf3e230a",
+            "locator": "文章正文 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-finance-9",
+        "kind": "fact",
+        "text": "在撰写月度财务回顾时，Anthropic 财务团队的文章作者把相关财务表放入文档并链接背景资料，再请 Claude 按团队既有文风起草营收与预测之间的差异及其原因。",
+        "evidence": [
+          {
+            "source": "s0cede79b9ce5",
+            "locator": "文章正文 · 正文第 10 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-finance-10",
+        "kind": "fact",
+        "text": "Kepler 的金融分析系统从已核实的美国证监会申报文件提取数据并计算结果，再填入业务团队的 Excel 模板，分析师可从每个数字一键追溯到源文件中高亮的具体条目。",
+        "evidence": [
+          {
+            "source": "sdfa11e5e4ef2",
+            "locator": "文章正文 · 正文第 23 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-finance-11",
+        "kind": "fact",
+        "text": "Anthropic 的股票研究插件支持解析财报电话会议文字稿、根据新的业绩指引更新财务模型，以及起草研究笔记。",
+        "evidence": [
+          {
+            "source": "saadbf4bd7754",
+            "locator": "文章正文 · 正文第 14 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-finance-12",
+        "kind": "fact",
+        "text": "Anthropic 的内部金融评估涵盖约 50 种投资与财务分析用例，涉及电子表格、演示文稿以及文字文档的生成和审阅。",
+        "evidence": [
+          {
+            "source": "s0434dc37318e",
+            "locator": "文章正文 · 正文第 3 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-finance-13",
+        "kind": "fact",
+        "text": "投资机构指南描述了一种交易执行排查流程：出现成交、延迟或损益异常时，智能体以只读权限查阅日志、逐笔行情和配置，收集证据并按可能性排列原因。",
+        "evidence": [
+          {
+            "source": "s41523d6dfd8f",
+            "locator": "指南 PDF · 第 15 个非空页"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-finance-14",
+        "kind": "fact",
+        "text": "金融行业部署指南以信贷备忘录为例，说明 Claude Skill 可以记录机构的模板、必填披露事项和排版要求。",
+        "evidence": [
+          {
+            "source": "s44de6e83c774",
+            "locator": "指南 PDF · 第 8 个非空页"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-finance-15",
+        "kind": "fact",
+        "text": "活动简介称，Anthropic 与 Rogo 将讨论长期运行的智能体如何实现，以及 Rogo 如何将其用于实际金融工作流程。",
+        "evidence": [
+          {
+            "source": "s0559c060621e",
+            "locator": "研讨会简介 · 正文第 2 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-finance-16",
+        "kind": "fact",
+        "text": "网络研讨会简介介绍了 Claude for Financial Advisors 如何连接顾问机构已有的工具，并为会前准备、会后跟进、客户关系管理系统更新和合规检查提供预设工作流。",
+        "evidence": [
+          {
+            "source": "s8c5d16432995",
+            "locator": "研讨会简介 · 正文第 2 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-finance-17",
+        "kind": "fact",
+        "text": "据 Claude 研讨会简介，面向投资团队的研讨会预告将演示如何使用 Claude Cowork 和适用于 Excel、PowerPoint、Word 与 Outlook 的 Office 智能体开展交易筛选、尽职调查、投资组合监测和报告。",
+        "evidence": [
+          {
+            "source": "sa79ce1a20da1",
+            "locator": "研讨会简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-finance-18",
+        "kind": "fact",
+        "text": "研讨会简介称，活动将介绍财务规划与分析团队以及财务管控团队如何将 Claude Cowork 用于预测、差异分析、结账和合并报表。",
+        "evidence": [
+          {
+            "source": "sf1f6bac783e9",
+            "locator": "研讨会简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-finance-19",
+        "kind": "fact",
+        "text": "据 Claude 研讨会简介，面向金融服务从业者的活动简介介绍了如何将智能体接入现有数据和工具，用于分析与运营中的常见工作流程。",
+        "evidence": [
+          {
+            "source": "s183a7b19a54a",
+            "locator": "研讨会简介 · 正文第 1 行"
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "to": "metric-source-routing",
+        "type": "related_to",
+        "reason": "金融行业案例和应用范围，不构成投资建议"
+      }
+    ],
+    "related": [
+      "metric-source-routing"
+    ]
+  },
+  "sources": [
+    {
+      "id": "s0434dc37318e",
+      "url": "https://claude.com/resources/articles/opus-4-6-finance",
+      "title": "Advancing finance with Claude Opus 4.6",
+      "publisher": "Claude",
+      "published": "2026-02-05"
+    },
+    {
+      "id": "s0559c060621e",
+      "url": "https://claude.com/resources/webinars/building-long-running-agents-for-finance-with-rogo-and-claude",
+      "title": "Building Long-Running Agents for Finance with Rogo and Claude",
+      "publisher": "Claude",
+      "published": "2026-12-09"
+    },
+    {
+      "id": "s09d3ebbba61f",
+      "url": "https://claude.com/resources/articles/morgan-stanley-works-with-claude",
+      "title": "Morgan Stanley works with Claude to investigate financial differences and help fund administration",
+      "publisher": "Claude",
+      "published": "2026-12-18"
+    },
+    {
+      "id": "s0cede79b9ce5",
+      "url": "https://claude.com/resources/articles/how-anthropics-finance-team-uses-claude-to-shape-the-narrative-behind-the-numbers",
+      "title": "How Anthropic's finance team uses Claude to shape the narrative behind the numbers",
+      "publisher": "Claude",
+      "published": "2026-05-22"
+    },
+    {
+      "id": "s183a7b19a54a",
+      "url": "https://claude.com/resources/webinars/claude-for-financial-services-putting-agents-to-work",
+      "title": "Claude for Financial Services: Putting agents to work",
+      "publisher": "Claude",
+      "published": "2026-05-07"
+    },
+    {
+      "id": "s259ab2eb05b0",
+      "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+      "title": "Introducing Personal Finance in Claude",
+      "publisher": "Claude",
+      "published": "2026-11-05"
+    },
+    {
+      "id": "s41523d6dfd8f",
+      "url": "https://claude.com/resources/guides/the-ai-investment-firm",
+      "title": "The AI investment firm",
+      "publisher": "Claude",
+      "published": "2026-10-07"
+    },
+    {
+      "id": "s44de6e83c774",
+      "url": "https://claude.com/resources/guides/claude-for-the-financial-industry",
+      "title": "Claude for the financial industry",
+      "publisher": "Claude",
+      "published": "2026-05-05"
+    },
+    {
+      "id": "s65ec4e9c8cac",
+      "url": "https://claude.com/resources/articles/claude-for-financial-advisors",
+      "title": "Claude for Financial Advisors",
+      "publisher": "Claude",
+      "published": "2026-10-27"
+    },
+    {
+      "id": "s8c5d16432995",
+      "url": "https://claude.com/resources/webinars/inside-claude-for-financial-advisors",
+      "title": "Inside Claude for Financial Advisors",
+      "publisher": "Claude",
+      "published": "2026-09-18"
+    },
+    {
+      "id": "s94255daaa1fb",
+      "url": "https://claude.com/resources/articles/t-rowe-price-brings-more-of-claude-to-its-investment-process",
+      "title": "T. Rowe Price brings more of Claude to its investment process",
+      "publisher": "Claude",
+      "published": "2026-09-10"
+    },
+    {
+      "id": "sa79ce1a20da1",
+      "url": "https://claude.com/resources/webinars/claude-for-investing-teams",
+      "title": "Claude for Investing Teams",
+      "publisher": "Claude",
+      "published": "2026-07-24"
+    },
+    {
+      "id": "saadbf4bd7754",
+      "url": "https://claude.com/resources/articles/cowork-plugins-finance",
+      "title": "Cowork and plugins for finance",
+      "publisher": "Claude",
+      "published": "2026-02-24"
+    },
+    {
+      "id": "sab9cd625da72",
+      "url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude",
+      "title": "Bringing QuickBooks Financial Platform into Claude",
+      "publisher": "Claude",
+      "published": "2026-12-08"
+    },
+    {
+      "id": "sdfa11e5e4ef2",
+      "url": "https://claude.com/resources/articles/how-kepler-built-verifiable-ai-for-financial-services-with-claude",
+      "title": "How Kepler built verifiable AI for financial services with Claude",
+      "publisher": "Claude",
+      "published": "2026-04-30"
+    },
+    {
+      "id": "se390cf3e230a",
+      "url": "https://claude.com/resources/articles/millennium-and-anthropic-are-building-a-digital-risk-analyst-with-claude",
+      "title": "Millennium and Anthropic are building a digital risk analyst with Claude",
+      "publisher": "Claude",
+      "published": "2026-08-06"
+    },
+    {
+      "id": "sefcd29611b50",
+      "url": "https://claude.com/resources/articles/jpmorganchase-expands-claude-code",
+      "title": "JPMorganChase expands Claude Code to more employees across the firm",
+      "publisher": "Claude",
+      "published": "2026-11-09"
+    },
+    {
+      "id": "sf1f6bac783e9",
+      "url": "https://claude.com/resources/webinars/how-finance-teams-use-claude-cowork",
+      "title": "How finance teams use Claude Cowork",
+      "publisher": "Claude",
+      "published": "2026-06-02"
+    }
+  ]
+}

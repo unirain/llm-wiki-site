@@ -1,0 +1,536 @@
+{
+  "version": "3.0.40",
+  "page": {
+    "slug": "claude-resources-code",
+    "title": "Claude Code 怎样从仓库上下文走到可检验的改动？",
+    "summary": "在大型仓库中，可先让 Claude Code 沿文件和代码引用定位相关实现，再在改动前用面向用户行为的验收测试写清完成条件。改动后运行验收测试，再结合整个仓库与拉取请求的目标审查差异，检查改动是否符合现有系统，以及是否影响其他行为。",
+    "scope": "Claude Resources · 项目理解、日常编码、代码审查和测试",
+    "category": "topic",
+    "tags": [
+      "sdlc"
+    ],
+    "lifecycle": "draft",
+    "tier": "core",
+    "open_questions": [],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "claude-resources-code-1",
+        "kind": "synthesis",
+        "text": "在大型仓库中，可先让 Claude Code 沿文件和代码引用定位相关实现，再在改动前用面向用户行为的验收测试写清完成条件。改动后运行验收测试，再结合整个仓库与拉取请求的目标审查差异，检查改动是否符合现有系统，以及是否影响其他行为。",
+        "evidence": [
+          {
+            "source": "se6440ed4df51",
+            "locator": "文章正文 · 正文第 4 行"
+          },
+          {
+            "source": "s8a87dc44398f",
+            "locator": "文章正文 · 正文第 167 行"
+          },
+          {
+            "source": "s6d6f8ad07535",
+            "locator": "文章正文 · 正文第 31 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-code-2",
+        "kind": "fact",
+        "text": "在用 Claude Code 迁移登录功能时，文章建议先用验收测试定义完成条件，例如从用户视角检查迁移后是否仍保持登录。",
+        "evidence": [
+          {
+            "source": "s8a87dc44398f",
+            "locator": "文章正文 · 正文第 167 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-code-3",
+        "kind": "fact",
+        "text": "Anthropic 的 Scion 通过 API 提供客户端使用的全部源码管理查询，因此许多任务无需保有本地仓库。",
+        "evidence": [
+          {
+            "source": "sff44501d216c",
+            "locator": "文章正文 · 正文第 22 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-code-4",
+        "kind": "fact",
+        "text": "Claude Code 团队的自动审查会结合整个代码仓库和拉取请求中写明的目标检查代码差异，判断改动是否解决原问题、符合现有系统或引入其他问题。",
+        "evidence": [
+          {
+            "source": "s6d6f8ad07535",
+            "locator": "文章正文 · 正文第 31 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-code-5",
+        "kind": "fact",
+        "text": "管理员可为每个代码仓库单独选择 Code Review 的快速、标准或深度审查，默认采用标准审查。",
+        "evidence": [
+          {
+            "source": "s67e0e2ca251f",
+            "locator": "文章正文 · 正文第 8 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-code-6",
+        "kind": "fact",
+        "text": "在日常软件开发中，作者先让 Claude Code 提问以明确需求，再让它以低 effort 实现，自己审查结果后让它以高 effort 运行验证。",
+        "evidence": [
+          {
+            "source": "sbaa862a5a9c2",
+            "locator": "文章正文 · 正文第 4 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-code-7",
+        "kind": "fact",
+        "text": "Anthropic 的确定性测试影响分析服务根据测试以往的表现和软件包相关性，决定每次代码变更要运行哪些测试。",
+        "evidence": [
+          {
+            "source": "se1329d0c05f9",
+            "locator": "文章正文 · 正文第 13 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-code-8",
+        "kind": "fact",
+        "text": "Claude Code 每次发布同一制品都会在原链接下创建一个新版本，用户可通过版本历史恢复先前版本。",
+        "evidence": [
+          {
+            "source": "s95c2a6227805",
+            "locator": "文章正文 · 正文第 6 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-code-9",
+        "kind": "fact",
+        "text": "CodeRabbit 在生成代码前协调多个 Claude 模型分析需求并指出其中的假设，再制定结构化执行计划，写明要实现的内容和必须满足的约束。",
+        "evidence": [
+          {
+            "source": "sd815c1215470",
+            "locator": "文章正文 · 正文第 18 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-code-10",
+        "kind": "fact",
+        "text": "文章指出，在阅读 Claude Code 生成的代码时，可以用 HTML 呈现代码差异、注释、流程图和模块。",
+        "evidence": [
+          {
+            "source": "s74993445af2c",
+            "locator": "文章正文 · 正文第 48 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-code-11",
+        "kind": "fact",
+        "text": "在大型代码库中，Claude Code 通过遍历目录、读取文件、搜索文本和沿代码引用追踪来定位相关代码。",
+        "evidence": [
+          {
+            "source": "se6440ed4df51",
+            "locator": "文章正文 · 正文第 4 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-code-12",
+        "kind": "fact",
+        "text": "Claude Code 的例程可预先配置提示、代码仓库和连接器，之后按计划、通过 API 调用或在事件发生时运行。",
+        "evidence": [
+          {
+            "source": "s4c31abdbc7fa",
+            "locator": "文章正文 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-code-13",
+        "kind": "fact",
+        "text": "Claude Code 桌面版的侧栏支持按状态、项目或环境筛选会话，也可按项目分组以便查找和恢复会话。",
+        "evidence": [
+          {
+            "source": "s432336263c6e",
+            "locator": "文章正文 · 正文第 7 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-code-14",
+        "kind": "fact",
+        "text": "Claude Code 的 Code Review 让多个智能体并行查找代码缺陷，对发现的问题进行验证以筛除误报，并按严重程度排序。",
+        "evidence": [
+          {
+            "source": "s571d81182cbd",
+            "locator": "文章正文 · 正文第 8 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-code-15",
+        "kind": "fact",
+        "text": "Claude Code 桌面版可以审查本地代码改动，并在差异视图里直接留下行内评论。",
+        "evidence": [
+          {
+            "source": "s41ad18313c0c",
+            "locator": "文章正文 · 正文第 5 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-code-16",
+        "kind": "fact",
+        "text": "在 Shopify 的内部原型移植中，Opus 4.6 创建了适配层，以便在移植过程中使用仓库原有的测试用例做验证。",
+        "evidence": [
+          {
+            "source": "sf7d9a733a3e1",
+            "locator": "文章正文 · 正文第 18 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-code-17",
+        "kind": "fact",
+        "text": "Anthropic 的内部研究显示，受访工程师自报在约六成的工作中使用 AI，但能完全交给 AI 的任务只占一小部分。",
+        "evidence": [
+          {
+            "source": "sc6e61876e864",
+            "locator": "指南 PDF · 第 10 个非空页"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-code-18",
+        "kind": "fact",
+        "text": "活动简介称，一小时的 Claude Code 入门课程将演示从全新安装到修复缺陷的流程，并介绍如何让 Claude 遵循代码库规则。",
+        "evidence": [
+          {
+            "source": "s6384e4e33b1d",
+            "locator": "研讨会简介 · 正文第 2 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-code-19",
+        "kind": "fact",
+        "text": "网络研讨会简介列出的议题包括代码审查的各个环节、哪些环节由人参与，以及团队如何采用这些做法。",
+        "evidence": [
+          {
+            "source": "sac79e9316937",
+            "locator": "研讨会简介 · 正文第 3 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-code-20",
+        "kind": "fact",
+        "text": "这场网络研讨会将介绍 Claude Code 会话的令牌用量去向、影响令牌单价和发送量的因素，以及有助于提高会话效率的使用习惯和设置。",
+        "evidence": [
+          {
+            "source": "s51b1ddf525c3",
+            "locator": "研讨会简介 · 正文第 2 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-code-21",
+        "kind": "fact",
+        "text": "据 Claude 研讨会简介，Claude Code 团队的研讨会简介预告了近期功能讲解、团队日常工作流中的使用技巧及现场问答。",
+        "evidence": [
+          {
+            "source": "s93d9fcccd905",
+            "locator": "研讨会简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-code-22",
+        "kind": "fact",
+        "text": "据 Claude 研讨会简介，入门研讨会简介预告将介绍 Claude Code 的运作方式，并现场演示它从头到尾处理一项实际开发任务。",
+        "evidence": [
+          {
+            "source": "s223cc3315dbf",
+            "locator": "研讨会简介 · 正文第 3 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-code-23",
+        "kind": "fact",
+        "text": "据 Claude 视频简介，节目请 Anthropic 代码审查团队的负责人介绍，他们如何教智能体判断什么是好的代码审查，以及如何提高审查发现的可信度。",
+        "evidence": [
+          {
+            "source": "sb349d02e1ae2",
+            "locator": "视频简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-code-24",
+        "kind": "fact",
+        "text": "视频简介介绍了 Claude Code 能运行测试、类型检查和代码静态检查工具。",
+        "evidence": [
+          {
+            "source": "s5468a4115501",
+            "locator": "视频简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-code-25",
+        "kind": "fact",
+        "text": "视频简介称，Stripe 首席执行官 Patrick Collison 在访谈中讨论了 Stripe 如何使用 Claude Code 进行开发。",
+        "evidence": [
+          {
+            "source": "sb80cbe80316c",
+            "locator": "视频简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-code-26",
+        "kind": "fact",
+        "text": "视频简介回顾了一年前使用 Claude Code 时的三类交互，即输入提示、提供反馈和批准权限请求。",
+        "evidence": [
+          {
+            "source": "sb947114c9dbf",
+            "locator": "视频简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-code-27",
+        "kind": "fact",
+        "text": "视频简介将内容描述为 Claude 从零构建一款可运行的月球导航应用。",
+        "evidence": [
+          {
+            "source": "s7c92fc4467ca",
+            "locator": "视频简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-code-28",
+        "kind": "fact",
+        "text": "视频简介介绍了 Claude Fable 5.1 如何结合车辆数据、客服工单和多个代码库来排查软件缺陷的根因。",
+        "evidence": [
+          {
+            "source": "s9ffc9c0f7064",
+            "locator": "视频简介 · 正文第 1 行"
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "to": "prompt-example-regression",
+        "type": "related_to",
+        "reason": "项目理解、日常编码、代码审查和测试"
+      }
+    ],
+    "related": [
+      "prompt-example-regression"
+    ]
+  },
+  "sources": [
+    {
+      "id": "s223cc3315dbf",
+      "url": "https://claude.com/resources/webinars/claude-code-in-an-hour-a-developers-intro",
+      "title": "Claude Code in an Hour: A Developer's Intro",
+      "publisher": "Claude",
+      "published": "2026-03-04"
+    },
+    {
+      "id": "s41ad18313c0c",
+      "url": "https://claude.com/resources/articles/preview-review-and-merge-with-claude-code",
+      "title": "Bringing automated preview, review, and merge to Claude Code on desktop",
+      "publisher": "Claude",
+      "published": "2026-02-20"
+    },
+    {
+      "id": "s432336263c6e",
+      "url": "https://claude.com/resources/articles/claude-code-desktop-redesign",
+      "title": "Redesigning Claude Code on desktop for parallel agents",
+      "publisher": "Claude",
+      "published": "2026-04-14"
+    },
+    {
+      "id": "s4c31abdbc7fa",
+      "url": "https://claude.com/resources/articles/introducing-routines-in-claude-code",
+      "title": "Introducing routines in Claude Code",
+      "publisher": "Claude",
+      "published": "2026-04-14"
+    },
+    {
+      "id": "s51b1ddf525c3",
+      "url": "https://claude.com/resources/webinars/claude-code-maximizing-value",
+      "title": "Maximizing Value from Claude Code",
+      "publisher": "Claude",
+      "published": "2026-09-10"
+    },
+    {
+      "id": "s5468a4115501",
+      "url": "https://youtu.be/mQZB0l-rhxE",
+      "title": "Building verification loops in Claude Code",
+      "publisher": "Claude",
+      "published": "2026-09-25"
+    },
+    {
+      "id": "s571d81182cbd",
+      "url": "https://claude.com/resources/articles/code-review",
+      "title": "Bringing Code Review to Claude Code",
+      "publisher": "Claude",
+      "published": "2026-03-09"
+    },
+    {
+      "id": "s6384e4e33b1d",
+      "url": "https://claude.com/resources/webinars/claude-code-foundations-series",
+      "title": "Claude Code: Foundations",
+      "publisher": "Claude",
+      "published": "2026-12-15"
+    },
+    {
+      "id": "s67e0e2ca251f",
+      "url": "https://claude.com/resources/articles/code-review-is-now-generally-available",
+      "title": "Code Review is now generally available",
+      "publisher": "Claude",
+      "published": "2026-10-15"
+    },
+    {
+      "id": "s6d6f8ad07535",
+      "url": "https://claude.dev/blog/solving-code-review-at-anthropic",
+      "title": "How the Claude Code team does code review",
+      "publisher": "Claude",
+      "published": "2026-10-16"
+    },
+    {
+      "id": "s74993445af2c",
+      "url": "https://claude.dev/blog/using-claude-code-the-unreasonable-effectiveness-of-html",
+      "title": "Using Claude Code: The unreasonable effectiveness of HTML",
+      "publisher": "Claude",
+      "published": "2026-05-20"
+    },
+    {
+      "id": "s7c92fc4467ca",
+      "url": "https://youtu.be/KcRcbHxeoKk",
+      "title": "Claude codes turn-by-turn directions for the Moon",
+      "publisher": "Claude",
+      "published": "2026-09-01"
+    },
+    {
+      "id": "s8a87dc44398f",
+      "url": "https://claude.dev/blog/rethinking-claude-code-best-practices",
+      "title": "Rethinking Claude Code best practices",
+      "publisher": "Claude",
+      "published": "2026-12-16"
+    },
+    {
+      "id": "s93d9fcccd905",
+      "url": "https://claude.com/resources/webinars/what-we-shipped-feature-updates-tips-and-live-q-a-with-the-claude-code-team",
+      "title": "What We Shipped: Feature Updates, Tips, and Live Q&A with the Claude Code Team",
+      "publisher": "Claude",
+      "published": "2026-04-07"
+    },
+    {
+      "id": "s95c2a6227805",
+      "url": "https://claude.com/resources/articles/artifacts-in-claude-code",
+      "title": "Claude Code now supports artifacts",
+      "publisher": "Claude",
+      "published": "2026-06-18"
+    },
+    {
+      "id": "s9ffc9c0f7064",
+      "url": "https://youtu.be/jwztQLH76is",
+      "title": "Debugging across the whole stack with Claude Fable 5.1",
+      "publisher": "Claude",
+      "published": "2026-09-01"
+    },
+    {
+      "id": "sac79e9316937",
+      "url": "https://claude.com/resources/webinars/how-the-claude-code-team-does-code-review",
+      "title": "How the Claude Code team does code review",
+      "publisher": "Claude",
+      "published": "2026-11-18"
+    },
+    {
+      "id": "sb349d02e1ae2",
+      "url": "https://youtu.be/ghg9q7ptPtg",
+      "title": "Claude Code Review, explained",
+      "publisher": "Claude",
+      "published": "2026-12-10"
+    },
+    {
+      "id": "sb80cbe80316c",
+      "url": "https://youtu.be/S_lzYIvtEaQ",
+      "title": "Patrick Collison on Claude Code at Stripe",
+      "publisher": "Claude",
+      "published": "2026-09-24"
+    },
+    {
+      "id": "sb947114c9dbf",
+      "url": "https://youtu.be/S-sYlFiGFv8",
+      "title": "How the Claude Code team uses Claude Code",
+      "publisher": "Claude",
+      "published": "2026-09-02"
+    },
+    {
+      "id": "sbaa862a5a9c2",
+      "url": "https://claude.dev/blog/spending-your-effort",
+      "title": "Using Claude Code: Spending your effort",
+      "publisher": "Claude",
+      "published": "2026-09-25"
+    },
+    {
+      "id": "sc6e61876e864",
+      "url": "https://claude.com/resources/guides/2026-agentic-coding-trends-report",
+      "title": "2026 Agentic Coding Trends Report",
+      "publisher": "Claude",
+      "published": "2026-01-21"
+    },
+    {
+      "id": "sd815c1215470",
+      "url": "https://claude.com/resources/articles/how-coderabbit-used-claude-to-build-an-agent-orchestration-system",
+      "title": "How CodeRabbit used Claude to build an agent orchestration system",
+      "publisher": "Claude",
+      "published": "2026-05-27"
+    },
+    {
+      "id": "se1329d0c05f9",
+      "url": "https://claude.com/resources/articles/agentic-coding-is-straining-ci-heres-how-we-scaled-test-impact-analysis-at-anthropic",
+      "title": "Agentic coding is straining CI. Here’s how we scaled test impact analysis at Anthropic",
+      "publisher": "Claude",
+      "published": "2026-09-14"
+    },
+    {
+      "id": "se6440ed4df51",
+      "url": "https://claude.com/resources/articles/how-claude-code-works-in-large-codebases-best-practices-and-where-to-start",
+      "title": "How Claude Code works in large codebases: Best practices and where to start",
+      "publisher": "Claude",
+      "published": "2026-05-14"
+    },
+    {
+      "id": "sf7d9a733a3e1",
+      "url": "https://claude.com/resources/articles/behind-model-launch-what-customers-discovered-testing-claude-opus-4-6-early",
+      "title": "Behind the model launch: What customers discovered testing Claude Opus 4.6 early",
+      "publisher": "Claude",
+      "published": "2026-02-09"
+    },
+    {
+      "id": "sff44501d216c",
+      "url": "https://www.anthropic.com/research/redesigning-source-control",
+      "title": "Redesigning source control at Anthropic",
+      "publisher": "Claude",
+      "published": "2026-10-19"
+    }
+  ]
+}

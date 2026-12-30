@@ -1,5 +1,5 @@
 {
-  "version": "3.0.39",
+  "version": "3.0.40",
   "page": {
     "slug": "prompt-example-regression",
     "title": "怎样把提示词示例转成团队技能的回归用例？",
@@ -205,11 +205,23 @@
         "to": "agent-knowledge-maintenance",
         "type": "related_to",
         "reason": "团队维护技能时，规则更新后可重新运行缺失和冲突用例。"
+      },
+      {
+        "to": "claude-resources-use",
+        "type": "related_to",
+        "reason": "个人使用方法、提示、移动端、协作与界面变化"
+      },
+      {
+        "to": "claude-resources-code",
+        "type": "related_to",
+        "reason": "项目理解、日常编码、代码审查和测试"
       }
     ],
     "related": [
       "check-evaluation",
-      "agent-knowledge-maintenance"
+      "agent-knowledge-maintenance",
+      "claude-resources-use",
+      "claude-resources-code"
     ]
   },
   "sources": [

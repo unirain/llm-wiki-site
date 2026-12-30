@@ -1,0 +1,324 @@
+{
+  "version": "3.0.40",
+  "page": {
+    "slug": "claude-resources-business",
+    "title": "Claude 在销售、市场与客户支持里做什么？",
+    "summary": "可把销售会前准备、营销素材制作和客户接待拆成有明确输入与输出的任务，例如汇总支出和商机状态、用表格文案生成广告变体、按访谈手册为通话生成评分卡。接待涉及较大或较复杂交易时，可参照 Anthropic 的做法，把买家和完整对话详情一并交给销售代表。",
+    "scope": "Claude Resources · 业务团队的资料收集、准备和交接",
+    "category": "topic",
+    "tags": [
+      "tooling"
+    ],
+    "lifecycle": "draft",
+    "tier": "core",
+    "open_questions": [],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "claude-resources-business-1",
+        "kind": "synthesis",
+        "text": "可把销售会前准备、营销素材制作和客户接待拆成有明确输入与输出的任务，例如汇总支出和商机状态、用表格文案生成广告变体、按访谈手册为通话生成评分卡。接待涉及较大或较复杂交易时，可参照 Anthropic 的做法，把买家和完整对话详情一并交给销售代表。",
+        "evidence": [
+          {
+            "source": "s55d7ad4658e9",
+            "locator": "文章正文 · 正文第 7 行"
+          },
+          {
+            "source": "s30e987313008",
+            "locator": "文章正文 · 正文第 23 行"
+          },
+          {
+            "source": "sc38bc920b02d",
+            "locator": "文章正文 · 正文第 21 行"
+          },
+          {
+            "source": "sacbf1811116c",
+            "locator": "文章正文 · 正文第 10 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-business-2",
+        "kind": "fact",
+        "text": "据 Claude Tag 初创企业指南，班末情况更新改为根据当天的讨论串起草后，原先约需一小时汇总的工作变成约五分钟的编辑。",
+        "evidence": [
+          {
+            "source": "s0c8cda120d56",
+            "locator": "文章正文 · 正文第 89 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-business-3",
+        "kind": "fact",
+        "text": "Anthropic 的购买助手遇到规模较大或较复杂的交易时，会把客户连同完整的对话详情交给销售代表。",
+        "evidence": [
+          {
+            "source": "sacbf1811116c",
+            "locator": "文章正文 · 正文第 10 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-business-4",
+        "kind": "fact",
+        "text": "Cyera 的业务拓展代表用一项根据优秀同事的工作成果制作的 Claude 技能来起草外联消息。",
+        "evidence": [
+          {
+            "source": "s42de56bbcaf5",
+            "locator": "文章正文 · 正文第 3 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-business-5",
+        "kind": "fact",
+        "text": "Anthropic 的一名产品营销团队成员在功能发布期间，将销售同事发起的 Slack 讨论整理成面向客户和潜在客户的非技术说明，并在 45 分钟内形成可供审阅的文档。",
+        "evidence": [
+          {
+            "source": "s8c5bb36ccf41",
+            "locator": "文章正文 · 正文第 4 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-business-6",
+        "kind": "fact",
+        "text": "Anthropic 多个销售业务分组的客户经理每周一早上会收到 Slack 私信，其中列出三项本周优先行动、与所负责客户相关的市场活动和可分享的营销内容。",
+        "evidence": [
+          {
+            "source": "sc08c89479490",
+            "locator": "文章正文 · 正文第 16 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-business-7",
+        "kind": "fact",
+        "text": "Anthropic 的业务拓展团队用一项技能对照客户需求访谈手册评估 Gong 通话转录，为每通电话生成评分卡和基于对话内容的具体反馈。",
+        "evidence": [
+          {
+            "source": "sc38bc920b02d",
+            "locator": "文章正文 · 正文第 21 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-business-8",
+        "kind": "fact",
+        "text": "Anthropic 市场运营团队的 Claude 分派技能每小时查看一次请求频道，选出最紧急的请求并给工单打标以避免重复处理，再将其转交给五个专用技能之一。",
+        "evidence": [
+          {
+            "source": "scf1ea652350e",
+            "locator": "文章正文 · 正文第 24 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-business-9",
+        "kind": "fact",
+        "text": "Anthropic 的一名销售人员构建了工具，用于自动化客户沟通、在通话前查找客户背景资料，并根据会议转录生成跟进邮件。",
+        "evidence": [
+          {
+            "source": "s87fe707f7ebc",
+            "locator": "文章正文 · 正文第 5 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-business-10",
+        "kind": "fact",
+        "text": "Anthropic 的一位销售负责人在客户会议前用 Claude Cowork 技能从 BigQuery 取用支出数据、从 Salesforce 取用销售管道状态，并汇成会前简报。",
+        "evidence": [
+          {
+            "source": "s55d7ad4658e9",
+            "locator": "文章正文 · 正文第 7 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-business-11",
+        "kind": "fact",
+        "text": "Anthropic 增长营销团队的 Austin Lau 使用自己制作的 Figma 插件，将从 Google 表格复制的标题文案粘贴进去，一键生成数十个广告变体。",
+        "evidence": [
+          {
+            "source": "s30e987313008",
+            "locator": "文章正文 · 正文第 23 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-business-12",
+        "kind": "fact",
+        "text": "这场研讨会将介绍 Anthropic 业务拓展团队如何为收件箱中的邮件自动生成回复草稿，再由业务代表审核确认。",
+        "evidence": [
+          {
+            "source": "sa65e93542889",
+            "locator": "研讨会简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-business-13",
+        "kind": "fact",
+        "text": "网络研讨会介绍营销活动需求的受理流程，并展示一个跨多个系统完成步骤的全自动网络研讨会制作案例。",
+        "evidence": [
+          {
+            "source": "s39adf5be970a",
+            "locator": "研讨会简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-business-14",
+        "kind": "fact",
+        "text": "活动简介预告，Vapi 与 Anthropic 的嘉宾将讨论实时语音与 AI 模型能力结合后，可为客户对话带来哪些新的应用机会。",
+        "evidence": [
+          {
+            "source": "s03d7c372643c",
+            "locator": "研讨会简介 · 正文第 2 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-business-15",
+        "kind": "fact",
+        "text": "活动简介称，Anthropic 增长团队的一名成员将演示他每周在 Claude Cowork 中运行的三个流程，包括晨间简报、Google Ads 搜索词审查和实时报告仪表盘。",
+        "evidence": [
+          {
+            "source": "s4e579efc1ba8",
+            "locator": "研讨会简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-business-16",
+        "kind": "fact",
+        "text": "视频简介显示，Mike Krieger 和 David Rosenthal 讨论了基于 Claude 构建产品的初创公司接下来的发展方向。",
+        "evidence": [
+          {
+            "source": "s167d87e79723",
+            "locator": "视频简介 · 正文第 1 行"
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "to": "fde-delivery-reuse",
+        "type": "related_to",
+        "reason": "业务团队的资料收集、准备和交接"
+      }
+    ],
+    "related": [
+      "fde-delivery-reuse"
+    ]
+  },
+  "sources": [
+    {
+      "id": "s03d7c372643c",
+      "url": "https://claude.com/resources/webinars/voice-and-intelligence-building-the-human-interface-for-customer-experience",
+      "title": "Voice and Intelligence: Building the Human Interface for Customer Experience",
+      "publisher": "Claude",
+      "published": "2026-07-22"
+    },
+    {
+      "id": "s0c8cda120d56",
+      "url": "https://claude.com/resources/articles/claude-tag-guide-for-startups",
+      "title": "The Claude Tag guide for startups",
+      "publisher": "Claude",
+      "published": "2026-11-13"
+    },
+    {
+      "id": "s167d87e79723",
+      "url": "https://youtu.be/YacP2xlzrlY",
+      "title": "Mike Krieger x David Rosenthal: What's next for startups",
+      "publisher": "Claude",
+      "published": "2026-12-21"
+    },
+    {
+      "id": "s30e987313008",
+      "url": "https://claude.com/resources/articles/how-anthropic-uses-claude-marketing",
+      "title": "How Anthropic's Growth Marketing team cut ad creation time from 30 minutes to 30 seconds with Claude Code",
+      "publisher": "Claude",
+      "published": "2026-01-26"
+    },
+    {
+      "id": "s39adf5be970a",
+      "url": "https://claude.com/resources/webinars/claude-for-marketing-ops-and-analytics",
+      "title": "Claude for Marketing Ops and Analytics",
+      "publisher": "Claude",
+      "published": "2026-08-06"
+    },
+    {
+      "id": "s42de56bbcaf5",
+      "url": "https://claude.com/resources/articles/building-an-ai-native-revenue-organization",
+      "title": "Building an AI-native revenue organization",
+      "publisher": "Claude",
+      "published": "2026-09-15"
+    },
+    {
+      "id": "s4e579efc1ba8",
+      "url": "https://claude.com/resources/webinars/how-anthropics-marketing-team-uses-claude-cowork",
+      "title": "How Anthropic's marketing team uses Claude Cowork",
+      "publisher": "Claude",
+      "published": "2026-06-04"
+    },
+    {
+      "id": "s55d7ad4658e9",
+      "url": "https://claude.com/resources/articles/how-an-anthropic-sales-leader-uses-claude-cowork-to-run-a-4-000-account-book",
+      "title": "How an Anthropic sales leader uses Claude Cowork to run a 4,000-account book",
+      "publisher": "Claude",
+      "published": "2026-05-20"
+    },
+    {
+      "id": "s87fe707f7ebc",
+      "url": "https://claude.com/resources/articles/how-anthropic-uses-claude-gtm-engineering",
+      "title": "How one Anthropic seller rebuilt his team's workflows with Claude Code",
+      "publisher": "Claude",
+      "published": "2026-06-05"
+    },
+    {
+      "id": "s8c5bb36ccf41",
+      "url": "https://claude.com/resources/articles/how-anthropic-employees-use-claude-tag",
+      "title": "How Anthropic employees use Claude Tag",
+      "publisher": "Claude",
+      "published": "2026-08-28"
+    },
+    {
+      "id": "sa65e93542889",
+      "url": "https://claude.com/resources/webinars/claude-for-business-development-representatives",
+      "title": "Claude for Business Development Representatives",
+      "publisher": "Claude",
+      "published": "2026-08-13"
+    },
+    {
+      "id": "sacbf1811116c",
+      "url": "https://claude.com/resources/articles/how-anthropics-sales-team-rebuilt-inbound-with-claude-managed-agents",
+      "title": "How Anthropic's sales team rebuilt inbound with Claude Managed Agents",
+      "publisher": "Claude",
+      "published": "2026-09-30"
+    },
+    {
+      "id": "sc08c89479490",
+      "url": "https://claude.com/resources/articles/how-an-anthropic-field-marketer-uses-claude-code-to-send-weekly-personalized-updates-to-every-sales-rep",
+      "title": "How an Anthropic field marketer uses Claude Code to send weekly personalized updates to every sales rep",
+      "publisher": "Claude",
+      "published": "2026-08-24"
+    },
+    {
+      "id": "sc38bc920b02d",
+      "url": "https://claude.com/resources/articles/how-anthropics-business-development-team-uses-claude-to-run-inbound-and-outbound-at-scale",
+      "title": "How Anthropic's business development team uses Claude to run inbound and outbound at scale",
+      "publisher": "Claude",
+      "published": "2026-08-07"
+    },
+    {
+      "id": "scf1ea652350e",
+      "url": "https://claude.com/resources/articles/how-anthropics-marketing-operations-team-uses-claude-to-automate-reporting-and-campaign-builds",
+      "title": "How Anthropic's marketing operations team uses Claude to automate reporting and campaign builds",
+      "publisher": "Claude",
+      "published": "2026-07-08"
+    }
+  ]
+}

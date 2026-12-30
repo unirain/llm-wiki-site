@@ -1,5 +1,5 @@
 {
-  "version": "3.0.39",
+  "version": "3.0.40",
   "page": {
     "slug": "qwen-svg-multimodal-demo",
     "title": "Qwen-SVG 如何在同一文件中组织动作、字幕和声音？",
@@ -40,8 +40,16 @@
         ]
       }
     ],
-    "links": [],
-    "related": []
+    "links": [
+      {
+        "to": "claude-resources-creative",
+        "type": "related_to",
+        "reason": "创意、界面、设计与原型制作"
+      }
+    ],
+    "related": [
+      "claude-resources-creative"
+    ]
   },
   "sources": [
     {

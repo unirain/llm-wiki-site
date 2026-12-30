@@ -1,5 +1,5 @@
 {
-  "version": "3.0.39",
+  "version": "3.0.40",
   "page": {
     "slug": "metric-source-routing",
     "title": "同一指标何时可以走多条取数路径？",
@@ -289,10 +289,22 @@
         "to": "isolate-gain",
         "type": "related_to",
         "reason": "小红书用固定题目、模型和日期的知识配置对照，检验包含语义路由在内的知识对生成 SQL 的影响。"
+      },
+      {
+        "to": "claude-resources-finance",
+        "type": "related_to",
+        "reason": "金融行业案例和应用范围，不构成投资建议"
+      },
+      {
+        "to": "claude-resources-data",
+        "type": "related_to",
+        "reason": "研究、数据分析、检索、报告与可视化"
       }
     ],
     "related": [
-      "isolate-gain"
+      "isolate-gain",
+      "claude-resources-finance",
+      "claude-resources-data"
     ]
   },
   "sources": [

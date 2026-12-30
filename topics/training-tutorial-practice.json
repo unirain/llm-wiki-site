@@ -1,5 +1,5 @@
 {
-  "version": "3.0.39",
+  "version": "3.0.40",
   "page": {
     "slug": "training-tutorial-practice",
     "title": "中文大模型训练教程怎样衔接原理、实现和对照实验？",
@@ -106,10 +106,16 @@
         "to": "sglang-learning-path",
         "type": "related_to",
         "reason": "两页都按可运行的中间步骤组织练习，本页检查策略更新，推理服务页检查缓存与批处理。"
+      },
+      {
+        "to": "claude-resources-education",
+        "type": "related_to",
+        "reason": "学校、学习和非营利组织的使用场景"
       }
     ],
     "related": [
-      "sglang-learning-path"
+      "sglang-learning-path",
+      "claude-resources-education"
     ]
   },
   "sources": [

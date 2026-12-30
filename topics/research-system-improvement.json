@@ -1,5 +1,5 @@
 {
-  "version": "3.0.39",
+  "version": "3.0.40",
   "page": {
     "slug": "research-system-improvement",
     "title": "怎样区分实验提速与研究系统的递归自我改进？",
@@ -60,10 +60,16 @@
         "to": "redrsi-serve-validation",
         "type": "related_to",
         "reason": "借助 RedRSI-Serve 的单轮测试计时，说明评估实验效率与评估提出方案的能力需要哪些不同证据。"
+      },
+      {
+        "to": "claude-resources-research",
+        "type": "related_to",
+        "reason": "技术观察、科研问题和方法讨论"
       }
     ],
     "related": [
-      "redrsi-serve-validation"
+      "redrsi-serve-validation",
+      "claude-resources-research"
     ]
   },
   "sources": [

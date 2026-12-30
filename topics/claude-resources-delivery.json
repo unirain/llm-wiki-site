@@ -1,0 +1,482 @@
+{
+  "version": "3.0.40",
+  "page": {
+    "slug": "claude-resources-delivery",
+    "title": "团队如何衡量 AI 编码对交付的影响？",
+    "summary": "用团队自己的稳定滚动基线比较引入 AI 编码前后的交付表现，例如跟踪拉取请求从打开到合并的耗时，并同时检查部署后的错误率，避免把提速当作质量改善。会话与 GitHub 提交及拉取请求的匹配数据可辅助识别 Claude Code 的参与，单靠这种关联无法确定它带来的变化。",
+    "scope": "Claude Resources · 研发组织、迁移和工程交付实例",
+    "category": "topic",
+    "tags": [
+      "sdlc"
+    ],
+    "lifecycle": "draft",
+    "tier": "core",
+    "open_questions": [],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "claude-resources-delivery-1",
+        "kind": "synthesis",
+        "text": "用团队自己的稳定滚动基线比较引入 AI 编码前后的交付表现，例如跟踪拉取请求从打开到合并的耗时，并同时检查部署后的错误率，避免把提速当作质量改善。会话与 GitHub 提交及拉取请求的匹配数据可辅助识别 Claude Code 的参与，单靠这种关联无法确定它带来的变化。",
+        "evidence": [
+          {
+            "source": "s95a2094aeeaf",
+            "locator": "文章正文 · 正文第 208 行"
+          },
+          {
+            "source": "s3043e32bee1c",
+            "locator": "文章正文 · 正文第 50 行"
+          },
+          {
+            "source": "s9b919c8c83e5",
+            "locator": "文章正文 · 正文第 11 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-delivery-2",
+        "kind": "fact",
+        "text": "据 T-Mobile 案例，该公司采用 NexCode 后，界面与分析功能开发提速至原来的约三倍，以前约需三天的工作缩短到约一天。",
+        "evidence": [
+          {
+            "source": "s2a02f058de25",
+            "locator": "文章正文 · 正文第 11 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-delivery-3",
+        "kind": "fact",
+        "text": "据 IDC 研究，四家组织中使用 Claude Code 的软件工程团队报告平均节省 46.7% 的时间，按每周工作 40 小时折算，相当于每名开发者每周节省 18.7 小时。",
+        "evidence": [
+          {
+            "source": "s0e8ddebd38ae",
+            "locator": "文章正文 · 正文第 5 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-delivery-4",
+        "kind": "fact",
+        "text": "IDC 工程团队用三周重建了分析师用于研究的内部数据存储库，原先预计需要三个月。",
+        "evidence": [
+          {
+            "source": "s84b4c4707efe",
+            "locator": "文章正文 · 正文第 11 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-delivery-5",
+        "kind": "fact",
+        "text": "Google Cloud 上的 Claude Code 成本与成效指南把拉取请求从打开到合并的耗时和代码审查周转时间列为交付速度指标。",
+        "evidence": [
+          {
+            "source": "s3043e32bee1c",
+            "locator": "文章正文 · 正文第 50 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-delivery-6",
+        "kind": "fact",
+        "text": "Anthropic 的代码现代化指南建议团队预先约定分级评审流程，明确不同改动需要多深入的人工审查。",
+        "evidence": [
+          {
+            "source": "s9d1a27ac9ae2",
+            "locator": "文章正文 · 正文第 57 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-delivery-7",
+        "kind": "fact",
+        "text": "关于 AI 原生软件开发流程的手册建议，由服务负责人或平台工程师选择一项具有稳定滚动基线的指标，例如持续集成测试失败率、部署后 5xx 错误率或拉取请求周期。",
+        "evidence": [
+          {
+            "source": "s95a2094aeeaf",
+            "locator": "文章正文 · 正文第 208 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-delivery-8",
+        "kind": "fact",
+        "text": "在 Anthropic 的 CI/CD 值班流程中，从事故登记到值班助手 Claude Tag 发布首份基于证据的分析，中位用时为 14 分钟。",
+        "evidence": [
+          {
+            "source": "s6eea4a089f0f",
+            "locator": "文章正文 · 正文第 34 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-delivery-9",
+        "kind": "fact",
+        "text": "在代码迁移案例中，Mike Krieger 让 Claude 编写脚本，分别在迁移后的代码和原 Python 代码上运行 7 个实际使用场景，并比较两边的结果。",
+        "evidence": [
+          {
+            "source": "sb71fcb6a0f86",
+            "locator": "文章正文 · 正文第 89 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-delivery-10",
+        "kind": "fact",
+        "text": "由于没有安卓手机可测试 Respiro 最初用 React Native 开发的最小可行产品，开发者使用 Claude Code 在几小时内用 Swift 从头重写了应用。",
+        "evidence": [
+          {
+            "source": "sce59d19e0f03",
+            "locator": "文章正文 · 正文第 17 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-delivery-11",
+        "kind": "fact",
+        "text": "在分析待迁移的 COBOL 系统时，文章介绍了用 AI 识别程序入口、追踪子程序调用路径并梳理模块间数据流及跨文件依赖的做法。",
+        "evidence": [
+          {
+            "source": "s7f9ad390ea56",
+            "locator": "文章正文 · 正文第 26 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-delivery-12",
+        "kind": "fact",
+        "text": "Claude Code 通过匹配会话活动与 GitHub 提交和拉取请求来计算贡献数据。",
+        "evidence": [
+          {
+            "source": "s9b919c8c83e5",
+            "locator": "文章正文 · 正文第 11 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-delivery-13",
+        "kind": "fact",
+        "text": "据 Anthropic 团队的研究，开发者在约 60% 的工作中使用 AI，但他们报告能完全交给 AI 的任务只占 0% 至 20%。",
+        "evidence": [
+          {
+            "source": "sec06a3b49324",
+            "locator": "文章正文 · 正文第 8 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-delivery-14",
+        "kind": "fact",
+        "text": "遗留系统现代化指南建议选一个关键子程序或计算例程做概念验证，并排运行新旧实现，核对输出是否一致。",
+        "evidence": [
+          {
+            "source": "sa53a2f88abad",
+            "locator": "指南 PDF · 第 24 个非空页"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-delivery-15",
+        "kind": "fact",
+        "text": "据 Claude 研讨会简介，讲座简介称，Ryan Law 将分享自己为何在职业生涯的这一阶段选择个人贡献者岗位，以及在 AI 智能体改变软件开发方式时，他如何探索在这一岗位上发挥领导作用。",
+        "evidence": [
+          {
+            "source": "s86f04e5958d2",
+            "locator": "研讨会简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-delivery-16",
+        "kind": "fact",
+        "text": "活动简介称，Anthropic 应用 AI 团队将介绍企业研发团队从初次使用 Claude Code，到在自身环境和管控下运行 AI 原生软件开发流程的路径。",
+        "evidence": [
+          {
+            "source": "s970c96f6e599",
+            "locator": "研讨会简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-delivery-17",
+        "kind": "fact",
+        "text": "研讨会简介介绍了 Shopify 的黑色星期五备战案例，工程团队用九个月做准备，其自有智能体协助审查部署并提出负载测试建议。",
+        "evidence": [
+          {
+            "source": "sc737595fd971",
+            "locator": "研讨会简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-delivery-18",
+        "kind": "fact",
+        "text": "研讨会简介称，活动将介绍如何用 Google Cloud 上的 Claude 应用网关管理 Claude Code 的支出和访问权限，并用网关产生的数据论证投入的商业价值。",
+        "evidence": [
+          {
+            "source": "s7afec4c0ee9f",
+            "locator": "研讨会简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-delivery-19",
+        "kind": "fact",
+        "text": "活动简介列出的现场演示包括使用 Claude Code 将 COBOL 代码迁移到 Java，以及将约 50 万行的代码库从 Java 8 升级到 Java 17。",
+        "evidence": [
+          {
+            "source": "s36dc1176d551",
+            "locator": "研讨会简介 · 正文第 2 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-delivery-20",
+        "kind": "fact",
+        "text": "据 Claude 研讨会简介，讲座简介提出一种工程路线图管理方式，以待作出的决策作为推进约束。",
+        "evidence": [
+          {
+            "source": "s34646000e4e6",
+            "locator": "研讨会简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-delivery-21",
+        "kind": "fact",
+        "text": "研讨会简介将使用 Claude Code 进行 COBOL 系统云迁移列为现代化工作流的现场演示主题。",
+        "evidence": [
+          {
+            "source": "s939991d21229",
+            "locator": "研讨会简介 · 正文第 2 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-delivery-22",
+        "kind": "fact",
+        "text": "视频简介提到，两位工程师讨论了他们如何指导 Claude 参与 Claude Messages API 服务的大规模 Rust 改写。",
+        "evidence": [
+          {
+            "source": "secb5b1641da2",
+            "locator": "视频简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-delivery-23",
+        "kind": "fact",
+        "text": "视频简介称，Salesforce 工程负责人介绍了他们如何用与斯坦福大学研究人员共同制定的“有效产出”评分来衡量 AI 编码的投资回报。",
+        "evidence": [
+          {
+            "source": "sdbd5a2bd3556",
+            "locator": "视频简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-delivery-24",
+        "kind": "fact",
+        "text": "据 Claude 视频简介，Ramp 工程访谈简介介绍了该公司在编写代码、审查代码、监控生产环境和查找事故根因等环节使用智能体的实践。",
+        "evidence": [
+          {
+            "source": "s784cf1e7a7a6",
+            "locator": "视频简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-delivery-25",
+        "kind": "fact",
+        "text": "视频简介称，Spotify 员工可以描述一个想法，再由 Claude 在一到两小时内构建可运行的原型。",
+        "evidence": [
+          {
+            "source": "s1d0609ceaf09",
+            "locator": "视频简介 · 正文第 1 行"
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "to": "coding-delivery-time",
+        "type": "related_to",
+        "reason": "研发组织、迁移和工程交付实例"
+      }
+    ],
+    "related": [
+      "coding-delivery-time"
+    ]
+  },
+  "sources": [
+    {
+      "id": "s0e8ddebd38ae",
+      "url": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code",
+      "title": "Understanding the business value of Claude Code",
+      "publisher": "Claude",
+      "published": "2026-12-03"
+    },
+    {
+      "id": "s1d0609ceaf09",
+      "url": "https://youtu.be/9DHZLw5653E",
+      "title": "How Spotify runs agents across 20M+ lines of code, with Niklas Gustavsson",
+      "publisher": "Claude",
+      "published": "2026-06-29"
+    },
+    {
+      "id": "s2a02f058de25",
+      "url": "https://claude.com/resources/articles/how-t-mobile-uses-claude",
+      "title": "How T-Mobile uses Claude to reimagine the customer experience",
+      "publisher": "Claude",
+      "published": "2026-12-17"
+    },
+    {
+      "id": "s3043e32bee1c",
+      "url": "https://claude.com/resources/articles/how-to-manage-costs-and-demonstrate-roi-for-claude-code-on-google-cloud",
+      "title": "Manage costs and demonstrate ROI for Claude Code on Google Cloud",
+      "publisher": "Claude",
+      "published": "2026-10-27"
+    },
+    {
+      "id": "s34646000e4e6",
+      "url": "https://claude.com/resources/webinars/how-to-roadmap-with-decisions-rather-than-dates",
+      "title": "How to Roadmap with Decisions Rather Than Dates",
+      "publisher": "Claude",
+      "published": "2026-09-21"
+    },
+    {
+      "id": "s36dc1176d551",
+      "url": "https://claude.com/resources/webinars/modernizing-legacy-code-with-claude-code",
+      "title": "Modernizing Legacy Code with Claude Code",
+      "publisher": "Claude",
+      "published": "2026-09-24"
+    },
+    {
+      "id": "s6eea4a089f0f",
+      "url": "https://claude.com/resources/articles/ai-ci-cd-on-call",
+      "title": "Claude on call: How Claude Tag serves as Anthropic’s first responder for CI/CD failures",
+      "publisher": "Claude",
+      "published": "2026-08-18"
+    },
+    {
+      "id": "s784cf1e7a7a6",
+      "url": "https://youtu.be/i4odXOmgMLw",
+      "title": "How Ramp engineers work with AI agents at every step",
+      "publisher": "Claude",
+      "published": "2026-11-02"
+    },
+    {
+      "id": "s7afec4c0ee9f",
+      "url": "https://claude.com/resources/webinars/how-to-control-costs-and-show-roi-for-claude-code-on-google-cloud-emea-rebroadcast",
+      "title": "How to control costs and show ROI for Claude Code on Google Cloud",
+      "publisher": "Claude",
+      "published": "2026-10-01"
+    },
+    {
+      "id": "s7f9ad390ea56",
+      "url": "https://claude.com/resources/articles/how-ai-helps-break-cost-barrier-cobol-modernization",
+      "title": "COBOL Modernization with AI: Breaking the Cost Barrier",
+      "publisher": "Claude",
+      "published": "2026-02-23"
+    },
+    {
+      "id": "s84b4c4707efe",
+      "url": "https://claude.com/resources/articles/idc-brings-quanta-into-claude-and-adopts-claude-across-the-company",
+      "title": "IDC brings Quanta into Claude and adopts Claude across the company",
+      "publisher": "Claude",
+      "published": "2026-10-28"
+    },
+    {
+      "id": "s86f04e5958d2",
+      "url": "https://claude.com/resources/webinars/guest-lecture-back-to-individual-contributor-ic",
+      "title": "Back to Individual Contributor (IC)",
+      "publisher": "Claude",
+      "published": "2026-12-18"
+    },
+    {
+      "id": "s939991d21229",
+      "url": "https://claude.com/resources/webinars/claude-code-service-delivery",
+      "title": "Claude Code for Service Delivery: Learn from Boris Cherny, Head of Claude Code",
+      "publisher": "Claude",
+      "published": "2026-01-27"
+    },
+    {
+      "id": "s95a2094aeeaf",
+      "url": "https://claude.com/resources/articles/the-ai-native-sdlc-playbook",
+      "title": "The AI-native SDLC playbook",
+      "publisher": "Claude",
+      "published": "2026-08-21"
+    },
+    {
+      "id": "s970c96f6e599",
+      "url": "https://claude.com/resources/webinars/from-claude-code-to-an-ai-native-sdlc",
+      "title": "From Claude Code to an AI-native SDLC",
+      "publisher": "Claude",
+      "published": "2026-12-17"
+    },
+    {
+      "id": "s9b919c8c83e5",
+      "url": "https://claude.com/resources/articles/contribution-metrics",
+      "title": "Understand Claude Code’s impact with contribution metrics",
+      "publisher": "Claude",
+      "published": "2026-01-29"
+    },
+    {
+      "id": "s9d1a27ac9ae2",
+      "url": "https://claude.com/resources/articles/how-to-prepare-for-ai-driven-code-modernization-projects",
+      "title": "How to prepare for AI-driven code modernization projects",
+      "publisher": "Claude",
+      "published": "2026-09-23"
+    },
+    {
+      "id": "sa53a2f88abad",
+      "url": "https://claude.com/resources/guides/the-code-modernization-playbook",
+      "title": "The Code Modernization Playbook",
+      "publisher": "Claude",
+      "published": "2026-02-25"
+    },
+    {
+      "id": "sb71fcb6a0f86",
+      "url": "https://claude.com/resources/articles/ai-code-migration",
+      "title": "How Anthropic runs large-scale code migrations with Claude Code",
+      "publisher": "Claude",
+      "published": "2026-07-16"
+    },
+    {
+      "id": "sc737595fd971",
+      "url": "https://claude.com/resources/webinars/engineers-agents-and-black-friday-what-shopify-learned-at-peak",
+      "title": "Engineers, agents, and Black Friday: what Shopify learned at peak",
+      "publisher": "Claude",
+      "published": "2026-12-03"
+    },
+    {
+      "id": "sce59d19e0f03",
+      "url": "https://claude.com/resources/articles/how-a-non-technical-project-manager-built-and-shipped-a-stress-management-app-with-claude-code-in-six-weeks",
+      "title": "How a non-technical project manager built and shipped a stress management app with Claude Code in six weeks",
+      "publisher": "Claude",
+      "published": "2026-05-01"
+    },
+    {
+      "id": "sdbd5a2bd3556",
+      "url": "https://youtu.be/4ZsVR-6YOzs",
+      "title": "How Salesforce uses Claude Code",
+      "publisher": "Claude",
+      "published": "2026-11-06"
+    },
+    {
+      "id": "sec06a3b49324",
+      "url": "https://claude.com/resources/articles/eight-trends-defining-how-software-gets-built-in-2026",
+      "title": "Eight trends defining how software gets built in 2026",
+      "publisher": "Claude",
+      "published": "2026-01-21"
+    },
+    {
+      "id": "secb5b1641da2",
+      "url": "https://youtu.be/fTWF6Z_CdyA",
+      "title": "Migrating the Messages API from Python to Rust",
+      "publisher": "Claude",
+      "published": "2026-12-16"
+    }
+  ]
+}

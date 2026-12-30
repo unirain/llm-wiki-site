@@ -1,0 +1,158 @@
+{
+  "version": "3.0.40",
+  "page": {
+    "slug": "claude-resources-research",
+    "title": "研究者如何观察 Claude 的能力与局限？",
+    "summary": "用可核验的任务、明确的成立条件和对照组观察 Claude 的能力。形式化验证的结论应限定在所证明的属性和条件内，电子设计原型仍需电气验证、热测试等。比较多智能体协作方式时应保留无通信基线，所引实验中两个型号使用共享公告板时的错误率均高于该基线。",
+    "scope": "Claude Resources · 技术观察、科研问题和方法讨论",
+    "category": "topic",
+    "tags": [
+      "reasoning"
+    ],
+    "lifecycle": "draft",
+    "tier": "core",
+    "open_questions": [],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "claude-resources-research-1",
+        "kind": "synthesis",
+        "text": "用可核验的任务、明确的成立条件和对照组观察 Claude 的能力。形式化验证的结论应限定在所证明的属性和条件内，电子设计原型仍需电气验证、热测试等。比较多智能体协作方式时应保留无通信基线，所引实验中两个型号使用共享公告板时的错误率均高于该基线。",
+        "evidence": [
+          {
+            "source": "sf6a301346a05",
+            "locator": "文章正文 · 正文第 12 行"
+          },
+          {
+            "source": "s0c77ff5e2b26",
+            "locator": "文章正文 · 正文第 39 行"
+          },
+          {
+            "source": "s42e3253ec9e5",
+            "locator": "文章正文 · 正文第 129 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-research-2",
+        "kind": "fact",
+        "text": "在 Anthropic 的多智能体实验中，相较于没有公告板也不通信的对照组，使用共享公告板时，Sonnet 5.5 的错误判断比例从 32% 升至 69%，Haiku 5.5 则从 37% 升至 57%。",
+        "evidence": [
+          {
+            "source": "s42e3253ec9e5",
+            "locator": "文章正文 · 正文第 129 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-research-3",
+        "kind": "fact",
+        "text": "文章指出，Claude 参与设计的三台电子设备仍处于原型阶段，均未经过电气验证、天线调校、热测试或认证，设计时也未以量产为目标。",
+        "evidence": [
+          {
+            "source": "s0c77ff5e2b26",
+            "locator": "文章正文 · 正文第 39 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-research-4",
+        "kind": "fact",
+        "text": "在这项形式化验证研究中，研究团队让 Claude 针对 123 个开源库证明安全属性，其中包括验证部分可执行产物在给定条件下不会崩溃。",
+        "evidence": [
+          {
+            "source": "sf6a301346a05",
+            "locator": "文章正文 · 正文第 12 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-research-5",
+        "kind": "fact",
+        "text": "视频简介的主题是 Claude 以数学方程为起点，从零制作一台可运行的汽车发动机。",
+        "evidence": [
+          {
+            "source": "sf18a55171db0",
+            "locator": "视频简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-research-6",
+        "kind": "fact",
+        "text": "视频简介讨论 AI 模型逐词生成文本的方式与其内部处理方式之间的区别。",
+        "evidence": [
+          {
+            "source": "s9b69ee432602",
+            "locator": "视频简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-research-7",
+        "kind": "fact",
+        "text": "视频简介说明该短片中的声音来自制作方实际交谈过的人，并邀请观众提出自己对 AI 的疑问。",
+        "evidence": [
+          {
+            "source": "sbfa05432e492",
+            "locator": "视频发布页简介 · 原始说明文字"
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "to": "research-system-improvement",
+        "type": "related_to",
+        "reason": "技术观察、科研问题和方法讨论"
+      }
+    ],
+    "related": [
+      "research-system-improvement"
+    ]
+  },
+  "sources": [
+    {
+      "id": "s0c77ff5e2b26",
+      "url": "https://www.anthropic.com/research/claude-electronics-design",
+      "title": "Claude can design electronic prototypes from start to finish",
+      "publisher": "Claude",
+      "published": "2026-11-09"
+    },
+    {
+      "id": "s42e3253ec9e5",
+      "url": "https://www.anthropic.com/research/multi-agent-governance",
+      "title": "The political economy of multi-agent governance",
+      "publisher": "Claude",
+      "published": "2026-12-09"
+    },
+    {
+      "id": "s9b69ee432602",
+      "url": "https://youtu.be/j1Vk6Y-23CY",
+      "title": "What happens when you talk to AI?",
+      "publisher": "Claude",
+      "published": "2026-08-05"
+    },
+    {
+      "id": "sbfa05432e492",
+      "url": "https://youtu.be/jVbGX7zJHi8",
+      "title": "There’s hope in hard questions",
+      "publisher": "Claude",
+      "published": "2026-07-09"
+    },
+    {
+      "id": "sf18a55171db0",
+      "url": "https://youtu.be/h3410gcCp50",
+      "title": "Claude turns calculus into combustion",
+      "publisher": "Claude",
+      "published": "2026-09-01"
+    },
+    {
+      "id": "sf6a301346a05",
+      "url": "https://www.anthropic.com/research/formal-verification",
+      "title": "LLMs are making formal software verification feasible at a much larger scale",
+      "publisher": "Claude",
+      "published": "2026-10-22"
+    }
+  ]
+}

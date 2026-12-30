@@ -1,6 +1,6 @@
 {
   "schema": "wiki/index-v3",
-  "version": "3.0.39",
+  "version": "3.0.40",
   "pages": [
     {
       "slug": "check-evaluation",
@@ -678,7 +678,7 @@
       "sources_count": 2,
       "html": "index.html#nebula-distributed-pic",
       "json": "topics/nebula-distributed-pic.json",
-      "added": 8,
+      "added": 0,
       "corrected": 0,
       "revised": 0
     },
@@ -1538,7 +1538,7 @@
         "sdlc"
       ],
       "lifecycle": "draft",
-      "tier": "peripheral",
+      "tier": "supporting",
       "sources_count": 1,
       "html": "index.html#fde-delivery-reuse",
       "json": "topics/fde-delivery-reuse.json",
@@ -1868,6 +1868,397 @@
       "html": "index.html#world-labs-scene-views",
       "json": "topics/world-labs-scene-views.json",
       "added": 0,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "claude-resources-models",
+      "title": "不同 Claude 模型适合哪些任务，怎样比较？",
+      "summary": "用自己的代表性任务比较模型，在相同验收标准下同时记录任务完成率、单项任务成本和速度。通用或高频子任务可先试 Sonnet，只有更强的模型能改善结果时才把任务升级给它。把推理力度作为单独的测试变量，因为调高力度会改变模型复核假设和验证结果的倾向。",
+      "category": "topic",
+      "tags": [
+        "inference"
+      ],
+      "lifecycle": "draft",
+      "tier": "core",
+      "sources_count": 22,
+      "html": "index.html#claude-resources-models",
+      "json": "topics/claude-resources-models.json",
+      "added": 23,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "claude-resources-creative",
+      "title": "怎样用 Claude 制作原型、设计与交互内容？",
+      "summary": "做品牌界面原型时，可先把品牌字体、配色、素材和原则写入提示词，并让 Claude Design 使用团队组件生成和检查产出。做三维原型时，可从 Claude 3D Builds 的初版开始，通过聊天、设计批注或直接调整尺寸与规格来迭代。",
+      "category": "topic",
+      "tags": [
+        "tooling"
+      ],
+      "lifecycle": "draft",
+      "tier": "core",
+      "sources_count": 17,
+      "html": "index.html#claude-resources-creative",
+      "json": "topics/claude-resources-creative.json",
+      "added": 18,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "claude-resources-safety",
+      "title": "团队如何界定 Claude 的权限和使用风险？",
+      "summary": "在 Claude Enterprise 中按岗位分组授权，用角色限定各组可用的功能。对可能造成重大后果的操作，执行前设置人工审批。需要事后追溯时，可通过合规接口获取登录、管理员操作和配置变更等活动事件。",
+      "category": "topic",
+      "tags": [
+        "safety"
+      ],
+      "lifecycle": "draft",
+      "tier": "core",
+      "sources_count": 60,
+      "html": "index.html#claude-resources-safety",
+      "json": "topics/claude-resources-safety.json",
+      "added": 61,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "claude-resources-finance",
+      "title": "金融机构如何将 Claude 用于研究和运营？",
+      "summary": "金融机构可用 Claude 从财报电话会议文字稿提取信息并起草研究笔记，也可用智能体跨系统调查运营中的财务差异。研究产出可参照 Kepler 的做法，在表格中保留每个数字到申报原文具体条目的追溯路径。摩根士丹利案例的首月处理量只能说明该流程处理了多少差异。",
+      "category": "topic",
+      "tags": [
+        "tooling"
+      ],
+      "lifecycle": "draft",
+      "tier": "core",
+      "sources_count": 18,
+      "html": "index.html#claude-resources-finance",
+      "json": "topics/claude-resources-finance.json",
+      "added": 19,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "claude-resources-eval",
+      "title": "怎样为 Claude 应用设计评估和回归检查？",
+      "summary": "用生产环境中有代表性的真实任务建立回归集，把评分器检查的每项要求写进任务说明，并选用领域专家能一致判定的样本。模型或框架更新时重跑同一套评估，在相同输入下比较新旧版本，按验收标准复核差异。",
+      "category": "topic",
+      "tags": [
+        "evaluation"
+      ],
+      "lifecycle": "draft",
+      "tier": "core",
+      "sources_count": 24,
+      "html": "index.html#claude-resources-eval",
+      "json": "topics/claude-resources-eval.json",
+      "added": 25,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "claude-resources-delivery",
+      "title": "团队如何衡量 AI 编码对交付的影响？",
+      "summary": "用团队自己的稳定滚动基线比较引入 AI 编码前后的交付表现，例如跟踪拉取请求从打开到合并的耗时，并同时检查部署后的错误率，避免把提速当作质量改善。会话与 GitHub 提交及拉取请求的匹配数据可辅助识别 Claude Code 的参与，单靠这种关联无法确定它带来的变化。",
+      "category": "topic",
+      "tags": [
+        "sdlc"
+      ],
+      "lifecycle": "draft",
+      "tier": "core",
+      "sources_count": 24,
+      "html": "index.html#claude-resources-delivery",
+      "json": "topics/claude-resources-delivery.json",
+      "added": 25,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "claude-resources-use",
+      "title": "怎样向 Claude 说明任务并核对答复？",
+      "summary": "描述交付物和要调整的内容，遇到可能改变方案的歧义时，可参照 Claude Fable 5 指南让 Claude 一次问一个问题，并优先澄清会改变架构的事项。验收时逐项对照要求，并按问题性质决定哪些事实需要查证。",
+      "category": "topic",
+      "tags": [
+        "prompting"
+      ],
+      "lifecycle": "draft",
+      "tier": "core",
+      "sources_count": 10,
+      "html": "index.html#claude-resources-use",
+      "json": "topics/claude-resources-use.json",
+      "added": 11,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "claude-resources-office",
+      "title": "怎样用 Claude 整理文档、表格与演示？",
+      "summary": "可在同一段 Claude 对话中用打开的 Excel 文件整理数据和编写公式，再把相同上下文带到 PowerPoint 编辑幻灯片。编辑 Google Docs、Sheets 或 Slides 时，可保留默认的逐项审批，在确认修改前核对原表数字、公式和文档中的相关结论。",
+      "category": "topic",
+      "tags": [
+        "tooling"
+      ],
+      "lifecycle": "draft",
+      "tier": "core",
+      "sources_count": 14,
+      "html": "index.html#claude-resources-office",
+      "json": "topics/claude-resources-office.json",
+      "added": 15,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "claude-resources-code",
+      "title": "Claude Code 怎样从仓库上下文走到可检验的改动？",
+      "summary": "在大型仓库中，可先让 Claude Code 沿文件和代码引用定位相关实现，再在改动前用面向用户行为的验收测试写清完成条件。改动后运行验收测试，再结合整个仓库与拉取请求的目标审查差异，检查改动是否符合现有系统，以及是否影响其他行为。",
+      "category": "topic",
+      "tags": [
+        "sdlc"
+      ],
+      "lifecycle": "draft",
+      "tier": "core",
+      "sources_count": 27,
+      "html": "index.html#claude-resources-code",
+      "json": "topics/claude-resources-code.json",
+      "added": 28,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "claude-resources-tools",
+      "title": "Claude 如何选择并连接企业工具？",
+      "summary": "先按部署环境确定连接方式和授权范围。Claude Managed Agents 可通过 MCP 隧道访问企业私网中的服务器，企业集中授权的 MCP 连接器则可让员工按身份提供商已有的分组和角色继承访问权限。工具目录较大时，可采用支持工具搜索的 MCP 客户端，让智能体在运行时按需检索并加载相关工具。",
+      "category": "topic",
+      "tags": [
+        "tooling"
+      ],
+      "lifecycle": "draft",
+      "tier": "core",
+      "sources_count": 26,
+      "html": "index.html#claude-resources-tools",
+      "json": "topics/claude-resources-tools.json",
+      "added": 27,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "claude-resources-science",
+      "title": "科研与医疗团队如何评估 Claude 的使用边界？",
+      "summary": "科研团队可用生成代码复核图表，并检查论断能否追溯到证据。生命科学团队应禁止向公开模型输入患者数据或保密知识产权，让人工复核重大决定。医疗机构可参考 Insight Health，把工程告警调查和工单处理限定在不含受保护健康信息的频道。",
+      "category": "topic",
+      "tags": [
+        "evaluation"
+      ],
+      "lifecycle": "draft",
+      "tier": "core",
+      "sources_count": 11,
+      "html": "index.html#claude-resources-science",
+      "json": "topics/claude-resources-science.json",
+      "added": 12,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "claude-resources-changes",
+      "title": "Claude 的使用方式和服务范围有哪些变化？",
+      "summary": "管理员可根据活动简介规划网页、桌面和移动端向统一聊天与 Cowork 体验的迁移，并在独立体验停用前安排切换。采购时按计划和地区核对资格，Claude Startups 的一年免费 Claude Team 面向首次使用 Team 的公司，最多五个 Premium 席位，经销商计划首批在日本和韩国推出。",
+      "category": "topic",
+      "tags": [
+        "systems"
+      ],
+      "lifecycle": "draft",
+      "tier": "core",
+      "sources_count": 7,
+      "html": "index.html#claude-resources-changes",
+      "json": "topics/claude-resources-changes.json",
+      "added": 8,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "claude-resources-agent",
+      "title": "如何让 Claude 处理连续任务并交还控制权？",
+      "summary": "用 Claude Code 循环处理连续任务时，先写明完成条件并设定轮数上限。若需重开云端会话，先提交要保留的改动，因为重开会恢复对话并启动新的虚拟机。遇到等待决策的会话，可在 Agent view 直接答复，让它继续运行。使用 Claude Duet 的浏览器时，也可以随时接管并在人工步骤完成后交还控制权。",
+      "category": "topic",
+      "tags": [
+        "agent-harness"
+      ],
+      "lifecycle": "draft",
+      "tier": "core",
+      "sources_count": 42,
+      "html": "index.html#claude-resources-agent",
+      "json": "topics/claude-resources-agent.json",
+      "added": 43,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "claude-resources-research",
+      "title": "研究者如何观察 Claude 的能力与局限？",
+      "summary": "用可核验的任务、明确的成立条件和对照组观察 Claude 的能力。形式化验证的结论应限定在所证明的属性和条件内，电子设计原型仍需电气验证、热测试等。比较多智能体协作方式时应保留无通信基线，所引实验中两个型号使用共享公告板时的错误率均高于该基线。",
+      "category": "topic",
+      "tags": [
+        "reasoning"
+      ],
+      "lifecycle": "draft",
+      "tier": "core",
+      "sources_count": 6,
+      "html": "index.html#claude-resources-research",
+      "json": "topics/claude-resources-research.json",
+      "added": 7,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "claude-resources-context",
+      "title": "上下文、记忆和技能怎样配合？",
+      "summary": "在 Team 和 Enterprise 的项目测试版中，可用项目指令为新线程提供共同背景，用项目记忆让云端线程沿用已有决定。任务专用流程可写成技能，在 Claude Code 里先加载名称和描述，调用或自动匹配时再加载正文。维护长期记忆时，可在 Claude 的记忆设置中逐项检查、编辑或删除记录。",
+      "category": "topic",
+      "tags": [
+        "agent-memory"
+      ],
+      "lifecycle": "draft",
+      "tier": "core",
+      "sources_count": 23,
+      "html": "index.html#claude-resources-context",
+      "json": "topics/claude-resources-context.json",
+      "added": 24,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "claude-resources-platform",
+      "title": "如何在 Claude Platform 上运行与观测模型调用？",
+      "summary": "部署时先确认推理和工具分别在哪里运行。AWS AI Factories 可将推理留在客户数据中心，而单独配置 Claude Managed Agents 的工具执行环境时，智能体循环仍由 Anthropic 运行。通过 Claude Console 将智能体的模型与工具调用追踪送往观测系统，并提前启用合规 API，因为它从启用起才记录活动。",
+      "category": "topic",
+      "tags": [
+        "systems"
+      ],
+      "lifecycle": "draft",
+      "tier": "core",
+      "sources_count": 30,
+      "html": "index.html#claude-resources-platform",
+      "json": "topics/claude-resources-platform.json",
+      "added": 31,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "claude-resources-business",
+      "title": "Claude 在销售、市场与客户支持里做什么？",
+      "summary": "可把销售会前准备、营销素材制作和客户接待拆成有明确输入与输出的任务，例如汇总支出和商机状态、用表格文案生成广告变体、按访谈手册为通话生成评分卡。接待涉及较大或较复杂交易时，可参照 Anthropic 的做法，把买家和完整对话详情一并交给销售代表。",
+      "category": "topic",
+      "tags": [
+        "tooling"
+      ],
+      "lifecycle": "draft",
+      "tier": "core",
+      "sources_count": 15,
+      "html": "index.html#claude-resources-business",
+      "json": "topics/claude-resources-business.json",
+      "added": 16,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "claude-resources-sector",
+      "title": "专业团队如何把行业规则带进 Claude 工作流？",
+      "summary": "可把合同审阅和修订标注交给 Claude 辅助。用于法律研究时，应要求结果附可核查的原始出处，例如在司法辖区对照表中链接相关法律，并由法律专业人员核验引文后作出判断。",
+      "category": "topic",
+      "tags": [
+        "tooling"
+      ],
+      "lifecycle": "draft",
+      "tier": "core",
+      "sources_count": 21,
+      "html": "index.html#claude-resources-sector",
+      "json": "topics/claude-resources-sector.json",
+      "added": 22,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "claude-resources-customers",
+      "title": "企业用户把 Claude 接入了哪些具体流程？",
+      "summary": "企业可把 Claude 接入工单执行、外发通信审核和客户数据分析。monday 将结果与进展写回工单再交接，Curative 以 Haiku 在发送前逐条检查通信，Power Digital 在 Snowflake 的现有数据治理框架内运行模型。",
+      "category": "topic",
+      "tags": [
+        "tooling"
+      ],
+      "lifecycle": "draft",
+      "tier": "core",
+      "sources_count": 8,
+      "html": "index.html#claude-resources-customers",
+      "json": "topics/claude-resources-customers.json",
+      "added": 9,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "claude-resources-data",
+      "title": "Claude 如何辅助取数、分析与解释结果？",
+      "summary": "做自助漏斗分析时，可在技能中统一各阶段的定义，让相同问题沿用同一口径。数据模型变更时，可用持续集成检查下游仪表板和已记录指标是否受影响，并在同一个拉取请求中修复。通过 Claude Dashboards 展示结果时，读者可点击数值查阅对应查询，也可请 Claude 解释。",
+      "category": "topic",
+      "tags": [
+        "retrieval"
+      ],
+      "lifecycle": "draft",
+      "tier": "core",
+      "sources_count": 9,
+      "html": "index.html#claude-resources-data",
+      "json": "topics/claude-resources-data.json",
+      "added": 10,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "claude-resources-enterprise",
+      "title": "企业推广 Claude 时怎样安排试点与培训？",
+      "summary": "先由先行团队试点，明确谁使用、做什么、交付什么以及怎样验收，试点前估算总拥有成本。提供入门材料、培训和专家支持，并通过调查收集反馈。达到质量门槛的 Cowork 工作方式可通过管理员管理的插件市场推广。",
+      "category": "topic",
+      "tags": [
+        "architecture"
+      ],
+      "lifecycle": "draft",
+      "tier": "core",
+      "sources_count": 19,
+      "html": "index.html#claude-resources-enterprise",
+      "json": "topics/claude-resources-enterprise.json",
+      "added": 20,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "claude-resources-education",
+      "title": "教育与公益组织怎样使用 Claude？",
+      "summary": "美国中小学及学区可用集中管理的 Claude for Teachers 为教师和其他教职员工配置单点登录和基于角色的访问。非营利组织可先写明 Claude 的数据处理方式并制定一页使用政策，再邀请员工使用。部署非营利组织插件时，可引导员工标明常用资料的存放位置，开启记忆后即可为每位用户保存这份位置清单。",
+      "category": "topic",
+      "tags": [
+        "tooling"
+      ],
+      "lifecycle": "draft",
+      "tier": "core",
+      "sources_count": 14,
+      "html": "index.html#claude-resources-education",
+      "json": "topics/claude-resources-education.json",
+      "added": 15,
+      "corrected": 0,
+      "revised": 0
+    },
+    {
+      "slug": "claude-resources-cowork",
+      "title": "Cowork 如何处理文件、日程与重复任务？",
+      "summary": "可在 Claude 桌面应用中让 Cowork 读写本地文件并使用已连接的应用，交付后可沿引用核对文件和消息。对于每周简报一类重复工作，可先明确要查看的邮箱或频道与所需输出，再设为定时任务。定时任务可以在用户没有设备在线时运行。",
+      "category": "topic",
+      "tags": [
+        "tooling"
+      ],
+      "lifecycle": "draft",
+      "tier": "core",
+      "sources_count": 21,
+      "html": "index.html#claude-resources-cowork",
+      "json": "topics/claude-resources-cowork.json",
+      "added": 22,
       "corrected": 0,
       "revised": 0
     }

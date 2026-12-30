@@ -1,5 +1,5 @@
 {
-  "version": "3.0.39",
+  "version": "3.0.40",
   "page": {
     "slug": "isolate-gain",
     "title": "怎样判断增益来自输入或记忆？",
@@ -363,6 +363,11 @@
         "to": "unirec-query-ablation",
         "type": "related_to",
         "reason": "查询回退消融比较的是特征交互方式。若要判断新输入本身的价值，还需固定模块再做输入对照。"
+      },
+      {
+        "to": "claude-resources-models",
+        "type": "related_to",
+        "reason": "模型发布、路由、推理与选型"
       }
     ],
     "related": [
@@ -372,7 +377,8 @@
       "metric-source-routing",
       "auditagent-process-credit",
       "vela-behavior-supervision",
-      "unirec-query-ablation"
+      "unirec-query-ablation",
+      "claude-resources-models"
     ]
   },
   "sources": [

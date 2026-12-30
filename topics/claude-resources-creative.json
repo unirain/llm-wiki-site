@@ -1,0 +1,356 @@
+{
+  "version": "3.0.40",
+  "page": {
+    "slug": "claude-resources-creative",
+    "title": "怎样用 Claude 制作原型、设计与交互内容？",
+    "summary": "做品牌界面原型时，可先把品牌字体、配色、素材和原则写入提示词，并让 Claude Design 使用团队组件生成和检查产出。做三维原型时，可从 Claude 3D Builds 的初版开始，通过聊天、设计批注或直接调整尺寸与规格来迭代。",
+    "scope": "Claude Resources · 创意、界面、设计与原型制作",
+    "category": "topic",
+    "tags": [
+      "tooling"
+    ],
+    "lifecycle": "draft",
+    "tier": "core",
+    "open_questions": [],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "claude-resources-creative-1",
+        "kind": "synthesis",
+        "text": "做品牌界面原型时，可先把品牌字体、配色、素材和原则写入提示词，并让 Claude Design 使用团队组件生成和检查产出。做三维原型时，可从 Claude 3D Builds 的初版开始，通过聊天、设计批注或直接调整尺寸与规格来迭代。",
+        "evidence": [
+          {
+            "source": "s52cff05d9dc2",
+            "locator": "文章正文 · 正文第 5 行"
+          },
+          {
+            "source": "se7991bf0b3d1",
+            "locator": "文章正文 · 正文第 5 行"
+          },
+          {
+            "source": "scdbe1e428de9",
+            "locator": "文章正文 · 正文第 7 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-creative-2",
+        "kind": "fact",
+        "text": "Claude 3D Builds 生成初版模型后，用户可以在聊天中提出修改、直接在设计上添加批注，或调整尺寸和规格。",
+        "evidence": [
+          {
+            "source": "scdbe1e428de9",
+            "locator": "文章正文 · 正文第 7 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-creative-3",
+        "kind": "fact",
+        "text": "Claude 作品安装成 Mac 或 Windows 应用后，会有自己的图标并在独立窗口中打开。",
+        "evidence": [
+          {
+            "source": "sb3db646d86cc",
+            "locator": "文章正文 · 正文第 2 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-creative-4",
+        "kind": "fact",
+        "text": "为探索产品设计方案，Claude Design 的设计师把 Anthropic 品牌使用的字体、配色、素材和设计原则整理进提示词。",
+        "evidence": [
+          {
+            "source": "s52cff05d9dc2",
+            "locator": "文章正文 · 正文第 5 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-creative-5",
+        "kind": "fact",
+        "text": "Claude Design 使用团队设计系统中的组件创建设计，并在展示前按设计系统检查和修正产出。",
+        "evidence": [
+          {
+            "source": "se7991bf0b3d1",
+            "locator": "文章正文 · 正文第 5 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-creative-6",
+        "kind": "fact",
+        "text": "为重建一座历史建筑，Tekton 让 Claude 汇集建筑示意图、施工文档、照片和图解，再通过 339 个逐步推进的施工状态组装三维模型。",
+        "evidence": [
+          {
+            "source": "s11d72999a576",
+            "locator": "文章正文 · 正文第 7 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-creative-7",
+        "kind": "fact",
+        "text": "Virtual Puppet Theater 是一款浏览器应用，可将摄像头画面和语音转化为互动木偶表演。",
+        "evidence": [
+          {
+            "source": "s2759900a2af0",
+            "locator": "文章正文 · 正文第 38 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-creative-8",
+        "kind": "fact",
+        "text": "黑客松项目 Conductr 是一款浏览器端 MIDI 乐器，会分析用户在控制器上演奏的和弦，并实时生成鼓、贝斯、旋律与和声四条音轨。",
+        "evidence": [
+          {
+            "source": "seaf0c4234436",
+            "locator": "文章正文 · 正文第 33 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-creative-9",
+        "kind": "fact",
+        "text": "据 Claude 研讨会简介，Claude Design 入门活动围绕两个议题展开，即何时使用该工具，以及如何让生成内容遵循公司的品牌规范。",
+        "evidence": [
+          {
+            "source": "sa73435e62e7e",
+            "locator": "研讨会简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-creative-10",
+        "kind": "fact",
+        "text": "视频简介介绍 Claude 如何沿着 1968 年《地出》照片中的月球地平线描出 2781 个点，以重建拍摄瞬间。",
+        "evidence": [
+          {
+            "source": "sbf69d5cab305",
+            "locator": "视频简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-creative-11",
+        "kind": "fact",
+        "text": "视频简介介绍了用 Claude 根据文字描述或照片设计拼搭积木模型，并生成逐步拼搭说明的场景。",
+        "evidence": [
+          {
+            "source": "sdbd7184dd383",
+            "locator": "视频简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-creative-12",
+        "kind": "fact",
+        "text": "视频简介描述了 Claude 如何把手绘草图转成数字模型，并在虚拟环境中模拟模型的运动。",
+        "evidence": [
+          {
+            "source": "sce2b34108fcc",
+            "locator": "视频简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-creative-13",
+        "kind": "fact",
+        "text": "视频简介介绍了 Claude 从头搭建可运行的水彩模拟器的案例。",
+        "evidence": [
+          {
+            "source": "sb01eff0ceca7",
+            "locator": "视频简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-creative-14",
+        "kind": "fact",
+        "text": "视频简介称，Claude 制作了一款 Mac 应用，提示使用者何时抬头以及往哪个方向看。",
+        "evidence": [
+          {
+            "source": "s36f3a4736d93",
+            "locator": "视频简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-creative-15",
+        "kind": "fact",
+        "text": "视频简介称，Claude 从零构建了一个交互式人脑模型。",
+        "evidence": [
+          {
+            "source": "s6b1f1ba5ea57",
+            "locator": "视频简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-creative-16",
+        "kind": "fact",
+        "text": "视频简介介绍了 Danny Cortes 如何用 Claude 将照片转换为 1:12 比例的蓝图，用于制作纽约街景细节的微缩模型。",
+        "evidence": [
+          {
+            "source": "s7a29c3e300e8",
+            "locator": "视频简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-creative-17",
+        "kind": "fact",
+        "text": "视频简介提到 Shane Auckland 在星空摄影中寻找银河。",
+        "evidence": [
+          {
+            "source": "s307c0a05c371",
+            "locator": "视频简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-creative-18",
+        "kind": "fact",
+        "text": "视频简介介绍了艺术家和设计师团体 Squidsoup，其创作结合声音、光线和空间，形成沉浸式体验。",
+        "evidence": [
+          {
+            "source": "s9ba1c8b603a2",
+            "locator": "视频简介 · 正文第 1 行"
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "to": "qwen-svg-multimodal-demo",
+        "type": "related_to",
+        "reason": "创意、界面、设计与原型制作"
+      }
+    ],
+    "related": [
+      "qwen-svg-multimodal-demo"
+    ]
+  },
+  "sources": [
+    {
+      "id": "s11d72999a576",
+      "url": "https://claude.com/resources/articles/meet-the-winners-of-our-claude-opus-4-8-build-day-hackathon",
+      "title": "Meet the winners of our Claude Opus 4.8 Build Day hackathon",
+      "publisher": "Claude",
+      "published": "2026-06-17"
+    },
+    {
+      "id": "s2759900a2af0",
+      "url": "https://claude.com/resources/articles/meet-the-winners-of-built-with-opus-4-7-claude-code-hackathon",
+      "title": "Meet the winners of the Built with Opus 4.7 Claude Code hackathon",
+      "publisher": "Claude",
+      "published": "2026-06-15"
+    },
+    {
+      "id": "s307c0a05c371",
+      "url": "https://youtu.be/8--srKGAaMQ",
+      "title": "Photographing the stars with Claude",
+      "publisher": "Claude",
+      "published": "2026-07-06"
+    },
+    {
+      "id": "s36f3a4736d93",
+      "url": "https://youtu.be/NkJPtSLLDLs",
+      "title": "Claude turns flight data into \"look behind you\"",
+      "publisher": "Claude",
+      "published": "2026-09-01"
+    },
+    {
+      "id": "s52cff05d9dc2",
+      "url": "https://claude.com/resources/articles/how-the-product-designer-who-built-claude-design-uses-it-to-explore-ideas-before-building-them",
+      "title": "How the product designer who built Claude Design uses it to explore ideas before building them",
+      "publisher": "Claude",
+      "published": "2026-07-24"
+    },
+    {
+      "id": "s6b1f1ba5ea57",
+      "url": "https://youtu.be/PK_twqwWqp4",
+      "title": "Claude codes a sentence traveling through a brain",
+      "publisher": "Claude",
+      "published": "2026-09-01"
+    },
+    {
+      "id": "s7a29c3e300e8",
+      "url": "https://youtu.be/r7b_EsFgeyM",
+      "title": "Making New York City miniature with Claude",
+      "publisher": "Claude",
+      "published": "2026-07-08"
+    },
+    {
+      "id": "s9ba1c8b603a2",
+      "url": "https://youtu.be/YovuEy7ufhE",
+      "title": "How Squidsoup makes art installations with Claude",
+      "publisher": "Claude",
+      "published": "2026-07-03"
+    },
+    {
+      "id": "sa73435e62e7e",
+      "url": "https://claude.com/resources/webinars/getting-started-with-claude-design",
+      "title": "Getting Started with Claude Design",
+      "publisher": "Claude",
+      "published": "2026-09-03"
+    },
+    {
+      "id": "sb01eff0ceca7",
+      "url": "https://youtu.be/3TJ9vWl0Ewo",
+      "title": "Claude codes a watercolor engine",
+      "publisher": "Claude",
+      "published": "2026-09-01"
+    },
+    {
+      "id": "sb3db646d86cc",
+      "url": "https://claude.com/resources/articles/install-as-app",
+      "title": "Turn artifacts into Mac and Windows apps",
+      "publisher": "Claude",
+      "published": "2026-11-24"
+    },
+    {
+      "id": "sbf69d5cab305",
+      "url": "https://youtu.be/Ov-B6K1EsaI",
+      "title": "Claude Opus 5.5 rebuilds Earthrise in 3D, down to the second",
+      "publisher": "Claude",
+      "published": "2026-09-22"
+    },
+    {
+      "id": "scdbe1e428de9",
+      "url": "https://claude.com/resources/articles/claude-3d-builds",
+      "title": "Turn ideas into physical objects with Claude 3D Builds",
+      "publisher": "Claude",
+      "published": "2026-12-21"
+    },
+    {
+      "id": "sce2b34108fcc",
+      "url": "https://youtu.be/uMsZ21ubIMM",
+      "title": "Claude Opus 5.5 turns graphite into gravity",
+      "publisher": "Claude",
+      "published": "2026-09-22"
+    },
+    {
+      "id": "sdbd7184dd383",
+      "url": "https://youtu.be/lCR9epzSNGc",
+      "title": "Claude Opus 5.5 builds daydreams that hold together",
+      "publisher": "Claude",
+      "published": "2026-09-22"
+    },
+    {
+      "id": "se7991bf0b3d1",
+      "url": "https://claude.com/resources/articles/claude-design-stays-on-brand-for-daily-work",
+      "title": "Claude Design now stays on brand for daily work",
+      "publisher": "Claude",
+      "published": "2026-06-17"
+    },
+    {
+      "id": "seaf0c4234436",
+      "url": "https://claude.com/resources/articles/meet-the-winners-of-our-built-with-opus-4-6-claude-code-hackathon",
+      "title": "Meet the winners of our Built with Opus 4.6 Claude Code hackathon",
+      "publisher": "Claude",
+      "published": "2026-04-20"
+    }
+  ]
+}

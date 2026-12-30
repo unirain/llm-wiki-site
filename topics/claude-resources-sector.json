@@ -1,0 +1,428 @@
+{
+  "version": "3.0.40",
+  "page": {
+    "slug": "claude-resources-sector",
+    "title": "专业团队如何把行业规则带进 Claude 工作流？",
+    "summary": "可把合同审阅和修订标注交给 Claude 辅助。用于法律研究时，应要求结果附可核查的原始出处，例如在司法辖区对照表中链接相关法律，并由法律专业人员核验引文后作出判断。",
+    "scope": "Claude Resources · 法律、政务、制造、零售与其他专业领域的公开案例",
+    "category": "topic",
+    "tags": [
+      "tooling"
+    ],
+    "lifecycle": "draft",
+    "tier": "core",
+    "open_questions": [],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "claude-resources-sector-1",
+        "kind": "synthesis",
+        "text": "可把合同审阅和修订标注交给 Claude 辅助。用于法律研究时，应要求结果附可核查的原始出处，例如在司法辖区对照表中链接相关法律，并由法律专业人员核验引文后作出判断。",
+        "evidence": [
+          {
+            "source": "s55fc6109d8c9",
+            "locator": "文章正文 · 正文第 2 行"
+          },
+          {
+            "source": "sa7fd5d27ba6d",
+            "locator": "文章正文 · 正文第 10 行"
+          },
+          {
+            "source": "s047d81f60ca5",
+            "locator": "文章正文 · 正文第 7 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-sector-2",
+        "kind": "fact",
+        "text": "J.Crew 的 Style Advisor 以品牌造型师为目录拍摄搭配的造型为推荐起点，并用照片向顾客展示整套穿搭。",
+        "evidence": [
+          {
+            "source": "sde39c5946a7a",
+            "locator": "文章正文 · 正文第 6 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-sector-3",
+        "kind": "fact",
+        "text": "制造企业的报价人员可用 Claude for Manufacturing 从 Oracle NetSuite 调取实际订单、库存、生产工序和作业成本，作为起草报价的依据。",
+        "evidence": [
+          {
+            "source": "sbc121fc85136",
+            "locator": "文章正文 · 正文第 17 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-sector-4",
+        "kind": "fact",
+        "text": "Claude 法律工具库中的司法辖区对照表可在一张表里比较不同州或国家对同一法律议题的规定，例如数据泄露通知规则，并附上相关法律的链接。",
+        "evidence": [
+          {
+            "source": "s047d81f60ca5",
+            "locator": "文章正文 · 正文第 7 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-sector-5",
+        "kind": "fact",
+        "text": "在 Claude for Government 中，部门级管理员可向下属机构分配预付用量，各下属机构分别管理自己的用户。",
+        "evidence": [
+          {
+            "source": "s4c16811bc5e8",
+            "locator": "文章正文 · 正文第 10 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-sector-6",
+        "kind": "fact",
+        "text": "Anthropic 的购物智能体参考实现设有约束，旨在让商品和价格以实际商品目录为准，并避免诱导顾客追加消费。",
+        "evidence": [
+          {
+            "source": "s77c5bc159b3c",
+            "locator": "文章正文 · 正文第 16 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-sector-7",
+        "kind": "fact",
+        "text": "汤森路透在法律研究流程中使用智能体辅助验证引文并清楚呈现出处，供法律专业人员审阅和判断。",
+        "evidence": [
+          {
+            "source": "sa7fd5d27ba6d",
+            "locator": "文章正文 · 正文第 10 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-sector-8",
+        "kind": "fact",
+        "text": "在 Claude for Government 中，管理员可通过 SCIM 群组映射，为特定席位等级设置速率限制、金额上限和允许使用的模型。",
+        "evidence": [
+          {
+            "source": "sc90edba22304",
+            "locator": "文章正文 · 正文第 8 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-sector-9",
+        "kind": "fact",
+        "text": "Anthropic 的文章列举了法律团队使用 Claude 的场景，包括审阅合同和标注修订、并购尽职调查以及监管动态监测。",
+        "evidence": [
+          {
+            "source": "s55fc6109d8c9",
+            "locator": "文章正文 · 正文第 2 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-sector-10",
+        "kind": "fact",
+        "text": "Anthropic 在面向法律行业的发布中推出了 20 多个连接现有法律软件的 MCP 连接器，以及 12 个面向具体法律工作和执业领域的插件。",
+        "evidence": [
+          {
+            "source": "s4e7b17c8f49f",
+            "locator": "文章正文 · 正文第 4 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-sector-11",
+        "kind": "fact",
+        "text": "在 Shopify 的案例中，Claude 将商家的自然语言提问转换为 ShopifyQL 查询。",
+        "evidence": [
+          {
+            "source": "scb9572288191",
+            "locator": "文章正文 · 正文第 8 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-sector-12",
+        "kind": "fact",
+        "text": "Anthropic 的市场人员将材料草稿粘贴到 Claude 项目中，由 Claude 依据一项汇集法务团队过往指引和审查框架的技能分析草稿。",
+        "evidence": [
+          {
+            "source": "saa20936fd48b",
+            "locator": "指南 PDF · 第 10 个非空页"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-sector-13",
+        "kind": "fact",
+        "text": "零售转型指南介绍，欧莱雅的系统支持用自然语言查询 Beauty Tech 数据平台，同时管理用户身份和访问权限。",
+        "evidence": [
+          {
+            "source": "s24e14ff3efa2",
+            "locator": "指南 PDF · 第 16 个非空页"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-sector-14",
+        "kind": "fact",
+        "text": "这场面向法律团队的研讨会介绍 Claude 在合同审阅、法律研究和文稿起草中的用途。",
+        "evidence": [
+          {
+            "source": "sb86a0487b2a2",
+            "locator": "研讨会简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-sector-15",
+        "kind": "fact",
+        "text": "这场研讨会将由一位政府技术负责人分享使用 Claude 改造遗留系统的经验，并讨论其他政府团队如何安全开展类似工作。",
+        "evidence": [
+          {
+            "source": "se9fd54a4535e",
+            "locator": "研讨会简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-sector-16",
+        "kind": "fact",
+        "text": "网络研讨会简介列出的商务智能体参考实现涵盖零售、旅游、电信和娱乐四个行业。",
+        "evidence": [
+          {
+            "source": "sd67904bb98de",
+            "locator": "研讨会简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-sector-17",
+        "kind": "fact",
+        "text": "据 Claude 研讨会简介，面向州和地方政府的 Claude Code 网络研讨会简介预告了一场分两部分的演示，围绕一款实际的福利服务应用展示政策变更和现代化评估。",
+        "evidence": [
+          {
+            "source": "sf4e1de1e83ca",
+            "locator": "研讨会简介 · 正文第 5 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-sector-18",
+        "kind": "fact",
+        "text": "这场研讨会的简介列举了企业法务团队和律所使用 Claude Cowork 的文档工作，包括合同审阅、标注修订、信息提取与起草。",
+        "evidence": [
+          {
+            "source": "sc9950ce9a674",
+            "locator": "研讨会简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-sector-19",
+        "kind": "fact",
+        "text": "研讨会简介称，活动将介绍企业法务团队和律师事务所如何用 Claude Cowork 审阅合同、起草文件及处理日常文档工作。",
+        "evidence": [
+          {
+            "source": "sfcddf037376e",
+            "locator": "研讨会简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-sector-20",
+        "kind": "fact",
+        "text": "这场半导体行业问答的简介将 AI 如何融入硬件和软件工程团队的开发流程与制造研发列为讨论议题。",
+        "evidence": [
+          {
+            "source": "s10676bf9bbe2",
+            "locator": "研讨会简介 · 正文第 2 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-sector-21",
+        "kind": "fact",
+        "text": "这场研讨会介绍 Zingage 如何将 Claude 用于居家照护机构的运营自动化，涉及排班、接收服务申请、账单处理、合规和危机管理。",
+        "evidence": [
+          {
+            "source": "s0e0873ed23a1",
+            "locator": "研讨会简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-sector-22",
+        "kind": "fact",
+        "text": "节目简介介绍了种植者在整个种植季使用 Claude 的经历。",
+        "evidence": [
+          {
+            "source": "s6df3ac026fa1",
+            "locator": "视频简介 · 正文第 1 行"
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "to": "fde-delivery-reuse",
+        "type": "related_to",
+        "reason": "法律、政务、制造、零售与其他专业领域的公开案例"
+      }
+    ],
+    "related": [
+      "fde-delivery-reuse"
+    ]
+  },
+  "sources": [
+    {
+      "id": "s047d81f60ca5",
+      "url": "https://claude.com/resources/articles/introducing-artifacts-for-legal-work",
+      "title": "Introducing artifacts for legal work",
+      "publisher": "Claude",
+      "published": "2026-10-28"
+    },
+    {
+      "id": "s0e0873ed23a1",
+      "url": "https://claude.com/resources/webinars/building-ai-infrastructure-for-healthcare-a-customer-success-story-zingages-0-to-1-story",
+      "title": "From 0 to 1: How Zingage Built AI-Powered Home Care on Claude",
+      "publisher": "Claude",
+      "published": "2026-02-26"
+    },
+    {
+      "id": "s10676bf9bbe2",
+      "url": "https://claude.com/resources/webinars/claude-code-for-semiconductor-teams",
+      "title": "Claude Code for Semiconductor Teams: Live AMA with Anthropic’s Applied AI Team",
+      "publisher": "Claude",
+      "published": "2026-03-31"
+    },
+    {
+      "id": "s24e14ff3efa2",
+      "url": "https://claude.com/resources/guides/the-enterprise-ai-transformation-guide-for-retail",
+      "title": "The Enterprise AI Transformation Guide for Retail",
+      "publisher": "Claude",
+      "published": "2026-01-28"
+    },
+    {
+      "id": "s4c16811bc5e8",
+      "url": "https://claude.com/resources/articles/claude-for-government-is-now-generally-available",
+      "title": "Claude for Government is now generally available",
+      "publisher": "Claude",
+      "published": "2026-09-30"
+    },
+    {
+      "id": "s4e7b17c8f49f",
+      "url": "https://claude.com/resources/articles/claude-for-the-legal-industry",
+      "title": "Claude for the legal industry",
+      "publisher": "Claude",
+      "published": "2026-05-12"
+    },
+    {
+      "id": "s55fc6109d8c9",
+      "url": "https://claude.com/resources/articles/deploying-claude-across-the-legal-industry",
+      "title": "Deploying Claude across the legal industry",
+      "publisher": "Claude",
+      "published": "2026-05-15"
+    },
+    {
+      "id": "s6df3ac026fa1",
+      "url": "https://youtu.be/RRj07Hc3ikU",
+      "title": "A season on the farm with AI",
+      "publisher": "Claude",
+      "published": "2026-11-17"
+    },
+    {
+      "id": "s77c5bc159b3c",
+      "url": "https://claude.com/resources/articles/claude-for-commerce-agents",
+      "title": "Building commerce agents with Claude",
+      "publisher": "Claude",
+      "published": "2026-09-02"
+    },
+    {
+      "id": "sa7fd5d27ba6d",
+      "url": "https://claude.com/resources/articles/working-at-the-frontier-how-thomson-reuters-builds-ai-for-high--stakes-professional-work",
+      "title": "Working at the frontier: How Thomson Reuters builds AI for high-stakes professional work",
+      "publisher": "Claude",
+      "published": "2026-07-08"
+    },
+    {
+      "id": "saa20936fd48b",
+      "url": "https://claude.com/resources/guides/claude-for-the-legal-industry",
+      "title": "Claude for the legal industry",
+      "publisher": "Claude",
+      "published": "2026-05-12"
+    },
+    {
+      "id": "sb86a0487b2a2",
+      "url": "https://claude.com/resources/webinars/how-legal-teams-can-get-started-with-claude",
+      "title": "How legal teams can get started with Claude",
+      "publisher": "Claude",
+      "published": "2026-12-15"
+    },
+    {
+      "id": "sbc121fc85136",
+      "url": "https://claude.com/resources/articles/claude-for-manufacturing",
+      "title": "Introducing Claude for Manufacturing",
+      "publisher": "Claude",
+      "published": "2026-11-12"
+    },
+    {
+      "id": "sc90edba22304",
+      "url": "https://claude.com/resources/articles/bringing-claude-code-and-claude-cowork-to-government",
+      "title": "Bringing Claude Code and Claude Cowork to government",
+      "publisher": "Claude",
+      "published": "2026-07-07"
+    },
+    {
+      "id": "sc9950ce9a674",
+      "url": "https://claude.com/resources/webinars/how-legal-teams-put-claude-to-work",
+      "title": "How legal teams put Claude to work",
+      "publisher": "Claude",
+      "published": "2026-05-15"
+    },
+    {
+      "id": "scb9572288191",
+      "url": "https://claude.com/resources/articles/how-leading-retailers-are-turning-ai-pilots-into-enterprise-wide-transformation",
+      "title": "How leading retailers are turning AI pilots into enterprise-wide transformation",
+      "publisher": "Claude",
+      "published": "2026-01-28"
+    },
+    {
+      "id": "sd67904bb98de",
+      "url": "https://claude.com/resources/webinars/building-claude-commerce-agents",
+      "title": "Building Claude Commerce Agents",
+      "publisher": "Claude",
+      "published": "2026-09-10"
+    },
+    {
+      "id": "sde39c5946a7a",
+      "url": "https://claude.com/resources/articles/j-crew-style-advisor-with-claude",
+      "title": "J.Crew brings its signature approach to styling to life with Claude",
+      "publisher": "Claude",
+      "published": "2026-11-12"
+    },
+    {
+      "id": "se9fd54a4535e",
+      "url": "https://claude.com/resources/webinars/best-practices-for-government-it-modernization-with-claude",
+      "title": "Best Practices for Government: IT Modernization with Claude",
+      "publisher": "Claude",
+      "published": "2026-12-08"
+    },
+    {
+      "id": "sf4e1de1e83ca",
+      "url": "https://claude.com/resources/webinars/claude-code-and-public-service-modernizing-how-state-and-local-governments-build-software",
+      "title": "Claude Code for State and Local Governments",
+      "publisher": "Claude",
+      "published": "2026-05-22"
+    },
+    {
+      "id": "sfcddf037376e",
+      "url": "https://claude.com/resources/webinars/claude-for-legal-teams",
+      "title": "Claude for Legal teams",
+      "publisher": "Claude",
+      "published": "2026-04-21"
+    }
+  ]
+}

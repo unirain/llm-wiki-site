@@ -1,0 +1,194 @@
+{
+  "version": "3.0.40",
+  "page": {
+    "slug": "claude-resources-customers",
+    "title": "企业用户把 Claude 接入了哪些具体流程？",
+    "summary": "企业可把 Claude 接入工单执行、外发通信审核和客户数据分析。monday 将结果与进展写回工单再交接，Curative 以 Haiku 在发送前逐条检查通信，Power Digital 在 Snowflake 的现有数据治理框架内运行模型。",
+    "scope": "Claude Resources · 客户实践、团队工作方式与落地范围",
+    "category": "topic",
+    "tags": [
+      "tooling"
+    ],
+    "lifecycle": "draft",
+    "tier": "core",
+    "open_questions": [],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "claude-resources-customers-1",
+        "kind": "synthesis",
+        "text": "企业可把 Claude 接入工单执行、外发通信审核和客户数据分析。monday 将结果与进展写回工单再交接，Curative 以 Haiku 在发送前逐条检查通信，Power Digital 在 Snowflake 的现有数据治理框架内运行模型。",
+        "evidence": [
+          {
+            "source": "sd639e5b49488",
+            "locator": "文章正文 · 正文第 24 行"
+          },
+          {
+            "source": "s6f42239c080a",
+            "locator": "文章正文 · 正文第 23 行"
+          },
+          {
+            "source": "s59dae8a2ec32",
+            "locator": "文章正文 · 正文第 3 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-customers-2",
+        "kind": "fact",
+        "text": "在 Curative 使用 Claude 建设医疗服务提供方网络的案例中，由 Haiku 驱动的审核智能体会在每条通信发出前进行检查。",
+        "evidence": [
+          {
+            "source": "s6f42239c080a",
+            "locator": "文章正文 · 正文第 23 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-customers-3",
+        "kind": "fact",
+        "text": "Power Digital 用 Snowflake 为每位客户快速建立安全的数据环境，并通过 Snowflake Cortex AI 在现有治理框架内直接对这些数据运行 Claude 等模型。",
+        "evidence": [
+          {
+            "source": "s59dae8a2ec32",
+            "locator": "文章正文 · 正文第 3 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-customers-4",
+        "kind": "fact",
+        "text": "monday 的集成让 Claude Managed Agents 在客户自己的环境中执行任务，并在交给下一个智能体或人工审核前将结果和进展写回工单。",
+        "evidence": [
+          {
+            "source": "sd639e5b49488",
+            "locator": "文章正文 · 正文第 24 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-customers-5",
+        "kind": "fact",
+        "text": "研讨会简介预告了 Solve Intelligence 和 Blitzy 的客户案例，议题涵盖 Claude 在知识产权和软件开发全生命周期中的产品应用。",
+        "evidence": [
+          {
+            "source": "sdb26256a00f2",
+            "locator": "研讨会简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-customers-6",
+        "kind": "fact",
+        "text": "活动简介称，Shortcut 的联合创始人和 Hex 的产品负责人将介绍各自公司如何用 Claude Opus 4.6 实现产品中的 AI 功能。",
+        "evidence": [
+          {
+            "source": "s6739f8fbc294",
+            "locator": "研讨会简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-customers-7",
+        "kind": "fact",
+        "text": "视频简介称，节目将请参加 Frontier Day 的创始人分享使用 Claude 搭建初创企业的经历。",
+        "evidence": [
+          {
+            "source": "s65ad08344d4a",
+            "locator": "视频简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-customers-8",
+        "kind": "fact",
+        "text": "视频简介展示了 Onyx Baird 用 Claude 把多年积累的客户问题整理成一页指南的做法。",
+        "evidence": [
+          {
+            "source": "s2ff1bea786de",
+            "locator": "视频发布页简介 · 原始说明文字"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-customers-9",
+        "kind": "fact",
+        "text": "视频简介称，DoorDash 在全公司使用 Claude Code，并已向全部 4,000 名员工开放 Cowork。",
+        "evidence": [
+          {
+            "source": "sf928e1880eb0",
+            "locator": "视频简介 · 正文第 1 行"
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "to": "fde-delivery-reuse",
+        "type": "related_to",
+        "reason": "客户实践、团队工作方式与落地范围"
+      }
+    ],
+    "related": [
+      "fde-delivery-reuse"
+    ]
+  },
+  "sources": [
+    {
+      "id": "s2ff1bea786de",
+      "url": "https://youtu.be/CuzipWWYvFo",
+      "title": "Regenerative beekeeping with Claude",
+      "publisher": "Claude",
+      "published": "2026-07-07"
+    },
+    {
+      "id": "s59dae8a2ec32",
+      "url": "https://claude.com/resources/articles/how-coderabbit-power-digital-and-thoughtspot-scale-with-snowflake-and-vercel-on-claude-marketplace",
+      "title": "How CodeRabbit, Power Digital, and ThoughtSpot scale with Snowflake and Vercel on Claude Marketplace",
+      "publisher": "Claude",
+      "published": "2026-09-23"
+    },
+    {
+      "id": "s65ad08344d4a",
+      "url": "https://youtu.be/LQkcGtkSLNQ",
+      "title": "Frontier Day | Claude for startups",
+      "publisher": "Claude",
+      "published": "2026-09-15"
+    },
+    {
+      "id": "s6739f8fbc294",
+      "url": "https://claude.com/resources/webinars/building-products-on-claude-opus-4-6-a-customer-success-story-with-shortcut-and-hex",
+      "title": "Building Products on Claude Opus 4.6 — A Customer Success Story with Shortcut and Hex",
+      "publisher": "Claude",
+      "published": "2026-02-19"
+    },
+    {
+      "id": "s6f42239c080a",
+      "url": "https://claude.com/resources/articles/how-curative-is-building-a-national-provider-network-with-agents-on-claude",
+      "title": "How Curative is building a national provider network with agents on Claude",
+      "publisher": "Claude",
+      "published": "2026-11-10"
+    },
+    {
+      "id": "sd639e5b49488",
+      "url": "https://claude.com/resources/articles/how-monday-com-transformed-its-platform-into-an-agent-first-product-where-humans-and-agents-collaborate",
+      "title": "How monday.com transformed its platform into an agent-first product where humans and agents collaborate",
+      "publisher": "Claude",
+      "published": "2026-08-20"
+    },
+    {
+      "id": "sdb26256a00f2",
+      "url": "https://claude.com/resources/webinars/building-products-on-claude-opus-4-7",
+      "title": "Building Products on Claude Opus 4.7 — A Customer Success Story with Solve Intelligence and Blitzy",
+      "publisher": "Claude",
+      "published": "2026-04-29"
+    },
+    {
+      "id": "sf928e1880eb0",
+      "url": "https://youtu.be/hyqLNX3VExQ",
+      "title": "DoorDash gave every employee Claude Code",
+      "publisher": "Claude",
+      "published": "2026-07-07"
+    }
+  ]
+}

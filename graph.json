@@ -1,5 +1,5 @@
 {
-  "version": "3.0.39",
+  "version": "3.0.40",
   "nodes": [
     {
       "id": "check-evaluation",
@@ -958,7 +958,7 @@
       "id": "fde-delivery-reuse",
       "title": "如何检验驻场交付经验能否用于下一位客户？",
       "category": "reference",
-      "tier": "peripheral",
+      "tier": "supporting",
       "lifecycle": "draft",
       "tags": [
         "sdlc"
@@ -1162,6 +1162,236 @@
       "tags": [
         "inference"
       ]
+    },
+    {
+      "id": "claude-resources-models",
+      "title": "不同 Claude 模型适合哪些任务，怎样比较？",
+      "category": "topic",
+      "tier": "core",
+      "lifecycle": "draft",
+      "tags": [
+        "inference"
+      ]
+    },
+    {
+      "id": "claude-resources-creative",
+      "title": "怎样用 Claude 制作原型、设计与交互内容？",
+      "category": "topic",
+      "tier": "core",
+      "lifecycle": "draft",
+      "tags": [
+        "tooling"
+      ]
+    },
+    {
+      "id": "claude-resources-safety",
+      "title": "团队如何界定 Claude 的权限和使用风险？",
+      "category": "topic",
+      "tier": "core",
+      "lifecycle": "draft",
+      "tags": [
+        "safety"
+      ]
+    },
+    {
+      "id": "claude-resources-finance",
+      "title": "金融机构如何将 Claude 用于研究和运营？",
+      "category": "topic",
+      "tier": "core",
+      "lifecycle": "draft",
+      "tags": [
+        "tooling"
+      ]
+    },
+    {
+      "id": "claude-resources-eval",
+      "title": "怎样为 Claude 应用设计评估和回归检查？",
+      "category": "topic",
+      "tier": "core",
+      "lifecycle": "draft",
+      "tags": [
+        "evaluation"
+      ]
+    },
+    {
+      "id": "claude-resources-delivery",
+      "title": "团队如何衡量 AI 编码对交付的影响？",
+      "category": "topic",
+      "tier": "core",
+      "lifecycle": "draft",
+      "tags": [
+        "sdlc"
+      ]
+    },
+    {
+      "id": "claude-resources-use",
+      "title": "怎样向 Claude 说明任务并核对答复？",
+      "category": "topic",
+      "tier": "core",
+      "lifecycle": "draft",
+      "tags": [
+        "prompting"
+      ]
+    },
+    {
+      "id": "claude-resources-office",
+      "title": "怎样用 Claude 整理文档、表格与演示？",
+      "category": "topic",
+      "tier": "core",
+      "lifecycle": "draft",
+      "tags": [
+        "tooling"
+      ]
+    },
+    {
+      "id": "claude-resources-code",
+      "title": "Claude Code 怎样从仓库上下文走到可检验的改动？",
+      "category": "topic",
+      "tier": "core",
+      "lifecycle": "draft",
+      "tags": [
+        "sdlc"
+      ]
+    },
+    {
+      "id": "claude-resources-tools",
+      "title": "Claude 如何选择并连接企业工具？",
+      "category": "topic",
+      "tier": "core",
+      "lifecycle": "draft",
+      "tags": [
+        "tooling"
+      ]
+    },
+    {
+      "id": "claude-resources-science",
+      "title": "科研与医疗团队如何评估 Claude 的使用边界？",
+      "category": "topic",
+      "tier": "core",
+      "lifecycle": "draft",
+      "tags": [
+        "evaluation"
+      ]
+    },
+    {
+      "id": "claude-resources-changes",
+      "title": "Claude 的使用方式和服务范围有哪些变化？",
+      "category": "topic",
+      "tier": "core",
+      "lifecycle": "draft",
+      "tags": [
+        "systems"
+      ]
+    },
+    {
+      "id": "claude-resources-agent",
+      "title": "如何让 Claude 处理连续任务并交还控制权？",
+      "category": "topic",
+      "tier": "core",
+      "lifecycle": "draft",
+      "tags": [
+        "agent-harness"
+      ]
+    },
+    {
+      "id": "claude-resources-research",
+      "title": "研究者如何观察 Claude 的能力与局限？",
+      "category": "topic",
+      "tier": "core",
+      "lifecycle": "draft",
+      "tags": [
+        "reasoning"
+      ]
+    },
+    {
+      "id": "claude-resources-context",
+      "title": "上下文、记忆和技能怎样配合？",
+      "category": "topic",
+      "tier": "core",
+      "lifecycle": "draft",
+      "tags": [
+        "agent-memory"
+      ]
+    },
+    {
+      "id": "claude-resources-platform",
+      "title": "如何在 Claude Platform 上运行与观测模型调用？",
+      "category": "topic",
+      "tier": "core",
+      "lifecycle": "draft",
+      "tags": [
+        "systems"
+      ]
+    },
+    {
+      "id": "claude-resources-business",
+      "title": "Claude 在销售、市场与客户支持里做什么？",
+      "category": "topic",
+      "tier": "core",
+      "lifecycle": "draft",
+      "tags": [
+        "tooling"
+      ]
+    },
+    {
+      "id": "claude-resources-sector",
+      "title": "专业团队如何把行业规则带进 Claude 工作流？",
+      "category": "topic",
+      "tier": "core",
+      "lifecycle": "draft",
+      "tags": [
+        "tooling"
+      ]
+    },
+    {
+      "id": "claude-resources-customers",
+      "title": "企业用户把 Claude 接入了哪些具体流程？",
+      "category": "topic",
+      "tier": "core",
+      "lifecycle": "draft",
+      "tags": [
+        "tooling"
+      ]
+    },
+    {
+      "id": "claude-resources-data",
+      "title": "Claude 如何辅助取数、分析与解释结果？",
+      "category": "topic",
+      "tier": "core",
+      "lifecycle": "draft",
+      "tags": [
+        "retrieval"
+      ]
+    },
+    {
+      "id": "claude-resources-enterprise",
+      "title": "企业推广 Claude 时怎样安排试点与培训？",
+      "category": "topic",
+      "tier": "core",
+      "lifecycle": "draft",
+      "tags": [
+        "architecture"
+      ]
+    },
+    {
+      "id": "claude-resources-education",
+      "title": "教育与公益组织怎样使用 Claude？",
+      "category": "topic",
+      "tier": "core",
+      "lifecycle": "draft",
+      "tags": [
+        "tooling"
+      ]
+    },
+    {
+      "id": "claude-resources-cowork",
+      "title": "Cowork 如何处理文件、日程与重复任务？",
+      "category": "topic",
+      "tier": "core",
+      "lifecycle": "draft",
+      "tags": [
+        "tooling"
+      ]
     }
   ],
   "edges": [
@@ -1232,6 +1462,12 @@
       "reason": "把评估中的样本保留问题具体化到建图任务，分别计算漏报记零和只看已提交目标的均值。"
     },
     {
+      "from": "check-evaluation",
+      "to": "claude-resources-eval",
+      "type": "related_to",
+      "reason": "验证、评分、评估样本及可靠性"
+    },
+    {
       "from": "isolate-gain",
       "to": "check-evaluation",
       "type": "related_to",
@@ -1272,6 +1508,12 @@
       "to": "unirec-query-ablation",
       "type": "related_to",
       "reason": "查询回退消融比较的是特征交互方式。若要判断新输入本身的价值，还需固定模块再做输入对照。"
+    },
+    {
+      "from": "isolate-gain",
+      "to": "claude-resources-models",
+      "type": "related_to",
+      "reason": "模型发布、路由、推理与选型"
     },
     {
       "from": "verify-outcome",
@@ -1340,6 +1582,12 @@
       "reason": "语音助手的首轮验收需要从真实输入追踪到可听回复，单独播放开场白无法覆盖这条路径。"
     },
     {
+      "from": "verify-outcome",
+      "to": "claude-resources-science",
+      "type": "related_to",
+      "reason": "研究流程和机构案例，仅记录公开定位，不提供操作性生物或医疗方案"
+    },
+    {
       "from": "repeat-success",
       "to": "check-evaluation",
       "type": "uses",
@@ -1406,6 +1654,12 @@
       "reason": "子任务的权限是否生效，需要通过最终操作记录独立核查。"
     },
     {
+      "from": "agent-task-isolation",
+      "to": "claude-resources-safety",
+      "type": "related_to",
+      "reason": "防御性治理、数据保护、风险评估与权限管理"
+    },
+    {
       "from": "happyshrimp-local-editing",
       "to": "verify-outcome",
       "type": "uses",
@@ -1416,6 +1670,18 @@
       "to": "isolate-gain",
       "type": "related_to",
       "reason": "小红书用固定题目、模型和日期的知识配置对照，检验包含语义路由在内的知识对生成 SQL 的影响。"
+    },
+    {
+      "from": "metric-source-routing",
+      "to": "claude-resources-finance",
+      "type": "related_to",
+      "reason": "金融行业案例和应用范围，不构成投资建议"
+    },
+    {
+      "from": "metric-source-routing",
+      "to": "claude-resources-data",
+      "type": "related_to",
+      "reason": "研究、数据分析、检索、报告与可视化"
     },
     {
       "from": "live-compact",
@@ -1460,6 +1726,12 @@
       "reason": "后台结果可能在中断后到达，恢复流程需要核对哪些操作已执行，避免把任务启动当成操作完成。"
     },
     {
+      "from": "agent-interruption-recovery",
+      "to": "claude-resources-agent",
+      "type": "related_to",
+      "reason": "托管智能体、长任务、编排与人工协作"
+    },
+    {
       "from": "auditagent-process-credit",
       "to": "isolate-gain",
       "type": "related_to",
@@ -1470,6 +1742,12 @@
       "to": "agent-knowledge-maintenance",
       "type": "related_to",
       "reason": "Orca 的个人案例分开保存正式知识与临时会话，本页关注团队如何维护可跨工具复用的正式知识。"
+    },
+    {
+      "from": "qwen-svg-multimodal-demo",
+      "to": "claude-resources-creative",
+      "type": "related_to",
+      "reason": "创意、界面、设计与原型制作"
     },
     {
       "from": "redrsi-serve-validation",
@@ -1496,6 +1774,12 @@
       "reason": "两页都区分模型的选择和执行层实际允许的动作，本页具体讨论工具调用。"
     },
     {
+      "from": "typed-agent-decisions",
+      "to": "claude-resources-changes",
+      "type": "related_to",
+      "reason": "服务范围、合作公告、平台更新与适用条件"
+    },
+    {
       "from": "persona-vector-bias",
       "to": "check-evaluation",
       "type": "related_to",
@@ -1520,10 +1804,28 @@
       "reason": "剪辑项目分时加载角色合约等材料，可与小游戏流程按阶段选择规则的做法对照。"
     },
     {
+      "from": "agent-knowledge-maintenance",
+      "to": "claude-resources-context",
+      "type": "related_to",
+      "reason": "上下文管理、持久记忆、提示缓存、Skills 与可复用指令"
+    },
+    {
       "from": "desktop-agent-feedback",
       "to": "verify-outcome",
       "type": "uses",
       "reason": "动作后的新界面提供核查依据，任务是否完成还取决于事先定义的终态。"
+    },
+    {
+      "from": "desktop-agent-feedback",
+      "to": "claude-resources-office",
+      "type": "related_to",
+      "reason": "办公应用集成、文档编辑与资料整理"
+    },
+    {
+      "from": "desktop-agent-feedback",
+      "to": "claude-resources-cowork",
+      "type": "related_to",
+      "reason": "桌面助手、个人工作流和定时任务"
     },
     {
       "from": "nebula-distributed-pic",
@@ -1542,6 +1844,12 @@
       "to": "reddb-wide-table-sharding",
       "type": "related_to",
       "reason": "RedBaaS 将 RedDB 用作后端存储之一。本页记录该底座的宽表分片机制，目标页记录应用层接入。"
+    },
+    {
+      "from": "model-cold-start-phase-timing",
+      "to": "claude-resources-platform",
+      "type": "related_to",
+      "reason": "API、运行环境、部署集成、批处理和可观测性"
     },
     {
       "from": "polygen-mesh-topology-release",
@@ -1634,6 +1942,18 @@
       "reason": "团队维护技能时，规则更新后可重新运行缺失和冲突用例。"
     },
     {
+      "from": "prompt-example-regression",
+      "to": "claude-resources-use",
+      "type": "related_to",
+      "reason": "个人使用方法、提示、移动端、协作与界面变化"
+    },
+    {
+      "from": "prompt-example-regression",
+      "to": "claude-resources-code",
+      "type": "related_to",
+      "reason": "项目理解、日常编码、代码审查和测试"
+    },
+    {
       "from": "transformer-causal-mask",
       "to": "deepseek-v4-local-compressed-attention",
       "type": "related_to",
@@ -1646,10 +1966,22 @@
       "reason": "两页都区分模型的选择和执行层实际允许的动作，本页具体讨论工具调用。"
     },
     {
+      "from": "mcp-host-tool-selection",
+      "to": "claude-resources-tools",
+      "type": "related_to",
+      "reason": "连接器、工具调用、插件和 MCP"
+    },
+    {
       "from": "coding-delivery-time",
       "to": "check-evaluation",
       "type": "related_to",
       "reason": "交付时间比较依赖可信的验收流程，尤其要排除代码与测试共享错误假设的情况。"
+    },
+    {
+      "from": "coding-delivery-time",
+      "to": "claude-resources-delivery",
+      "type": "related_to",
+      "reason": "研发组织、迁移和工程交付实例"
     },
     {
       "from": "vela-behavior-supervision",
@@ -1668,6 +2000,30 @@
       "to": "agent-knowledge-maintenance",
       "type": "related_to",
       "reason": "剪辑项目分时加载角色合约等材料，可与小游戏流程按阶段选择规则的做法对照。"
+    },
+    {
+      "from": "fde-delivery-reuse",
+      "to": "claude-resources-business",
+      "type": "related_to",
+      "reason": "业务团队的资料收集、准备和交接"
+    },
+    {
+      "from": "fde-delivery-reuse",
+      "to": "claude-resources-sector",
+      "type": "related_to",
+      "reason": "法律、政务、制造、零售与其他专业领域的公开案例"
+    },
+    {
+      "from": "fde-delivery-reuse",
+      "to": "claude-resources-customers",
+      "type": "related_to",
+      "reason": "客户实践、团队工作方式与落地范围"
+    },
+    {
+      "from": "fde-delivery-reuse",
+      "to": "claude-resources-enterprise",
+      "type": "related_to",
+      "reason": "组织采用、培训、推广和治理"
     },
     {
       "from": "sglang-learning-path",
@@ -1706,16 +2062,166 @@
       "reason": "借助 RedRSI-Serve 的单轮测试计时，说明评估实验效率与评估提出方案的能力需要哪些不同证据。"
     },
     {
+      "from": "research-system-improvement",
+      "to": "claude-resources-research",
+      "type": "related_to",
+      "reason": "技术观察、科研问题和方法讨论"
+    },
+    {
       "from": "training-tutorial-practice",
       "to": "sglang-learning-path",
       "type": "related_to",
       "reason": "两页都按可运行的中间步骤组织练习，本页检查策略更新，推理服务页检查缓存与批处理。"
     },
     {
+      "from": "training-tutorial-practice",
+      "to": "claude-resources-education",
+      "type": "related_to",
+      "reason": "学校、学习和非营利组织的使用场景"
+    },
+    {
       "from": "unirec-query-ablation",
       "to": "isolate-gain",
       "type": "related_to",
       "reason": "查询回退消融比较的是特征交互方式。若要判断新输入本身的价值，还需固定模块再做输入对照。"
+    },
+    {
+      "from": "claude-resources-models",
+      "to": "isolate-gain",
+      "type": "related_to",
+      "reason": "模型发布、路由、推理与选型"
+    },
+    {
+      "from": "claude-resources-creative",
+      "to": "qwen-svg-multimodal-demo",
+      "type": "related_to",
+      "reason": "创意、界面、设计与原型制作"
+    },
+    {
+      "from": "claude-resources-safety",
+      "to": "agent-task-isolation",
+      "type": "related_to",
+      "reason": "防御性治理、数据保护、风险评估与权限管理"
+    },
+    {
+      "from": "claude-resources-finance",
+      "to": "metric-source-routing",
+      "type": "related_to",
+      "reason": "金融行业案例和应用范围，不构成投资建议"
+    },
+    {
+      "from": "claude-resources-eval",
+      "to": "check-evaluation",
+      "type": "related_to",
+      "reason": "验证、评分、评估样本及可靠性"
+    },
+    {
+      "from": "claude-resources-delivery",
+      "to": "coding-delivery-time",
+      "type": "related_to",
+      "reason": "研发组织、迁移和工程交付实例"
+    },
+    {
+      "from": "claude-resources-use",
+      "to": "prompt-example-regression",
+      "type": "related_to",
+      "reason": "个人使用方法、提示、移动端、协作与界面变化"
+    },
+    {
+      "from": "claude-resources-office",
+      "to": "desktop-agent-feedback",
+      "type": "related_to",
+      "reason": "办公应用集成、文档编辑与资料整理"
+    },
+    {
+      "from": "claude-resources-code",
+      "to": "prompt-example-regression",
+      "type": "related_to",
+      "reason": "项目理解、日常编码、代码审查和测试"
+    },
+    {
+      "from": "claude-resources-tools",
+      "to": "mcp-host-tool-selection",
+      "type": "related_to",
+      "reason": "连接器、工具调用、插件和 MCP"
+    },
+    {
+      "from": "claude-resources-science",
+      "to": "verify-outcome",
+      "type": "related_to",
+      "reason": "研究流程和机构案例，仅记录公开定位，不提供操作性生物或医疗方案"
+    },
+    {
+      "from": "claude-resources-changes",
+      "to": "typed-agent-decisions",
+      "type": "related_to",
+      "reason": "服务范围、合作公告、平台更新与适用条件"
+    },
+    {
+      "from": "claude-resources-agent",
+      "to": "agent-interruption-recovery",
+      "type": "related_to",
+      "reason": "托管智能体、长任务、编排与人工协作"
+    },
+    {
+      "from": "claude-resources-research",
+      "to": "research-system-improvement",
+      "type": "related_to",
+      "reason": "技术观察、科研问题和方法讨论"
+    },
+    {
+      "from": "claude-resources-context",
+      "to": "agent-knowledge-maintenance",
+      "type": "related_to",
+      "reason": "上下文管理、持久记忆、提示缓存、Skills 与可复用指令"
+    },
+    {
+      "from": "claude-resources-platform",
+      "to": "model-cold-start-phase-timing",
+      "type": "related_to",
+      "reason": "API、运行环境、部署集成、批处理和可观测性"
+    },
+    {
+      "from": "claude-resources-business",
+      "to": "fde-delivery-reuse",
+      "type": "related_to",
+      "reason": "业务团队的资料收集、准备和交接"
+    },
+    {
+      "from": "claude-resources-sector",
+      "to": "fde-delivery-reuse",
+      "type": "related_to",
+      "reason": "法律、政务、制造、零售与其他专业领域的公开案例"
+    },
+    {
+      "from": "claude-resources-customers",
+      "to": "fde-delivery-reuse",
+      "type": "related_to",
+      "reason": "客户实践、团队工作方式与落地范围"
+    },
+    {
+      "from": "claude-resources-data",
+      "to": "metric-source-routing",
+      "type": "related_to",
+      "reason": "研究、数据分析、检索、报告与可视化"
+    },
+    {
+      "from": "claude-resources-enterprise",
+      "to": "fde-delivery-reuse",
+      "type": "related_to",
+      "reason": "组织采用、培训、推广和治理"
+    },
+    {
+      "from": "claude-resources-education",
+      "to": "training-tutorial-practice",
+      "type": "related_to",
+      "reason": "学校、学习和非营利组织的使用场景"
+    },
+    {
+      "from": "claude-resources-cowork",
+      "to": "desktop-agent-feedback",
+      "type": "related_to",
+      "reason": "桌面助手、个人工作流和定时任务"
     }
   ]
 }

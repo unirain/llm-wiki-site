@@ -1,5 +1,5 @@
 {
-  "version": "3.0.39",
+  "version": "3.0.40",
   "page": {
     "slug": "coding-delivery-time",
     "title": "怎样核算 AI 编程节省的交付时间？",
@@ -178,10 +178,16 @@
         "to": "check-evaluation",
         "type": "related_to",
         "reason": "交付时间比较依赖可信的验收流程，尤其要排除代码与测试共享错误假设的情况。"
+      },
+      {
+        "to": "claude-resources-delivery",
+        "type": "related_to",
+        "reason": "研发组织、迁移和工程交付实例"
       }
     ],
     "related": [
-      "check-evaluation"
+      "check-evaluation",
+      "claude-resources-delivery"
     ]
   },
   "sources": [

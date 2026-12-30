@@ -1,5 +1,5 @@
 {
-  "version": "3.0.39",
+  "version": "3.0.40",
   "page": {
     "slug": "agent-knowledge-maintenance",
     "title": "研发团队如何维护可跨会话与执行工具复用的知识？",
@@ -552,12 +552,18 @@
         "to": "video-editor-rewrite",
         "type": "related_to",
         "reason": "剪辑项目分时加载角色合约等材料，可与小游戏流程按阶段选择规则的做法对照。"
+      },
+      {
+        "to": "claude-resources-context",
+        "type": "related_to",
+        "reason": "上下文管理、持久记忆、提示缓存、Skills 与可复用指令"
       }
     ],
     "related": [
       "orca-local-assistant",
       "prompt-example-regression",
-      "video-editor-rewrite"
+      "video-editor-rewrite",
+      "claude-resources-context"
     ]
   },
   "sources": [

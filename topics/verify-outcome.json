@@ -1,5 +1,5 @@
 {
-  "version": "3.0.39",
+  "version": "3.0.40",
   "page": {
     "slug": "verify-outcome",
     "title": "修正了内部记录，怎样确认任务真的做得更好？",
@@ -698,6 +698,11 @@
         "to": "voice-turn-timing",
         "type": "related_to",
         "reason": "语音助手的首轮验收需要从真实输入追踪到可听回复，单独播放开场白无法覆盖这条路径。"
+      },
+      {
+        "to": "claude-resources-science",
+        "type": "related_to",
+        "reason": "研究流程和机构案例，仅记录公开定位，不提供操作性生物或医疗方案"
       }
     ],
     "related": [
@@ -711,7 +716,8 @@
       "desktop-agent-feedback",
       "three-d-code-factory-validation",
       "happyshrimp-local-editing",
-      "voice-turn-timing"
+      "voice-turn-timing",
+      "claude-resources-science"
     ]
   },
   "sources": [

@@ -1,0 +1,212 @@
+{
+  "version": "3.0.40",
+  "page": {
+    "slug": "claude-resources-data",
+    "title": "Claude 如何辅助取数、分析与解释结果？",
+    "summary": "做自助漏斗分析时，可在技能中统一各阶段的定义，让相同问题沿用同一口径。数据模型变更时，可用持续集成检查下游仪表板和已记录指标是否受影响，并在同一个拉取请求中修复。通过 Claude Dashboards 展示结果时，读者可点击数值查阅对应查询，也可请 Claude 解释。",
+    "scope": "Claude Resources · 研究、数据分析、检索、报告与可视化",
+    "category": "topic",
+    "tags": [
+      "retrieval"
+    ],
+    "lifecycle": "draft",
+    "tier": "core",
+    "open_questions": [],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "claude-resources-data-1",
+        "kind": "synthesis",
+        "text": "做自助漏斗分析时，可在技能中统一各阶段的定义，让相同问题沿用同一口径。数据模型变更时，可用持续集成检查下游仪表板和已记录指标是否受影响，并在同一个拉取请求中修复。通过 Claude Dashboards 展示结果时，读者可点击数值查阅对应查询，也可请 Claude 解释。",
+        "evidence": [
+          {
+            "source": "s0884ea8c1012",
+            "locator": "文章正文 · 正文第 23 行"
+          },
+          {
+            "source": "s719e755aacd1",
+            "locator": "文章正文 · 正文第 35 行"
+          },
+          {
+            "source": "s2eea8542a0bf",
+            "locator": "文章正文 · 正文第 4 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-data-2",
+        "kind": "fact",
+        "text": "通过 Claude Data 的实时共享功能，即使同事无权访问用于更新数据的连接器，也可以在打开共享仪表板时看到最新数值。",
+        "evidence": [
+          {
+            "source": "s001cd33c9652",
+            "locator": "文章正文 · 正文第 13 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-data-3",
+        "kind": "fact",
+        "text": "在 Claude Dashboards 中，用户可以点击任意数值查看生成该数值的查询，也可以请 Claude 解释。",
+        "evidence": [
+          {
+            "source": "s2eea8542a0bf",
+            "locator": "文章正文 · 正文第 4 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-data-4",
+        "kind": "fact",
+        "text": "Anthropic 为 Slack 中的 Claude Tag 提供漏斗分析技能，用统一的产品漏斗阶段定义回答新用户在哪个环节流失等问题。",
+        "evidence": [
+          {
+            "source": "s0884ea8c1012",
+            "locator": "文章正文 · 正文第 23 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-data-5",
+        "kind": "fact",
+        "text": "在 Anthropic 的自助数据分析项目中，如果数据模型改动会破坏下游仪表板或使文档中的指标失效，持续集成检查会标记问题，修复会随同一个拉取请求提交。",
+        "evidence": [
+          {
+            "source": "s719e755aacd1",
+            "locator": "文章正文 · 正文第 35 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-data-6",
+        "kind": "fact",
+        "text": "文章描述的产品开发流程使用配有内置网页搜索工具的智能体，在给定关注方向和网站清单后查找最新的开发者反馈，并汇报反复出现的主题。",
+        "evidence": [
+          {
+            "source": "s1c275d817fb6",
+            "locator": "文章正文 · 正文第 14 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-data-7",
+        "kind": "fact",
+        "text": "Claude 可以在聊天回复中直接生成定制图表、示意图和其他可视化内容，并随对话推进修改这些内容。",
+        "evidence": [
+          {
+            "source": "s515c737a11c1",
+            "locator": "文章正文 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-data-8",
+        "kind": "fact",
+        "text": "创业指南建议创始人在完成一批客户访谈后，用 Claude Cowork 汇总全部访谈笔记，找出反复出现的主题、相互矛盾之处和正反两方面最强的信号。",
+        "evidence": [
+          {
+            "source": "sccac6c4bc983",
+            "locator": "指南 PDF · 第 13 个非空页"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-data-9",
+        "kind": "fact",
+        "text": "这场网络研讨会将介绍 Anthropic 的数据工程团队如何把许多故障响应工作交给 Claude，以腾出时间做预防此类问题的架构工作。",
+        "evidence": [
+          {
+            "source": "s4500daffb047",
+            "locator": "研讨会简介 · 正文第 2 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-data-10",
+        "kind": "fact",
+        "text": "视频简介介绍了 Claude Fable 5.1 如何独立从原始数据生成预测，并在过程中核对数值。",
+        "evidence": [
+          {
+            "source": "sb795e591f5cb",
+            "locator": "视频简介 · 正文第 1 行"
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "to": "metric-source-routing",
+        "type": "related_to",
+        "reason": "研究、数据分析、检索、报告与可视化"
+      }
+    ],
+    "related": [
+      "metric-source-routing"
+    ]
+  },
+  "sources": [
+    {
+      "id": "s001cd33c9652",
+      "url": "https://claude.com/resources/articles/sheets-whiteboards-data",
+      "title": "Introducing Claude Whiteboards, Claude Sheets, and Claude Data",
+      "publisher": "Claude",
+      "published": "2026-11-10"
+    },
+    {
+      "id": "s0884ea8c1012",
+      "url": "https://claude.com/resources/articles/self-service-data-analytics-in-slack-how-anthropic-deploys-claude-tag-for-ad-hoc-questions",
+      "title": "Self-service data analytics in Slack: how Anthropic deploys Claude Tag for ad-hoc questions",
+      "publisher": "Claude",
+      "published": "2026-08-13"
+    },
+    {
+      "id": "s1c275d817fb6",
+      "url": "https://claude.com/resources/articles/product-development-in-the-agentic-era",
+      "title": "Product development in the agentic era",
+      "publisher": "Claude",
+      "published": "2026-04-29"
+    },
+    {
+      "id": "s2eea8542a0bf",
+      "url": "https://claude.com/resources/articles/dashboards-and-motion",
+      "title": "Build live dashboards and animate explainers with Claude",
+      "publisher": "Claude",
+      "published": "2026-10-08"
+    },
+    {
+      "id": "s4500daffb047",
+      "url": "https://claude.com/resources/webinars/claude-code-for-data-engineering",
+      "title": "Claude Code for Data Engineering",
+      "publisher": "Claude",
+      "published": "2026-08-11"
+    },
+    {
+      "id": "s515c737a11c1",
+      "url": "https://claude.com/resources/articles/claude-builds-visuals",
+      "title": "Claude now creates interactive charts, diagrams and visualizations",
+      "publisher": "Claude",
+      "published": "2026-03-12"
+    },
+    {
+      "id": "s719e755aacd1",
+      "url": "https://claude.com/resources/articles/how-anthropic-enables-self-service-data-analytics-with-claude",
+      "title": "How Anthropic enables self-service data analytics with Claude",
+      "publisher": "Claude",
+      "published": "2026-06-03"
+    },
+    {
+      "id": "sb795e591f5cb",
+      "url": "https://youtu.be/S9IJ1GgAAxE",
+      "title": "Claude Fable 5.1 runs the forecast overnight",
+      "publisher": "Claude",
+      "published": "2026-09-01"
+    },
+    {
+      "id": "sccac6c4bc983",
+      "url": "https://claude.com/resources/guides/the-founders-playbook-building-an-ai-native-startup",
+      "title": "The Founder's Playbook: Building an AI-Native Startup",
+      "publisher": "Claude",
+      "published": "2026-04-23"
+    }
+  ]
+}

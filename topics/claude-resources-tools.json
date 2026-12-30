@@ -1,0 +1,518 @@
+{
+  "version": "3.0.40",
+  "page": {
+    "slug": "claude-resources-tools",
+    "title": "Claude 如何选择并连接企业工具？",
+    "summary": "先按部署环境确定连接方式和授权范围。Claude Managed Agents 可通过 MCP 隧道访问企业私网中的服务器，企业集中授权的 MCP 连接器则可让员工按身份提供商已有的分组和角色继承访问权限。工具目录较大时，可采用支持工具搜索的 MCP 客户端，让智能体在运行时按需检索并加载相关工具。",
+    "scope": "Claude Resources · 连接器、工具调用、插件和 MCP",
+    "category": "topic",
+    "tags": [
+      "tooling"
+    ],
+    "lifecycle": "draft",
+    "tier": "core",
+    "open_questions": [],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "claude-resources-tools-1",
+        "kind": "synthesis",
+        "text": "先按部署环境确定连接方式和授权范围。Claude Managed Agents 可通过 MCP 隧道访问企业私网中的服务器，企业集中授权的 MCP 连接器则可让员工按身份提供商已有的分组和角色继承访问权限。工具目录较大时，可采用支持工具搜索的 MCP 客户端，让智能体在运行时按需检索并加载相关工具。",
+        "evidence": [
+          {
+            "source": "s2e22760a99b9",
+            "locator": "文章正文 · 正文第 15 行"
+          },
+          {
+            "source": "s8188912d11db",
+            "locator": "文章正文 · 正文第 4 行"
+          },
+          {
+            "source": "s92140fd9b4c9",
+            "locator": "文章正文 · 正文第 30 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-tools-2",
+        "kind": "fact",
+        "text": "开发者可以通过插件的 MCP 服务器为插件添加使用 Claude 账户登录的选项。",
+        "evidence": [
+          {
+            "source": "s6975bd165165",
+            "locator": "文章正文 · 正文第 3 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-tools-3",
+        "kind": "fact",
+        "text": "接入 Salesforce 插件时，Salesforce 管理员先在 Salesforce 中启用该功能，再由 Claude 管理员为整个组织添加并连接一次插件。",
+        "evidence": [
+          {
+            "source": "sa990be618dbd",
+            "locator": "文章正文 · 正文第 19 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-tools-4",
+        "kind": "fact",
+        "text": "在 Claude Managed Agents 中创建会话时可启用异步工具，使 Claude 及其子智能体在工具运行期间继续处理其他工作。",
+        "evidence": [
+          {
+            "source": "s1d9e9ff7a36c",
+            "locator": "文章正文 · 正文第 6 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-tools-5",
+        "kind": "fact",
+        "text": "MCP 的 Elicitation 功能允许服务器暂停当前操作，通过表单或链接向用户收集输入，随后从暂停处继续。",
+        "evidence": [
+          {
+            "source": "s8befc30ac765",
+            "locator": "文章正文 · 正文第 16 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-tools-6",
+        "kind": "fact",
+        "text": "在 Claude 的交互式连接器中，用户可以要求 Claude 编辑已打开的页面、数据行或文件，并按连接器的授权方式批准这些操作。",
+        "evidence": [
+          {
+            "source": "s19f8bc589a9b",
+            "locator": "文章正文 · 正文第 4 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-tools-7",
+        "kind": "fact",
+        "text": "Anthropic 的公告称，合作伙伴可通过交互式连接器将 Adobe、Atlassian 等应用直接嵌入 Claude，让用户在同一标签页中使用这些应用。",
+        "evidence": [
+          {
+            "source": "s39358eeccb70",
+            "locator": "文章正文 · 正文第 4 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-tools-8",
+        "kind": "fact",
+        "text": "指南中的 Token Weather 扩展在 Claude Code 每轮结束后读取上下文窗口占用情况，并在输入提示上方用一行显示天气图标、占用百分比、已用与总词元数、近期用量走势和本轮增量。",
+        "evidence": [
+          {
+            "source": "s4a6aa459c4c3",
+            "locator": "文章正文 · 正文第 24 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-tools-9",
+        "kind": "fact",
+        "text": "第三方开发者可以将 MCP 连接器、Agent Skills 或两者打包成 Claude 插件。",
+        "evidence": [
+          {
+            "source": "s0e35385a3669",
+            "locator": "文章正文 · 正文第 2 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-tools-10",
+        "kind": "fact",
+        "text": "在 Claude Tag 的 Slack 频道中，定时任务和 Claude 自行启动的任务使用管理员为频道配置的连接器。",
+        "evidence": [
+          {
+            "source": "sbf450a65ef16",
+            "locator": "文章正文 · 正文第 16 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-tools-11",
+        "kind": "fact",
+        "text": "Claude Marketplace 集中展示插件、连接器、智能体、产品和服务合作伙伴，供团队查找。",
+        "evidence": [
+          {
+            "source": "s327deaf19f37",
+            "locator": "文章正文 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-tools-12",
+        "kind": "fact",
+        "text": "MCP 2026-07-28 规范将 MCP Apps 和 Tasks 纳入带版本的扩展框架，使开发者可以在无需修改核心协议的情况下加入交互界面和长时间运行任务等功能。",
+        "evidence": [
+          {
+            "source": "s4a6e257967af",
+            "locator": "文章正文 · 正文第 4 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-tools-13",
+        "kind": "fact",
+        "text": "在企业集中管理 MCP 连接器授权时，管理员为连接器授权一次，员工即可凭身份提供商中的现有分组和角色继承访问权限，并在首次打开 Claude 时使用连接器。",
+        "evidence": [
+          {
+            "source": "s8188912d11db",
+            "locator": "文章正文 · 正文第 4 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-tools-14",
+        "kind": "fact",
+        "text": "连接器的监测界面可显示健康评分、错误率和延迟，也可按工具查看错误明细，帮助定位故障。",
+        "evidence": [
+          {
+            "source": "s8b06cf47c801",
+            "locator": "文章正文 · 正文第 4 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-tools-15",
+        "kind": "fact",
+        "text": "MCP 隧道可让 Claude Managed Agents 连接企业私有网络中的 MCP 服务器，同时让服务器保持在私有网络内。",
+        "evidence": [
+          {
+            "source": "s2e22760a99b9",
+            "locator": "文章正文 · 正文第 15 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-tools-16",
+        "kind": "fact",
+        "text": "对于通过日常服务连接器代订或代购的操作，Claude 的设计是先征求用户确认。",
+        "evidence": [
+          {
+            "source": "s4223eb4f59e9",
+            "locator": "文章正文 · 正文第 11 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-tools-17",
+        "kind": "fact",
+        "text": "采用工具搜索的 MCP 客户端允许智能体在运行时检索工具目录，并按需加载相关工具。",
+        "evidence": [
+          {
+            "source": "s92140fd9b4c9",
+            "locator": "文章正文 · 正文第 30 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-tools-18",
+        "kind": "fact",
+        "text": "Claude Code 团队在文中描述了一种提问工具设计，工具触发时以弹窗展示问题，并暂停智能体循环，直到用户回答。",
+        "evidence": [
+          {
+            "source": "s2b654ab1722c",
+            "locator": "文章正文 · 正文第 17 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-tools-19",
+        "kind": "fact",
+        "text": "Cowork 的 Customize 菜单集中展示插件、技能和连接器，管理员可以在同一处查看和管理它们。",
+        "evidence": [
+          {
+            "source": "s0bb16b65db34",
+            "locator": "文章正文 · 正文第 7 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-tools-20",
+        "kind": "fact",
+        "text": "Claude 的网页搜索可在把搜索结果载入上下文之前进行动态筛选，仅保留相关内容。",
+        "evidence": [
+          {
+            "source": "sc186d7c806c7",
+            "locator": "文章正文 · 正文第 3 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-tools-21",
+        "kind": "fact",
+        "text": "Cowork 插件的技能、连接器、斜杠命令和子智能体都以文件形式保存，便于编辑和共享。",
+        "evidence": [
+          {
+            "source": "s1947d19b2afd",
+            "locator": "文章正文 · 正文第 19 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-tools-22",
+        "kind": "fact",
+        "text": "MCP Apps 扩展允许 MCP 服务器在支持该扩展的 AI 产品内提供带图形界面的交互式连接器。",
+        "evidence": [
+          {
+            "source": "s167d4bc5a0b2",
+            "locator": "文章正文 · 正文第 14 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-tools-23",
+        "kind": "fact",
+        "text": "据 Claude 研讨会简介，Anthropic 与 Andela 的研讨会简介预告了一场 60 分钟的直播，主题是将 Claude 接入用户现有的电子邮件、日历、文件和聊天工具。",
+        "evidence": [
+          {
+            "source": "s31825a8d1b7f",
+            "locator": "研讨会简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-tools-24",
+        "kind": "fact",
+        "text": "活动简介介绍了如何利用 Azure 托管的 Microsoft Foundry 中可供 Claude 使用的工具集成来扩展智能体能力。",
+        "evidence": [
+          {
+            "source": "s63f241553382",
+            "locator": "研讨会简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-tools-25",
+        "kind": "fact",
+        "text": "研讨会简介预告将介绍如何使用 Azure 托管的 Microsoft Foundry 为 Claude 智能体接入工具。",
+        "evidence": [
+          {
+            "source": "s23aa10b4cf2f",
+            "locator": "研讨会简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-tools-26",
+        "kind": "fact",
+        "text": "网络研讨会简介介绍 Anthropic 的开发者和使用者如何在 Slack 中使用 Claude Tag，包括使用哪些频道和提示。",
+        "evidence": [
+          {
+            "source": "sb0f070446a43",
+            "locator": "研讨会简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-tools-27",
+        "kind": "fact",
+        "text": "视频简介介绍了一款与 Salesforce 合作开发的插件，可在 Claude 中呈现销售人员的客户账户、商机和销售管道，并提供 37 项销售技能。",
+        "evidence": [
+          {
+            "source": "s4d838f302eb3",
+            "locator": "视频简介 · 正文第 1 行"
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "to": "mcp-host-tool-selection",
+        "type": "related_to",
+        "reason": "连接器、工具调用、插件和 MCP"
+      }
+    ],
+    "related": [
+      "mcp-host-tool-selection"
+    ]
+  },
+  "sources": [
+    {
+      "id": "s0bb16b65db34",
+      "url": "https://claude.com/resources/articles/cowork-plugins-across-enterprise",
+      "title": "Cowork and plugins for teams across the enterprise",
+      "publisher": "Claude",
+      "published": "2026-02-24"
+    },
+    {
+      "id": "s0e35385a3669",
+      "url": "https://claude.com/resources/articles/build-plugins-for-claude",
+      "title": "Build plugins for Claude",
+      "publisher": "Claude",
+      "published": "2026-09-25"
+    },
+    {
+      "id": "s167d4bc5a0b2",
+      "url": "https://claude.com/resources/articles/interactive-tools-in-claude",
+      "title": "Your favorite work tools are now interactive connectors inside Claude",
+      "publisher": "Claude",
+      "published": "2026-01-26"
+    },
+    {
+      "id": "s1947d19b2afd",
+      "url": "https://claude.com/resources/articles/cowork-plugins",
+      "title": "Customize Cowork with plugins",
+      "publisher": "Claude",
+      "published": "2026-01-30"
+    },
+    {
+      "id": "s19f8bc589a9b",
+      "url": "https://claude.com/resources/articles/interactive-connectors-full-tool",
+      "title": "Your apps can now open in Claude, and Claude can work in them",
+      "publisher": "Claude",
+      "published": "2026-11-10"
+    },
+    {
+      "id": "s1d9e9ff7a36c",
+      "url": "https://claude.com/resources/articles/async-tools",
+      "title": "Keep agents working while they wait for tools",
+      "publisher": "Claude",
+      "published": "2026-12-09"
+    },
+    {
+      "id": "s23aa10b4cf2f",
+      "url": "https://claude.com/resources/webinars/claude-in-microsoft-foundry-tool-integrations-in-practice",
+      "title": "Claude in Microsoft Foundry: Tool Integrations in Practice",
+      "publisher": "Claude",
+      "published": "2026-09-03"
+    },
+    {
+      "id": "s2b654ab1722c",
+      "url": "https://claude.dev/blog/seeing-like-an-agent",
+      "title": "Seeing like an agent: how we design tools in Claude Code",
+      "publisher": "Claude",
+      "published": "2026-04-10"
+    },
+    {
+      "id": "s2e22760a99b9",
+      "url": "https://claude.com/resources/articles/claude-managed-agents-updates",
+      "title": "New in Claude Managed Agents: self-hosted sandboxes and MCP tunnels",
+      "publisher": "Claude",
+      "published": "2026-05-19"
+    },
+    {
+      "id": "s31825a8d1b7f",
+      "url": "https://claude.com/resources/webinars/connectors-put-claude-to-work-in-the-tools-you-use",
+      "title": "Connectors: put Claude to work in the tools you use every day",
+      "publisher": "Claude",
+      "published": "2026-12-18"
+    },
+    {
+      "id": "s327deaf19f37",
+      "url": "https://claude.com/resources/articles/claude-marketplace",
+      "title": "Claude Marketplace: one place to discover plugins, agents, and services from our partners",
+      "publisher": "Claude",
+      "published": "2026-09-23"
+    },
+    {
+      "id": "s39358eeccb70",
+      "url": "https://claude.com/resources/articles/more-ways-to-work-with-claude-sheets-whiteboards-and-interactive-connectors",
+      "title": "More ways to work with Claude: Sheets, Whiteboards, and Interactive Connectors",
+      "publisher": "Claude",
+      "published": "2026-11-10"
+    },
+    {
+      "id": "s4223eb4f59e9",
+      "url": "https://claude.com/resources/articles/connectors-for-everyday-life",
+      "title": "New connectors in Claude for everyday life",
+      "publisher": "Claude",
+      "published": "2026-04-23"
+    },
+    {
+      "id": "s4a6aa459c4c3",
+      "url": "https://claude.dev/blog/getting-started-with-claude-code-mods",
+      "title": "Getting started with Claude Code mods",
+      "publisher": "Claude",
+      "published": "2026-10-01"
+    },
+    {
+      "id": "s4a6e257967af",
+      "url": "https://claude.com/resources/articles/bringing-mcp-2026-07-28-to-claude",
+      "title": "Bringing MCP 2026-07-28 to Claude",
+      "publisher": "Claude",
+      "published": "2026-07-28"
+    },
+    {
+      "id": "s4d838f302eb3",
+      "url": "https://youtu.be/t6z0Ea0GwSk",
+      "title": "Salesforce in Claude",
+      "publisher": "Claude",
+      "published": "2026-09-15"
+    },
+    {
+      "id": "s63f241553382",
+      "url": "https://claude.com/resources/webinars/claude-in-microsoft-foundry-tool-integrations-in-practice-emea-rebroadcast",
+      "title": "Claude in Microsoft Foundry: Tool Integrations in Practice",
+      "publisher": "Claude",
+      "published": "2026-09-30"
+    },
+    {
+      "id": "s6975bd165165",
+      "url": "https://claude.com/resources/articles/connect-plugins-with-claude-account",
+      "title": "Let users sign up and connect to your plugin with their Claude account",
+      "publisher": "Claude",
+      "published": "2026-12-16"
+    },
+    {
+      "id": "s8188912d11db",
+      "url": "https://claude.com/resources/articles/enterprise-managed-auth",
+      "title": "Centrally manage 授权 for MCP connectors",
+      "publisher": "Claude",
+      "published": "2026-06-18"
+    },
+    {
+      "id": "s8b06cf47c801",
+      "url": "https://claude.com/resources/articles/observability-for-developers-building-connectors",
+      "title": "Observability for developers building connectors",
+      "publisher": "Claude",
+      "published": "2026-06-08"
+    },
+    {
+      "id": "s8befc30ac765",
+      "url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
+      "title": "MCP servers can now ship skills, run tasks, and more with Claude",
+      "publisher": "Claude",
+      "published": "2026-11-24"
+    },
+    {
+      "id": "s92140fd9b4c9",
+      "url": "https://claude.com/resources/articles/building-agents-that-reach-production-systems-with-mcp",
+      "title": "Building agents that reach production systems with MCP",
+      "publisher": "Claude",
+      "published": "2026-04-22"
+    },
+    {
+      "id": "sa990be618dbd",
+      "url": "https://claude.com/resources/articles/salesforce-in-claude",
+      "title": "Bringing Salesforce into Claude",
+      "publisher": "Claude",
+      "published": "2026-12-15"
+    },
+    {
+      "id": "sb0f070446a43",
+      "url": "https://claude.com/resources/webinars/how-anthropic-works-with-claude-tag-in-slack",
+      "title": "How Anthropic works with Claude Tag in Slack",
+      "publisher": "Claude",
+      "published": "2026-07-09"
+    },
+    {
+      "id": "sbf450a65ef16",
+      "url": "https://claude.com/resources/articles/claude-tag-now-supports-personal-connectors-in-channels",
+      "title": "Claude Tag now supports personal connectors in channels",
+      "publisher": "Claude",
+      "published": "2026-09-24"
+    },
+    {
+      "id": "sc186d7c806c7",
+      "url": "https://claude.com/resources/articles/improved-web-search-with-dynamic-filtering",
+      "title": "Increase web search accuracy and efficiency with dynamic filtering",
+      "publisher": "Claude",
+      "published": "2026-02-17"
+    }
+  ]
+}

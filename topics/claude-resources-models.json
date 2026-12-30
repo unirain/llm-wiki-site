@@ -1,0 +1,446 @@
+{
+  "version": "3.0.40",
+  "page": {
+    "slug": "claude-resources-models",
+    "title": "不同 Claude 模型适合哪些任务，怎样比较？",
+    "summary": "用自己的代表性任务比较模型，在相同验收标准下同时记录任务完成率、单项任务成本和速度。通用或高频子任务可先试 Sonnet，只有更强的模型能改善结果时才把任务升级给它。把推理力度作为单独的测试变量，因为调高力度会改变模型复核假设和验证结果的倾向。",
+    "scope": "Claude Resources · 模型发布、路由、推理与选型",
+    "category": "topic",
+    "tags": [
+      "inference"
+    ],
+    "lifecycle": "draft",
+    "tier": "core",
+    "open_questions": [],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "claude-resources-models-1",
+        "kind": "synthesis",
+        "text": "用自己的代表性任务比较模型，在相同验收标准下同时记录任务完成率、单项任务成本和速度。通用或高频子任务可先试 Sonnet，只有更强的模型能改善结果时才把任务升级给它。把推理力度作为单独的测试变量，因为调高力度会改变模型复核假设和验证结果的倾向。",
+        "evidence": [
+          {
+            "source": "s67b9d6d5f2f5",
+            "locator": "文章正文 · 正文第 30 行"
+          },
+          {
+            "source": "s6418997d2f37",
+            "locator": "文章正文 · 正文第 18 行"
+          },
+          {
+            "source": "s54922ab5d21b",
+            "locator": "文章正文 · 正文第 48 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-models-2",
+        "kind": "fact",
+        "text": "Claude Opus 5.6 和 Sonnet 5.6 始终启用思考模式，尝试关闭该模式的请求会返回错误。",
+        "evidence": [
+          {
+            "source": "s5685e97eef09",
+            "locator": "文章正文 · 正文第 232 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-models-3",
+        "kind": "fact",
+        "text": "在恐龙短片演示中，Opus 5.5 和 Opus 5.6 收到相同的提示词和各约 40 条反馈，其中给 Opus 5.6 的反馈更长。两个模型各用约 32 小时逐步生成完整的三维场景。",
+        "evidence": [
+          {
+            "source": "s9eb53f07b39b",
+            "locator": "文章正文 · 正文第 3 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-models-4",
+        "kind": "fact",
+        "text": "Claude Enterprise 的 Auto 选定模型后，通常会在该对话中继续使用同一模型，以保留提示缓存。",
+        "evidence": [
+          {
+            "source": "se9c6b6d44865",
+            "locator": "文章正文 · 正文第 12 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-models-5",
+        "kind": "fact",
+        "text": "Claude Opus 5.5 的思考功能始终开启，模型会根据请求内容和推理力度设置决定思考多少。",
+        "evidence": [
+          {
+            "source": "s21c1ce1eda76",
+            "locator": "文章正文 · 正文第 32 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-models-6",
+        "kind": "fact",
+        "text": "Anthropic 为 Claude Fable 5.2 和 Mythos 5.2 提供可选的快速模式，令牌生成速度最高可达常规模式的 2.5 倍。",
+        "evidence": [
+          {
+            "source": "sa989f1582084",
+            "locator": "文章正文 · 正文第 5 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-models-7",
+        "kind": "fact",
+        "text": "在 Claude API 和由 Google 托管的 Claude Models on Google Cloud 上，Opus 5.5 能读取 Sonnet 5.5 和 Haiku 5.5 生成的思考块。",
+        "evidence": [
+          {
+            "source": "s6d32c6450e41",
+            "locator": "文章正文 · 正文第 69 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-models-8",
+        "kind": "fact",
+        "text": "Anthropic 表示，按各模型的标准速度比较时，Claude Haiku 5.5 是其发布过的最快模型，但速度低于以快速模式运行的 Opus 模型。",
+        "evidence": [
+          {
+            "source": "scdb1d51fae04",
+            "locator": "文章正文 · 正文第 95 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-models-9",
+        "kind": "fact",
+        "text": "Anthropic 在发布文中称，Sonnet 5.5 生成输出的速度比 Sonnet 5 快 30% 以上。",
+        "evidence": [
+          {
+            "source": "s4e3ca8a95d36",
+            "locator": "文章正文 · 正文第 7 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-models-10",
+        "kind": "fact",
+        "text": "Anthropic 在从 Opus 4.8 迁移到 Opus 5.5 的测试中，使用了包含 44 张工单的内部客服基准。",
+        "evidence": [
+          {
+            "source": "s155f49d4486d",
+            "locator": "文章正文 · 正文第 90 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-models-11",
+        "kind": "fact",
+        "text": "Anthropic 估计，对按词元计费的典型工作负载，Claude Opus 5.5 的运行成本比 Opus 5 低约 40%。",
+        "evidence": [
+          {
+            "source": "sc8b94e6d325e",
+            "locator": "文章正文 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-models-12",
+        "kind": "fact",
+        "text": "Anthropic 在一款聊天产品中测试 Opus 5.5 时观察到，去掉提示中的「仔细思考」后，回复开始得更早，质量未见明显下降。",
+        "evidence": [
+          {
+            "source": "s9461f7b3268a",
+            "locator": "文章正文 · 正文第 16 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-models-13",
+        "kind": "fact",
+        "text": "Anthropic 将 Sonnet 定位为兼顾性能、成本和速度的通用模型，也适用于多智能体编排中大量调用子智能体的场景。",
+        "evidence": [
+          {
+            "source": "s6418997d2f37",
+            "locator": "文章正文 · 正文第 18 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-models-14",
+        "kind": "fact",
+        "text": "乐天的 Kaji 团队同时衡量任务完成率与单项任务成本，把额外模型能力会影响结果的任务交给 Claude Fable 5，其余任务交给较小的模型。",
+        "evidence": [
+          {
+            "source": "s67b9d6d5f2f5",
+            "locator": "文章正文 · 正文第 30 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-models-15",
+        "kind": "fact",
+        "text": "在 Claude Code 中，较高的努力级别会让 Claude 更倾向于复核更多假设或验证结果的正确性。",
+        "evidence": [
+          {
+            "source": "s54922ab5d21b",
+            "locator": "文章正文 · 正文第 48 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-models-16",
+        "kind": "fact",
+        "text": "在 Claude Code 中，Opus 4.7 的自适应思考允许模型根据上下文决定每一步是否需要展开思考，以及投入多少。",
+        "evidence": [
+          {
+            "source": "s535230fc8ed6",
+            "locator": "文章正文 · 正文第 22 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-models-17",
+        "kind": "fact",
+        "text": "研讨会简介列出的议题包括如何用自己的任务构建评估、据此选择 Claude 5.5 系列模型并改进输出质量，以及如何通过推理力度设置、提示缓存和编排降低单项任务成本。",
+        "evidence": [
+          {
+            "source": "s382f89e6fdae",
+            "locator": "研讨会简介 · 正文第 3 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-models-18",
+        "kind": "fact",
+        "text": "据 Claude 研讨会简介，Opus 5.5 网络研讨会简介预告将介绍可上手的实际用例，并展示该模型在写作、分析和协作方面的改进。",
+        "evidence": [
+          {
+            "source": "sc26a2115a7e1",
+            "locator": "研讨会简介 · 正文第 2 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-models-19",
+        "kind": "fact",
+        "text": "据 Claude 研讨会简介，研讨会介绍一种模型编排方式，由 Claude Fable 5 制定策略，规模更小、成本更低的模型负责执行。",
+        "evidence": [
+          {
+            "source": "s446cf5817226",
+            "locator": "研讨会简介 · 正文第 2 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-models-20",
+        "kind": "fact",
+        "text": "视频简介称，Claude Sonnet 5.5 的运行速度比 Sonnet 5 快 30% 以上，并将日常需要快速来回交流的任务列为适用场景。",
+        "evidence": [
+          {
+            "source": "sb447d1d32de5",
+            "locator": "视频简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-models-21",
+        "kind": "fact",
+        "text": "视频简介称，Claude Opus 5.5 的每令牌价格比 Opus 5 低 20%。",
+        "evidence": [
+          {
+            "source": "sf8c1fa099fb8",
+            "locator": "视频简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-models-22",
+        "kind": "fact",
+        "text": "视频简介以 Claude Fable 5.1 为例，指出比较模型时还应考虑完成一项任务的总成本，更强的模型在某些任务上也可能成本更低。",
+        "evidence": [
+          {
+            "source": "s27b31391af3b",
+            "locator": "视频发布页简介 · 原始说明文字"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-models-23",
+        "kind": "fact",
+        "text": "视频简介称，节目邀请了五个团队谈谈如今可以用 Claude Fable 5 完成哪些工作。",
+        "evidence": [
+          {
+            "source": "s24efee3ae09b",
+            "locator": "视频简介 · 正文第 1 行"
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "to": "isolate-gain",
+        "type": "related_to",
+        "reason": "模型发布、路由、推理与选型"
+      }
+    ],
+    "related": [
+      "isolate-gain"
+    ]
+  },
+  "sources": [
+    {
+      "id": "s155f49d4486d",
+      "url": "https://claude.dev/blog/what-a-task-costs-on-opus-5-5",
+      "title": "What a task costs on Opus 5.5",
+      "publisher": "Claude",
+      "published": "2026-09-25"
+    },
+    {
+      "id": "s21c1ce1eda76",
+      "url": "https://claude.com/resources/articles/using-claude-opus-5-5-as-your-daily-driver-for-knowledge-work",
+      "title": "Using Claude Opus 5.5 as your daily driver for knowledge work",
+      "publisher": "Claude",
+      "published": "2026-11-12"
+    },
+    {
+      "id": "s24efee3ae09b",
+      "url": "https://youtu.be/fQ3BuPPfovk",
+      "title": "Claude Fable 5: working at the frontier",
+      "publisher": "Claude",
+      "published": "2026-07-06"
+    },
+    {
+      "id": "s27b31391af3b",
+      "url": "https://youtu.be/71-8fJIGi34",
+      "title": "Which Claude model should you use?",
+      "publisher": "Claude",
+      "published": "2026-09-18"
+    },
+    {
+      "id": "s382f89e6fdae",
+      "url": "https://claude.com/resources/webinars/building-with-the-claude-5-5-family-choosing-the-right-model-and-getting-more-from-every-token",
+      "title": "Building with the Claude 5.5 Family: Choosing the Right Model and Getting More from Every Token",
+      "publisher": "Claude",
+      "published": "2026-10-01"
+    },
+    {
+      "id": "s446cf5817226",
+      "url": "https://claude.com/resources/webinars/building-on-the-claude-platform-claude-fable-5-and-model-orchestration-patterns",
+      "title": "Building on the Claude Platform: Claude Fable 5 and model orchestration patterns",
+      "publisher": "Claude",
+      "published": "2026-07-22"
+    },
+    {
+      "id": "s4e3ca8a95d36",
+      "url": "https://www.anthropic.com/claude-sonnet-5-5",
+      "title": "Claude Sonnet 5.5",
+      "publisher": "Claude",
+      "published": "2026-09-28"
+    },
+    {
+      "id": "s535230fc8ed6",
+      "url": "https://claude.com/resources/articles/best-practices-for-using-claude-opus-4-7-with-claude-code",
+      "title": "Best practices for using Claude Opus 4.7 with Claude Code",
+      "publisher": "Claude",
+      "published": "2026-04-16"
+    },
+    {
+      "id": "s54922ab5d21b",
+      "url": "https://claude.com/resources/articles/claude-model-and-effort-level-in-claude-code",
+      "title": "Choosing a Claude model and effort level in Claude Code",
+      "publisher": "Claude",
+      "published": "2026-07-07"
+    },
+    {
+      "id": "s5685e97eef09",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "title": "Claude Opus 5.6 and Claude Sonnet 5.6",
+      "publisher": "Claude",
+      "published": "2026-12-21"
+    },
+    {
+      "id": "s6418997d2f37",
+      "url": "https://claude.com/resources/articles/claude-models-explained-choosing-the-best-model-for-your-use-case",
+      "title": "Claude models explained: choosing the best model for your use case",
+      "publisher": "Claude",
+      "published": "2026-07-24"
+    },
+    {
+      "id": "s67b9d6d5f2f5",
+      "url": "https://claude.com/resources/articles/working-at-the-frontier-rakuten",
+      "title": "Working at the frontier: How Rakuten builds agents overnight with Claude Fable 5",
+      "publisher": "Claude",
+      "published": "2026-07-20"
+    },
+    {
+      "id": "s6d32c6450e41",
+      "url": "https://claude.dev/blog/which-claude-model-should-you-build-with",
+      "title": "Which Claude model should you build with?",
+      "publisher": "Claude",
+      "published": "2026-11-09"
+    },
+    {
+      "id": "s9461f7b3268a",
+      "url": "https://claude.dev/blog/getting-the-most-out-of-opus-5-5",
+      "title": "Getting the most out of Opus 5.5 in Claude and Claude Code",
+      "publisher": "Claude",
+      "published": "2026-09-22"
+    },
+    {
+      "id": "s9eb53f07b39b",
+      "url": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6",
+      "title": "Getting the most out of Opus 5.6",
+      "publisher": "Claude",
+      "published": "2026-12-21"
+    },
+    {
+      "id": "sa989f1582084",
+      "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+      "title": "Claude Fable 5.2 and Mythos 5.2",
+      "publisher": "Claude",
+      "published": "2026-11-09"
+    },
+    {
+      "id": "sb447d1d32de5",
+      "url": "https://youtu.be/s5nkj-L2vAw",
+      "title": "Introducing Claude Sonnet 5.5",
+      "publisher": "Claude",
+      "published": "2026-09-28"
+    },
+    {
+      "id": "sc26a2115a7e1",
+      "url": "https://claude.com/resources/webinars/opus-5-5-for-work",
+      "title": "Opus 5.5 for Work",
+      "publisher": "Claude",
+      "published": "2026-09-25"
+    },
+    {
+      "id": "sc8b94e6d325e",
+      "url": "https://claude.com/resources/articles/claude-opus-5-5-built-for-coding-sessions-that-use-more-context",
+      "title": "Coding sessions are longer and use more context. Claude Opus 5.5 is built with that in mind.",
+      "publisher": "Claude",
+      "published": "2026-09-24"
+    },
+    {
+      "id": "scdb1d51fae04",
+      "url": "https://www.anthropic.com/claude-haiku-5-5",
+      "title": "Claude Haiku 5.5",
+      "publisher": "Claude",
+      "published": "2026-10-07"
+    },
+    {
+      "id": "se9c6b6d44865",
+      "url": "https://claude.com/resources/articles/auto-model-router",
+      "title": "Introducing a model router for Claude Enterprise",
+      "publisher": "Claude",
+      "published": "2026-12-14"
+    },
+    {
+      "id": "sf8c1fa099fb8",
+      "url": "https://youtu.be/jKRl_CSVxyI",
+      "title": "Using Claude Opus 5.5 as your daily driver",
+      "publisher": "Claude",
+      "published": "2026-09-23"
+    }
+  ]
+}

@@ -1,17 +1,17 @@
 {
-  "version": "3.0.39",
+  "version": "3.0.40",
   "lessons": [
     {
       "slug": "agent-memory",
       "title": "Agent 记忆，何时该相信上次的经验？",
       "category": "记忆与知识",
-      "minutes": 13,
+      "minutes": 12,
       "updated": "2026-12-30",
-      "version": "3.0.39",
-      "summary": "当智能体要跨会话或跨仓库重用研发经验时，可以用记忆缩小查证范围。是否采纳一条记忆，取决于它的适用条件、当前仓库的配置和实际运行反馈。",
-      "figures": 6,
+      "version": "3.0.40",
+      "summary": "旧经验可以指引智能体去哪里查证。采用具体测试入口前，要确认记忆已经获批、适用于当前仓库和环境，并以当前脚本与目标用例的运行结果验证。正文用一次测试工具迁移讲清这些判断，手册提供记忆卡和记忆开关对照。",
+      "figures": 5,
       "cover": "figures/agent-memory-approval.png",
-      "sources": 9
+      "sources": 11
     },
     {
       "slug": "agent-evaluation",

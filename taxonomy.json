@@ -1,14 +1,15 @@
 {
-  "version": "3.0.39",
+  "version": "3.0.40",
   "tags": {
     "agent-harness": {
       "label": "Agent 工程脚手架",
       "description": "围绕编程与执行型 Agent 的隔离环境、可观测性与工具封装",
-      "count": 18,
+      "count": 19,
       "pages": [
         "agent-interruption-recovery",
         "agent-task-isolation",
         "check-evaluation",
+        "claude-resources-agent",
         "cubesandbox-snapshot-storage",
         "desktop-agent-feedback",
         "hy-four-workbuddy",
@@ -29,9 +30,10 @@
     "agent-memory": {
       "label": "Agent 记忆",
       "description": "跨会话记忆、离线整理、经验复用与记忆增益对照",
-      "count": 5,
+      "count": 6,
       "pages": [
         "agent-knowledge-maintenance",
+        "claude-resources-context",
         "fashionmind-memory-writes",
         "isolate-gain",
         "linger-personal-wiki",
@@ -41,10 +43,11 @@
     "architecture": {
       "label": "系统架构",
       "description": "模型与 Agent 系统的分层设计、状态流与模块边界",
-      "count": 31,
+      "count": 32,
       "pages": [
         "agent-interruption-recovery",
         "agent-task-isolation",
+        "claude-resources-enterprise",
         "community-topic-tracking",
         "deepseek-v4-local-compressed-attention",
         "fashionmind-memory-writes",
@@ -112,10 +115,12 @@
     "evaluation": {
       "label": "评估与验证",
       "description": "模型、Agent 或系统的评估流程、指标设计与可信度检验",
-      "count": 38,
+      "count": 40,
       "pages": [
         "auditagent-process-credit",
         "check-evaluation",
+        "claude-resources-eval",
+        "claude-resources-science",
         "coding-delivery-time",
         "community-check-in",
         "decorl-multi-image-consistency",
@@ -157,9 +162,10 @@
     "inference": {
       "label": "推理与采样",
       "description": "解码、概率采样、生成路径与推理阶段行为",
-      "count": 27,
+      "count": 28,
       "pages": [
         "ascend-decode-latency-tuning",
+        "claude-resources-models",
         "deepseek-v4-local-compressed-attention",
         "dfly-draft-cache-sharing",
         "dosa-indexer",
@@ -216,9 +222,10 @@
     "prompting": {
       "label": "提示词与规范",
       "description": "系统指令、技能说明、约束表达与结构化输出",
-      "count": 3,
+      "count": 4,
       "pages": [
         "chinese-expression-audit",
+        "claude-resources-use",
         "image-animation-handoff",
         "prompt-example-regression"
       ]
@@ -226,9 +233,10 @@
     "reasoning": {
       "label": "推理与规划",
       "description": "多步推理、计划验证、工具链编排与错误恢复",
-      "count": 3,
+      "count": 4,
       "pages": [
         "auditagent-process-credit",
+        "claude-resources-research",
         "hint-tuning-prefix",
         "typed-agent-decisions"
       ]
@@ -250,9 +258,10 @@
     "retrieval": {
       "label": "检索与知识库",
       "description": "知识编译、索引、上下文打包与多跳检索",
-      "count": 8,
+      "count": 9,
       "pages": [
         "agent-knowledge-maintenance",
+        "claude-resources-data",
         "community-topic-tracking",
         "fashionmind-memory-writes",
         "metric-source-routing",
@@ -265,9 +274,10 @@
     "safety": {
       "label": "安全与边界",
       "description": "沙箱隔离、权限最小化、防注入与输出审计",
-      "count": 6,
+      "count": 7,
       "pages": [
         "agent-task-isolation",
+        "claude-resources-safety",
         "frontier-pretraining-delay",
         "persona-vector-bias",
         "siri-qwen-consent",
@@ -278,10 +288,12 @@
     "sdlc": {
       "label": "AI 研发流程",
       "description": "AI 原生软件开发生命周期、代码审查与交付验收",
-      "count": 9,
+      "count": 11,
       "pages": [
         "agent-knowledge-maintenance",
         "chinese-expression-audit",
+        "claude-resources-code",
+        "claude-resources-delivery",
         "coding-delivery-time",
         "fde-delivery-reuse",
         "gezao-project-learning",
@@ -316,9 +328,11 @@
     "systems": {
       "label": "底层系统与性能",
       "description": "延迟、吞吐、内存与基础设施优化",
-      "count": 30,
+      "count": 32,
       "pages": [
         "ascend-decode-latency-tuning",
+        "claude-resources-changes",
+        "claude-resources-platform",
         "cubesandbox-snapshot-storage",
         "deepseek-v4-local-compressed-attention",
         "dfly-draft-cache-sharing",
@@ -353,9 +367,18 @@
     "tooling": {
       "label": "工具与协议",
       "description": "函数调用、外部接口、浏览器/终端工具集成",
-      "count": 11,
+      "count": 20,
       "pages": [
         "chinese-expression-audit",
+        "claude-resources-business",
+        "claude-resources-cowork",
+        "claude-resources-creative",
+        "claude-resources-customers",
+        "claude-resources-education",
+        "claude-resources-finance",
+        "claude-resources-office",
+        "claude-resources-sector",
+        "claude-resources-tools",
         "desktop-agent-feedback",
         "happywan-reference-editing",
         "image-animation-handoff",

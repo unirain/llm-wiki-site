@@ -1,0 +1,594 @@
+{
+  "version": "3.0.40",
+  "page": {
+    "slug": "claude-resources-platform",
+    "title": "如何在 Claude Platform 上运行与观测模型调用？",
+    "summary": "部署时先确认推理和工具分别在哪里运行。AWS AI Factories 可将推理留在客户数据中心，而单独配置 Claude Managed Agents 的工具执行环境时，智能体循环仍由 Anthropic 运行。通过 Claude Console 将智能体的模型与工具调用追踪送往观测系统，并提前启用合规 API，因为它从启用起才记录活动。",
+    "scope": "Claude Resources · API、运行环境、部署集成、批处理和可观测性",
+    "category": "topic",
+    "tags": [
+      "systems"
+    ],
+    "lifecycle": "draft",
+    "tier": "core",
+    "open_questions": [],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "claude-resources-platform-1",
+        "kind": "synthesis",
+        "text": "部署时先确认推理和工具分别在哪里运行。AWS AI Factories 可将推理留在客户数据中心，而单独配置 Claude Managed Agents 的工具执行环境时，智能体循环仍由 Anthropic 运行。通过 Claude Console 将智能体的模型与工具调用追踪送往观测系统，并提前启用合规 API，因为它从启用起才记录活动。",
+        "evidence": [
+          {
+            "source": "sec5f5e52f3da",
+            "locator": "文章正文 · 正文第 1 行"
+          },
+          {
+            "source": "s9760a485466b",
+            "locator": "文章正文 · 正文第 9 行"
+          },
+          {
+            "source": "s32da3a7739a4",
+            "locator": "文章正文 · 正文第 5 行"
+          },
+          {
+            "source": "sdde2d19b4466",
+            "locator": "文章正文 · 正文第 11 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-platform-2",
+        "kind": "fact",
+        "text": "通过 AWS AI Factories 使用 Claude 时，模型推理完全在客户自己的数据中心运行，提示和输出默认保留在该数据中心内。",
+        "evidence": [
+          {
+            "source": "s486c3b4a4df1",
+            "locator": "文章正文 · 正文第 9 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-platform-3",
+        "kind": "fact",
+        "text": "在 Claude Managed Agents for Amazon Bedrock 的公开预览中，智能体工具在客户 AWS 账户内的 AgentCore Runtime 沙箱中运行，每个会话使用一个容器。",
+        "evidence": [
+          {
+            "source": "s306779937977",
+            "locator": "文章正文 · 正文第 9 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-platform-4",
+        "kind": "fact",
+        "text": "在 AWS AI Factories 的部署模式下，Claude 通过 Amazon Bedrock 提供服务，推理全部在客户数据中心的基础设施上运行，输入和输出都留在本地。",
+        "evidence": [
+          {
+            "source": "sec5f5e52f3da",
+            "locator": "文章正文 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-platform-5",
+        "kind": "fact",
+        "text": "Claude Platform 的关联计费允许客户为各第三方平台单独设置月度支出上限，也可设置适用于各平台的默认上限。",
+        "evidence": [
+          {
+            "source": "s943429204810",
+            "locator": "文章正文 · 正文第 14 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-platform-6",
+        "kind": "fact",
+        "text": "采用自托管的 Claude Managed Agents 时，组织可在自己的云环境或本地部署整套服务，包括智能体运行框架、沙箱、凭据和会话历史。",
+        "evidence": [
+          {
+            "source": "sc3d1bbdfab44",
+            "locator": "文章正文 · 正文第 6 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-platform-7",
+        "kind": "fact",
+        "text": "通过 Anthropic 托管服务接入的 Google Cloud 客户可以使用完整的 Claude API 功能，新功能和测试版与原生 Claude Platform 同日上线。",
+        "evidence": [
+          {
+            "source": "sb9843ad88f05",
+            "locator": "文章正文 · 正文第 3 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-platform-8",
+        "kind": "fact",
+        "text": "在 Claude Console 配置接收端后，每轮智能体交互、每次模型调用和工具使用都会以标准 OpenTelemetry 追踪记录发送到观测工具，记录包含延迟、词元用量和标识符。",
+        "evidence": [
+          {
+            "source": "s32da3a7739a4",
+            "locator": "文章正文 · 正文第 5 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-platform-9",
+        "kind": "fact",
+        "text": "Claude Platform 的 Files API 允许团队上传一次 PDF 或电子表格，在后续请求中按文件 ID 引用，并下载智能体生成的文件。",
+        "evidence": [
+          {
+            "source": "safb5a1baaaa7",
+            "locator": "文章正文 · 正文第 4 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-platform-10",
+        "kind": "fact",
+        "text": "Claude Code 的自托管环境采用按需模式时，编排器会监视排队的会话，在会话到来时启动运行器，并在工作完成后停止运行器。",
+        "evidence": [
+          {
+            "source": "s727a086e87de",
+            "locator": "文章正文 · 正文第 14 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-platform-11",
+        "kind": "fact",
+        "text": "Claude Platform 的工作区可按产品、团队或运行环境划分 API 用量，并在成本和用量报告中单独列示。",
+        "evidence": [
+          {
+            "source": "s155b71ded92d",
+            "locator": "文章正文 · 正文第 29 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-platform-12",
+        "kind": "fact",
+        "text": "Claude Enterprise 的 Analytics API 提供用量与费用数据，供财务和 IT 团队将这些数据纳入现有工具，与其他云和 AI 支出一同查看。",
+        "evidence": [
+          {
+            "source": "sd51a9a8e930f",
+            "locator": "文章正文 · 正文第 7 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-platform-13",
+        "kind": "fact",
+        "text": "在 Microsoft Foundry 选择由 Azure 托管 Claude 时，可以使用 Azure 的身份验证、计费和治理功能，以及美国数据区域。",
+        "evidence": [
+          {
+            "source": "seee7257805ab",
+            "locator": "文章正文 · 正文第 6 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-platform-14",
+        "kind": "fact",
+        "text": "面向 Amazon Bedrock 和 Google Cloud 的 Claude 应用网关以单个无状态容器部署在 Linux 上，由 PostgreSQL 数据库提供后端支持。",
+        "evidence": [
+          {
+            "source": "s9dd1ff43232b",
+            "locator": "文章正文 · 正文第 3 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-platform-15",
+        "kind": "fact",
+        "text": "组织部署 Claude Desktop 时，可通过聊天、Claude Cowork 和 Claude Code 各自的策略键向不同团队分配访问权限。",
+        "evidence": [
+          {
+            "source": "s390f7b76e238",
+            "locator": "文章正文 · 正文第 11 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-platform-16",
+        "kind": "fact",
+        "text": "开发者可以通过 Apple 的 Foundation Models 框架，将需要多步推理或代码生成的请求交给 Claude 处理。",
+        "evidence": [
+          {
+            "source": "sa77fbeed5435",
+            "locator": "文章正文 · 正文第 3 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-platform-17",
+        "kind": "fact",
+        "text": "Claude Managed Agents 的工具可在团队配置的环境中运行，负责协调任务、管理上下文和从错误中恢复的智能体循环仍在 Anthropic 的基础设施上运行。",
+        "evidence": [
+          {
+            "source": "s9760a485466b",
+            "locator": "文章正文 · 正文第 9 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-platform-18",
+        "kind": "fact",
+        "text": "向 Claude 的 Computer Use API 发送截图时，模型返回的点击坐标使用调用方指定的显示宽度和高度所定义的坐标系。",
+        "evidence": [
+          {
+            "source": "s2b20bd7bd665",
+            "locator": "文章正文 · 正文第 7 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-platform-19",
+        "kind": "fact",
+        "text": "AWS 上的 Claude Platform 通过 AWS IAM 进行身份验证，通过 CloudTrail 记录审计日志，并将费用计入同一张 AWS 账单。",
+        "evidence": [
+          {
+            "source": "sb4a4c8e7cb1e",
+            "locator": "文章正文 · 正文第 5 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-platform-20",
+        "kind": "fact",
+        "text": "Anthropic 报告称，Claude Managed Agents 将推理与执行环境解耦后，首个响应令牌的延迟在第 50 百分位下降约 60%，在第 95 百分位下降超过 90%。",
+        "evidence": [
+          {
+            "source": "sa76463269fe2",
+            "locator": "文章正文 · 正文第 31 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-platform-21",
+        "kind": "fact",
+        "text": "Claude Platform 的合规 API 启用后才开始记录审计日志，因此无法通过该接口查看启用前的活动。",
+        "evidence": [
+          {
+            "source": "sdde2d19b4466",
+            "locator": "文章正文 · 正文第 11 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-platform-22",
+        "kind": "fact",
+        "text": "这场关于在 Google Cloud 上使用 Claude 模型构建智能体的活动，预告将逐步演示智能体的构建，并介绍如何在 Google Cloud 项目中进行配置和治理。",
+        "evidence": [
+          {
+            "source": "s9460c19c1c84",
+            "locator": "研讨会简介 · 正文第 2 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-platform-23",
+        "kind": "fact",
+        "text": "这场技术活动将介绍 Claude API 调用中可用于降低成本的选项，以及如何结合 Microsoft Foundry 和 Claude 监测并控制支出。",
+        "evidence": [
+          {
+            "source": "s2c78cc3aa0c3",
+            "locator": "研讨会简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-platform-24",
+        "kind": "fact",
+        "text": "这场 AWS 成本研讨会简介预告将向 Claude API 开发者演示如何衡量现有智能体每完成一项任务的成本，再用 Claude Code 寻找节省机会并重新测量。",
+        "evidence": [
+          {
+            "source": "s8d05506227ce",
+            "locator": "研讨会简介 · 正文第 2 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-platform-25",
+        "kind": "fact",
+        "text": "网络研讨会简介列出一种在 AWS 上使用 Claude 的方式，即访问完整的 Anthropic API，由 AWS 处理账单和登录。",
+        "evidence": [
+          {
+            "source": "s0a2d074c960f",
+            "locator": "研讨会简介 · 正文第 2 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-platform-26",
+        "kind": "fact",
+        "text": "网络研讨会介绍的一种部署方式是通过 AWS 上的 Claude Platform 使用完整的 Anthropic API，由 AWS 处理计费和登录。",
+        "evidence": [
+          {
+            "source": "s309e6c9a7655",
+            "locator": "研讨会简介 · 正文第 2 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-platform-27",
+        "kind": "fact",
+        "text": "这场网络研讨会将介绍如何在 Google Cloud 上配置 Claude 应用网关来管理开支和访问权限，并利用网关数据论证投入的业务价值。",
+        "evidence": [
+          {
+            "source": "s71f4de46799c",
+            "locator": "研讨会简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-platform-28",
+        "kind": "fact",
+        "text": "据 Claude 研讨会简介，Anthropic 与 Google Cloud 的技术讲座介绍如何用 Claude Agent SDK 构建智能体、为每次工具调用设置防护，以及向 Google Cloud Observability 发送追踪记录和审计事件。",
+        "evidence": [
+          {
+            "source": "sb5700464ade6",
+            "locator": "研讨会简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-platform-29",
+        "kind": "fact",
+        "text": "据 Claude 研讨会简介，研讨会介绍如何在 Microsoft Foundry 部署 Claude 模型、将其接入业务流程，并为生产系统配置治理和可观测性控制。",
+        "evidence": [
+          {
+            "source": "s90cbbd60503c",
+            "locator": "研讨会简介 · 正文第 2 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-platform-30",
+        "kind": "fact",
+        "text": "这场技术研讨会的简介称，活动将介绍 Claude Code 的功能以及如何在 Vertex AI 上配置它。",
+        "evidence": [
+          {
+            "source": "s07c948e98bc5",
+            "locator": "研讨会简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-platform-31",
+        "kind": "fact",
+        "text": "这场技术网络研讨会介绍 Claude Code 的功能及其在 Vertex AI 上的配置方式。",
+        "evidence": [
+          {
+            "source": "se82ed04f888e",
+            "locator": "研讨会简介 · 正文第 1 行"
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "to": "model-cold-start-phase-timing",
+        "type": "related_to",
+        "reason": "API、运行环境、部署集成、批处理和可观测性"
+      }
+    ],
+    "related": [
+      "model-cold-start-phase-timing"
+    ]
+  },
+  "sources": [
+    {
+      "id": "s07c948e98bc5",
+      "url": "https://claude.com/resources/webinars/ship-code-faster-with-claude-code-on-vertex-ai-2",
+      "title": "Ship Code Faster with Claude Code on Vertex AI",
+      "publisher": "Claude",
+      "published": "2026-04-29"
+    },
+    {
+      "id": "s0a2d074c960f",
+      "url": "https://claude.com/resources/webinars/enterprise-transformation-with-claude-on-aws-paths-to-production-apac-rebroadcast",
+      "title": "Enterprise Transformation with Claude on AWS: Paths to Production",
+      "publisher": "Claude",
+      "published": "2026-10-01"
+    },
+    {
+      "id": "s155b71ded92d",
+      "url": "https://claude.com/resources/articles/a-guide-to-cost-visibility-and-control-in-claude",
+      "title": "A guide to cost visibility and control in Claude",
+      "publisher": "Claude",
+      "published": "2026-08-04"
+    },
+    {
+      "id": "s2b20bd7bd665",
+      "url": "https://claude.com/resources/articles/best-practices-for-computer-and-browser-use-with-claude",
+      "title": "Best practices for computer and browser use with Claude",
+      "publisher": "Claude",
+      "published": "2026-05-13"
+    },
+    {
+      "id": "s2c78cc3aa0c3",
+      "url": "https://claude.com/resources/webinars/claude-in-microsoft-foundry-control-the-cost-prove-the-value",
+      "title": "Claude in Microsoft Foundry: control the cost, prove the value",
+      "publisher": "Claude",
+      "published": "2026-11-12"
+    },
+    {
+      "id": "s306779937977",
+      "url": "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock",
+      "title": "Claude Managed Agents for Amazon Bedrock is now available in public preview",
+      "publisher": "Claude",
+      "published": "2026-12-02"
+    },
+    {
+      "id": "s309e6c9a7655",
+      "url": "https://claude.com/resources/webinars/enterprise-transformation-with-claude-on-aws-three-paths-to-production",
+      "title": "Enterprise Transformation with Claude on AWS: Paths to Production",
+      "publisher": "Claude",
+      "published": "2026-09-16"
+    },
+    {
+      "id": "s32da3a7739a4",
+      "url": "https://claude.com/resources/articles/agent-observability-on-the-claude-platform",
+      "title": "Agent observability on the Claude Platform",
+      "publisher": "Claude",
+      "published": "2026-10-14"
+    },
+    {
+      "id": "s390f7b76e238",
+      "url": "https://claude.com/resources/articles/the-full-claude-desktop-experience-on-aws-google-cloud-and-microsoft-foundry",
+      "title": "The full Claude Desktop experience on AWS, Google Cloud, and Microsoft Foundry",
+      "publisher": "Claude",
+      "published": "2026-06-22"
+    },
+    {
+      "id": "s486c3b4a4df1",
+      "url": "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws",
+      "title": "New ways to build with Claude on AWS",
+      "publisher": "Claude",
+      "published": "2026-12-02"
+    },
+    {
+      "id": "s71f4de46799c",
+      "url": "https://claude.com/resources/webinars/how-to-control-costs-and-show-roi-for-claude-code-on-google-cloud",
+      "title": "How to control costs and show ROI for Claude Code on Google Cloud",
+      "publisher": "Claude",
+      "published": "2026-09-01"
+    },
+    {
+      "id": "s727a086e87de",
+      "url": "https://claude.com/resources/articles/run-claude-code-sessions-on-your-own-compute",
+      "title": "Run Claude Code sessions on your own compute",
+      "publisher": "Claude",
+      "published": "2026-08-06"
+    },
+    {
+      "id": "s8d05506227ce",
+      "url": "https://claude.com/resources/webinars/tokenomics-on-aws-control-and-optimize-your-claude-spend",
+      "title": "Tokenomics on AWS: Control and optimize your Claude spend",
+      "publisher": "Claude",
+      "published": "2026-10-21"
+    },
+    {
+      "id": "s90cbbd60503c",
+      "url": "https://claude.com/resources/webinars/claude-in-microsoft-foundry-building-agents-for-production",
+      "title": "Claude in Microsoft Foundry: Building agents for production",
+      "publisher": "Claude",
+      "published": "2026-07-21"
+    },
+    {
+      "id": "s943429204810",
+      "url": "https://claude.com/resources/articles/linked-billing-on-claude-platform",
+      "title": "Linked billing on the Claude Platform",
+      "publisher": "Claude",
+      "published": "2026-11-17"
+    },
+    {
+      "id": "s9460c19c1c84",
+      "url": "https://claude.com/resources/webinars/build-agents-with-claude-platform-on-google-cloud",
+      "title": "Build Agents with Claude Models on Google Cloud",
+      "publisher": "Claude",
+      "published": "2026-11-17"
+    },
+    {
+      "id": "s9760a485466b",
+      "url": "https://claude.com/resources/articles/code-w-claude-london-2026-rethinking-how-we-build",
+      "title": "Code w/ Claude London 2026: Rethinking how we build",
+      "publisher": "Claude",
+      "published": "2026-05-26"
+    },
+    {
+      "id": "s9dd1ff43232b",
+      "url": "https://claude.com/resources/articles/introducing-the-claude-apps-gateway",
+      "title": "Introducing the Claude apps gateway for Amazon Bedrock and Google Cloud",
+      "publisher": "Claude",
+      "published": "2026-06-29"
+    },
+    {
+      "id": "sa76463269fe2",
+      "url": "https://www.anthropic.com/research/managed-agents",
+      "title": "Scaling Managed Agents: Decoupling the brain from the hands",
+      "publisher": "Claude",
+      "published": "2026-04-08"
+    },
+    {
+      "id": "sa77fbeed5435",
+      "url": "https://claude.com/resources/articles/claude-for-foundation-models",
+      "title": "Building intelligent apps for Apple platforms with Claude in the Foundation Models framework",
+      "publisher": "Claude",
+      "published": "2026-06-08"
+    },
+    {
+      "id": "safb5a1baaaa7",
+      "url": "https://claude.com/resources/articles/computer-use-skills-api-files-api",
+      "title": "Build production agents with computer use, the Skills API, and the Files API",
+      "publisher": "Claude",
+      "published": "2026-08-20"
+    },
+    {
+      "id": "sb4a4c8e7cb1e",
+      "url": "https://claude.com/resources/articles/claude-platform-on-aws",
+      "title": "Introducing the Claude Platform on AWS",
+      "publisher": "Claude",
+      "published": "2026-05-11"
+    },
+    {
+      "id": "sb5700464ade6",
+      "url": "https://claude.com/resources/webinars/rebroadcast-claude-on-google-cloud-monitoring-and-securing-agents-at-scale",
+      "title": "Claude on Google Cloud: Monitoring and Securing Agents at Scale",
+      "publisher": "Claude",
+      "published": "2026-09-01"
+    },
+    {
+      "id": "sb9843ad88f05",
+      "url": "https://claude.com/resources/articles/claude-models-on-google-cloud-anthropic-managed",
+      "title": "The full Claude Platform, available on Google Cloud",
+      "publisher": "Claude",
+      "published": "2026-10-22"
+    },
+    {
+      "id": "sc3d1bbdfab44",
+      "url": "https://claude.com/resources/articles/self-hosted-claude-managed-agents",
+      "title": "Operate Claude Managed Agents inside your security perimeter",
+      "publisher": "Claude",
+      "published": "2026-11-12"
+    },
+    {
+      "id": "sd51a9a8e930f",
+      "url": "https://claude.com/resources/articles/giving-admins-more-visibility-and-control-over-claude-usage-and-spend",
+      "title": "Giving admins more visibility and control over Claude spend",
+      "publisher": "Claude",
+      "published": "2026-07-02"
+    },
+    {
+      "id": "sdde2d19b4466",
+      "url": "https://claude.com/resources/articles/claude-platform-compliance-api",
+      "title": "Audit Claude Platform activity with the Compliance API",
+      "publisher": "Claude",
+      "published": "2026-03-30"
+    },
+    {
+      "id": "se82ed04f888e",
+      "url": "https://claude.com/resources/webinars/ship-code-faster-with-claude-code-on-vertex-ai",
+      "title": "Ship Code Faster with Claude Code on Vertex AI",
+      "publisher": "Claude",
+      "published": "2026-04-02"
+    },
+    {
+      "id": "sec5f5e52f3da",
+      "url": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories",
+      "title": "Run Claude on premises via AWS AI Factories",
+      "publisher": "Claude",
+      "published": "2026-12-02"
+    },
+    {
+      "id": "seee7257805ab",
+      "url": "https://claude.com/resources/articles/claude-in-microsoft-foundry",
+      "title": "Claude in Microsoft Foundry is now generally available",
+      "publisher": "Claude",
+      "published": "2026-06-29"
+    }
+  ]
+}

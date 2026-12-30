@@ -1,0 +1,1130 @@
+{
+  "version": "3.0.40",
+  "page": {
+    "slug": "claude-resources-safety",
+    "title": "团队如何界定 Claude 的权限和使用风险？",
+    "summary": "在 Claude Enterprise 中按岗位分组授权，用角色限定各组可用的功能。对可能造成重大后果的操作，执行前设置人工审批。需要事后追溯时，可通过合规接口获取登录、管理员操作和配置变更等活动事件。",
+    "scope": "Claude Resources · 防御性治理、数据保护、风险评估与权限管理",
+    "category": "topic",
+    "tags": [
+      "safety"
+    ],
+    "lifecycle": "draft",
+    "tier": "core",
+    "open_questions": [],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "claude-resources-safety-1",
+        "kind": "synthesis",
+        "text": "在 Claude Enterprise 中按岗位分组授权，用角色限定各组可用的功能。对可能造成重大后果的操作，执行前设置人工审批。需要事后追溯时，可通过合规接口获取登录、管理员操作和配置变更等活动事件。",
+        "evidence": [
+          {
+            "source": "s29bd2cd34c8b",
+            "locator": "文章正文 · 正文第 8 行"
+          },
+          {
+            "source": "sfa893b5c9c19",
+            "locator": "指南 PDF · 第 19 个非空页"
+          },
+          {
+            "source": "s17651570d32a",
+            "locator": "文章正文 · 正文第 7 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-safety-2",
+        "kind": "fact",
+        "text": "Salesforce 的 Meir Amiel 表示，Claude 的 Enterprise Frontier Safeguards 自动审查会在内存中分析当前任务涉及的客户内容，审查系统不会留存这些内容。",
+        "evidence": [
+          {
+            "source": "sa7c2e8371b3c",
+            "locator": "文章正文 · 正文第 10 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-safety-3",
+        "kind": "fact",
+        "text": "Anthropic 建议为每项资产和每个代码仓库指定负责人，以便将发现的安全问题自动分派给相应负责人。",
+        "evidence": [
+          {
+            "source": "sa2f9643b686c",
+            "locator": "文章正文 · 正文第 31 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-safety-4",
+        "kind": "fact",
+        "text": "在面向符合资格客户的企业前沿安全防护零数据留存方案中，客户将安全数据存放在自有云账户中，并由自己的团队审查相关案例。",
+        "evidence": [
+          {
+            "source": "s9cf483906378",
+            "locator": "文章正文 · 正文第 16 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-safety-5",
+        "kind": "fact",
+        "text": "Anthropic 建议在补丁发布后 24 小时内修复面向互联网系统中的严重漏洞，采用分阶段部署并预先验证回滚方案。",
+        "evidence": [
+          {
+            "source": "s94c587d502ac",
+            "locator": "文章正文 · 正文第 28 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-safety-6",
+        "kind": "fact",
+        "text": "当 Claude 尝试通过 Microsoft 365 连接器打开被阻止的文件或电子邮件时，它会收到提示消息，文件或邮件内容会被拦截。",
+        "evidence": [
+          {
+            "source": "s7c8d3e6a059a",
+            "locator": "文章正文 · 正文第 5 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-safety-7",
+        "kind": "fact",
+        "text": "采用 WAG 标准时，企业可以跨系统追踪各个智能体，并仅授予各自所需的访问权限。",
+        "evidence": [
+          {
+            "source": "s407ecc61b030",
+            "locator": "文章正文 · 正文第 9 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-safety-8",
+        "kind": "fact",
+        "text": "Anthropic 介绍了一种智能体防护措施，在敏感工作负载附近放置可监测的蜜标数据，用于发现未经授权的活动。",
+        "evidence": [
+          {
+            "source": "s642c054c7600",
+            "locator": "文章正文 · 正文第 8 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-safety-9",
+        "kind": "fact",
+        "text": "在 AWS GovCloud 美国区域，组织须通过网络安全验证计划并满足额外资格条件，才能使用 Claude Mythos 5.2。",
+        "evidence": [
+          {
+            "source": "s6e076465e985",
+            "locator": "文章正文 · 正文第 17 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-safety-10",
+        "kind": "fact",
+        "text": "据毕马威的 Todd Lohr 介绍，自动化滥用审查会持续评估 AI 系统的使用情况，并标记严重滥用的迹象，供毕马威团队人工复核。",
+        "evidence": [
+          {
+            "source": "sa401628e25e3",
+            "locator": "文章正文 · 正文第 22 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-safety-11",
+        "kind": "fact",
+        "text": "Anthropic 表示，企业前沿安全防护的自动监测系统分析的数据全部存储在客户控制的基础设施上。",
+        "evidence": [
+          {
+            "source": "sb53558d62067",
+            "locator": "文章正文 · 正文第 7 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-safety-12",
+        "kind": "fact",
+        "text": "企业编码智能体安全指南建议把 MCP 服务器、插件、技能、子智能体定义和仓库中的 CLAUDE.md 文件视为依赖项，按审查软件包的标准审查它们。",
+        "evidence": [
+          {
+            "source": "s1dca5df4b44d",
+            "locator": "文章正文 · 正文第 50 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-safety-13",
+        "kind": "fact",
+        "text": "在 Claude Fable 5.2 多智能体实验中，分类器会在每条 shell 命令和每次文件编辑执行前进行检查，离线监控系统则复核团队的每项操作。",
+        "evidence": [
+          {
+            "source": "s329d2b046e0b",
+            "locator": "文章正文 · 正文第 2 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-safety-14",
+        "kind": "fact",
+        "text": "Claude Enterprise 的安全中心会显示各项控制的当前值、可用的建议值，以及可修改该项配置的设置入口。",
+        "evidence": [
+          {
+            "source": "s480dd369b21e",
+            "locator": "文章正文 · 正文第 7 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-safety-15",
+        "kind": "fact",
+        "text": "Claude Marketplace 上的 Cyera Agent Guardian 可盘点 Claude 的部署，在 Claude 运行前管理权限，并针对提示词、文件和工具调用执行策略。",
+        "evidence": [
+          {
+            "source": "seeb92871f1c9",
+            "locator": "文章正文 · 正文第 7 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-safety-16",
+        "kind": "fact",
+        "text": "Claude Duet 购物时使用钱包提供的一次性支付卡，卡片仅限指定商家和金额。",
+        "evidence": [
+          {
+            "source": "s0c0b4fb70cfc",
+            "locator": "文章正文 · 正文第 13 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-safety-17",
+        "kind": "fact",
+        "text": "Claude Security 会用变更后的代码核对尚未解决的问题，在修复合入后将问题标为已修复，即使修复是在其他流程中完成的。",
+        "evidence": [
+          {
+            "source": "s9c2e899d1217",
+            "locator": "文章正文 · 正文第 9 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-safety-18",
+        "kind": "fact",
+        "text": "Uber 的首席信息安全官介绍，Uber 开源的 AI Detection and Response 工具旨在为其部署的智能体运行框架收集实时遥测数据并采取实时响应。",
+        "evidence": [
+          {
+            "source": "sc6a20cc9ce8e",
+            "locator": "文章正文 · 正文第 11 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-safety-19",
+        "kind": "fact",
+        "text": "在 Anthropic 介绍的 Claude Mythos 客户案例中，安全团队查明了漏洞根因、完成修复，并核实该漏洞在修复前未被利用。",
+        "evidence": [
+          {
+            "source": "s65a0c87cd668",
+            "locator": "文章正文 · 正文第 9 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-safety-20",
+        "kind": "fact",
+        "text": "Anthropic 扩展后的网络安全验证计划设有三个访问级别，安全团队可按工作需要申请相应级别。",
+        "evidence": [
+          {
+            "source": "s2bd8707fdab8",
+            "locator": "文章正文 · 正文第 7 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-safety-21",
+        "kind": "fact",
+        "text": "Claude Code 的 mod 在本机运行时拥有与 Claude Code 本身相同的访问权限。",
+        "evidence": [
+          {
+            "source": "sbded8ab9ae7c",
+            "locator": "文章正文 · 正文第 2 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-safety-22",
+        "kind": "fact",
+        "text": "Asana 表示，其工作平台上的智能体受显式访问控制约束，实际访问权限还受触发该智能体的用户权限限制。",
+        "evidence": [
+          {
+            "source": "s7473d39d24b7",
+            "locator": "文章正文 · 正文第 16 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-safety-23",
+        "kind": "fact",
+        "text": "在 Claude Managed Agents 与 NVIDIA 介绍的隔离架构中，运行框架位于持久化基础设施上，会话状态和凭据也保存在那里，智能体使用独立沙箱执行任务。",
+        "evidence": [
+          {
+            "source": "s0c72b1da1198",
+            "locator": "文章正文 · 正文第 6 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-safety-24",
+        "kind": "fact",
+        "text": "Anthropic 在发布前调查了 503 名小企业决策者，其中数据安全是受访者最常提到的 AI 采用障碍。",
+        "evidence": [
+          {
+            "source": "sfaeb31ec1161",
+            "locator": "文章正文 · 正文第 20 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-safety-25",
+        "kind": "fact",
+        "text": "电商智能体指南描述了一种结账设计，顾客通过购物车里的按钮下单，智能体调用的后端接口没有扣款方法。",
+        "evidence": [
+          {
+            "source": "s3827492c2fe5",
+            "locator": "文章正文 · 正文第 133 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-safety-26",
+        "kind": "fact",
+        "text": "Anthropic 表示，Claude 在 Chrome 中执行每项操作前都会经过安全分类器检查，以判断操作是否安全且符合用户请求。",
+        "evidence": [
+          {
+            "source": "s78fb2d687aac",
+            "locator": "文章正文 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-safety-27",
+        "kind": "fact",
+        "text": "Anthropic 在介绍 Claude Mythos 5 网络安全能力的文章中说明，所述流程中的每项补丁都须经人工审核和批准后才能实施。",
+        "evidence": [
+          {
+            "source": "s2b01ef286cbe",
+            "locator": "文章正文 · 正文第 18 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-safety-28",
+        "kind": "fact",
+        "text": "Compliance API 的新会话端点为每个 Cowork 或 Claude Code 会话返回一条由服务器托管的记录，汇总提示、回复和工具活动。",
+        "evidence": [
+          {
+            "source": "s1d53def10d28",
+            "locator": "文章正文 · 正文第 6 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-safety-29",
+        "kind": "fact",
+        "text": "Nuro 的一位工程师在让 Claude Code 代为审查拉取请求时会切回交互模式，并在审查意见发出前逐一复核。",
+        "evidence": [
+          {
+            "source": "s1c14759126e5",
+            "locator": "文章正文 · 正文第 10 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-safety-30",
+        "kind": "fact",
+        "text": "Claude Code 的自动模式会把每次工具调用交给分类器检查，重点拦截不可逆、具有破坏性或指向当前环境之外的操作。",
+        "evidence": [
+          {
+            "source": "sc8eb0e8df144",
+            "locator": "文章正文 · 正文第 5 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-safety-31",
+        "kind": "fact",
+        "text": "启用 Claude Enterprise 的推理钩子后，组织的数据防泄漏服务器决定是否放行，Claude 实时执行决定，在内容进入模型前拦截未获批准的内容。",
+        "evidence": [
+          {
+            "source": "sf67cb7a1fa4d",
+            "locator": "文章正文 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-safety-32",
+        "kind": "fact",
+        "text": "Outtake 在开发网络安全调查智能体之前，先由工程师亲自开展实际调查，并向客户和设计合作方收集领域经验。",
+        "evidence": [
+          {
+            "source": "s74e183422d83",
+            "locator": "文章正文 · 正文第 26 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-safety-33",
+        "kind": "fact",
+        "text": "Anthropic 的工程团队把必须通过的代码审查关卡设在测试和持续集成阶段。",
+        "evidence": [
+          {
+            "source": "sf1c8a24bf896",
+            "locator": "文章正文 · 正文第 33 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-safety-34",
+        "kind": "fact",
+        "text": "Claude Cowork 的组织设置提供一个总开关，可同时停用所有用户的连接器，正在进行的会话也受此设置约束。",
+        "evidence": [
+          {
+            "source": "s996aebf5d6a2",
+            "locator": "文章正文 · 正文第 49 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-safety-35",
+        "kind": "fact",
+        "text": "在 Claude Tag 的智能体身份模式下，管理员在工作区级别设定 Claude 的默认连接和技能，各频道默认继承这套设置。",
+        "evidence": [
+          {
+            "source": "s949148a30fd4",
+            "locator": "文章正文 · 正文第 14 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-safety-36",
+        "kind": "fact",
+        "text": "在工作负载身份联合流程中，Claude Platform 会验证工作负载提交的已签名 OIDC 令牌并按联合规则核对其声明，再签发权限受服务账号角色约束的短期令牌。",
+        "evidence": [
+          {
+            "source": "s6cb38313411a",
+            "locator": "文章正文 · 正文第 6 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-safety-37",
+        "kind": "fact",
+        "text": "面向 AI 智能体的零信任指南按组织成熟度和风险容忍度划分了基础、高级和优化三个层级。",
+        "evidence": [
+          {
+            "source": "scaf15bef2b12",
+            "locator": "文章正文 · 正文第 8 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-safety-38",
+        "kind": "fact",
+        "text": "Anthropic 报告，截至 2026 年 5 月 22 日，他们在扫描开源软件的过程中已披露 1596 个漏洞。",
+        "evidence": [
+          {
+            "source": "s41a7ee23dd72",
+            "locator": "文章正文 · 正文第 2 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-safety-39",
+        "kind": "fact",
+        "text": "据文章介绍，普华永道的 Secure AI Adoption 服务协助企业将 AI 从沙箱移至生产环境，并提供部署与治理支持及审计证据。",
+        "evidence": [
+          {
+            "source": "s69e1bde608c6",
+            "locator": "文章正文 · 正文第 24 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-safety-40",
+        "kind": "fact",
+        "text": "Claude 合规 API 可向安全团队提供来自 Claude Enterprise 和 Claude Platform 的活动事件，包括用户登录、管理员操作和配置变更。",
+        "evidence": [
+          {
+            "source": "s17651570d32a",
+            "locator": "文章正文 · 正文第 7 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-safety-41",
+        "kind": "fact",
+        "text": "Anthropic 的威胁检测与响应平台 CLUE 使用 Claude 提供自然语言界面，并通过工具调用连接内部系统。",
+        "evidence": [
+          {
+            "source": "s9e2aa588be35",
+            "locator": "文章正文 · 正文第 15 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-safety-42",
+        "kind": "fact",
+        "text": "Claude Security 会在把扫描发现交给分析人员前，通过多阶段流程逐项独立审查，并为每项结果标注置信度。",
+        "evidence": [
+          {
+            "source": "sa8d82c5682b0",
+            "locator": "文章正文 · 正文第 15 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-safety-43",
+        "kind": "fact",
+        "text": "在企业安全防护指南中，Anthropic 建议使用由身份提供方签发、有效期短且权限范围受限的令牌。",
+        "evidence": [
+          {
+            "source": "safd2d1340446",
+            "locator": "文章正文 · 正文第 48 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-safety-44",
+        "kind": "fact",
+        "text": "Claude Enterprise 管理员可以手动或通过身份提供商的 SCIM 将用户分组，并为各组分配自定义角色，以限定组员可使用的 Claude 功能。",
+        "evidence": [
+          {
+            "source": "s29bd2cd34c8b",
+            "locator": "文章正文 · 正文第 8 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-safety-45",
+        "kind": "fact",
+        "text": "Claude Code 自动模式由分类器决定是否放行工具调用，并由提示注入探测器检查工具返回的结果。",
+        "evidence": [
+          {
+            "source": "saeba4a5ac745",
+            "locator": "文章正文 · 正文第 16 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-safety-46",
+        "kind": "fact",
+        "text": "在 Claude Code 自动模式下，分类器会在每次工具调用执行前检查是否存在批量删除文件、外传敏感数据或执行恶意代码等风险。",
+        "evidence": [
+          {
+            "source": "sad109819fa12",
+            "locator": "文章正文 · 正文第 5 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-safety-47",
+        "kind": "fact",
+        "text": "零信任指南建议在智能体执行可能造成重大后果的操作前，先由人审核。",
+        "evidence": [
+          {
+            "source": "sfa893b5c9c19",
+            "locator": "指南 PDF · 第 19 个非空页"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-safety-48",
+        "kind": "fact",
+        "text": "据 Claude 研讨会简介，Anthropic 与 Tenex 的安全入门工作坊简介称，参与者将与主办方一起练习安全事件分诊流程。",
+        "evidence": [
+          {
+            "source": "sc9fcae3e7011",
+            "locator": "研讨会简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-safety-49",
+        "kind": "fact",
+        "text": "网络研讨会简介称，Anthropic 的演讲者将介绍其公开威胁研究中观察到的攻击者使用 AI 的情况，以及安全负责人据此对安全计划所作的调整。",
+        "evidence": [
+          {
+            "source": "sc2ea1624a2b1",
+            "locator": "研讨会简介 · 正文第 2 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-safety-50",
+        "kind": "fact",
+        "text": "这场面向财务顾问的网络研讨会聚焦 Cowork 接入客户关系管理、托管和投资组合系统时的客户数据处理、管理员控制和合规要求。",
+        "evidence": [
+          {
+            "source": "s00f444be2d7d",
+            "locator": "研讨会简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-safety-51",
+        "kind": "fact",
+        "text": "活动简介称，讲座将介绍作为 Slack 协作助手的 Claude Tag，以及每项操作都由人工批准的工作方式。",
+        "evidence": [
+          {
+            "source": "s2bef65260d89",
+            "locator": "研讨会简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-safety-52",
+        "kind": "fact",
+        "text": "活动简介列出的议题包括网络安全验证计划如何核验机构资格、如何确定访问层级，以及各层级涵盖哪些工作。",
+        "evidence": [
+          {
+            "source": "s7dd4e087b0fe",
+            "locator": "研讨会简介 · 正文第 2 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-safety-53",
+        "kind": "fact",
+        "text": "据 Claude 研讨会简介，面向企业安全负责人的活动简介列出了直接部署与云服务商部署的选择、适用的管控措施，以及如何保护在用户设备上运行的智能体工作流等议题。",
+        "evidence": [
+          {
+            "source": "s11ba95b846d7",
+            "locator": "研讨会简介 · 正文第 3 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-safety-54",
+        "kind": "fact",
+        "text": "据 Claude 研讨会简介，Anthropic 与 Google Cloud 的技术研讨会将介绍如何用 Claude Agent SDK 构建智能体，在每次工具调用时应用安全控制，并将追踪和审计事件发送到 Google Cloud Observability。",
+        "evidence": [
+          {
+            "source": "s779925e6c66a",
+            "locator": "研讨会简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-safety-55",
+        "kind": "fact",
+        "text": "研讨会简介预告将介绍组织的主要所有者如何通过 Claude Compliance API 以编程方式访问活动事件、聊天、文件和项目数据。",
+        "evidence": [
+          {
+            "source": "sd8968ccc660d",
+            "locator": "研讨会简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-safety-56",
+        "kind": "fact",
+        "text": "研讨会简介预告现场演示面向 Claude Enterprise 客户公开测试的 Claude Security，演示范围从首次扫描到合并修复。",
+        "evidence": [
+          {
+            "source": "s50cd1c7b0a17",
+            "locator": "研讨会简介 · 正文第 2 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-safety-57",
+        "kind": "fact",
+        "text": "研讨会简介以 Claude Cowork 为例，介绍如何在推出智能体功能时配套实施访问范围限制、网络出站控制、向安全信息与事件管理系统转发遥测数据，以及由管理员掌握推广节奏。",
+        "evidence": [
+          {
+            "source": "sfc86e388f937",
+            "locator": "研讨会简介 · 正文第 3 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-safety-58",
+        "kind": "fact",
+        "text": "这场研讨会将介绍 Outtake 基于 Claude 构建的 Recon Agent，聚焦从单条威胁线索追溯其背后的威胁网络。",
+        "evidence": [
+          {
+            "source": "sb9e28ca64f09",
+            "locator": "研讨会简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-safety-59",
+        "kind": "fact",
+        "text": "视频简介称，从 Claude Fable 5 起，最近 30 天的提示和 Claude 输出会被保留，用于安全监测。",
+        "evidence": [
+          {
+            "source": "s5a90f50fad8f",
+            "locator": "视频简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-safety-60",
+        "kind": "fact",
+        "text": "视频简介提到团队与 Salesforce、Visa、Uber 和 KPMG 的负责人交流，了解企业怎样在关键业务中使用前沿模型。",
+        "evidence": [
+          {
+            "source": "s4b831095acda",
+            "locator": "视频发布页简介 · 原始说明文字"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-safety-61",
+        "kind": "fact",
+        "text": "视频简介称，Claude Code 自动模式由单独的分类器筛查每项操作，旨在减少长任务执行期间的打断。",
+        "evidence": [
+          {
+            "source": "s3b17be898720",
+            "locator": "视频简介 · 正文第 1 行"
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "to": "agent-task-isolation",
+        "type": "related_to",
+        "reason": "防御性治理、数据保护、风险评估与权限管理"
+      }
+    ],
+    "related": [
+      "agent-task-isolation"
+    ]
+  },
+  "sources": [
+    {
+      "id": "s00f444be2d7d",
+      "url": "https://claude.com/resources/webinars/claude-financial-advisors-cowork-security-qa",
+      "title": "Claude for Financial Advisors: Your Cowork Security and Compliance Questions, Answered",
+      "publisher": "Claude",
+      "published": "2026-10-20"
+    },
+    {
+      "id": "s0c0b4fb70cfc",
+      "url": "https://claude.com/resources/articles/claude-duet-safety-privacy-and-security",
+      "title": "Claude Duet safety, privacy, and security",
+      "publisher": "Claude",
+      "published": "2026-10-23"
+    },
+    {
+      "id": "s0c72b1da1198",
+      "url": "https://claude.com/resources/articles/giving-companies-more-control-over-their-ai-agents-with-nvidia",
+      "title": "A new approach to agent security with Claude Managed Agents and NVIDIA",
+      "publisher": "Claude",
+      "published": "2026-09-28"
+    },
+    {
+      "id": "s11ba95b846d7",
+      "url": "https://claude.com/resources/webinars/enterprise-readiness-a-cisos-guide-to-deploying-claude",
+      "title": "Enterprise Readiness: A CISO's Guide to Deploying Claude",
+      "publisher": "Claude",
+      "published": "2026-09-18"
+    },
+    {
+      "id": "s17651570d32a",
+      "url": "https://claude.com/resources/articles/compliance-api-security-partners",
+      "title": "Claude now works with more security and compliance tools",
+      "publisher": "Claude",
+      "published": "2026-05-21"
+    },
+    {
+      "id": "s1c14759126e5",
+      "url": "https://claude.com/resources/articles/auto-mode-in-production",
+      "title": "Running auto mode in production",
+      "publisher": "Claude",
+      "published": "2026-08-07"
+    },
+    {
+      "id": "s1d53def10d28",
+      "url": "https://claude.com/resources/articles/compliance-api-cowork-and-claude-code",
+      "title": "Compliance API coverage extends to Claude Cowork and Claude Code",
+      "publisher": "Claude",
+      "published": "2026-08-11"
+    },
+    {
+      "id": "s1dca5df4b44d",
+      "url": "https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents",
+      "title": "The enterprise guide to securing coding agents",
+      "publisher": "Claude",
+      "published": "2026-11-23"
+    },
+    {
+      "id": "s29bd2cd34c8b",
+      "url": "https://claude.com/resources/articles/cowork-for-enterprise",
+      "title": "Making Claude Cowork ready for enterprise",
+      "publisher": "Claude",
+      "published": "2026-04-09"
+    },
+    {
+      "id": "s2b01ef286cbe",
+      "url": "https://claude.com/resources/articles/bringing-claude-mythos-5-to-more-defenders",
+      "title": "Bringing the cybersecurity capabilities of Claude Mythos 5 to more defenders",
+      "publisher": "Claude",
+      "published": "2026-08-21"
+    },
+    {
+      "id": "s2bd8707fdab8",
+      "url": "https://www.anthropic.com/news/cyber-verification-program",
+      "title": "Expanding the Cyber Verification Program",
+      "publisher": "Claude",
+      "published": "2026-10-06"
+    },
+    {
+      "id": "s2bef65260d89",
+      "url": "https://claude.com/resources/webinars/claude-tag-on-call-a-new-teammate-in-your-incident-channel",
+      "title": "Claude Tag on-call: A new teammate in your incident channel",
+      "publisher": "Claude",
+      "published": "2026-10-15"
+    },
+    {
+      "id": "s329d2b046e0b",
+      "url": "https://claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2",
+      "title": "Safely scaling multi-agent teams with Claude Fable 5.2",
+      "publisher": "Claude",
+      "published": "2026-11-09"
+    },
+    {
+      "id": "s3827492c2fe5",
+      "url": "https://claude.com/resources/articles/the-anatomy-of-effective-commerce-agents",
+      "title": "A guide to the anatomy of effective commerce agents",
+      "publisher": "Claude",
+      "published": "2026-09-02"
+    },
+    {
+      "id": "s3b17be898720",
+      "url": "https://youtu.be/b8SV4U6fEIc",
+      "title": "How auto mode works with Claude Code",
+      "publisher": "Claude",
+      "published": "2026-08-04"
+    },
+    {
+      "id": "s407ecc61b030",
+      "url": "https://claude.com/resources/articles/workload-authorization-grant",
+      "title": "Workload 授权 Grant: an open standard for secure agent access",
+      "publisher": "Claude",
+      "published": "2026-12-08"
+    },
+    {
+      "id": "s41a7ee23dd72",
+      "url": "https://claude.com/resources/articles/using-llms-to-secure-source-code",
+      "title": "Using LLMs to secure source code",
+      "publisher": "Claude",
+      "published": "2026-05-27"
+    },
+    {
+      "id": "s480dd369b21e",
+      "url": "https://claude.com/resources/articles/claude-enterprise-security-updates",
+      "title": "More visibility and control over Claude Enterprise for security teams",
+      "publisher": "Claude",
+      "published": "2026-11-05"
+    },
+    {
+      "id": "s4b831095acda",
+      "url": "https://youtu.be/FoteuzPpx7E",
+      "title": "Building Enterprise Frontier Safeguards with our customers",
+      "publisher": "Claude",
+      "published": "2026-09-01"
+    },
+    {
+      "id": "s50cd1c7b0a17",
+      "url": "https://claude.com/resources/webinars/claude-security-putting-claude-to-work-for-defenders",
+      "title": "Claude Security: Putting Claude to Work for Defenders",
+      "publisher": "Claude",
+      "published": "2026-05-28"
+    },
+    {
+      "id": "s5a90f50fad8f",
+      "url": "https://youtu.be/PQGxYvkMobQ",
+      "title": "How data retention works when using Claude",
+      "publisher": "Claude",
+      "published": "2026-09-14"
+    },
+    {
+      "id": "s642c054c7600",
+      "url": "https://www.anthropic.com/research/honeytokens",
+      "title": "Containing AI agents with honeytokens",
+      "publisher": "Claude",
+      "published": "2026-12-03"
+    },
+    {
+      "id": "s65a0c87cd668",
+      "url": "https://claude.com/resources/articles/how-comcast-booz-allen-use-claude-mythos-to-secure-their-codebases",
+      "title": "How Comcast and Booz Allen use Claude Mythos to find exploit chains and secure their codebases",
+      "publisher": "Claude",
+      "published": "2026-10-06"
+    },
+    {
+      "id": "s69e1bde608c6",
+      "url": "https://claude.com/resources/articles/how-our-partners-are-putting-opus-to-work-for-cybersecurity",
+      "title": "How our partners are putting Opus to work for cybersecurity",
+      "publisher": "Claude",
+      "published": "2026-05-21"
+    },
+    {
+      "id": "s6cb38313411a",
+      "url": "https://claude.com/resources/articles/workload-identity-federation",
+      "title": "Secure access to the Claude Platform with Workload Identity Federation",
+      "publisher": "Claude",
+      "published": "2026-06-17"
+    },
+    {
+      "id": "s6e076465e985",
+      "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+      "title": "Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud",
+      "publisher": "Claude",
+      "published": "2026-11-30"
+    },
+    {
+      "id": "s7473d39d24b7",
+      "url": "https://claude.com/resources/articles/agents-you-can-coach-how-asana-builds-human-agent-teams-with-claude",
+      "title": "Agents you can coach: how Asana builds human-agent teams with Claude",
+      "publisher": "Claude",
+      "published": "2026-09-29"
+    },
+    {
+      "id": "s74e183422d83",
+      "url": "https://claude.com/resources/articles/how-outtake-built-a-cyber-investigator-on-claude",
+      "title": "How Outtake built a cyber investigator on Claude",
+      "publisher": "Claude",
+      "published": "2026-07-22"
+    },
+    {
+      "id": "s779925e6c66a",
+      "url": "https://claude.com/resources/webinars/claude-on-google-cloud-monitoring-and-securing-agents-at-scale",
+      "title": "Claude on Google Cloud: Monitoring and Securing Agents at Scale",
+      "publisher": "Claude",
+      "published": "2026-06-24"
+    },
+    {
+      "id": "s78fb2d687aac",
+      "url": "https://claude.com/resources/articles/claude-in-chrome-generally-available",
+      "title": "Claude in Chrome is generally available",
+      "publisher": "Claude",
+      "published": "2026-08-26"
+    },
+    {
+      "id": "s7c8d3e6a059a",
+      "url": "https://claude.com/resources/articles/microsoft-purview-sensitivity-labels",
+      "title": "Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)",
+      "publisher": "Claude",
+      "published": "2026-12-09"
+    },
+    {
+      "id": "s7dd4e087b0fe",
+      "url": "https://claude.com/resources/webinars/inside-the-cyber-verification-program",
+      "title": "Inside the Cyber Verification Program: Tiers, Migration, and Best Practices",
+      "publisher": "Claude",
+      "published": "2026-10-14"
+    },
+    {
+      "id": "s949148a30fd4",
+      "url": "https://claude.com/resources/articles/agent-identity-access-model",
+      "title": "Agent identity in Claude Tag: a new access model for autonomous, team-wide AI",
+      "publisher": "Claude",
+      "published": "2026-06-24"
+    },
+    {
+      "id": "s94c587d502ac",
+      "url": "https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition",
+      "title": "Giving defenders the advantage in the AI transition",
+      "publisher": "Claude",
+      "published": "2026-12-11"
+    },
+    {
+      "id": "s996aebf5d6a2",
+      "url": "https://claude.com/resources/articles/ciso-guide-to-agentic-ai",
+      "title": "Zero risk isn't the job: a CISO's guide to agentic AI",
+      "publisher": "Claude",
+      "published": "2026-07-17"
+    },
+    {
+      "id": "s9c2e899d1217",
+      "url": "https://claude.com/resources/articles/claude-security-now-scans-continuously-and-tracks-fixes",
+      "title": "Claude Security now scans continuously and tracks fixes",
+      "publisher": "Claude",
+      "published": "2026-10-21"
+    },
+    {
+      "id": "s9cf483906378",
+      "url": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards",
+      "title": "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers",
+      "publisher": "Claude",
+      "published": "2026-12-17"
+    },
+    {
+      "id": "s9e2aa588be35",
+      "url": "https://claude.com/resources/articles/how-anthropic-uses-claude-cybersecurity",
+      "title": "How Anthropic's cybersecurity team built a threat detection platform with Claude Code",
+      "publisher": "Claude",
+      "published": "2026-05-12"
+    },
+    {
+      "id": "sa2f9643b686c",
+      "url": "https://claude.com/resources/articles/seven-security-projects-defenders-start-now",
+      "title": "Seven security projects for defenders to start now",
+      "publisher": "Claude",
+      "published": "2026-12-18"
+    },
+    {
+      "id": "sa401628e25e3",
+      "url": "https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data",
+      "title": "KPMG's Todd Lohr on AI when your data is also your clients' data",
+      "publisher": "Claude",
+      "published": "2026-11-23"
+    },
+    {
+      "id": "sa7c2e8371b3c",
+      "url": "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture",
+      "title": "Salesforce’s Meir Amiel on why safeguards belong in architecture",
+      "publisher": "Claude",
+      "published": "2026-12-18"
+    },
+    {
+      "id": "sa8d82c5682b0",
+      "url": "https://claude.com/resources/articles/claude-security-public-beta",
+      "title": "Claude Security is now in public beta",
+      "publisher": "Claude",
+      "published": "2026-04-30"
+    },
+    {
+      "id": "sad109819fa12",
+      "url": "https://claude.com/resources/articles/auto-mode",
+      "title": "Auto mode for Claude Code",
+      "publisher": "Claude",
+      "published": "2026-03-24"
+    },
+    {
+      "id": "saeba4a5ac745",
+      "url": "https://www.anthropic.com/research/claude-code-auto-mode",
+      "title": "How we built Claude Code auto mode: a safer way to skip permissions",
+      "publisher": "Claude",
+      "published": "2026-03-25"
+    },
+    {
+      "id": "safd2d1340446",
+      "url": "https://claude.com/resources/articles/preparing-your-security-program-for-ai-accelerated-offense",
+      "title": "Preparing your security program for AI-accelerated offense",
+      "publisher": "Claude",
+      "published": "2026-04-10"
+    },
+    {
+      "id": "sb53558d62067",
+      "url": "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards",
+      "title": "Zero data retention with Enterprise Frontier Safeguards is now in beta",
+      "publisher": "Claude",
+      "published": "2026-11-23"
+    },
+    {
+      "id": "sb9e28ca64f09",
+      "url": "https://claude.com/resources/webinars/outtake-built-cyber-investigator-claude",
+      "title": "Long Running Agents: How Outtake built a cyber investigator on Claude",
+      "publisher": "Claude",
+      "published": "2026-04-28"
+    },
+    {
+      "id": "sbded8ab9ae7c",
+      "url": "https://claude.com/resources/articles/claude-code-mods",
+      "title": "Customize Claude Code with mods",
+      "publisher": "Claude",
+      "published": "2026-10-01"
+    },
+    {
+      "id": "sc2ea1624a2b1",
+      "url": "https://claude.com/resources/webinars/the-state-of-cybersecurity",
+      "title": "The State of Cybersecurity: What Frontier AI Changes for Security Leaders",
+      "publisher": "Claude",
+      "published": "2026-11-05"
+    },
+    {
+      "id": "sc6a20cc9ce8e",
+      "url": "https://claude.com/resources/articles/uber-s-ciso-on-building-an-insider-threat-program-for-ai",
+      "title": "Uber's CISO on building an insider threat program for AI",
+      "publisher": "Claude",
+      "published": "2026-10-13"
+    },
+    {
+      "id": "sc8eb0e8df144",
+      "url": "https://claude.com/resources/articles/auto-mode-default-in-claude-code",
+      "title": "Auto mode is now the default in Claude Code for Pro, Max, Ultra, and Team plans",
+      "publisher": "Claude",
+      "published": "2026-08-07"
+    },
+    {
+      "id": "sc9fcae3e7011",
+      "url": "https://claude.com/resources/webinars/claude-for-security-leaders-cyber-101-virtual-workshop-with-tenex",
+      "title": "Claude for Security Leaders: Cyber 101 Virtual Workshop with Tenex",
+      "publisher": "Claude",
+      "published": "2026-12-14"
+    },
+    {
+      "id": "scaf15bef2b12",
+      "url": "https://claude.com/resources/articles/zero-trust-for-ai-agents",
+      "title": "Zero Trust for AI agents",
+      "publisher": "Claude",
+      "published": "2026-05-27"
+    },
+    {
+      "id": "sd8968ccc660d",
+      "url": "https://claude.com/resources/webinars/securing-governing-claude-the-compliance-api-and-security-integrations",
+      "title": "Securing & Governing Claude: The Compliance API and Security Integrations",
+      "publisher": "Claude",
+      "published": "2026-06-05"
+    },
+    {
+      "id": "seeb92871f1c9",
+      "url": "https://claude.com/resources/articles/new-agents-and-products-claude-marketplace",
+      "title": "New agents and products for security, productivity, and creative work on Claude Marketplace",
+      "publisher": "Claude",
+      "published": "2026-11-04"
+    },
+    {
+      "id": "sf1c8a24bf896",
+      "url": "https://claude.com/resources/articles/how-anthropic-secures-its-ai-native-software-development-lifecycle",
+      "title": "How Anthropic secures its AI-native software development lifecycle",
+      "publisher": "Claude",
+      "published": "2026-07-21"
+    },
+    {
+      "id": "sf67cb7a1fa4d",
+      "url": "https://claude.com/resources/articles/claude-enterprise-inference-hooks",
+      "title": "Inference hooks: inline data loss prevention for Claude Enterprise",
+      "publisher": "Claude",
+      "published": "2026-08-05"
+    },
+    {
+      "id": "sfa893b5c9c19",
+      "url": "https://claude.com/resources/guides/zero-trust-for-ai-agents",
+      "title": "Zero Trust for AI Agents",
+      "publisher": "Claude",
+      "published": "2026-05-18"
+    },
+    {
+      "id": "sfaeb31ec1161",
+      "url": "https://claude.com/resources/articles/what-1-000-small-business-owners-taught-us-about-ai",
+      "title": "What 1,000 small business owners taught us about AI",
+      "publisher": "Claude",
+      "published": "2026-09-10"
+    },
+    {
+      "id": "sfc86e388f937",
+      "url": "https://claude.com/resources/webinars/secure-the-advantage-a-cisos-guide-to-agentic-ai",
+      "title": "Secure the Advantage: A CISO’s Guide to Agentic AI",
+      "publisher": "Claude",
+      "published": "2026-05-12"
+    }
+  ]
+}

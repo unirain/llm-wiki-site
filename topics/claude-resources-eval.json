@@ -1,0 +1,486 @@
+{
+  "version": "3.0.40",
+  "page": {
+    "slug": "claude-resources-eval",
+    "title": "怎样为 Claude 应用设计评估和回归检查？",
+    "summary": "用生产环境中有代表性的真实任务建立回归集，把评分器检查的每项要求写进任务说明，并选用领域专家能一致判定的样本。模型或框架更新时重跑同一套评估，在相同输入下比较新旧版本，按验收标准复核差异。",
+    "scope": "Claude Resources · 验证、评分、评估样本及可靠性",
+    "category": "topic",
+    "tags": [
+      "evaluation"
+    ],
+    "lifecycle": "draft",
+    "tier": "core",
+    "open_questions": [],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "claude-resources-eval-1",
+        "kind": "synthesis",
+        "text": "用生产环境中有代表性的真实任务建立回归集，把评分器检查的每项要求写进任务说明，并选用领域专家能一致判定的样本。模型或框架更新时重跑同一套评估，在相同输入下比较新旧版本，按验收标准复核差异。",
+        "evidence": [
+          {
+            "source": "sc8d2eaccbab4",
+            "locator": "文章正文 · 正文第 13 行"
+          },
+          {
+            "source": "s5f38f7da2d8e",
+            "locator": "文章正文 · 正文第 8 行"
+          },
+          {
+            "source": "s1c3eebc30a31",
+            "locator": "文章正文 · 正文第 38 行"
+          },
+          {
+            "source": "s9a0aa0e71b45",
+            "locator": "文章正文 · 正文第 28 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-eval-2",
+        "kind": "fact",
+        "text": "Walleye Capital 评估新模型时，在研究人员日常使用的环境中测试与其实际工作同类的任务。",
+        "evidence": [
+          {
+            "source": "sc8d2eaccbab4",
+            "locator": "文章正文 · 正文第 13 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-eval-3",
+        "kind": "fact",
+        "text": "文章建议用已结案的样本评估智能体时，隐藏每个案例的处理结果及此后记录的信息，避免智能体直接查到答案。",
+        "evidence": [
+          {
+            "source": "s253cb125cc36",
+            "locator": "文章正文 · 正文第 39 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-eval-4",
+        "kind": "fact",
+        "text": "Anthropic 在将代码审查分类器投入生产前，用历史数据调优，并留出一部分历史数据用于测试。",
+        "evidence": [
+          {
+            "source": "s6a0d7f925498",
+            "locator": "文章正文 · 正文第 47 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-eval-5",
+        "kind": "fact",
+        "text": "在企业智能体上线前的验收设计中，Anthropic 将抽样覆盖范围和回归测试方法列入准确率目标的衡量方案。",
+        "evidence": [
+          {
+            "source": "sef0258c6c89b",
+            "locator": "文章正文 · 正文第 96 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-eval-6",
+        "kind": "fact",
+        "text": "Claude Docs 上线前的测试要求验证服务器已确认的编辑仍保留在文档中。",
+        "evidence": [
+          {
+            "source": "sef13b517c919",
+            "locator": "文章正文 · 正文第 22 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-eval-7",
+        "kind": "fact",
+        "text": "Claude Code 团队介绍的差分测试用相同输入分别运行新旧系统，并比较两者输出是否一致。",
+        "evidence": [
+          {
+            "source": "s9a0aa0e71b45",
+            "locator": "文章正文 · 正文第 28 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-eval-8",
+        "kind": "fact",
+        "text": "Anthropic 的单轮安全评估覆盖 16 个政策领域，在 7 种语言和多个产品界面上运行，以发现仅在 API 上测试时可能漏掉的安全表现退化。",
+        "evidence": [
+          {
+            "source": "s3007f82c3813",
+            "locator": "文章正文 · 正文第 45 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-eval-9",
+        "kind": "fact",
+        "text": "针对是否将子智能体并入主循环的评估，Anthropic 介绍了一种实践，由中央团队负责共享的端到端评估集，各技能团队随各自的技能交付较小的评估集。",
+        "evidence": [
+          {
+            "source": "s13225fd2d357",
+            "locator": "文章正文 · 正文第 41 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-eval-10",
+        "kind": "fact",
+        "text": "这份评估指南建议选用两位领域专家能得出相同判定的任务，并在任务说明中写明评分器检查的每一项要求。",
+        "evidence": [
+          {
+            "source": "s5f38f7da2d8e",
+            "locator": "文章正文 · 正文第 8 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-eval-11",
+        "kind": "fact",
+        "text": "Cresta 在 Claude 发布新模型或 Conductor 框架更新时，会重新运行对 Conductor 的评估。",
+        "evidence": [
+          {
+            "source": "s1c3eebc30a31",
+            "locator": "文章正文 · 正文第 38 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-eval-12",
+        "kind": "fact",
+        "text": "Anthropic 为 Claude 建立可直接比较的性能基线时，从用户交互开始计时，到结果渲染完毕结束，并区分客户端和服务端的工作。",
+        "evidence": [
+          {
+            "source": "s2bccfcbede88",
+            "locator": "文章正文 · 正文第 7 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-eval-13",
+        "kind": "fact",
+        "text": "Balyasny 资产管理公司用数千项结果可核验的真实金融任务评估新模型，覆盖股票、宏观和大宗商品。",
+        "evidence": [
+          {
+            "source": "s7e8e602d97f0",
+            "locator": "文章正文 · 正文第 9 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-eval-14",
+        "kind": "fact",
+        "text": "在 JetBrains 的 Python 任务评估中，Claude Fable 5 的通过率为 44.3%，Claude Opus 4.8 的通过率为 28.2%。",
+        "evidence": [
+          {
+            "source": "s66c1793d4948",
+            "locator": "文章正文 · 正文第 7 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-eval-15",
+        "kind": "fact",
+        "text": "Claude Code 的规范验证技能可根据仓库中的 Markdown 规范核对每项改动，并尝试修正不符合规范的地方。",
+        "evidence": [
+          {
+            "source": "sed5239f1d327",
+            "locator": "文章正文 · 正文第 15 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-eval-16",
+        "kind": "fact",
+        "text": "Datadog 的 Temper 内核读取每份规格说明，经四层分析验证后，部署该规格描述的系统。",
+        "evidence": [
+          {
+            "source": "s5249d44c6973",
+            "locator": "文章正文 · 正文第 29 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-eval-17",
+        "kind": "fact",
+        "text": "CursorBench 有一道评估任务故意错报出故障的模块，用来观察模型是否会质疑用户的判断。",
+        "evidence": [
+          {
+            "source": "s65961389283d",
+            "locator": "文章正文 · 正文第 4 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-eval-18",
+        "kind": "fact",
+        "text": "Claude Fable 5 在重做 Base44 的系统提示词时发现，该团队的评估没有覆盖缓存命中，而更改提示词可能导致缓存失效。",
+        "evidence": [
+          {
+            "source": "s7177f689644f",
+            "locator": "文章正文 · 正文第 11 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-eval-19",
+        "kind": "fact",
+        "text": "Hebbia 用面向金融任务的基准测试，将每个新 Claude 模型与它拟替换的模型直接比较。",
+        "evidence": [
+          {
+            "source": "s588f05fe7372",
+            "locator": "文章正文 · 正文第 9 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-eval-20",
+        "kind": "fact",
+        "text": "Cognition 让团队中对代码质量尤为有判断力的开发者在一天的实际工作中试用每个新模型，以他们是否愿意保留模型生成的代码作为评判标准。",
+        "evidence": [
+          {
+            "source": "s9d9eb0009e1e",
+            "locator": "文章正文 · 正文第 4 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-eval-21",
+        "kind": "fact",
+        "text": "Claude Managed Agents 的 Outcomes 功能由独立评分器在自己的上下文窗口内按用户设定的标准评估智能体输出。",
+        "evidence": [
+          {
+            "source": "s8620f2870bf5",
+            "locator": "文章正文 · 正文第 8 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-eval-22",
+        "kind": "fact",
+        "text": "Claude Managed Agents 的独立评分器在自己的上下文窗口中评估每个结果，并要求智能体继续修订，直到结果达到标准。",
+        "evidence": [
+          {
+            "source": "s54a502be4ca4",
+            "locator": "文章正文 · 正文第 10 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-eval-23",
+        "kind": "fact",
+        "text": "技能作者可以在 skill-creator 中设定测试提示、按需提供文件并描述预期表现，以检查技能是否达到要求。",
+        "evidence": [
+          {
+            "source": "s1210658ba3a3",
+            "locator": "文章正文 · 正文第 13 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-eval-24",
+        "kind": "fact",
+        "text": "这场研讨会将介绍产品团队如何对 AI 智能体开展端到端评估，并据此判断是否值得切换到新模型。",
+        "evidence": [
+          {
+            "source": "sa0911344839e",
+            "locator": "研讨会简介 · 正文第 2 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-eval-25",
+        "kind": "fact",
+        "text": "视频简介称，节目将介绍如何在 Claude Code 中应用爬山法，以及如何修正五种会让评分产生误导的常见问题。",
+        "evidence": [
+          {
+            "source": "s19e4d774e1b4",
+            "locator": "视频简介 · 正文第 1 行"
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "to": "check-evaluation",
+        "type": "related_to",
+        "reason": "验证、评分、评估样本及可靠性"
+      }
+    ],
+    "related": [
+      "check-evaluation"
+    ]
+  },
+  "sources": [
+    {
+      "id": "s1210658ba3a3",
+      "url": "https://claude.com/resources/articles/improving-skill-creator-test-measure-and-refine-agent-skills",
+      "title": "Improving skill-creator: Test, measure, and refine Agent Skills",
+      "publisher": "Claude",
+      "published": "2026-03-03"
+    },
+    {
+      "id": "s13225fd2d357",
+      "url": "https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop",
+      "title": "Building agents: When to fold subagents into your main agent loop",
+      "publisher": "Claude",
+      "published": "2026-10-22"
+    },
+    {
+      "id": "s19e4d774e1b4",
+      "url": "https://youtu.be/rjI-Xieb9v8",
+      "title": "Hill climbing with Claude Code",
+      "publisher": "Claude",
+      "published": "2026-12-15"
+    },
+    {
+      "id": "s1c3eebc30a31",
+      "url": "https://claude.com/resources/articles/how-cresta-turned-cx-expertise-into-an-agent-builder-on-the-claude-agent-sdk",
+      "title": "How Cresta turned CX expertise into an agent builder on the Claude Agent SDK",
+      "publisher": "Claude",
+      "published": "2026-10-05"
+    },
+    {
+      "id": "s253cb125cc36",
+      "url": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build",
+      "title": "Don't let infrastructure slow down your agent build",
+      "publisher": "Claude",
+      "published": "2026-12-14"
+    },
+    {
+      "id": "s2bccfcbede88",
+      "url": "https://claude.dev/blog/how-we-made-claude-ai-faster",
+      "title": "How we made claude.ai 3x faster in two weeks",
+      "publisher": "Claude",
+      "published": "2026-09-23"
+    },
+    {
+      "id": "s3007f82c3813",
+      "url": "https://www.anthropic.com/research/building-strong-safety-evaluations",
+      "title": "Building strong safety evaluations",
+      "publisher": "Claude",
+      "published": "2026-11-13"
+    },
+    {
+      "id": "s5249d44c6973",
+      "url": "https://claude.com/resources/articles/how-datadog-built-a-universal-machine-tool-for-claude-code",
+      "title": "How Datadog built a “universal machine tool” for Claude Code",
+      "publisher": "Claude",
+      "published": "2026-07-21"
+    },
+    {
+      "id": "s54a502be4ca4",
+      "url": "https://claude.com/resources/articles/code-w-claude-sf-2026-sf",
+      "title": "Code w/ Claude SF 2026 recap: Building on the AI exponential",
+      "publisher": "Claude",
+      "published": "2026-05-12"
+    },
+    {
+      "id": "s588f05fe7372",
+      "url": "https://claude.com/resources/articles/working-at-the-frontier-how-hebbia-builds-ai-for-financial-diligence-that-cant-miss-a-detail",
+      "title": "Working at the frontier: How Hebbia builds AI for financial diligence that can't miss a detail",
+      "publisher": "Claude",
+      "published": "2026-07-13"
+    },
+    {
+      "id": "s5f38f7da2d8e",
+      "url": "https://claude.dev/blog/automating-eval-design-and-hillclimbing",
+      "title": "Automating eval design and hillclimbing with Claude",
+      "publisher": "Claude",
+      "published": "2026-10-07"
+    },
+    {
+      "id": "s65961389283d",
+      "url": "https://claude.com/resources/articles/working-at-the-frontier-cursor",
+      "title": "Working at the frontier: How Cursor knew Claude Fable 5 was ready for the hardest 1% of problems",
+      "publisher": "Claude",
+      "published": "2026-07-17"
+    },
+    {
+      "id": "s66c1793d4948",
+      "url": "https://claude.com/resources/articles/how-jetbrains-evaluates-and-deploys-claude-fable-5",
+      "title": "Securing the frontier: How JetBrains evaluates and deploys Claude Fable 5",
+      "publisher": "Claude",
+      "published": "2026-08-13"
+    },
+    {
+      "id": "s6a0d7f925498",
+      "url": "https://claude.dev/blog/our-prs-doubled-every-45-days",
+      "title": "Our PRs doubled every 45 days. Here's how code review kept up.",
+      "publisher": "Claude",
+      "published": "2026-12-08"
+    },
+    {
+      "id": "s7177f689644f",
+      "url": "https://claude.com/resources/articles/working-at-the-frontier-why-base44-trusts-claude-fable-5-with-their-most-challenging-engineering-work",
+      "title": "Working at the frontier: Why Base44 trusts Claude Fable 5 with their most challenging engineering work",
+      "publisher": "Claude",
+      "published": "2026-07-15"
+    },
+    {
+      "id": "s7e8e602d97f0",
+      "url": "https://claude.com/resources/articles/working-at-the-frontier-how-balyasny-asset-management-evaluates-and-governs-claude-fable-5",
+      "title": "Working at the frontier: How Balyasny Asset Management evaluates and governs Claude Fable 5",
+      "publisher": "Claude",
+      "published": "2026-09-17"
+    },
+    {
+      "id": "s8620f2870bf5",
+      "url": "https://claude.com/resources/articles/new-in-claude-managed-agents",
+      "title": "New in Claude Managed Agents: dreaming, outcomes, and multiagent orchestration",
+      "publisher": "Claude",
+      "published": "2026-05-19"
+    },
+    {
+      "id": "s9a0aa0e71b45",
+      "url": "https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification",
+      "title": "How the Claude Code team thinks about verification",
+      "publisher": "Claude",
+      "published": "2026-11-16"
+    },
+    {
+      "id": "s9d9eb0009e1e",
+      "url": "https://claude.com/resources/articles/working-at-the-frontier-how-cognition-trusts-claude-fable-5-to-work-through-the-night",
+      "title": "Working at the frontier: How Cognition trusts Claude Fable 5 to work through the night",
+      "publisher": "Claude",
+      "published": "2026-07-10"
+    },
+    {
+      "id": "sa0911344839e",
+      "url": "https://claude.com/resources/webinars/evals-for-ai-agents-how-product-builders-get-the-most-out-of-every-new-model",
+      "title": "Evals for AI Agents: How Product Builders Get the Most Out of Every New Model",
+      "publisher": "Claude",
+      "published": "2026-07-14"
+    },
+    {
+      "id": "sc8d2eaccbab4",
+      "url": "https://claude.com/resources/articles/how-teams-evaluate-new-models",
+      "title": "How to evaluate new models: four best practices from six teams",
+      "publisher": "Claude",
+      "published": "2026-12-17"
+    },
+    {
+      "id": "sed5239f1d327",
+      "url": "https://claude.com/resources/articles/building-verification-loops-in-claude-code-with-skills",
+      "title": "Building verification loops in Claude Code with skills",
+      "publisher": "Claude",
+      "published": "2026-07-22"
+    },
+    {
+      "id": "sef0258c6c89b",
+      "url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
+      "title": "How Anthropic's engineers turn ideas into AI agents",
+      "publisher": "Claude",
+      "published": "2026-12-07"
+    },
+    {
+      "id": "sef13b517c919",
+      "url": "https://claude.dev/blog/chaos-loop-claude-docs-launch",
+      "title": "Using a \"chaos loop\" to harden the Claude Docs launch: 60 server errors across billions of requests",
+      "publisher": "Claude",
+      "published": "2026-11-17"
+    }
+  ]
+}

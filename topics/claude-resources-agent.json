@@ -1,0 +1,810 @@
+{
+  "version": "3.0.40",
+  "page": {
+    "slug": "claude-resources-agent",
+    "title": "如何让 Claude 处理连续任务并交还控制权？",
+    "summary": "用 Claude Code 循环处理连续任务时，先写明完成条件并设定轮数上限。若需重开云端会话，先提交要保留的改动，因为重开会恢复对话并启动新的虚拟机。遇到等待决策的会话，可在 Agent view 直接答复，让它继续运行。使用 Claude Duet 的浏览器时，也可以随时接管并在人工步骤完成后交还控制权。",
+    "scope": "Claude Resources · 托管智能体、长任务、编排与人工协作",
+    "category": "topic",
+    "tags": [
+      "agent-harness"
+    ],
+    "lifecycle": "draft",
+    "tier": "core",
+    "open_questions": [],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "claude-resources-agent-1",
+        "kind": "synthesis",
+        "text": "用 Claude Code 循环处理连续任务时，先写明完成条件并设定轮数上限。若需重开云端会话，先提交要保留的改动，因为重开会恢复对话并启动新的虚拟机。遇到等待决策的会话，可在 Agent view 直接答复，让它继续运行。使用 Claude Duet 的浏览器时，也可以随时接管并在人工步骤完成后交还控制权。",
+        "evidence": [
+          {
+            "source": "sd0bdb0a44331",
+            "locator": "文章正文 · 正文第 26 行"
+          },
+          {
+            "source": "s0ed96e1536ca",
+            "locator": "文章正文 · 正文第 31 行"
+          },
+          {
+            "source": "sf97d8f4e601b",
+            "locator": "文章正文 · 正文第 9 行"
+          },
+          {
+            "source": "s449001a5782c",
+            "locator": "文章正文 · 正文第 22 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-agent-2",
+        "kind": "fact",
+        "text": "Claude Duet 执行浏览器任务时，用户可以查看浏览器、随时接管，并在完成签署或付款等步骤后把控制权交回给 Claude。",
+        "evidence": [
+          {
+            "source": "s449001a5782c",
+            "locator": "文章正文 · 正文第 22 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-agent-3",
+        "kind": "fact",
+        "text": "在 Anthropic 的客服工单基准测试中，要求 Claude 把事实查证交给专门的子智能体，比让 Claude 自行决定是否委派时的单张工单成本高约 55%。",
+        "evidence": [
+          {
+            "source": "sf00e832cfc9d",
+            "locator": "文章正文 · 正文第 36 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-agent-4",
+        "kind": "fact",
+        "text": "Claude Ship 的 PR Steward 会在每次推送后发表评论，说明它做了哪些改动以及如何撤销。",
+        "evidence": [
+          {
+            "source": "sb5129d6fc89a",
+            "locator": "文章正文 · 正文第 8 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-agent-5",
+        "kind": "fact",
+        "text": "在常驻智能体架构中，各事件源将事件写入持久化收件箱，由单个工作进程据此启动任务，以避免事件丢失或重复处理。",
+        "evidence": [
+          {
+            "source": "s2fce942bef9f",
+            "locator": "文章正文 · 正文第 14 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-agent-6",
+        "kind": "fact",
+        "text": "Claude Duet 的设计是在发送邮件或购物等重要操作前向用户确认，但有时会跳过事先确认，例如运行用户已安排的定时任务时。",
+        "evidence": [
+          {
+            "source": "sf5220dab8f55",
+            "locator": "文章正文 · 正文第 24 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-agent-7",
+        "kind": "fact",
+        "text": "Anthropic 的智能体自动化指南建议在发布前逐项核对实时来源，移除已解决的事项，更新仍未解决但状态有变的事项，并在运行记录中列明因无法确认而移除的事项。",
+        "evidence": [
+          {
+            "source": "s3ea4093d2a46",
+            "locator": "文章正文 · 正文第 54 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-agent-8",
+        "kind": "fact",
+        "text": "在 Block 的大型代码迁移中，Fable 会调度多达数十个成本较低的小模型来修改文件和运行测试。",
+        "evidence": [
+          {
+            "source": "seab494be2857",
+            "locator": "文章正文 · 正文第 7 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-agent-9",
+        "kind": "fact",
+        "text": "重新打开 Claude Code 云端会话时，系统会启动一台新的虚拟机并恢复对话，因此指南建议提交需要保留的工作。",
+        "evidence": [
+          {
+            "source": "s0ed96e1536ca",
+            "locator": "文章正文 · 正文第 31 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-agent-10",
+        "kind": "fact",
+        "text": "在连接了代码仓库的 Claude 项目中，每个工作线程对应一个 Claude Code 云端会话，在各自的分支和仓库副本上工作。",
+        "evidence": [
+          {
+            "source": "s60e5719ddad5",
+            "locator": "文章正文 · 正文第 12 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-agent-11",
+        "kind": "fact",
+        "text": "在文章介绍的 Slack 团队案例中，在 Jaime 的频道里添加表情回应会把事项加入清单，随后由智能体接手。",
+        "evidence": [
+          {
+            "source": "s8b2f41357831",
+            "locator": "文章正文 · 正文第 20 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-agent-12",
+        "kind": "fact",
+        "text": "ABC Legal 使用 Claude Managed Agents 将智能体部署到云端持续运行，并采用统一的部署结构、共享工作区和集中的审计与计费界面。",
+        "evidence": [
+          {
+            "source": "saeeaa986e159",
+            "locator": "文章正文 · 正文第 5 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-agent-13",
+        "kind": "fact",
+        "text": "在 Claude Code 的目标驱动循环中，Claude 每次尝试停止时，评估模型都会检查用户设定的条件，直到达到目标或用户设定的轮数上限。",
+        "evidence": [
+          {
+            "source": "sd0bdb0a44331",
+            "locator": "文章正文 · 正文第 26 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-agent-14",
+        "kind": "fact",
+        "text": "文章介绍了一种人机团队分工方式，每个智能体各自负责明确的任务并按自己的节奏工作，由人设定目标并审核产出。",
+        "evidence": [
+          {
+            "source": "s067976f225ee",
+            "locator": "文章正文 · 正文第 33 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-agent-15",
+        "kind": "fact",
+        "text": "Claude Managed Agents 在服务端保存会话的完整事件历史、沙箱状态和产出，使长任务可以暂停、恢复，并在事后逐步追溯。",
+        "evidence": [
+          {
+            "source": "s11719dc84035",
+            "locator": "文章正文 · 正文第 25 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-agent-16",
+        "kind": "fact",
+        "text": "Claude Managed Agents 的定时部署每次触发都会启动一个新会话来完成任务，使用者无需自行搭建或托管调度器。",
+        "evidence": [
+          {
+            "source": "secdbe8dbd392",
+            "locator": "文章正文 · 正文第 3 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-agent-17",
+        "kind": "fact",
+        "text": "在 Claude Code 动态工作流的并行分工模式中，汇总步骤会等所有子智能体完成，再把它们的结构化输出合并为一份结果。",
+        "evidence": [
+          {
+            "source": "s9e0e781f7a66",
+            "locator": "文章正文 · 正文第 40 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-agent-18",
+        "kind": "fact",
+        "text": "Claude Code 的动态工作流会生成编排脚本，在同一会话中并行运行数十到数百个子智能体，并在交付结果前检查工作。",
+        "evidence": [
+          {
+            "source": "s4a73174658fe",
+            "locator": "文章正文 · 正文第 2 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-agent-19",
+        "kind": "fact",
+        "text": "在 Claude Code 的 Agent view 中，用户可以直接答复等待决策的会话，该会话收到答复后会继续运行。",
+        "evidence": [
+          {
+            "source": "sf97d8f4e601b",
+            "locator": "文章正文 · 正文第 9 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-agent-20",
+        "kind": "fact",
+        "text": "在文章介绍的智能体团队模式中，工作智能体从共享队列领取任务，自主执行多个步骤，并在完成后发出信号。",
+        "evidence": [
+          {
+            "source": "sfb121103dc70",
+            "locator": "文章正文 · 正文第 30 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-agent-21",
+        "kind": "fact",
+        "text": "在 Claude 的顾问工具工作流中，执行模型调用顾问后，平台会把筛选后的上下文交给顾问模型，并把顾问给出的计划交还执行模型，使其在同一次请求中继续处理任务。",
+        "evidence": [
+          {
+            "source": "s7d8133c610b5",
+            "locator": "文章正文 · 正文第 11 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-agent-22",
+        "kind": "fact",
+        "text": "Claude Managed Agents 的长时间会话可以自主运行数小时，连接中断时仍会保留任务进度和输出。",
+        "evidence": [
+          {
+            "source": "s6fe25173d339",
+            "locator": "文章正文 · 正文第 11 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-agent-23",
+        "kind": "fact",
+        "text": "Claude Code 可并行运行多个子智能体，并为它们分别配置权限，例如让研究子智能体只读、让负责实现的子智能体拥有编辑权限。",
+        "evidence": [
+          {
+            "source": "se7d23b0f3d47",
+            "locator": "文章正文 · 正文第 7 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-agent-24",
+        "kind": "fact",
+        "text": "Anthropic 的智能体运行框架指南指出，将操作定义为带类型参数的专用工具，可让框架针对该操作拦截调用、控制执行、在界面中呈现或进行审计。",
+        "evidence": [
+          {
+            "source": "s4bd4f467e5f1",
+            "locator": "文章正文 · 正文第 48 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-agent-25",
+        "kind": "fact",
+        "text": "在一项长任务编码实验中，初始化智能体把产品规格拆成任务清单，编码智能体逐项实现功能，再通过交接材料把上下文传到后续会话。",
+        "evidence": [
+          {
+            "source": "s9674175d11a5",
+            "locator": "文章正文 · 正文第 11 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-agent-26",
+        "kind": "fact",
+        "text": "在评估器与优化器工作流中，一个智能体生成内容，另一个按预定标准评估，生成方再根据反馈迭代修改。",
+        "evidence": [
+          {
+            "source": "s4a5a40eb8a3f",
+            "locator": "文章正文 · 正文第 51 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-agent-27",
+        "kind": "fact",
+        "text": "在一项按规划、实现、测试和审查角色拆分软件开发工作的多智能体实验中，子智能体用于协调的令牌多于用于实际工作的令牌。",
+        "evidence": [
+          {
+            "source": "saa49f74f78ef",
+            "locator": "文章正文 · 正文第 57 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-agent-28",
+        "kind": "fact",
+        "text": "活动简介称，Claude Duet 团队将介绍这款主动式智能体如何识别哪些事项需要用户介入，并在无需持续提示的情况下推进工作。",
+        "evidence": [
+          {
+            "source": "sa88774a7c04c",
+            "locator": "研讨会简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-agent-29",
+        "kind": "fact",
+        "text": "这场 Claude Code 进阶研讨会安排了 90 分钟实操，涵盖上下文配置，以及如何用子智能体和并行会话协调工作、把长任务交给智能体。",
+        "evidence": [
+          {
+            "source": "s77fdeea9c5cb",
+            "locator": "研讨会简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-agent-30",
+        "kind": "fact",
+        "text": "研讨会简介称，现场演示将介绍如何为 Claude Code 循环定义完成条件、设定预算、添加检查点，以及处理循环无法停止的情况。",
+        "evidence": [
+          {
+            "source": "sb53c9c75a931",
+            "locator": "研讨会简介 · 正文第 2 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-agent-31",
+        "kind": "fact",
+        "text": "工作坊简介列出的实操内容包括在 Claude Managed Agents 上构建事件调查智能体、配置运行环境和会话、流式传输事件以及接入自定义工具。",
+        "evidence": [
+          {
+            "source": "sf3fc7aa25752",
+            "locator": "研讨会简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-agent-32",
+        "kind": "fact",
+        "text": "活动简介介绍了 Zed 和 ClickHouse 团队如何使用 Claude Sonnet 5 在生产环境中大规模运行智能体工作负载这一议题。",
+        "evidence": [
+          {
+            "source": "sff2b6736438b",
+            "locator": "研讨会简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-agent-33",
+        "kind": "fact",
+        "text": "研讨会简介称，活动将介绍如何让站点可靠性工程的事件响应智能体在发起拉取请求前取得人工批准。",
+        "evidence": [
+          {
+            "source": "s7e06a247431f",
+            "locator": "研讨会简介 · 正文第 2 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-agent-34",
+        "kind": "fact",
+        "text": "活动简介列出的议题是 Letta 和 Browserbase 如何使用 Claude Opus 4.8 为各自的智能体产品提供模型能力。",
+        "evidence": [
+          {
+            "source": "s8332dce57f3e",
+            "locator": "研讨会简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-agent-35",
+        "kind": "fact",
+        "text": "据 Claude 研讨会简介，研讨会以 Warp 的智能体为例，介绍如何收集人工反馈，并把反馈转化为智能体的技能更新。",
+        "evidence": [
+          {
+            "source": "s4e7b3d0e5462",
+            "locator": "研讨会简介 · 正文第 2 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-agent-36",
+        "kind": "fact",
+        "text": "网络研讨会介绍 CodeRabbit 的智能体编排如何在编码智能体开始执行前，把需求整理成可供审查的结构化计划。",
+        "evidence": [
+          {
+            "source": "sb59dfeab47cc",
+            "locator": "研讨会简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-agent-37",
+        "kind": "fact",
+        "text": "活动简介列出的进阶议题包括在 Claude Code 中用子智能体和钩子编排多步骤工作，以及通过 MCP 接入内部工具和服务。",
+        "evidence": [
+          {
+            "source": "sc604d31066bf",
+            "locator": "研讨会简介 · 正文第 2 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-agent-38",
+        "kind": "fact",
+        "text": "据 Claude 研讨会简介，Vertex AI 技术研讨会简介将可跨会话保留信息并学习的多层记忆、支持多步规划和自我纠正的推理方式，以及自定义工具集成列为 Claude 智能体议题。",
+        "evidence": [
+          {
+            "source": "se55c70890868",
+            "locator": "研讨会简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-agent-39",
+        "kind": "fact",
+        "text": "视频简介称，节目将逐条展示使用 Claude Duet 的一个工作日中的消息。",
+        "evidence": [
+          {
+            "source": "s3b8eff2c9d8a",
+            "locator": "视频简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-agent-40",
+        "kind": "fact",
+        "text": "据 Claude 视频简介，访谈讨论 Factory 如何用 Claude 在大型代码库中处理长周期软件工程任务，以及实现端到端自主开发所需的条件。",
+        "evidence": [
+          {
+            "source": "s021f6925c5d2",
+            "locator": "视频简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-agent-41",
+        "kind": "fact",
+        "text": "视频简介称，Katelyn Lesse 与 Every 的 Dan Shipper 和 Willie William 讨论了他们构建的 AI 办公助手。",
+        "evidence": [
+          {
+            "source": "s70083df24f3f",
+            "locator": "视频简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-agent-42",
+        "kind": "fact",
+        "text": "视频简介称，三位创始人分享了使用 Claude Managed Agents 构建智能体并扩大其运行规模时的经验。",
+        "evidence": [
+          {
+            "source": "s1da038151052",
+            "locator": "视频简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-agent-43",
+        "kind": "fact",
+        "text": "视频简介将身份、权限、记忆和智能体间通信列为生产环境中搭建智能体基础设施的讨论内容。",
+        "evidence": [
+          {
+            "source": "s6342ded8db0a",
+            "locator": "视频发布页简介 · 原始说明文字"
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "to": "agent-interruption-recovery",
+        "type": "related_to",
+        "reason": "托管智能体、长任务、编排与人工协作"
+      }
+    ],
+    "related": [
+      "agent-interruption-recovery"
+    ]
+  },
+  "sources": [
+    {
+      "id": "s021f6925c5d2",
+      "url": "https://youtu.be/N6FkmdL0Lg0",
+      "title": "How Factory is building autonomous software with Claude",
+      "publisher": "Claude",
+      "published": "2026-10-26"
+    },
+    {
+      "id": "s067976f225ee",
+      "url": "https://claude.com/resources/articles/building-effective-human-agent-teams",
+      "title": "Building effective human-agent teams",
+      "publisher": "Claude",
+      "published": "2026-06-24"
+    },
+    {
+      "id": "s0ed96e1536ca",
+      "url": "https://claude.dev/blog/claude-code-in-the-cloud",
+      "title": "Claude Code in the cloud: a field guide to cloud sessions",
+      "publisher": "Claude",
+      "published": "2026-10-06"
+    },
+    {
+      "id": "s11719dc84035",
+      "url": "https://claude.com/resources/articles/building-with-claude-managed-agents",
+      "title": "The evolution of agentic surfaces: building with Claude Managed Agents",
+      "publisher": "Claude",
+      "published": "2026-06-10"
+    },
+    {
+      "id": "s1da038151052",
+      "url": "https://youtu.be/hm8NzEd5io0",
+      "title": "How founders build on Claude Managed Agents",
+      "publisher": "Claude",
+      "published": "2026-09-08"
+    },
+    {
+      "id": "s2fce942bef9f",
+      "url": "https://claude.com/resources/articles/building-always-on-agents",
+      "title": "Building always-on agents",
+      "publisher": "Claude",
+      "published": "2026-11-13"
+    },
+    {
+      "id": "s3b8eff2c9d8a",
+      "url": "https://youtu.be/GdhaI9s6Unc",
+      "title": "How to get the most out of Claude Duet",
+      "publisher": "Claude",
+      "published": "2026-12-12"
+    },
+    {
+      "id": "s3ea4093d2a46",
+      "url": "https://claude.dev/blog/building-effective-agent-automations",
+      "title": "Building effective agent automations",
+      "publisher": "Claude",
+      "published": "2026-10-08"
+    },
+    {
+      "id": "s449001a5782c",
+      "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+      "title": "Work has a new rhythm with Claude Duet",
+      "publisher": "Claude",
+      "published": "2026-12-10"
+    },
+    {
+      "id": "s4a5a40eb8a3f",
+      "url": "https://claude.com/resources/articles/common-workflow-patterns-for-ai-agents-and-when-to-use-them",
+      "title": "Common agentic design patterns for AI agent workflows—and when to use them",
+      "publisher": "Claude",
+      "published": "2026-03-05"
+    },
+    {
+      "id": "s4a73174658fe",
+      "url": "https://claude.com/resources/articles/introducing-dynamic-workflows-in-claude-code",
+      "title": "Introducing dynamic workflows in Claude Code",
+      "publisher": "Claude",
+      "published": "2026-05-28"
+    },
+    {
+      "id": "s4bd4f467e5f1",
+      "url": "https://claude.com/resources/articles/harnessing-claudes-intelligence",
+      "title": "Agent Harness Design: 3 Patterns for Harnessing Claude's Intelligence",
+      "publisher": "Claude",
+      "published": "2026-04-02"
+    },
+    {
+      "id": "s4e7b3d0e5462",
+      "url": "https://claude.com/resources/webinars/how-warp-builds-self-improving-agents-on-claude",
+      "title": "How Warp builds self improving agents on Claude",
+      "publisher": "Claude",
+      "published": "2026-05-13"
+    },
+    {
+      "id": "s60e5719ddad5",
+      "url": "https://claude.com/resources/articles/projects-redesigned",
+      "title": "Projects redesigned: from folder to conversation",
+      "publisher": "Claude",
+      "published": "2026-09-17"
+    },
+    {
+      "id": "s6342ded8db0a",
+      "url": "https://youtu.be/ksfm6jeTg3Q",
+      "title": "Building the future of agentic infrastructure",
+      "publisher": "Claude",
+      "published": "2026-07-10"
+    },
+    {
+      "id": "s6fe25173d339",
+      "url": "https://claude.com/resources/articles/claude-managed-agents",
+      "title": "Claude Managed Agents: get to production 10x faster",
+      "publisher": "Claude",
+      "published": "2026-04-08"
+    },
+    {
+      "id": "s70083df24f3f",
+      "url": "https://youtu.be/z7cNbsr3b5s",
+      "title": "Building secure agents for knowledge work",
+      "publisher": "Claude",
+      "published": "2026-10-14"
+    },
+    {
+      "id": "s77fdeea9c5cb",
+      "url": "https://claude.com/resources/webinars/claude-code-workshop-advanced",
+      "title": "Claude Code: Advanced",
+      "publisher": "Claude",
+      "published": "2026-12-08"
+    },
+    {
+      "id": "s7d8133c610b5",
+      "url": "https://claude.com/resources/articles/the-advisor-strategy",
+      "title": "The advisor strategy: Give agents an intelligence boost",
+      "publisher": "Claude",
+      "published": "2026-04-09"
+    },
+    {
+      "id": "s7e06a247431f",
+      "url": "https://claude.com/resources/webinars/cooking-with-claude-how-to-build-an-sre-incident-response-agent",
+      "title": "Cooking with Claude: Building an SRE Incident Response Agent",
+      "publisher": "Claude",
+      "published": "2026-06-25"
+    },
+    {
+      "id": "s8332dce57f3e",
+      "url": "https://claude.com/resources/webinars/building-agents-on-claude-opus-4-8-live-demos-with-letta-and-browserbase",
+      "title": "Building Agents with Claude Opus 4.8: Live Demos with Letta and Browserbase",
+      "publisher": "Claude",
+      "published": "2026-06-04"
+    },
+    {
+      "id": "s8b2f41357831",
+      "url": "https://claude.com/resources/articles/turning-conversation-into-knowledge-how-slack-builds-human-agent-teams",
+      "title": "Turning conversation into knowledge: how Slack builds human-agent teams",
+      "publisher": "Claude",
+      "published": "2026-08-19"
+    },
+    {
+      "id": "s9674175d11a5",
+      "url": "https://www.anthropic.com/research/harness-design-long-running-apps",
+      "title": "Harness design for long-running application development",
+      "publisher": "Claude",
+      "published": "2026-03-24"
+    },
+    {
+      "id": "s9e0e781f7a66",
+      "url": "https://claude.dev/blog/a-harness-for-every-task-dynamic-workflows-in-claude-code",
+      "title": "A harness for every task: dynamic workflows in Claude Code",
+      "publisher": "Claude",
+      "published": "2026-06-02"
+    },
+    {
+      "id": "sa88774a7c04c",
+      "url": "https://claude.com/resources/webinars/meet-claude-duet",
+      "title": "Meet Claude Duet: Your Proactive Agent for Work",
+      "publisher": "Claude",
+      "published": "2026-12-17"
+    },
+    {
+      "id": "saa49f74f78ef",
+      "url": "https://claude.com/resources/articles/building-multi-agent-systems-when-and-how-to-use-them",
+      "title": "Building multi-agent systems: When and how to use them",
+      "publisher": "Claude",
+      "published": "2026-01-23"
+    },
+    {
+      "id": "saeeaa986e159",
+      "url": "https://claude.com/resources/articles/how-abc-legal-turned-every-employee-into-a-builder-with-claude-managed-agents",
+      "title": "How ABC Legal turned every employee into a builder with Claude Managed Agents",
+      "publisher": "Claude",
+      "published": "2026-08-17"
+    },
+    {
+      "id": "sb5129d6fc89a",
+      "url": "https://claude.com/resources/articles/introducing-claude-ship",
+      "title": "Introducing Claude Ship",
+      "publisher": "Claude",
+      "published": "2026-11-23"
+    },
+    {
+      "id": "sb53c9c75a931",
+      "url": "https://claude.com/resources/webinars/startup-builds-getting-started-with-loops",
+      "title": "Startup Builds: Getting Started with Loops",
+      "publisher": "Claude",
+      "published": "2026-07-24"
+    },
+    {
+      "id": "sb59dfeab47cc",
+      "url": "https://claude.com/resources/webinars/how-coderabbit-orchestrates-agents-to-strengthen-ai-generated-code",
+      "title": "Plan First, Ship Faster: How CodeRabbit Built Agent Orchestration on Claude",
+      "publisher": "Claude",
+      "published": "2026-04-08"
+    },
+    {
+      "id": "sc604d31066bf",
+      "url": "https://claude.com/resources/webinars/claude-code-advanced-patterns",
+      "title": "Claude Code Advanced Patterns: Subagents, MCP, and Scaling to Real Codebases",
+      "publisher": "Claude",
+      "published": "2026-03-24"
+    },
+    {
+      "id": "sd0bdb0a44331",
+      "url": "https://claude.com/resources/articles/getting-started-with-loops",
+      "title": "Loop engineering: Getting started with loops",
+      "publisher": "Claude",
+      "published": "2026-06-30"
+    },
+    {
+      "id": "se55c70890868",
+      "url": "https://claude.com/resources/webinars/claude-on-vertex-ai",
+      "title": "Building with Advanced Agent Capabilities for Claude on Vertex AI",
+      "publisher": "Claude",
+      "published": "2026-01-29"
+    },
+    {
+      "id": "se7d23b0f3d47",
+      "url": "https://claude.com/resources/articles/subagents-in-claude-code",
+      "title": "How and when to use subagents in Claude Code",
+      "publisher": "Claude",
+      "published": "2026-04-07"
+    },
+    {
+      "id": "seab494be2857",
+      "url": "https://claude.com/resources/articles/how-block-orchestrates-claude-fable-across-thousands-of-pull-requests",
+      "title": "How Block orchestrates Claude Fable across thousands of pull requests",
+      "publisher": "Claude",
+      "published": "2026-10-08"
+    },
+    {
+      "id": "secdbe8dbd392",
+      "url": "https://claude.com/resources/articles/whats-new-in-claude-managed-agents",
+      "title": "New in Claude Managed Agents: run agents on a schedule and store environment variables in vaults",
+      "publisher": "Claude",
+      "published": "2026-06-09"
+    },
+    {
+      "id": "sf00e832cfc9d",
+      "url": "https://claude.dev/blog/unhobbling-agent-harnesses",
+      "title": "Unhobbling agent harnesses",
+      "publisher": "Claude",
+      "published": "2026-12-08"
+    },
+    {
+      "id": "sf3fc7aa25752",
+      "url": "https://claude.com/resources/webinars/ship-your-first-claude-managed-agent",
+      "title": "How to ship and scale agents with Claude Managed Agents",
+      "publisher": "Claude",
+      "published": "2026-07-16"
+    },
+    {
+      "id": "sf5220dab8f55",
+      "url": "https://claude.com/resources/articles/claude-duet",
+      "title": "Introducing Claude Duet",
+      "publisher": "Claude",
+      "published": "2026-10-21"
+    },
+    {
+      "id": "sf97d8f4e601b",
+      "url": "https://claude.com/resources/articles/agent-view-in-claude-code",
+      "title": "Agent view in Claude Code",
+      "publisher": "Claude",
+      "published": "2026-05-11"
+    },
+    {
+      "id": "sfb121103dc70",
+      "url": "https://claude.com/resources/articles/multi-agent-coordination-patterns",
+      "title": "Multi-agent coordination patterns: Five approaches and when to use them",
+      "publisher": "Claude",
+      "published": "2026-04-10"
+    },
+    {
+      "id": "sff2b6736438b",
+      "url": "https://claude.com/resources/webinars/production-grade-agents-on-claude-sonnet-5-live-with-zed-and-clickhouse",
+      "title": "Production-Grade Agents on Claude Sonnet 5: Live with Zed and ClickHouse",
+      "publisher": "Claude",
+      "published": "2026-07-13"
+    }
+  ]
+}

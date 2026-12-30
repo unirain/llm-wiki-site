@@ -1,5 +1,5 @@
 {
-  "version": "3.0.39",
+  "version": "3.0.40",
   "page": {
     "slug": "model-cold-start-phase-timing",
     "title": "7B 模型服务冷启动的分段计时",
@@ -41,8 +41,16 @@
         ]
       }
     ],
-    "links": [],
-    "related": []
+    "links": [
+      {
+        "to": "claude-resources-platform",
+        "type": "related_to",
+        "reason": "API、运行环境、部署集成、批处理和可观测性"
+      }
+    ],
+    "related": [
+      "claude-resources-platform"
+    ]
   },
   "sources": [
     {

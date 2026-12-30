@@ -1,0 +1,252 @@
+{
+  "version": "3.0.40",
+  "page": {
+    "slug": "claude-resources-science",
+    "title": "科研与医疗团队如何评估 Claude 的使用边界？",
+    "summary": "科研团队可用生成代码复核图表，并检查论断能否追溯到证据。生命科学团队应禁止向公开模型输入患者数据或保密知识产权，让人工复核重大决定。医疗机构可参考 Insight Health，把工程告警调查和工单处理限定在不含受保护健康信息的频道。",
+    "scope": "Claude Resources · 研究流程和机构案例，仅记录公开定位，不提供操作性生物或医疗方案",
+    "category": "topic",
+    "tags": [
+      "evaluation"
+    ],
+    "lifecycle": "draft",
+    "tier": "core",
+    "open_questions": [],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "claude-resources-science-1",
+        "kind": "synthesis",
+        "text": "科研团队可用生成代码复核图表，并检查论断能否追溯到证据。生命科学团队应禁止向公开模型输入患者数据或保密知识产权，让人工复核重大决定。医疗机构可参考 Insight Health，把工程告警调查和工单处理限定在不含受保护健康信息的频道。",
+        "evidence": [
+          {
+            "source": "saea05961fdb4",
+            "locator": "文章正文 · 正文第 1 行"
+          },
+          {
+            "source": "sdd35b0d0e3a2",
+            "locator": "指南 PDF · 第 11 个非空页"
+          },
+          {
+            "source": "s10bd603906e8",
+            "locator": "指南 PDF · 第 8 个非空页"
+          },
+          {
+            "source": "s29741e0c3c53",
+            "locator": "文章正文 · 正文第 10 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-science-2",
+        "kind": "fact",
+        "text": "Claude Science 生成的每张科研图表都附有生成代码，研究人员可以据此核查图表的生成过程。",
+        "evidence": [
+          {
+            "source": "saea05961fdb4",
+            "locator": "文章正文 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-science-3",
+        "kind": "fact",
+        "text": "Insight Health 在不含受保护健康信息的工程和支持频道中使用 Claude Tag 调查生产告警、创建工单并去重、审查拉取请求，以及在线程之间延续上下文。",
+        "evidence": [
+          {
+            "source": "s29741e0c3c53",
+            "locator": "文章正文 · 正文第 10 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-science-4",
+        "kind": "fact",
+        "text": "Carta Healthcare 的 Lighthouse 从临床文档提取数据时，所需的源文档、时间范围和上下文量因数据项而异。",
+        "evidence": [
+          {
+            "source": "s47a1d2ef5447",
+            "locator": "文章正文 · 正文第 23 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-science-5",
+        "kind": "fact",
+        "text": "Claude Science 产品指南称，独立的审查智能体会在主智能体工作期间读取会话记录，并标记无法追溯到证据的论断。",
+        "evidence": [
+          {
+            "source": "sdd35b0d0e3a2",
+            "locator": "指南 PDF · 第 11 个非空页"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-science-6",
+        "kind": "fact",
+        "text": "这份生命科学企业指南建议在 AI 使用规范中禁止将保密知识产权或患者数据输入公开 AI 模型，并要求重大决策经过人工复核。",
+        "evidence": [
+          {
+            "source": "s10bd603906e8",
+            "locator": "指南 PDF · 第 8 个非空页"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-science-7",
+        "kind": "fact",
+        "text": "活动简介称，一位 Claude Science 黑客松获奖者将分享她在癌症研究工作流程中部署智能体的经验。",
+        "evidence": [
+          {
+            "source": "sb184145f1455",
+            "locator": "研讨会简介 · 正文第 3 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-science-8",
+        "kind": "fact",
+        "text": "活动简介预告将介绍医疗专业人员在编程经验有限的情况下，如何借助 Claude Code 和 Claude Cowork 构建临床应用。",
+        "evidence": [
+          {
+            "source": "sdb085030be9d",
+            "locator": "研讨会简介 · 正文第 2 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-science-9",
+        "kind": "fact",
+        "text": "视频简介介绍了悉尼加文医学研究所的科学家如何尝试借助 Claude 理解疾病成因，并希望将研究发现用于开发新药。",
+        "evidence": [
+          {
+            "source": "s331930134eab",
+            "locator": "视频简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-science-10",
+        "kind": "fact",
+        "text": "视频简介介绍的议题是 Claude 从头设计蛋白质及其后的实验室验证。",
+        "evidence": [
+          {
+            "source": "s122962610aac",
+            "locator": "视频简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-science-11",
+        "kind": "fact",
+        "text": "节目简介把部分研究人员和制药公司使用 Claude 来加快科研工作列为介绍议题。",
+        "evidence": [
+          {
+            "source": "s62b5c77de16c",
+            "locator": "视频简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-science-12",
+        "kind": "fact",
+        "text": "视频简介介绍了 Anthropic 新推出的研究应用 Claude Science，并注明该应用已进入公开测试。",
+        "evidence": [
+          {
+            "source": "s71d0ab4e2e47",
+            "locator": "视频简介 · 正文第 1 行"
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "to": "verify-outcome",
+        "type": "related_to",
+        "reason": "研究流程和机构案例，仅记录公开定位，不提供操作性生物或医疗方案"
+      }
+    ],
+    "related": [
+      "verify-outcome"
+    ]
+  },
+  "sources": [
+    {
+      "id": "s10bd603906e8",
+      "url": "https://claude.com/resources/guides/the-enterprise-ai-transformation-guide-for-life-sciences",
+      "title": "The Enterprise AI Transformation Guide for Life Sciences",
+      "publisher": "Claude",
+      "published": "2026-06-17"
+    },
+    {
+      "id": "s122962610aac",
+      "url": "https://youtu.be/Rfhb8EzILmM",
+      "title": "Claude designs proteins that bind in the lab",
+      "publisher": "Claude",
+      "published": "2026-09-01"
+    },
+    {
+      "id": "s29741e0c3c53",
+      "url": "https://claude.com/resources/articles/how-healthcare-organizations-use-claude-tag",
+      "title": "How healthcare organizations use Claude Tag",
+      "publisher": "Claude",
+      "published": "2026-09-14"
+    },
+    {
+      "id": "s331930134eab",
+      "url": "https://youtu.be/WPWZ8tqrd3Y",
+      "title": "How AI is being used in medical research",
+      "publisher": "Claude",
+      "published": "2026-12-01"
+    },
+    {
+      "id": "s47a1d2ef5447",
+      "url": "https://claude.com/resources/articles/carta-healthcare-clinical-abstractor",
+      "title": "How Carta Healthcare gets AI to reason like a clinical abstractor",
+      "publisher": "Claude",
+      "published": "2026-04-08"
+    },
+    {
+      "id": "s62b5c77de16c",
+      "url": "https://youtu.be/cd3PsBoGYkc",
+      "title": "The Briefing: AI for Science",
+      "publisher": "Claude",
+      "published": "2026-07-13"
+    },
+    {
+      "id": "s71d0ab4e2e47",
+      "url": "https://youtu.be/idtMsa_1yNk",
+      "title": "Introducing Claude Science (now in beta)",
+      "publisher": "Claude",
+      "published": "2026-06-30"
+    },
+    {
+      "id": "saea05961fdb4",
+      "url": "https://claude.com/resources/articles/claude-science-easier-to-use-and-share",
+      "title": "Making Claude Science easier to use and share",
+      "publisher": "Claude",
+      "published": "2026-12-15"
+    },
+    {
+      "id": "sb184145f1455",
+      "url": "https://claude.com/resources/webinars/claude-science-ama-how-to-accelerate-scientific-discovery",
+      "title": "Claude Science AMA: How to accelerate scientific discovery",
+      "publisher": "Claude",
+      "published": "2026-08-20"
+    },
+    {
+      "id": "sdb085030be9d",
+      "url": "https://claude.com/resources/webinars/claude-code-in-healthcare-how-physicians-are-building-with-claude",
+      "title": "Claude Code for Healthcare: How Physicians Build with AI",
+      "publisher": "Claude",
+      "published": "2026-04-23"
+    },
+    {
+      "id": "sdd35b0d0e3a2",
+      "url": "https://claude.com/resources/guides/claude-science-product-guide",
+      "title": "Claude Science product guide",
+      "publisher": "Claude",
+      "published": "2026-07-01"
+    }
+  ]
+}

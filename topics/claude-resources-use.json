@@ -1,0 +1,230 @@
+{
+  "version": "3.0.40",
+  "page": {
+    "slug": "claude-resources-use",
+    "title": "怎样向 Claude 说明任务并核对答复？",
+    "summary": "描述交付物和要调整的内容，遇到可能改变方案的歧义时，可参照 Claude Fable 5 指南让 Claude 一次问一个问题，并优先澄清会改变架构的事项。验收时逐项对照要求，并按问题性质决定哪些事实需要查证。",
+    "scope": "Claude Resources · 个人使用方法、提示、移动端、协作与界面变化",
+    "category": "topic",
+    "tags": [
+      "prompting"
+    ],
+    "lifecycle": "draft",
+    "tier": "core",
+    "open_questions": [],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "claude-resources-use-1",
+        "kind": "synthesis",
+        "text": "描述交付物和要调整的内容，遇到可能改变方案的歧义时，可参照 Claude Fable 5 指南让 Claude 一次问一个问题，并优先澄清会改变架构的事项。验收时逐项对照要求，并按问题性质决定哪些事实需要查证。",
+        "evidence": [
+          {
+            "source": "s2973dea73102",
+            "locator": "文章正文 · 正文第 5 行"
+          },
+          {
+            "source": "sa16f6ef18df5",
+            "locator": "文章正文 · 正文第 53 行"
+          },
+          {
+            "source": "s8ab0b674ac10",
+            "locator": "视频简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-use-2",
+        "kind": "fact",
+        "text": "Claude 的实时语音翻译支持两位使用不同语言的人共用一部手机，Claude 会为双方朗读译文。",
+        "evidence": [
+          {
+            "source": "s2fc4686162fc",
+            "locator": "文章正文 · 正文第 10 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-use-3",
+        "kind": "fact",
+        "text": "Claude 手机小组件在 Claude 应用关闭后仍会更新，通常每 15 至 60 分钟刷新一次。",
+        "evidence": [
+          {
+            "source": "s02f5b25d1055",
+            "locator": "文章正文 · 正文第 14 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-use-4",
+        "kind": "fact",
+        "text": "团队成员可以为同事共享的作品创建一份私有副本，再告诉 Claude 需要做哪些调整。",
+        "evidence": [
+          {
+            "source": "s2973dea73102",
+            "locator": "文章正文 · 正文第 5 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-use-5",
+        "kind": "fact",
+        "text": "Claude 语音模式在所有套餐上扩大了语言支持范围，并允许用户在同一次对话中切换语言。",
+        "evidence": [
+          {
+            "source": "s2ef7ebd6e2f3",
+            "locator": "文章正文 · 正文第 18 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-use-6",
+        "kind": "fact",
+        "text": "在与 Claude Fable 5 澄清需求时，作者给出的提示示例要求 Claude 每次只问一个问题，优先询问答案可能改变架构的问题。",
+        "evidence": [
+          {
+            "source": "sa16f6ef18df5",
+            "locator": "文章正文 · 正文第 53 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-use-7",
+        "kind": "fact",
+        "text": "据 Claude 视频简介，Claude Tag 的入门视频简介介绍了将 Claude 添加到 Slack 等团队工作区的频道，以实时跟进团队交流的用法。",
+        "evidence": [
+          {
+            "source": "s41503c5b9055",
+            "locator": "视频简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-use-8",
+        "kind": "fact",
+        "text": "视频简介介绍 GPS 的一个特点，即定位卫星不会收到手机发来的信号。",
+        "evidence": [
+          {
+            "source": "s8138d63c6df9",
+            "locator": "视频简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-use-9",
+        "kind": "fact",
+        "text": "视频简介提到，Claude 的 Projects 功能过去以文件夹的形式组织聊天。",
+        "evidence": [
+          {
+            "source": "sc2bb7fdc6945",
+            "locator": "视频简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-use-10",
+        "kind": "fact",
+        "text": "视频简介提出，AI 回答的可信程度取决于用户问的是什么问题。",
+        "evidence": [
+          {
+            "source": "s8ab0b674ac10",
+            "locator": "视频简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-use-11",
+        "kind": "fact",
+        "text": "视频简介介绍了 Claude 通过 Claude Tag 主动参与工作的使用场景。",
+        "evidence": [
+          {
+            "source": "se1a376b4569c",
+            "locator": "视频简介 · 正文第 1 行"
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "to": "prompt-example-regression",
+        "type": "related_to",
+        "reason": "个人使用方法、提示、移动端、协作与界面变化"
+      }
+    ],
+    "related": [
+      "prompt-example-regression"
+    ]
+  },
+  "sources": [
+    {
+      "id": "s02f5b25d1055",
+      "url": "https://claude.com/resources/articles/make-widgets",
+      "title": "Make your own phone widgets with Claude",
+      "publisher": "Claude",
+      "published": "2026-12-14"
+    },
+    {
+      "id": "s2973dea73102",
+      "url": "https://claude.com/resources/articles/explore-artifacts",
+      "title": "Find and build on artifacts your coworkers share",
+      "publisher": "Claude",
+      "published": "2026-12-09"
+    },
+    {
+      "id": "s2ef7ebd6e2f3",
+      "url": "https://claude.com/resources/articles/think-through-hard-problems-in-voice-mode",
+      "title": "Think through hard problems in voice mode",
+      "publisher": "Claude",
+      "published": "2026-07-23"
+    },
+    {
+      "id": "s2fc4686162fc",
+      "url": "https://claude.com/resources/articles/talk-instead-of-type",
+      "title": "Talk instead of type with Claude in more apps and languages",
+      "publisher": "Claude",
+      "published": "2026-12-17"
+    },
+    {
+      "id": "s41503c5b9055",
+      "url": "https://youtu.be/_f_rtbW_uFM",
+      "title": "Getting started with Claude Tag",
+      "publisher": "Claude",
+      "published": "2026-09-29"
+    },
+    {
+      "id": "s8138d63c6df9",
+      "url": "https://youtu.be/K-pgPNFcAj4",
+      "title": "GPS, explained by Claude Opus 5.5",
+      "publisher": "Claude",
+      "published": "2026-09-22"
+    },
+    {
+      "id": "s8ab0b674ac10",
+      "url": "https://youtu.be/cIMlBw2nqfA",
+      "title": "Can you trust what AI tells you?",
+      "publisher": "Claude",
+      "published": "2026-08-11"
+    },
+    {
+      "id": "sa16f6ef18df5",
+      "url": "https://claude.com/resources/articles/a-field-guide-to-claude-fable-finding-your-unknowns",
+      "title": "A field guide to Claude Fable 5: Finding your unknowns",
+      "publisher": "Claude",
+      "published": "2026-07-06"
+    },
+    {
+      "id": "sc2bb7fdc6945",
+      "url": "https://youtu.be/5qt_aGyAsKk",
+      "title": "Projects are now a conversation with Claude",
+      "publisher": "Claude",
+      "published": "2026-09-17"
+    },
+    {
+      "id": "se1a376b4569c",
+      "url": "https://youtu.be/MhfnicQVkgY",
+      "title": "The future of work with @Claude",
+      "publisher": "Claude",
+      "published": "2026-07-02"
+    }
+  ]
+}

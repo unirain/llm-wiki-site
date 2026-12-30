@@ -1,5 +1,5 @@
 {
-  "version": "3.0.39",
+  "version": "3.0.40",
   "page": {
     "slug": "mcp-host-tool-selection",
     "title": "MCP 调用中谁选工具，谁执行，谁决定后端？",
@@ -136,10 +136,16 @@
         "to": "typed-agent-decisions",
         "type": "related_to",
         "reason": "两页都区分模型的选择和执行层实际允许的动作，本页具体讨论工具调用。"
+      },
+      {
+        "to": "claude-resources-tools",
+        "type": "related_to",
+        "reason": "连接器、工具调用、插件和 MCP"
       }
     ],
     "related": [
-      "typed-agent-decisions"
+      "typed-agent-decisions",
+      "claude-resources-tools"
     ]
   },
   "sources": [

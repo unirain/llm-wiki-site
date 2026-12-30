@@ -1,5 +1,5 @@
 {
-  "version": "3.0.39",
+  "version": "3.0.40",
   "page": {
     "slug": "typed-agent-decisions",
     "title": "类型化决策怎样控制智能体的下一步？",
@@ -459,11 +459,17 @@
         "to": "mcp-host-tool-selection",
         "type": "related_to",
         "reason": "两页都区分模型的选择和执行层实际允许的动作，本页具体讨论工具调用。"
+      },
+      {
+        "to": "claude-resources-changes",
+        "type": "related_to",
+        "reason": "服务范围、合作公告、平台更新与适用条件"
       }
     ],
     "related": [
       "verify-outcome",
-      "mcp-host-tool-selection"
+      "mcp-host-tool-selection",
+      "claude-resources-changes"
     ]
   },
   "sources": [

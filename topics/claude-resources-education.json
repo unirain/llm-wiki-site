@@ -1,0 +1,302 @@
+{
+  "version": "3.0.40",
+  "page": {
+    "slug": "claude-resources-education",
+    "title": "教育与公益组织怎样使用 Claude？",
+    "summary": "美国中小学及学区可用集中管理的 Claude for Teachers 为教师和其他教职员工配置单点登录和基于角色的访问。非营利组织可先写明 Claude 的数据处理方式并制定一页使用政策，再邀请员工使用。部署非营利组织插件时，可引导员工标明常用资料的存放位置，开启记忆后即可为每位用户保存这份位置清单。",
+    "scope": "Claude Resources · 学校、学习和非营利组织的使用场景",
+    "category": "topic",
+    "tags": [
+      "tooling"
+    ],
+    "lifecycle": "draft",
+    "tier": "core",
+    "open_questions": [],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "claude-resources-education-1",
+        "kind": "synthesis",
+        "text": "美国中小学及学区可用集中管理的 Claude for Teachers 为教师和其他教职员工配置单点登录和基于角色的访问。非营利组织可先写明 Claude 的数据处理方式并制定一页使用政策，再邀请员工使用。部署非营利组织插件时，可引导员工标明常用资料的存放位置，开启记忆后即可为每位用户保存这份位置清单。",
+        "evidence": [
+          {
+            "source": "s20c393d7ea3b",
+            "locator": "文章正文 · 正文第 2 行"
+          },
+          {
+            "source": "s1bd8c0bc2ef5",
+            "locator": "研讨会简介 · 正文第 1 行"
+          },
+          {
+            "source": "s97442d8e30b7",
+            "locator": "文章正文 · 正文第 17 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-education-2",
+        "kind": "fact",
+        "text": "在配置 Claude for Nonprofits 插件时，Claude 会询问捐赠者资料、拨款文件、财务记录和政策等资料的存放位置，并在开启记忆后为每位用户保存这份位置清单。",
+        "evidence": [
+          {
+            "source": "s97442d8e30b7",
+            "locator": "文章正文 · 正文第 17 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-education-3",
+        "kind": "fact",
+        "text": "美国中小学及学区可以把教师和其他教职员工纳入同一个集中管理的 Claude for Teachers 组织，并使用单点登录、基于角色的访问控制和域名认领功能。",
+        "evidence": [
+          {
+            "source": "s20c393d7ea3b",
+            "locator": "文章正文 · 正文第 2 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-education-4",
+        "kind": "fact",
+        "text": "安装 Claude Academy 技能后，用户可以让 Claude 根据自己的工作方式推荐 Claude Academy 的课程或学习路径。",
+        "evidence": [
+          {
+            "source": "s34ebf0489b34",
+            "locator": "文章正文 · 正文第 30 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-education-5",
+        "kind": "fact",
+        "text": "据 Claude 研讨会简介，面向非营利组织员工的活动简介介绍了如何在连接日常工作工具后，使用账户中已有的 Claude for Nonprofits 技能，为手头的工作拟出符合本人写作风格的初稿。",
+        "evidence": [
+          {
+            "source": "s052faea91a3c",
+            "locator": "研讨会简介 · 正文第 2 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-education-6",
+        "kind": "fact",
+        "text": "据 Claude 研讨会简介，面向非营利组织 Claude 管理员的研讨会简介列出两项准备工作，即在邀请员工使用前书面说明 Claude 的数据处理方式，并制定一页纸的 AI 使用政策。",
+        "evidence": [
+          {
+            "source": "s1bd8c0bc2ef5",
+            "locator": "研讨会简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-education-7",
+        "kind": "fact",
+        "text": "活动简介把个人职业发展的主题定为由自己直接负责，讨论如何主动培养能力，以及如何接受反馈并从挫折中学习。",
+        "evidence": [
+          {
+            "source": "s641505af88ce",
+            "locator": "研讨会简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-education-8",
+        "kind": "fact",
+        "text": "据 Claude 研讨会简介，Claude Corps 第二期的主办机构说明会将介绍项目时间表、10 月 12 日启动的新版申请面谈流程、选拔与匹配方式，以及协议和资助事项。",
+        "evidence": [
+          {
+            "source": "sfaadffe1fe5b",
+            "locator": "研讨会简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-education-9",
+        "kind": "fact",
+        "text": "这场面向非营利组织 Claude 管理员的活动将依序介绍登录与身份、数据设置、功能配置、上线和纳入现有账号。",
+        "evidence": [
+          {
+            "source": "s21e09e2ac14e",
+            "locator": "研讨会简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-education-10",
+        "kind": "fact",
+        "text": "活动简介称，这场一小时的课程将现场为非营利组织制作一项实际交付物，并演示如何安排 Cowork 定时生成下个月的版本。",
+        "evidence": [
+          {
+            "source": "s697a3eb06fc6",
+            "locator": "研讨会简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-education-11",
+        "kind": "fact",
+        "text": "据 Claude 研讨会简介，Claude Corps 说明会将介绍 Anthropic 和 CodePath 为接收机构提供的支持、对接收机构的要求及申请方式。",
+        "evidence": [
+          {
+            "source": "s558cc11f357b",
+            "locator": "研讨会简介 · 正文第 2 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-education-12",
+        "kind": "fact",
+        "text": "这场面向非营利组织的网络研讨会计划用同一份资助申请材料依次演示 Claude 聊天、项目、技能和连接器，并说明每一步带来的变化。",
+        "evidence": [
+          {
+            "source": "s7834280b4c74",
+            "locator": "研讨会简介 · 正文第 4 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-education-13",
+        "kind": "fact",
+        "text": "视频简介关注国际救援委员会在尼日利亚应对儿童营养不良的工作，并讨论 Claude 可能如何提供支持。",
+        "evidence": [
+          {
+            "source": "s1bd5e1423885",
+            "locator": "视频简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-education-14",
+        "kind": "fact",
+        "text": "视频简介称 Anthropic 教育团队讲解了与 AI 对话时所分享信息的去向、保存时长和用户可以采取的控制措施。",
+        "evidence": [
+          {
+            "source": "s513028c723be",
+            "locator": "视频发布页简介 · 原始说明文字"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-education-15",
+        "kind": "fact",
+        "text": "据 Claude 视频简介，视频介绍小学教师 Karina 如何用 Claude for Teachers 获取每日反馈，并将反馈融入教案。",
+        "evidence": [
+          {
+            "source": "s548665881b0a",
+            "locator": "视频简介 · 正文第 1 行"
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "to": "training-tutorial-practice",
+        "type": "related_to",
+        "reason": "学校、学习和非营利组织的使用场景"
+      }
+    ],
+    "related": [
+      "training-tutorial-practice"
+    ]
+  },
+  "sources": [
+    {
+      "id": "s052faea91a3c",
+      "url": "https://claude.com/resources/webinars/claude-for-nonprofits-a-staff-guide-to-making-claude-useful-on-day-one",
+      "title": "Claude for Nonprofits: A Staff Guide to Making Claude Useful on Day One",
+      "publisher": "Claude",
+      "published": "2026-11-12"
+    },
+    {
+      "id": "s1bd5e1423885",
+      "url": "https://youtu.be/oZgcAsfvS_g",
+      "title": "How AI is being used in humanitarian work",
+      "publisher": "Claude",
+      "published": "2026-09-24"
+    },
+    {
+      "id": "s1bd8c0bc2ef5",
+      "url": "https://claude.com/resources/webinars/claude-for-nonprofits-admin-guide-to-data-handling-ai-policy",
+      "title": "Claude for Nonprofits: An Admin’s Guide to Data Handling and AI Policy",
+      "publisher": "Claude",
+      "published": "2026-11-10"
+    },
+    {
+      "id": "s20c393d7ea3b",
+      "url": "https://claude.com/resources/articles/claude-for-teachers-now-available-for-schools-and-districts",
+      "title": "Claude for Teachers, now available for U.S. K-12 schools and districts",
+      "publisher": "Claude",
+      "published": "2026-08-28"
+    },
+    {
+      "id": "s21e09e2ac14e",
+      "url": "https://claude.com/resources/webinars/claude-it-setup-for-nonprofits",
+      "title": "Claude IT Setup for Nonprofits",
+      "publisher": "Claude",
+      "published": "2026-07-16"
+    },
+    {
+      "id": "s34ebf0489b34",
+      "url": "https://claude.com/resources/articles/anthropics-approach-to-teaching-and-learning-ai",
+      "title": "Anthropic’s approach to teaching and learning AI",
+      "publisher": "Claude",
+      "published": "2026-08-20"
+    },
+    {
+      "id": "s513028c723be",
+      "url": "https://youtu.be/ANDl5Tkru7g",
+      "title": "What does AI actually know about you?",
+      "publisher": "Claude",
+      "published": "2026-08-13"
+    },
+    {
+      "id": "s548665881b0a",
+      "url": "https://youtu.be/V-OOEC5RNaQ",
+      "title": "Plan smarter with Claude for Teachers",
+      "publisher": "Claude",
+      "published": "2026-07-14"
+    },
+    {
+      "id": "s558cc11f357b",
+      "url": "https://claude.com/resources/webinars/claude-corps-how-to-become-a-host-organization",
+      "title": "Claude Corps: How to Become a Host Organization",
+      "publisher": "Claude",
+      "published": "2026-06-17"
+    },
+    {
+      "id": "s641505af88ce",
+      "url": "https://claude.com/resources/webinars/dri-ing-your-career",
+      "title": "DRI-ing Your Career",
+      "publisher": "Claude",
+      "published": "2026-10-13"
+    },
+    {
+      "id": "s697a3eb06fc6",
+      "url": "https://claude.com/resources/webinars/cowork-for-nonprofits",
+      "title": "Cowork for Nonprofits",
+      "publisher": "Claude",
+      "published": "2026-07-09"
+    },
+    {
+      "id": "s7834280b4c74",
+      "url": "https://claude.com/resources/webinars/claude-for-nonprofits-moving-your-workflow-beyond-chat",
+      "title": "Claude for Nonprofits: Moving Your Workflow Beyond Chat",
+      "publisher": "Claude",
+      "published": "2026-05-06"
+    },
+    {
+      "id": "s97442d8e30b7",
+      "url": "https://claude.com/resources/articles/expanding-claude-for-nonprofits",
+      "title": "Expanding Claude for Nonprofits",
+      "publisher": "Claude",
+      "published": "2026-10-26"
+    },
+    {
+      "id": "sfaadffe1fe5b",
+      "url": "https://claude.com/resources/webinars/claude-corps-cohort-2-how-to-become-a-host-organization",
+      "title": "Claude Corps Cohort 2: How to Become a Host Organization",
+      "publisher": "Claude",
+      "published": "2026-10-08"
+    }
+  ]
+}

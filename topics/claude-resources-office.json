@@ -1,0 +1,298 @@
+{
+  "version": "3.0.40",
+  "page": {
+    "slug": "claude-resources-office",
+    "title": "怎样用 Claude 整理文档、表格与演示？",
+    "summary": "可在同一段 Claude 对话中用打开的 Excel 文件整理数据和编写公式，再把相同上下文带到 PowerPoint 编辑幻灯片。编辑 Google Docs、Sheets 或 Slides 时，可保留默认的逐项审批，在确认修改前核对原表数字、公式和文档中的相关结论。",
+    "scope": "Claude Resources · 办公应用集成、文档编辑与资料整理",
+    "category": "topic",
+    "tags": [
+      "tooling"
+    ],
+    "lifecycle": "draft",
+    "tier": "core",
+    "open_questions": [],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "claude-resources-office-1",
+        "kind": "synthesis",
+        "text": "可在同一段 Claude 对话中用打开的 Excel 文件整理数据和编写公式，再把相同上下文带到 PowerPoint 编辑幻灯片。编辑 Google Docs、Sheets 或 Slides 时，可保留默认的逐项审批，在确认修改前核对原表数字、公式和文档中的相关结论。",
+        "evidence": [
+          {
+            "source": "sa8603fda1e0f",
+            "locator": "文章正文 · 正文第 6 行"
+          },
+          {
+            "source": "sc115ce57a51e",
+            "locator": "文章正文 · 正文第 7 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-office-2",
+        "kind": "fact",
+        "text": "Claude Code 团队创建并共享了一个项目跟踪 Artifact，用来记录团队的整体目标、里程碑、负责人和规则。",
+        "evidence": [
+          {
+            "source": "sa7700370014a",
+            "locator": "文章正文 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-office-3",
+        "kind": "fact",
+        "text": "Claude 在 PowerPoint 中可以同时处理多张幻灯片，并用自己制作的第一张幻灯片作为其余幻灯片的样式参考。",
+        "evidence": [
+          {
+            "source": "sbaf5e9e87788",
+            "locator": "文章正文 · 正文第 7 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-office-4",
+        "kind": "fact",
+        "text": "在视频会议期间，Claude Meetings 可协助创建文档或白板，受邀同事可以在会上共同完善这些内容。",
+        "evidence": [
+          {
+            "source": "s779abe288b1c",
+            "locator": "文章正文 · 正文第 3 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-office-5",
+        "kind": "fact",
+        "text": "在 Claude for Google Workspace 的默认编辑模式下，每项拟议修改都会以带摘要的审批卡片呈现，Claude 等待用户批准后才应用修改。",
+        "evidence": [
+          {
+            "source": "sc115ce57a51e",
+            "locator": "文章正文 · 正文第 7 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-office-6",
+        "kind": "fact",
+        "text": "在 Outlook 中，Claude 准备的每封回复和每份日历邀请都由用户先审阅，再点击发送。",
+        "evidence": [
+          {
+            "source": "s16d8bcf29f18",
+            "locator": "文章正文 · 正文第 9 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-office-7",
+        "kind": "fact",
+        "text": "Claude 可在同一段对话中跨多个已打开的 Excel 和 PowerPoint 文件传递上下文，以读取单元格、编写公式、合并数据集和编辑幻灯片。",
+        "evidence": [
+          {
+            "source": "sa8603fda1e0f",
+            "locator": "文章正文 · 正文第 6 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-office-8",
+        "kind": "fact",
+        "text": "据 Claude 研讨会简介，与 Tenex 合办的 Claude 工作坊面向经常处理文档、表格、演示文稿和跨工具流程的业务负责人，时长为 90 分钟。",
+        "evidence": [
+          {
+            "source": "sb26e233a1571",
+            "locator": "研讨会简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-office-9",
+        "kind": "fact",
+        "text": "这场关于 Claude for Excel 和 Claude for PowerPoint 的活动将介绍如何通过使用习惯、配置和技巧，把 Claude 用于日常工作流程。",
+        "evidence": [
+          {
+            "source": "se6fce2bfaa7b",
+            "locator": "研讨会简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-office-10",
+        "kind": "fact",
+        "text": "网络研讨会介绍面向金融分析师和顾问等人群的 Claude 办公工作流，其中包括 Claude for Excel 和 Claude for PowerPoint。",
+        "evidence": [
+          {
+            "source": "s31d2361c6e4b",
+            "locator": "研讨会简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-office-11",
+        "kind": "fact",
+        "text": "视频简介介绍了在通话中使用 Claude Meetings 记录会议，并通过口头指令让 Claude 同时在 Claude Whiteboards 中创建白板的用法。",
+        "evidence": [
+          {
+            "source": "s26bf5294c37d",
+            "locator": "视频简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-office-12",
+        "kind": "fact",
+        "text": "视频简介介绍了 Anthropic 的一位设计师如何在散步时口述想法，再用 Claude Slides 将它整理成演示文稿。",
+        "evidence": [
+          {
+            "source": "s59c748ed151a",
+            "locator": "视频简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-office-13",
+        "kind": "fact",
+        "text": "视频简介介绍的场景是在同一段对话中，依据一份发布简报制作演示文稿、一组社交媒体图片和一页资料。",
+        "evidence": [
+          {
+            "source": "s9b306f234c59",
+            "locator": "视频简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-office-14",
+        "kind": "fact",
+        "text": "视频简介称，Claude Fable 5.1 能从一个文件夹里的原始数据制作完整的演示文稿，并在制作过程中核对数字。",
+        "evidence": [
+          {
+            "source": "sa42f8460aa8e",
+            "locator": "视频简介 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-office-15",
+        "kind": "fact",
+        "text": "视频简介介绍的演示主题是 Claude 在 Microsoft Word 内的工作方式。",
+        "evidence": [
+          {
+            "source": "se8c51dd07205",
+            "locator": "视频简介 · 正文第 1 行"
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "to": "desktop-agent-feedback",
+        "type": "related_to",
+        "reason": "办公应用集成、文档编辑与资料整理"
+      }
+    ],
+    "related": [
+      "desktop-agent-feedback"
+    ]
+  },
+  "sources": [
+    {
+      "id": "s16d8bcf29f18",
+      "url": "https://claude.com/resources/articles/collaborate-with-claude-across-excel-powerpoint-word-and-outlook",
+      "title": "Collaborate with Claude across Excel, PowerPoint, Word and Outlook",
+      "publisher": "Claude",
+      "published": "2026-05-07"
+    },
+    {
+      "id": "s26bf5294c37d",
+      "url": "https://youtu.be/t2Zo3YAJdj4",
+      "title": "Five brand new ways to use Claude at work",
+      "publisher": "Claude",
+      "published": "2026-11-18"
+    },
+    {
+      "id": "s31d2361c6e4b",
+      "url": "https://claude.com/resources/webinars/claude-in-excel-and-powerpoint",
+      "title": "How to transform work with Claude for Excel and Claude for PowerPoint",
+      "publisher": "Claude",
+      "published": "2026-02-12"
+    },
+    {
+      "id": "s59c748ed151a",
+      "url": "https://youtu.be/bVXiNb9RyyI",
+      "title": "How an Anthropic designer uses Claude Slides",
+      "publisher": "Claude",
+      "published": "2026-10-01"
+    },
+    {
+      "id": "s779abe288b1c",
+      "url": "https://claude.com/resources/articles/claude-meetings",
+      "title": "Introducing Claude Meetings",
+      "publisher": "Claude",
+      "published": "2026-11-12"
+    },
+    {
+      "id": "s9b306f234c59",
+      "url": "https://youtu.be/To5nrYqvR44",
+      "title": "Meet Claude Slides, Claude Design and Claude Docs",
+      "publisher": "Claude",
+      "published": "2026-09-16"
+    },
+    {
+      "id": "sa42f8460aa8e",
+      "url": "https://youtu.be/G3vwVsh9RtU",
+      "title": "Claude Fable 5.1 builds the ops review in Slack",
+      "publisher": "Claude",
+      "published": "2026-09-01"
+    },
+    {
+      "id": "sa7700370014a",
+      "url": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts",
+      "title": "How the Claude Code team uses Artifacts",
+      "publisher": "Claude",
+      "published": "2026-12-16"
+    },
+    {
+      "id": "sa8603fda1e0f",
+      "url": "https://claude.com/resources/articles/claude-excel-powerpoint-updates",
+      "title": "Advancing Claude for Excel and PowerPoint",
+      "publisher": "Claude",
+      "published": "2026-03-11"
+    },
+    {
+      "id": "sb26e233a1571",
+      "url": "https://claude.com/resources/webinars/recurring-virtual-claude-workshop",
+      "title": "Virtual Claude Workshop",
+      "publisher": "Claude",
+      "published": "2026-12-21"
+    },
+    {
+      "id": "sbaf5e9e87788",
+      "url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
+      "title": "Advancing Claude for Microsoft 365",
+      "publisher": "Claude",
+      "published": "2026-12-16"
+    },
+    {
+      "id": "sc115ce57a51e",
+      "url": "https://claude.com/resources/articles/claude-now-works-in-google-docs-sheets-and-slides",
+      "title": "Claude now works with Google Docs, Sheets, and Slides",
+      "publisher": "Claude",
+      "published": "2026-10-06"
+    },
+    {
+      "id": "se6fce2bfaa7b",
+      "url": "https://claude.com/resources/webinars/best-practices-for-claude-in-excel-and-powerpoint",
+      "title": "Best Practices: Claude for Excel and Claude for PowerPoint",
+      "publisher": "Claude",
+      "published": "2026-03-18"
+    },
+    {
+      "id": "se8c51dd07205",
+      "url": "https://youtu.be/x80HVKbZrno",
+      "title": "Claude for Word: Turn a draft into a finished document",
+      "publisher": "Claude",
+      "published": "2026-08-25"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "version": "3.0.39",
+  "version": "3.0.40",
   "page": {
     "slug": "check-evaluation",
     "title": "分数变好之前，怎样确认评估流程可信？",
@@ -1176,6 +1176,11 @@
         "to": "spatialscout-coverage",
         "type": "extended_by",
         "reason": "把评估中的样本保留问题具体化到建图任务，分别计算漏报记零和只看已提交目标的均值。"
+      },
+      {
+        "to": "claude-resources-eval",
+        "type": "related_to",
+        "reason": "验证、评分、评估样本及可靠性"
       }
     ],
     "related": [
@@ -1189,7 +1194,8 @@
       "storefront-weight-search",
       "prompt-example-regression",
       "coding-delivery-time",
-      "spatialscout-coverage"
+      "spatialscout-coverage",
+      "claude-resources-eval"
     ]
   },
   "sources": [

@@ -1,0 +1,464 @@
+{
+  "version": "3.0.40",
+  "page": {
+    "slug": "claude-resources-context",
+    "title": "上下文、记忆和技能怎样配合？",
+    "summary": "在 Team 和 Enterprise 的项目测试版中，可用项目指令为新线程提供共同背景，用项目记忆让云端线程沿用已有决定。任务专用流程可写成技能，在 Claude Code 里先加载名称和描述，调用或自动匹配时再加载正文。维护长期记忆时，可在 Claude 的记忆设置中逐项检查、编辑或删除记录。",
+    "scope": "Claude Resources · 上下文管理、持久记忆、提示缓存、Skills 与可复用指令",
+    "category": "topic",
+    "tags": [
+      "agent-memory"
+    ],
+    "lifecycle": "draft",
+    "tier": "core",
+    "open_questions": [],
+    "visibility": "public",
+    "claims": [
+      {
+        "id": "claude-resources-context-1",
+        "kind": "synthesis",
+        "text": "在 Team 和 Enterprise 的项目测试版中，可用项目指令为新线程提供共同背景，用项目记忆让云端线程沿用已有决定。任务专用流程可写成技能，在 Claude Code 里先加载名称和描述，调用或自动匹配时再加载正文。维护长期记忆时，可在 Claude 的记忆设置中逐项检查、编辑或删除记录。",
+        "evidence": [
+          {
+            "source": "s88026d3ebe92",
+            "locator": "文章正文 · 正文第 6 行"
+          },
+          {
+            "source": "sd308875118d7",
+            "locator": "文章正文 · 正文第 44 行"
+          },
+          {
+            "source": "s3473fcbe5c38",
+            "locator": "文章正文 · 正文第 9 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-context-2",
+        "kind": "fact",
+        "text": "Slack 中的 Claude Tag 为每个频道保留成员可以纠正的笔记，并利用这些笔记判断何时在未被点名的情况下加入对话。",
+        "evidence": [
+          {
+            "source": "s3c9cb5abeff9",
+            "locator": "文章正文 · 正文第 5 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-context-3",
+        "kind": "fact",
+        "text": "在新版 Claude 项目中，新线程会继承项目指令，云端线程还会利用项目记忆延续已有决定，并可在用户合上电脑后继续运行。",
+        "evidence": [
+          {
+            "source": "s88026d3ebe92",
+            "locator": "文章正文 · 正文第 6 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-context-4",
+        "kind": "fact",
+        "text": "使用消息线程时，请求体变小，但 Claude 每轮仍会读取完整对话，因此词元用量保持不变。",
+        "evidence": [
+          {
+            "source": "sb22d8c99fffc",
+            "locator": "文章正文 · 正文第 5 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-context-5",
+        "kind": "fact",
+        "text": "在 Anthropic 日本团队的销售邮件流程中，智能体会对照自己生成的草稿与业务拓展代表实际发出的邮件，把每处差异记为措辞偏好。",
+        "evidence": [
+          {
+            "source": "se91e7ecea9af",
+            "locator": "文章正文 · 正文第 27 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-context-6",
+        "kind": "fact",
+        "text": "Claude Sonnet 5.5 指南指出，两次请求之间更改顶层推理力度会使缓存失效，使用测试阶段的逐消息推理力度设置可以在调整单轮力度时保留缓存。",
+        "evidence": [
+          {
+            "source": "s09e1fe5d7a6f",
+            "locator": "文章正文 · 正文第 86 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-context-7",
+        "kind": "fact",
+        "text": "Claude 的提示缓存保存预填充生成的键值状态，后续请求以相同前缀开头时可读取该状态，省去重复计算。",
+        "evidence": [
+          {
+            "source": "s0b59bf56664f",
+            "locator": "文章正文 · 正文第 4 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-context-8",
+        "kind": "fact",
+        "text": "Warp 的问题分流技能更新由人工审查、批准并合并，下一次运行时才会使用更新后的知识。",
+        "evidence": [
+          {
+            "source": "s65e29c30cd40",
+            "locator": "文章正文 · 正文第 35 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-context-9",
+        "kind": "fact",
+        "text": "Claude 将记忆内容以文件列表呈现在记忆设置的主题区，用户可以逐个阅读、编辑或删除。",
+        "evidence": [
+          {
+            "source": "s3473fcbe5c38",
+            "locator": "文章正文 · 正文第 9 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-context-10",
+        "kind": "fact",
+        "text": "在 Claude Code 会话中，已进入对话的内容（例如 Claude 读取的文件或执行命令所得的输出）会在该会话的后续每一轮再次发送。",
+        "evidence": [
+          {
+            "source": "s19a2c41ea49b",
+            "locator": "文章正文 · 正文第 53 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-context-11",
+        "kind": "fact",
+        "text": "Slack 中的 Claude Tag 会结合频道内的上下文、已有记忆和用户预先设定的指令，判断何时参与对话。",
+        "evidence": [
+          {
+            "source": "sb1e3bd713400",
+            "locator": "文章正文 · 正文第 3 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-context-12",
+        "kind": "fact",
+        "text": "Anthropic 针对 Claude Opus 5 和 Claude Fable 5 等模型删去了 Claude Code 系统提示中超过 80% 的内容，其编码评估结果未出现可测量的下降。",
+        "evidence": [
+          {
+            "source": "scba45323be0d",
+            "locator": "文章正文 · 正文第 4 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-context-13",
+        "kind": "fact",
+        "text": "Claude Code 在会话开始时只加载技能的名称与描述，等用户通过斜杠命令调用或任务自动匹配该技能时才加载正文。",
+        "evidence": [
+          {
+            "source": "sd308875118d7",
+            "locator": "文章正文 · 正文第 44 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-context-14",
+        "kind": "fact",
+        "text": "Anthropic 的 Claude Code 团队建议，若技能需要输出 Markdown 文件，可在技能的资源目录里放置模板供 Claude 复制使用。",
+        "evidence": [
+          {
+            "source": "s7f293ab6c45e",
+            "locator": "文章正文 · 正文第 76 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-context-15",
+        "kind": "fact",
+        "text": "Claude Code 压缩会话上下文时，会沿用原会话的系统提示、用户上下文、系统上下文和工具定义。",
+        "evidence": [
+          {
+            "source": "s0354adfa0ff9",
+            "locator": "文章正文 · 正文第 38 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-context-16",
+        "kind": "fact",
+        "text": "Claude API 技能会说明不同任务适合的智能体模式、不同代模型之间的参数变化，以及何时使用提示缓存。",
+        "evidence": [
+          {
+            "source": "s536268ff23b7",
+            "locator": "文章正文 · 正文第 3 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-context-17",
+        "kind": "fact",
+        "text": "Skyline 的维护者把供 Claude Code 使用的上下文集中在独立仓库中，让这些资料可供不同代码分支和历史版本使用。",
+        "evidence": [
+          {
+            "source": "s39f0f33146d8",
+            "locator": "文章正文 · 正文第 13 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-context-18",
+        "kind": "fact",
+        "text": "Claude Managed Agents 将记忆保存为文件，开发者可以导出这些文件，并通过 API 独立管理。",
+        "evidence": [
+          {
+            "source": "s75487ef850f8",
+            "locator": "文章正文 · 正文第 7 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-context-19",
+        "kind": "fact",
+        "text": "在 Claude Code 会话中，用户可以用从此处总结功能或 /rewind 命令，让 Claude 概括已获得的信息并生成交接消息。",
+        "evidence": [
+          {
+            "source": "sf9f61bb291c6",
+            "locator": "文章正文 · 正文第 24 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-context-20",
+        "kind": "fact",
+        "text": "Claude Platform 上的 Opus 4.6 和 Sonnet 4.6 均按标准费率提供完整的 100 万 token 上下文窗口。",
+        "evidence": [
+          {
+            "source": "sb4c703c52b1a",
+            "locator": "文章正文 · 正文第 1 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-context-21",
+        "kind": "fact",
+        "text": "Claude 在判断某项 Skill 是否与当前任务相关时，会先加载约 100 个词元的元数据。",
+        "evidence": [
+          {
+            "source": "s2f49841fe1af",
+            "locator": "文章正文 · 正文第 7 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-context-22",
+        "kind": "fact",
+        "text": "Claude 技能构建指南同时面向调用 Claude 内置能力的独立技能和用于增强 MCP 集成的技能，并设有专节介绍 MCP 与技能的结合。",
+        "evidence": [
+          {
+            "source": "s9eeee0717f6a",
+            "locator": "文章正文 · 正文第 3 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-context-23",
+        "kind": "fact",
+        "text": "Agent Skills 在运行时先向模型展示 YAML 文件头中的技能名称与描述，以减少技能占用的上下文。",
+        "evidence": [
+          {
+            "source": "sbc7efce6f8f8",
+            "locator": "文章正文 · 正文第 29 行"
+          }
+        ]
+      },
+      {
+        "id": "claude-resources-context-24",
+        "kind": "fact",
+        "text": "只要运行环境支持技能所需的依赖，同一技能就能在 Claude.ai、Claude Code 和 API 中直接复用。",
+        "evidence": [
+          {
+            "source": "sad544b681894",
+            "locator": "指南 PDF · 第 5 个非空页"
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "to": "agent-knowledge-maintenance",
+        "type": "related_to",
+        "reason": "上下文管理、持久记忆、提示缓存、Skills 与可复用指令"
+      }
+    ],
+    "related": [
+      "agent-knowledge-maintenance"
+    ]
+  },
+  "sources": [
+    {
+      "id": "s0354adfa0ff9",
+      "url": "https://claude.dev/blog/lessons-from-building-claude-code-prompt-caching-is-everything",
+      "title": "Lessons from building Claude Code: Prompt caching is everything",
+      "publisher": "Claude",
+      "published": "2026-04-30"
+    },
+    {
+      "id": "s09e1fe5d7a6f",
+      "url": "https://claude.dev/blog/building-with-claude-sonnet-5-5",
+      "title": "Building with Claude Sonnet 5.5",
+      "publisher": "Claude",
+      "published": "2026-09-28"
+    },
+    {
+      "id": "s0b59bf56664f",
+      "url": "https://claude.com/resources/articles/reducing-cost-and-improving-performance-with-claude-platform",
+      "title": "Reducing cost and improving performance with Claude Platform",
+      "publisher": "Claude",
+      "published": "2026-09-08"
+    },
+    {
+      "id": "s19a2c41ea49b",
+      "url": "https://claude.com/resources/articles/maximizing-the-value-of-your-claude-code-sessions",
+      "title": "Maximizing the value of your Claude Code sessions",
+      "publisher": "Claude",
+      "published": "2026-08-14"
+    },
+    {
+      "id": "s2f49841fe1af",
+      "url": "https://claude.com/resources/articles/skills-explained",
+      "title": "Skills explained: How Skills compares to prompts, Projects, MCP, and subagents",
+      "publisher": "Claude",
+      "published": "2026-03-05"
+    },
+    {
+      "id": "s3473fcbe5c38",
+      "url": "https://claude.com/resources/articles/claudes-memory-works-everywhere-and-you-decide-whats-in-it",
+      "title": "Claude's memory works everywhere, and you decide what's in it",
+      "publisher": "Claude",
+      "published": "2026-08-25"
+    },
+    {
+      "id": "s39f0f33146d8",
+      "url": "https://claude.com/resources/articles/onboarding-claude-code-like-a-new-developer-lessons-from-17-years-of-development",
+      "title": "Onboarding Claude Code like a new developer: Lessons from 17 years of development",
+      "publisher": "Claude",
+      "published": "2026-04-28"
+    },
+    {
+      "id": "s3c9cb5abeff9",
+      "url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
+      "title": "Claude Tag is now generally available in Slack",
+      "publisher": "Claude",
+      "published": "2026-12-08"
+    },
+    {
+      "id": "s536268ff23b7",
+      "url": "https://claude.com/resources/articles/claude-api-skill",
+      "title": "Claude API skill now in CodeRabbit, JetBrains, Resolve AI, and Warp",
+      "publisher": "Claude",
+      "published": "2026-04-29"
+    },
+    {
+      "id": "s65e29c30cd40",
+      "url": "https://claude.com/resources/articles/how-warp-builds-self-improving-agents-on-claude",
+      "title": "How Warp builds self-improving agents on Claude",
+      "publisher": "Claude",
+      "published": "2026-08-26"
+    },
+    {
+      "id": "s75487ef850f8",
+      "url": "https://claude.com/resources/articles/claude-managed-agents-memory",
+      "title": "Built-in memory for Claude Managed Agents",
+      "publisher": "Claude",
+      "published": "2026-04-23"
+    },
+    {
+      "id": "s7f293ab6c45e",
+      "url": "https://claude.dev/blog/lessons-from-building-claude-code-how-we-use-skills",
+      "title": "Lessons from building Claude Code: How we use skills",
+      "publisher": "Claude",
+      "published": "2026-06-03"
+    },
+    {
+      "id": "s88026d3ebe92",
+      "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
+      "title": "Claude projects are now in beta on Team and Enterprise plans",
+      "publisher": "Claude",
+      "published": "2026-11-30"
+    },
+    {
+      "id": "s9eeee0717f6a",
+      "url": "https://claude.com/resources/articles/complete-guide-to-building-skills-for-claude",
+      "title": "A complete guide to building skills for Claude",
+      "publisher": "Claude",
+      "published": "2026-01-29"
+    },
+    {
+      "id": "sad544b681894",
+      "url": "https://claude.com/resources/guides/the-complete-guide-to-building-skills-for-claude",
+      "title": "The Complete Guide to Building Skills for Claude",
+      "publisher": "Claude",
+      "published": "2026-01-26"
+    },
+    {
+      "id": "sb1e3bd713400",
+      "url": "https://claude.com/resources/articles/claude-tag-now-reads-even-more-of-the-room",
+      "title": "Claude Tag now reads even more of the room",
+      "publisher": "Claude",
+      "published": "2026-08-13"
+    },
+    {
+      "id": "sb22d8c99fffc",
+      "url": "https://claude.com/resources/articles/message-threads",
+      "title": "Make long-running agents faster with message threads",
+      "publisher": "Claude",
+      "published": "2026-11-02"
+    },
+    {
+      "id": "sb4c703c52b1a",
+      "url": "https://claude.com/resources/articles/1m-context-ga",
+      "title": "1M context is now generally available for Opus 4.6 and Sonnet 4.6",
+      "publisher": "Claude",
+      "published": "2026-03-13"
+    },
+    {
+      "id": "sbc7efce6f8f8",
+      "url": "https://claude.com/resources/articles/building-agents-with-skills-equipping-agents-for-specialized-work",
+      "title": "Building agents with Agent Skills: Equipping agents for specialized work",
+      "publisher": "Claude",
+      "published": "2026-01-22"
+    },
+    {
+      "id": "scba45323be0d",
+      "url": "https://claude.dev/blog/the-new-rules-of-context-engineering-for-claude-5-generation-models",
+      "title": "The new rules of context engineering for Claude 5 generation models",
+      "publisher": "Claude",
+      "published": "2026-07-24"
+    },
+    {
+      "id": "sd308875118d7",
+      "url": "https://claude.com/resources/articles/steering-claude-code-skills-hooks-rules-subagents-and-more",
+      "title": "Steering Claude Code: when to use CLAUDE.md, skills, hooks, and subagents",
+      "publisher": "Claude",
+      "published": "2026-06-18"
+    },
+    {
+      "id": "se91e7ecea9af",
+      "url": "https://claude.com/resources/articles/how-an-anthropic-japan-business-development-representative-runs-his-day",
+      "title": "How an Anthropic BDR in Japan runs his day with Claude Managed Agents",
+      "publisher": "Claude",
+      "published": "2026-10-16"
+    },
+    {
+      "id": "sf9f61bb291c6",
+      "url": "https://claude.com/resources/articles/using-claude-code-session-management-and-1m-context",
+      "title": "Using Claude Code: session management and 1M context",
+      "publisher": "Claude",
+      "published": "2026-04-15"
+    }
+  ]
+}

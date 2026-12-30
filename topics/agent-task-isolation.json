@@ -1,5 +1,5 @@
 {
-  "version": "3.0.39",
+  "version": "3.0.40",
   "page": {
     "slug": "agent-task-isolation",
     "title": "何时拆分智能体任务，怎样限制子任务的上下文与权限？",
@@ -964,10 +964,16 @@
         "to": "verify-outcome",
         "type": "uses",
         "reason": "子任务的权限是否生效，需要通过最终操作记录独立核查。"
+      },
+      {
+        "to": "claude-resources-safety",
+        "type": "related_to",
+        "reason": "防御性治理、数据保护、风险评估与权限管理"
       }
     ],
     "related": [
-      "verify-outcome"
+      "verify-outcome",
+      "claude-resources-safety"
     ]
   },
   "sources": [

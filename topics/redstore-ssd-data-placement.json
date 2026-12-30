@@ -1,5 +1,5 @@
 {
-  "version": "3.0.39",
+  "version": "3.0.40",
   "page": {
     "slug": "redstore-ssd-data-placement",
     "title": "RedStore 如何定位对象分片并安排 SSD 写入？",

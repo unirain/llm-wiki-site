@@ -1,5 +1,5 @@
 {
-  "version": "3.0.39",
+  "version": "3.0.40",
   "page": {
     "slug": "sparsegear-pooling",
     "title": "SparseGear 怎样分流特征以减少稀疏词表显存占用？",
